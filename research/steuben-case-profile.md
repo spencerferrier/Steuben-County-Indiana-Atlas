@@ -256,7 +256,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 1. **1831 survey plats and notes.** The only map of the ground before farms. The federal land records site would not load from here.
 2. **Lake plat dates.** Without them the 1900 to 1940 lakes cannot be drawn growing.
 3. **Drain dates.**
-4. **A county map or plat book between 1880 and 1939.** The best one is now known: Harvey Morley's *Atlas of Steuben County*, 1912, made while both small railways were running. The Indiana State Library has it, and also his 1954 county history, which reprints it. The library says the full 1912 images are on Ancestry. It also lists free scans of a 1902 map with owners, a 1910 rural mail map, 1923 lake maps and two county maps of about 1936.
+4. **A county map or plat book between 1880 and 1939.** The best one is now known: Harvey Morley's *Atlas of Steuben County*, 1912, made while both small railways were running. The Indiana State Library has it, and also his 1954 county history, which reprints it. The library says the full 1912 images are on Ancestry. It also lists free scans of a 1902 map with owners, a 1910 rural mail map, 1923 lake maps and two county maps of about 1936. One of those marks homes, churches, schools and factories. The scans have to be downloaded by hand, because the site blocks automated readers.
 5. **Air photos.** The State Archives lists sets for 1938, 1957, 1964 and 1973.
 6. **School closings** by township.
 7. **Freight and coal** at the stations, and ice shipped.

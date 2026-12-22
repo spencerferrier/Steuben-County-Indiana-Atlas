@@ -1,10 +1,23 @@
 # Steuben County: research list
 
-For Spencer, December 22, 2026. Most useful first. You don't need to finish it. Any one of the first four would change the map.
+For Spencer, December 22, 2026. Most useful first. You don't need to finish it. Any one of the first five would change the map.
 
 **For everything you find, send:** a photo or screenshot, the title and year, the page, and where it came from. For a newspaper, the paper's name and the date. A partial answer is fine, and so is "I looked and it isn't there."
 
 ## Tonight, from home
+
+### Start here. Free maps to download
+The Indiana State Library has scanned these. The site turns away automated readers, so I can't fetch them, but a normal browser should open them. Use the download button and pick the largest size. A screenshot is too small to read.
+
+| Map | Why it matters | Link |
+|---|---|---|
+| About 1936, cultural | Homes, churches, schools, factories and cemeteries, drawn from a road survey. **Get this one first** | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/919 |
+| 1902, with property owners | The county before both small railways | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/1066 |
+| 1910, rural mail delivery | The mail routes, three years after the last of the seven village post offices closed. It should also show if the small railways were drawn | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/990 |
+| About 1936, roads | Which roads were paved | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/836 |
+| 1899 | The county just after the Wabash came | https://iuidigital.contentdm.oclc.org/digital/collection/HIM/id/238 |
+| 1923, Lake James | The shore between 1880 and 1939 | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/1170 |
+| 1923, Lake George, Lake Gage, Crooked Lake | The same, for three more lakes | The same address, ending in 6015, 5991 and 2271 |
 
 ### 1. The Angola newspapers
 **Where:** INSPIRE, the state's free library site for Indiana residents, then its Newspapers.com link. It carries the *Steuben Republican* (1860 to 1964) and the *Angola Herald* (to 1963).
@@ -81,6 +94,5 @@ This is now the thinnest part of the story.
 - Names of current private owners.
 
 ## What I'm looking for, so you don't have to
-- The State Library's free scans: the 1902 map with owners, the 1910 rural mail map, the 1923 lake maps, and the road and cultural maps of about 1936.
 - Census and farm census figures.
 - Reading and placing anything you send on the map.
