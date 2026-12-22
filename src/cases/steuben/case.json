@@ -1,0 +1,3268 @@
+{
+  "case": {
+    "id": "steuben",
+    "name": "Steuben County",
+    "place": "Steuben County, Indiana",
+    "as_of": "2026-12-22",
+    "profile": "research/steuben-case-profile.md. Not yet approved.",
+    "status_values": [
+      "documented",
+      "reported",
+      "inferred",
+      "unknown"
+    ]
+  },
+  "facts": {
+    "cession_north": {
+      "label": "Land cession, north of the 1817 line",
+      "value": "Treaty of Chicago, 29 August 1821",
+      "status": "documented",
+      "source": "Treaty text; the line runs due east from the southern extreme of Lake Michigan, about ten miles south of the Michigan line",
+      "date": "1821",
+      "refs": [
+        "treaty1821",
+        "nhbp",
+        "royce"
+      ],
+      "note": "The treaty text sets the line due east from the southern extreme of Lake Michigan. Where that line falls in the county, near latitude 41.615 and just south of Angola, is inferred until Royce's map sheet is read. The treaty kept a right to hunt on the ceded land while it stayed federal property."
+    },
+    "cession_south": {
+      "label": "Land cession, south of the 1817 line",
+      "value": "Carey Mission treaty, 20 September 1828 (second cession)",
+      "status": "documented",
+      "source": "Treaty text, Article 1, item 2",
+      "date": "1828",
+      "refs": [
+        "treaty1828",
+        "royce"
+      ],
+      "note": "Article 1, second cession, runs along the Indiana and Ohio line to the 1821 line. Position of the line in the county is inferred."
+    },
+    "removal": {
+      "label": "Potawatomi removal from the area",
+      "value": "1840",
+      "status": "reported",
+      "source": "County history as transcribed; the scan prints the year unclearly. Baw Beese's band was removed from southern Michigan in November 1840",
+      "date": "1840",
+      "refs": [
+        "nhbp",
+        "interstate1885",
+        "beers1880"
+      ],
+      "note": "The Nottawaseppi Huron Band records the 1840 removal of the Potawatomi of southwest Michigan, 439 people held near Marshall by 19 September, marched from 15 October. The 1880 atlas and the 1885 history (PDF p. 277) both give 1840 for this county. The 1885 history also prints 1838 (p. 551) and 1839 (about p. 654). Some people escaped, some came back by 1842, and the Pokagon Band never left."
+    },
+    "first_settlers": {
+      "label": "First permanent white settlers",
+      "value": "Gideon Langdon, John Stayner and Jacob Stayner, on Jackson Prairie, 1831",
+      "status": "reported",
+      "source": "County history as transcribed",
+      "date": "1831",
+      "refs": [
+        "interstate1885",
+        "beers1880"
+      ],
+      "note": "1885 history, PDF p. 273. The 1880 atlas says there was \"some dispute\" about who came first. All arrived in spring 1831."
+    },
+    "first_entry": {
+      "label": "First land entry",
+      "value": "17 September 1831, by Gideon Langdon, east half of the southwest quarter of section 5, township 37 north, range 12 east",
+      "status": "reported",
+      "source": "County history as transcribed",
+      "date": "1831",
+      "refs": [
+        "interstate1885",
+        "beers1880"
+      ],
+      "note": "John Stayner entered land in the same section ten days later. Both books give the southeast quarter in one place and the southwest in another. The federal land records would settle it."
+    },
+    "jamestown_entries": {
+      "label": "Land entered in Jamestown Township",
+      "value": "about 2,200 acres in 1835, almost 7,000 in 1836",
+      "status": "reported",
+      "source": "1885 county history, pp. 289-290",
+      "date": "1885",
+      "refs": [
+        "interstate1885"
+      ]
+    },
+    "oak_openings": {
+      "label": "Oak openings",
+      "value": "kept clear by annual fires",
+      "status": "reported",
+      "source": "1885 county history, p. 296",
+      "date": "1885",
+      "refs": [
+        "interstate1885"
+      ],
+      "note": "D. B. Griffin on Brockville in March 1839: \"the fire ran through them every year\" (1885 history, PDF pp. 300-303). He does not say who set the fires. The 1880 atlas says the west was opening and prairie and most of the rest dense forest."
+    },
+    "county_act": {
+      "label": "County created and organized",
+      "value": "authorized 7 February 1835; organized by act of 18 January 1837, in force 1 May 1837",
+      "status": "reported",
+      "source": "Wikipedia for 1835; county history as transcribed for 1837",
+      "date": "1837",
+      "refs": [
+        "interstate1885",
+        "beers1880",
+        "wiki-steuben"
+      ],
+      "note": "Confirmed on the page image, PDF p. 273. The 1835 authorizing act rests on Wikipedia alone."
+    },
+    "seat_contest": {
+      "label": "County seat contest",
+      "value": "Steubenville, near Pleasant Lake, offered $16,200; Angola won with a donated site",
+      "status": "reported",
+      "source": "County history as transcribed",
+      "date": "1837",
+      "refs": [
+        "interstate1885",
+        "beers1880"
+      ],
+      "note": "Confirmed on the page image, PDF p. 277. The first Steubenville was platted in November 1835 near the present Pleasant Lake."
+    },
+    "courthouse": {
+      "label": "Courthouse",
+      "value": "first finished 1841 for $2,000; present one built 1868 for $27,000",
+      "status": "reported",
+      "source": "County history as transcribed",
+      "date": "1868",
+      "refs": [
+        "interstate1885",
+        "beers1880"
+      ],
+      "note": "Confirmed on the page image, PDF p. 277. The 1880 atlas says the first building was moved to Maumee Street in 1868 and used as a hall."
+    },
+    "wheat_1883": {
+      "label": "Wheat, 1883",
+      "value": "26,081 acres and 381,328 bushels",
+      "status": "reported",
+      "source": "1885 county history, ch. X, about pp. 463-464",
+      "date": "1883",
+      "refs": [
+        "interstate1885"
+      ],
+      "note": "14.6 bushels an acre (calculated). Checked against the page image, PDF pp. 463-64."
+    },
+    "corn_1883": {
+      "label": "Corn, 1883",
+      "value": "21,954 acres and 478,125 bushels",
+      "status": "reported",
+      "source": "1885 county history, ch. X, about pp. 463-464",
+      "date": "1883",
+      "refs": [
+        "interstate1885"
+      ],
+      "note": "21.8 bushels an acre (calculated). 1883 was a poor corn year: 815,755 bushels in 1882. Checked against the page image, PDF pp. 463-64."
+    },
+    "horses_1883": {
+      "label": "Horses, April 1883",
+      "value": 4639,
+      "status": "reported",
+      "source": "1885 county history, about p. 465",
+      "date": "1883",
+      "refs": [
+        "interstate1885"
+      ],
+      "unit": "head"
+    },
+    "sheep_1883": {
+      "label": "Sheep, 1883",
+      "value": 43539,
+      "status": "reported",
+      "source": "1885 county history, about p. 465",
+      "date": "1883",
+      "refs": [
+        "interstate1885"
+      ],
+      "unit": "head"
+    },
+    "timber_1883": {
+      "label": "Timber land, 1883",
+      "value": 35505,
+      "status": "reported",
+      "source": "1885 county history, about p. 465",
+      "date": "1883",
+      "refs": [
+        "interstate1885"
+      ],
+      "unit": "acres",
+      "note": "Down from 37,783 a year earlier."
+    },
+    "tile_1883": {
+      "label": "Tile drain reported, 1883",
+      "value": 25912,
+      "status": "reported",
+      "source": "1885 county history, about p. 465",
+      "date": "1883",
+      "refs": [
+        "interstate1885"
+      ],
+      "unit": "rods",
+      "note": "About 81 miles (calculated). Up from 21,604 in 1882. Whether this is a running total or one year's laying is not stated in the extract; check. Checked against the page image, PDF pp. 463-64."
+    },
+    "valuation_1884": {
+      "label": "Assessed valuation, 1884",
+      "value": "$3,863,925 on 192,902.96 acres",
+      "status": "reported",
+      "source": "1885 county history, ch. XI, about pp. 470-472",
+      "date": "1884",
+      "refs": [
+        "interstate1885"
+      ]
+    },
+    "electric_railway": {
+      "label": "Lake James electric railway",
+      "value": "incorporated 1903 as the Ohio & Indiana Railway; ran 1904 to 1918 as the Angola Railway & Power Co., then Angola Light & Power from 1911; 3.9 miles",
+      "status": "reported",
+      "source": "KPC News and 21Alive News on Craig Berndt's history of the line",
+      "date": "1904 to 1918",
+      "refs": [
+        "berndt-kpc",
+        "21alive"
+      ],
+      "note": "Service began 14 July 1904 and the last season ended in autumn 1918; sources give 8 September or 15 October. 38,251 riders in 1907-08, 45,492 in 1913, 29,521 in 1916. Sold at auction February 1919. The same company ran a resort at Paltytown, power generation and the city water pumps."
+    },
+    "remc": {
+      "label": "Steuben County REMC",
+      "value": "incorporated 29 March 1937",
+      "status": "documented",
+      "source": "REMC company history",
+      "date": "1937",
+      "refs": [
+        "remc"
+      ],
+      "note": "Formed because investor-owned utilities would not serve rural areas."
+    },
+    "farms_1954": {
+      "label": "Farms, 1954",
+      "value": 1316,
+      "status": "documented",
+      "source": "1959 Census of Agriculture, Indiana, County Table 1",
+      "date": "1954",
+      "refs": [
+        "agcensus1959"
+      ],
+      "unit": "farms",
+      "note": "Average 130.6 acres; 171,875 acres in farms, 87% of the county's land."
+    },
+    "farms_1959": {
+      "label": "Farms, 1959",
+      "value": 1086,
+      "status": "documented",
+      "source": "1959 Census of Agriculture, Indiana, County Table 1",
+      "date": "1959",
+      "refs": [
+        "agcensus1959"
+      ],
+      "unit": "farms",
+      "note": "Average 156.5 acres. The census narrowed its definition of a farm in 1959, so part of the drop from 1954 is definitional."
+    },
+    "farms_2022": {
+      "label": "Farms, 2022",
+      "value": 461,
+      "status": "documented",
+      "source": "2022 Census of Agriculture figures as quoted by a land broker",
+      "date": "2022",
+      "refs": [
+        "ag2022"
+      ],
+      "unit": "farms",
+      "note": "Average 209 acres, 96,550 acres in farms, 81,491 in cropland. 44% of farms sold less than $2,500. 17 farms had 1,000 acres or more."
+    },
+    "corn_2022": {
+      "label": "Corn for grain, 2022",
+      "value": "33,726 acres",
+      "status": "documented",
+      "source": "2022 Census of Agriculture, county table, read from an extract",
+      "date": "2022",
+      "refs": [
+        "ag2022",
+        "agcensus2022"
+      ],
+      "note": "Acres read from the county profile. The bushel figure in the older file, 6,116,462, is not in the profile and stays reported."
+    },
+    "soy_2022": {
+      "label": "Soybeans, 2022",
+      "value": "32,083 acres",
+      "status": "documented",
+      "source": "2022 Census of Agriculture, county table, read from an extract",
+      "date": "2022",
+      "refs": [
+        "ag2022",
+        "agcensus2022"
+      ],
+      "note": "Acres read from the county profile. The bushel figure in the older file, 1,700,636, is not in the profile and stays reported."
+    },
+    "dana": {
+      "label": "Weatherhead, later Dana, plant",
+      "value": "203 Weatherhead St., Angola; brass mill, closed by Dana; pollution left about 1,000 feet from the city well fields",
+      "status": "reported",
+      "source": "KPC News; Greater Fort Wayne Business Weekly",
+      "date": "by 2016",
+      "refs": [
+        "kpc-univertical",
+        "fwbiz2016"
+      ],
+      "note": "Univertical bought the plant in 1996 and faced a cleanup bill of more than $6 million. Opening date not found."
+    },
+    "carlisle": {
+      "label": "Carlisle Fluid Technologies, Angola",
+      "value": "company announced closing, more than 30 jobs",
+      "status": "reported",
+      "source": "Inside INdiana Business",
+      "date": "about 2017",
+      "refs": [
+        "iib-carlisle"
+      ],
+      "note": "Its line of descent from Ransburg needs a source before the page says so."
+    },
+    "vestil": {
+      "label": "Vestil Manufacturing",
+      "value": "moved from Michigan in 1981 or 1982; more than 400 employees by about 2018",
+      "status": "reported",
+      "source": "Inside INdiana Business; KPC News",
+      "date": "1982",
+      "refs": [
+        "iib-vestil"
+      ]
+    },
+    "seasonal": {
+      "label": "Seasonal homes",
+      "value": "almost 23% of county housing, and 10% of all seasonal homes in Indiana",
+      "status": "reported",
+      "source": "KPC News",
+      "date": "about 2024",
+      "refs": [
+        "kpc-tourism"
+      ],
+      "note": "The 2020 Census count of homes not lived in year-round, 26.9%, is in homes_2020. ACS table B25004 would separate seasonal homes from other empty ones."
+    },
+    "tollroad": {
+      "label": "Indiana Toll Road",
+      "value": "opened through the county 16 August 1956",
+      "status": "reported",
+      "source": "Metz Interactive case text",
+      "date": "1956",
+      "refs": [
+        "metz2026"
+      ],
+      "note": "The statewide road opened in stages from August to November 1956 and was dedicated 17 September. The 16 August date comes from the Metz file."
+    },
+    "i69": {
+      "label": "I-69",
+      "value": "finished through the county in 1967",
+      "status": "reported",
+      "source": "Metz Interactive method note",
+      "date": "1967",
+      "refs": [
+        "metz2026",
+        "wiki-i69"
+      ],
+      "note": "Michigan's section reached the state line 11 October 1967 and was joined to Indiana's on 12 January 1968. The Metz file says November 1967 for the county. A small conflict."
+    },
+    "rail_1870": {
+      "label": "Fort Wayne, Jackson & Saginaw Railroad",
+      "value": "opened through Angola in 1870",
+      "status": "reported",
+      "source": "December 2026 palimpsest page",
+      "date": "1870",
+      "refs": [
+        "interstate1885",
+        "beers1880"
+      ],
+      "note": "The Fort Wayne, Jackson & Saginaw. 1885 history, PDF pp. 659-60. $96,475 of building in Angola that year. The line cut through the first fairground."
+    },
+    "wabash": {
+      "label": "Wabash line across the south",
+      "value": "1892-93",
+      "status": "reported",
+      "source": "December 2026 palimpsest page",
+      "date": "1893",
+      "refs": [
+        "wiki-ashley",
+        "palimpsest2026"
+      ],
+      "note": "Built in 1892 and 1893. Ashley was platted and incorporated 18 July 1892 as it arrived. Read from secondary sources only."
+    },
+    "commute": {
+      "label": "Where resident workers work",
+      "value": "65.2% in the county, 7% in Allen County",
+      "status": "reported",
+      "source": "InContext, Nov-Dec 2024, as used on the December page",
+      "date": "2020",
+      "refs": [
+        "incontext2024"
+      ]
+    },
+    "farms_1880": {
+      "label": "Number of farms, 1880 to 1950",
+      "value": 1887,
+      "status": "documented",
+      "source": "not found",
+      "date": "1880",
+      "refs": [
+        "ag1880"
+      ],
+      "note": "181,160 acres in farms, about 96 acres each (calculated). 126,875 acres improved, 49,034 in woodland.",
+      "unit": "farms"
+    },
+    "townships_pop": {
+      "label": "Township populations by decade",
+      "value": "all 12 townships, 1850 to 2020, in series.township_population",
+      "status": "documented",
+      "source": "1885 county history, township chapters",
+      "date": "1850 to 2020",
+      "refs": [
+        "census1870",
+        "census1910",
+        "census1930",
+        "census1950",
+        "census1970",
+        "census1980",
+        "census2010",
+        "census2020"
+      ],
+      "note": "Every census year adds up to the county total."
+    },
+    "wetland": {
+      "label": "Wetland acres drained",
+      "value": null,
+      "status": "unknown",
+      "source": "not found",
+      "date": "",
+      "refs": [],
+      "note": "No acreage found. The 1880 atlas draws marsh, and ditches already cut through it. The 1940 and 1960 sheets show marsh around the lakes, some of it turned to channels between them."
+    },
+    "coal": {
+      "label": "Coal and freight tonnage by rail",
+      "value": null,
+      "status": "unknown",
+      "source": "not found",
+      "date": "",
+      "refs": []
+    },
+    "school_consol": {
+      "label": "Consolidation dates for all townships",
+      "value": null,
+      "status": "unknown",
+      "source": "not found",
+      "date": "",
+      "refs": []
+    },
+    "plats": {
+      "label": "Plat dates and lot counts for lake plats and Angola subdivisions",
+      "value": null,
+      "status": "unknown",
+      "source": "not found",
+      "date": "",
+      "refs": [],
+      "note": "Orland, Fremont, Jamestown, Metz, Ray and Angola now have plat or survey dates from the 1880 atlas. Lake plats and later subdivisions are still not found. Ask the Recorder."
+    },
+    "potawatomi_today": {
+      "label": "Potawatomi nations with ties to this ground",
+      "value": "the Pokagon Band of Potawatomi and the Nottawaseppi Huron Band of the Potawatomi, both present today in southern Michigan and northern Indiana",
+      "status": "reported",
+      "date": "2026",
+      "refs": [
+        "pokagon",
+        "nhbp"
+      ],
+      "note": "Ask both before the page speaks for era A.",
+      "source": "Pokagon Band of Potawatomi; Nottawaseppi Huron Band of the Potawatomi"
+    },
+    "burial_places": {
+      "label": "Mounds and burial places",
+      "value": "recorded in the 1880 atlas and the 1885 history; places withheld",
+      "status": "reported",
+      "date": "1885",
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "note": "Do not map or describe the places. Ask the Pokagon and Nottawaseppi Huron bands how, or whether, to mention them.",
+      "source": "J; History of Steuben County, Indiana"
+    },
+    "survey_1831": {
+      "label": "Federal land survey",
+      "value": "1831; land offered for sale the next year",
+      "status": "reported",
+      "date": "1831",
+      "refs": [
+        "beers1880"
+      ],
+      "note": "The atlas also dates the first land entry to September 1831, before the sale it describes. Survey notes would settle the order.",
+      "source": "J"
+    },
+    "valley_line": {
+      "label": "St. Joseph Valley Railway",
+      "value": "reached Orland in 1907 and Angola by August 1907; stopped in 1918",
+      "status": "reported",
+      "date": "1907 to 1918",
+      "refs": [
+        "kpc-valley",
+        "kpc-valley2"
+      ],
+      "note": "Built by Herbert E. Bucklen, who died in 1917. 21 stops in the county, among them Inverness, near Lake Gage, and Berlien, east of Angola. The route is not yet traced.",
+      "source": "Berndt, Craig, quoted in KPC News; KPC News"
+    },
+    "canada_southern": {
+      "label": "Chicago & Canada Southern Railway",
+      "value": "surveyed and graded across the south of the county about 1873; never finished",
+      "status": "reported",
+      "date": "1873",
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "note": "The 1880 atlas draws it as \"proposed\" on the county map and five other sheets. It is the reason for the second Steubenville and for most of Hudson's lots.",
+      "source": "J; History of Steuben County, Indiana"
+    },
+    "rail_1973": {
+      "label": "Track taken out",
+      "value": "Waterloo to Pleasant Lake, 1973",
+      "status": "reported",
+      "date": "1973",
+      "refs": [
+        "palimpsest2026"
+      ],
+      "note": "After the Penn Central bankruptcy. Only the southernmost piece is in the county. Needs a direct source.",
+      "source": "Ferrier, Spencer"
+    },
+    "ashley_1985": {
+      "label": "Wabash line west of Ashley",
+      "value": "Ashley-Hudson to Wakarusa, 47.71 miles, abandoned 1985",
+      "status": "documented",
+      "date": "1985",
+      "refs": [
+        "indot-ab"
+      ],
+      "note": "A short line kept Wolcottville to Ashley.",
+      "source": "Indiana Department of Transportation"
+    },
+    "toledo_wheat": {
+      "label": "Wheat hauled to Toledo",
+      "value": "sold at 50 cents a bushel; wagons came back with dried apples and salt",
+      "status": "reported",
+      "date": "before the railroad, year not given",
+      "refs": [
+        "beers1880"
+      ],
+      "source": "J"
+    },
+    "remote_1861": {
+      "label": "Distance from a railroad in 1861",
+      "value": "\"Almost a day's travel from railroad or telegraph communications\"",
+      "status": "reported",
+      "date": "1861",
+      "refs": [
+        "beers1880"
+      ],
+      "source": "J"
+    },
+    "barry": {
+      "label": "Capt. Samuel Barry of Orland",
+      "value": "arrested under the Fugitive Slave Law and taken to Indianapolis",
+      "status": "reported",
+      "date": "after 1850",
+      "refs": [
+        "interstate1885",
+        "beers1880"
+      ],
+      "note": "Exact year and the penalty differ between sources.",
+      "source": "History of Steuben County, Indiana; J"
+    },
+    "institute": {
+      "label": "Northeastern Indiana Literary Institute, Orland",
+      "value": "opened 1850, joined to the common schools 1878",
+      "status": "reported",
+      "date": "1850 to 1878",
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "source": "J; History of Steuben County, Indiana"
+    },
+    "clear_lake_1858": {
+      "label": "Clear Lake boat accident",
+      "value": "eleven people drowned, 4 July 1858",
+      "status": "reported",
+      "date": "1858",
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "source": "J; History of Steuben County, Indiana"
+    },
+    "pepper_mill": {
+      "label": "Grist mill on Fish Creek",
+      "value": "built 1844 by Andrew Ferrier; called the Pepper Mill",
+      "status": "reported",
+      "date": "1844",
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "note": "\"It was facetiously said that it cracked two grains of corn into three pieces.\"",
+      "source": "J; History of Steuben County, Indiana"
+    },
+    "forest_loss": {
+      "label": "York Township's forest",
+      "value": "\"almost destroyed by the necessary ravages of improvement, and the reckless waste of people who thought the supply exhaustless\"",
+      "status": "reported",
+      "date": "1880",
+      "refs": [
+        "beers1880"
+      ],
+      "source": "J"
+    },
+    "schools_1880": {
+      "label": "District schools drawn in 1880",
+      "value": "every township sheet marks numbered district schools, up to No. 12 in Salem and No. 10 in Otsego and Steuben",
+      "status": "documented",
+      "date": "1880",
+      "refs": [
+        "beers1880"
+      ],
+      "note": "A full count needs a slow pass at full size when the sheets are traced. Later closing dates are not found.",
+      "source": "J"
+    },
+    "ditches_1880": {
+      "label": "Ditches already dug by 1880",
+      "value": "drawn and labeled on the Steuben, Scott and Otsego township sheets",
+      "status": "documented",
+      "date": "by 1880",
+      "refs": [
+        "beers1880"
+      ],
+      "note": "First dated evidence for ditches. Which of today's named drains they became is not found.",
+      "source": "J"
+    },
+    "pleasant_lake_1880": {
+      "label": "Pleasant Lake in 1880",
+      "value": "depot, two ice houses at the track, flour and saw mill, two hotels, steamboat",
+      "status": "documented",
+      "date": "1880",
+      "refs": [
+        "beers1880"
+      ],
+      "note": "Village plan and a two-page view, which shows a train, the White Rose Mills and the steamer together. Mill owner is printed as J. G. Croxton on the view and Jacob Van Orden in the text.",
+      "source": "J"
+    },
+    "clear_lake_hotels": {
+      "label": "Clear Lake hotels",
+      "value": "Clear Lake House and Island House, on the north bank",
+      "status": "documented",
+      "date": "1880",
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "source": "J; History of Steuben County, Indiana"
+    },
+    "crooked_lake_1885": {
+      "label": "Fort Wayne buyers at Crooked Lake",
+      "value": "\"negotiations having already been entered into by Fort Wayne parties for the purchase of building sites\"",
+      "status": "reported",
+      "date": "1885",
+      "refs": [
+        "interstate1885"
+      ],
+      "note": "PDF p. 259.",
+      "source": "History of Steuben County, Indiana"
+    },
+    "college": {
+      "label": "College at Angola",
+      "value": "Tri-State Normal College 1884; Tri-State University 1975; Trine University 2008",
+      "status": "reported",
+      "date": "1884",
+      "refs": [
+        "wiki-trine"
+      ],
+      "source": "Wikipedia"
+    },
+    "fox_lake": {
+      "label": "Fox Lake resort",
+      "value": "land bought 1924; opened Sunday, 20 June 1926; listed 2001, enlarged 2026",
+      "status": "documented",
+      "date": "1926",
+      "refs": [
+        "foxlake-nr"
+      ],
+      "note": "The Indianapolis Recorder of 19 June 1926 called it \"the long looked for Indiana lake resort for Colored people.\" The land company's owners were from Fort Wayne, Marion and Kokomo. The older file said 1928, the year of an early cottage.",
+      "source": "National Park Service"
+    },
+    "pokagon_park": {
+      "label": "Pokagon State Park",
+      "value": "land given by county citizens 1925; Potawatomi Inn 1927; CCC Company 556, 1934 to 1942",
+      "status": "reported",
+      "date": "1925",
+      "refs": [
+        "wiki-pokagonpark",
+        "palimpsest2026"
+      ],
+      "note": "The CCC camp is drawn on the 1940-set map and gone from the 1960 set.",
+      "source": "Wikipedia; Ferrier, Spencer"
+    },
+    "clear_lake_channels": {
+      "label": "Clear Lake's west bay",
+      "value": "marsh on the sheet published 1939; dug channels with cottages on the 1961 sheet",
+      "status": "documented",
+      "date": "between 1939 and 1961",
+      "refs": [
+        "usgs1940",
+        "usgs1960"
+      ],
+      "source": "US Geological Survey; US Geological Survey"
+    },
+    "dewey_school": {
+      "label": "Dewey School",
+      "value": "on the 1939 sheet; not drawn on the 1960 sheet, near the Toll Road interchange",
+      "status": "inferred",
+      "date": "by 1960",
+      "refs": [
+        "usgs1940",
+        "usgs1960"
+      ],
+      "note": "A missing symbol is a lead, not proof the building was gone.",
+      "source": "US Geological Survey; US Geological Survey"
+    },
+    "butler_journey": {
+      "label": "The Butler family's way here, 1838",
+      "value": "Vermont to the Erie Canal, by canal to Buffalo, by lake to Toledo, by ox team to Salem Township",
+      "status": "reported",
+      "date": "1838",
+      "refs": [
+        "interstate1885",
+        "wiki-erie"
+      ],
+      "note": "1885 history, PDF p. 739. They left in June and arrived by July. Their house was later a stop on the Underground Railroad. This is the local tie to the Erie Canal, finished in 1825.",
+      "source": "History of Steuben County, Indiana; Wikipedia"
+    },
+    "cranberries": {
+      "label": "Potawatomi cranberry trade",
+      "value": "Joseph Tousley recalled \"squads of Indians carrying cranberries to Coldwater to market\"",
+      "status": "reported",
+      "date": "before 1840, year not given",
+      "refs": [
+        "interstate1885"
+      ],
+      "note": "PDF p. 288.",
+      "source": "History of Steuben County, Indiana"
+    },
+    "cranberry_marsh_1880": {
+      "label": "Cranberry marsh at Angola",
+      "value": "drawn on both sides of the railroad at the south edge of town",
+      "status": "documented",
+      "date": "1880",
+      "refs": [
+        "beers1880"
+      ],
+      "source": "J"
+    },
+    "enterprise_company": {
+      "label": "Eastern money at Hamilton",
+      "value": "Dr. Samuel Tuttle sold the town of Enterprise to a company of New York merchants",
+      "status": "reported",
+      "date": "after 1836",
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "note": "The atlas names it the City of Steuben Company, the 1885 history the Steuben City Company.",
+      "source": "J; History of Steuben County, Indiana"
+    },
+    "advertising_1885": {
+      "label": "The lakes in 1885",
+      "value": "\"All that this county needs is advertising\"",
+      "status": "reported",
+      "date": "1885",
+      "refs": [
+        "interstate1885"
+      ],
+      "note": "PDF p. 258.",
+      "source": "History of Steuben County, Indiana"
+    },
+    "homes_2020": {
+      "label": "Homes not lived in year-round, 2020",
+      "value": "5,071 of 18,837 (26.9%); Clear Lake Township 554 of 912 (61%); Jamestown Township 1,233 of 2,724 (45%); Richland 18 of 163 (11%)",
+      "status": "documented",
+      "date": "2020",
+      "refs": [
+        "census2020"
+      ],
+      "note": "Census vacant homes, which include seasonal ones.",
+      "source": "US Bureau of the Census"
+    },
+    "jamestown_growth": {
+      "label": "Jamestown Township",
+      "value": "1,167 people in 1970, 2,051 in 1980, 3,389 in 2000",
+      "status": "documented",
+      "date": "2000",
+      "refs": [
+        "census1970",
+        "census1980",
+        "census2010"
+      ],
+      "source": "US Bureau of the Census; US Bureau of the Census; US Bureau of the Census"
+    },
+    "small_farms_2007": {
+      "label": "A second rise in farm numbers",
+      "value": "500 farms in 1992, 719 in 2007",
+      "status": "documented",
+      "date": "2007",
+      "refs": [
+        "ag1997",
+        "ag2007"
+      ],
+      "note": "Average size fell from 243 to 148 acres. Part of the rise is a change in how the census counts small farms from 1997 on.",
+      "source": "USDA NASS; USDA NASS"
+    },
+    "line_765": {
+      "label": "Proposed 765 kV power line",
+      "value": "Sorenson Substation, southwest of Fort Wayne, to the Michigan line near Ray; no route chosen as of early December 2026",
+      "status": "reported",
+      "date": "2026",
+      "refs": [
+        "kpc-765",
+        "alive-765"
+      ],
+      "note": "County commissioners urged a pause in November 2026. Length is given as 50 or about 75 miles. Draw no route on the map.",
+      "source": "KPC News; 21Alive News"
+    }
+  },
+  "series": {
+    "population": {
+      "unit": "people",
+      "status": "documented",
+      "refs": [
+        "census1870",
+        "census1910",
+        "census1930",
+        "census1950",
+        "census1970",
+        "census1980",
+        "census2010",
+        "census2020"
+      ],
+      "points": [
+        [
+          1840,
+          2578
+        ],
+        [
+          1850,
+          6104
+        ],
+        [
+          1860,
+          10374
+        ],
+        [
+          1870,
+          12854
+        ],
+        [
+          1880,
+          14645
+        ],
+        [
+          1890,
+          14478
+        ],
+        [
+          1900,
+          15219
+        ],
+        [
+          1910,
+          14274
+        ],
+        [
+          1920,
+          13360
+        ],
+        [
+          1930,
+          13386
+        ],
+        [
+          1940,
+          13740
+        ],
+        [
+          1950,
+          17087
+        ],
+        [
+          1960,
+          17184
+        ],
+        [
+          1970,
+          20159
+        ],
+        [
+          1980,
+          24694
+        ],
+        [
+          1990,
+          27446
+        ],
+        [
+          2000,
+          33214
+        ],
+        [
+          2010,
+          34185
+        ],
+        [
+          2020,
+          34435
+        ]
+      ],
+      "note": "US Census counts, copied from Wikipedia. Confirm against the census."
+    },
+    "farms": {
+      "unit": "farms",
+      "status": "documented",
+      "refs": [
+        "ag1880",
+        "ag1890",
+        "ag1900",
+        "ag1910",
+        "ag1920",
+        "ag1940",
+        "ag1950",
+        "agcensus1959",
+        "ag1964",
+        "ag1974",
+        "ag1982",
+        "ag1997",
+        "ag2007",
+        "ag2012",
+        "ag2017",
+        "ag2022"
+      ],
+      "points": [
+        [
+          1880,
+          1887
+        ],
+        [
+          1890,
+          1843
+        ],
+        [
+          1900,
+          1956
+        ],
+        [
+          1910,
+          1899
+        ],
+        [
+          1920,
+          1787
+        ],
+        [
+          1930,
+          1688
+        ],
+        [
+          1935,
+          1703
+        ],
+        [
+          1940,
+          1507
+        ],
+        [
+          1945,
+          1552
+        ],
+        [
+          1950,
+          1441
+        ],
+        [
+          1954,
+          1316
+        ],
+        [
+          1959,
+          1086
+        ],
+        [
+          1964,
+          907
+        ],
+        [
+          1969,
+          892
+        ],
+        [
+          1974,
+          782
+        ],
+        [
+          1978,
+          765
+        ],
+        [
+          1982,
+          651
+        ],
+        [
+          1992,
+          500
+        ],
+        [
+          1997,
+          581
+        ],
+        [
+          2002,
+          674
+        ],
+        [
+          2007,
+          719
+        ],
+        [
+          2012,
+          562
+        ],
+        [
+          2017,
+          472
+        ],
+        [
+          2022,
+          461
+        ]
+      ],
+      "note": "1987 not read. The census narrowed its definition of a farm in 1959 and 1974, and began adjusting for missed small farms about 1997, so do not read those steps as change on the ground alone."
+    },
+    "avg_farm_acres": {
+      "unit": "acres",
+      "status": "documented",
+      "refs": [
+        "ag1880",
+        "ag1890",
+        "ag1900",
+        "ag1910",
+        "ag1920",
+        "ag1940",
+        "ag1950",
+        "agcensus1959",
+        "ag1964",
+        "ag1974",
+        "ag1982",
+        "ag1997",
+        "ag2007",
+        "ag2012",
+        "ag2017",
+        "ag2022"
+      ],
+      "points": [
+        [
+          1880,
+          96
+        ],
+        [
+          1890,
+          96
+        ],
+        [
+          1900,
+          95.0
+        ],
+        [
+          1910,
+          96.8
+        ],
+        [
+          1920,
+          102.4
+        ],
+        [
+          1930,
+          106.5
+        ],
+        [
+          1935,
+          105.2
+        ],
+        [
+          1940,
+          114.7
+        ],
+        [
+          1945,
+          120.0
+        ],
+        [
+          1950,
+          125.4
+        ],
+        [
+          1954,
+          130.6
+        ],
+        [
+          1959,
+          156.5
+        ],
+        [
+          1964,
+          171.7
+        ],
+        [
+          1969,
+          170
+        ],
+        [
+          1974,
+          183
+        ],
+        [
+          1978,
+          192
+        ],
+        [
+          1982,
+          219
+        ],
+        [
+          1992,
+          243
+        ],
+        [
+          1997,
+          213
+        ],
+        [
+          2002,
+          167
+        ],
+        [
+          2007,
+          148
+        ],
+        [
+          2012,
+          186
+        ],
+        [
+          2017,
+          255
+        ],
+        [
+          2022,
+          209
+        ]
+      ],
+      "note": "1880 calculated from acres and farms."
+    },
+    "votes": {
+      "unit": "votes for president",
+      "status": "reported",
+      "refs": [
+        "interstate1885"
+      ],
+      "points": [
+        [
+          1840,
+          428
+        ],
+        [
+          1844,
+          673
+        ],
+        [
+          1848,
+          861
+        ],
+        [
+          1852,
+          1120
+        ],
+        [
+          1856,
+          1787
+        ],
+        [
+          1860,
+          2197
+        ],
+        [
+          1864,
+          2251
+        ],
+        [
+          1868,
+          2711
+        ],
+        [
+          1872,
+          2623
+        ],
+        [
+          1876,
+          3563
+        ],
+        [
+          1880,
+          3716
+        ],
+        [
+          1884,
+          3693
+        ]
+      ],
+      "note": "1885 history, p. 318."
+    },
+    "township_population": {
+      "unit": "people",
+      "status": "documented",
+      "refs": [
+        "census1870",
+        "census1910",
+        "census1930",
+        "census1950",
+        "census1970",
+        "census1980",
+        "census2010",
+        "census2020"
+      ],
+      "years": [
+        1850,
+        1860,
+        1870,
+        1880,
+        1890,
+        1900,
+        1910,
+        1920,
+        1930,
+        1940,
+        1950,
+        1960,
+        1970,
+        1980,
+        1990,
+        2000,
+        2010,
+        2020
+      ],
+      "rows": [
+        {
+          "place": "Clear Lake",
+          "values": [
+            191,
+            332,
+            455,
+            519,
+            406,
+            317,
+            342,
+            273,
+            250,
+            284,
+            379,
+            397,
+            501,
+            576,
+            635,
+            687,
+            799,
+            818
+          ]
+        },
+        {
+          "place": "Fremont",
+          "values": [
+            539,
+            736,
+            962,
+            1258,
+            1372,
+            1402,
+            1316,
+            1272,
+            1387,
+            1337,
+            1460,
+            1405,
+            1543,
+            1730,
+            2016,
+            2467,
+            2993,
+            2851
+          ]
+        },
+        {
+          "place": "Jackson",
+          "values": [
+            594,
+            929,
+            1122,
+            1167,
+            1029,
+            1021,
+            925,
+            852,
+            748,
+            798,
+            846,
+            762,
+            973,
+            1157,
+            1425,
+            1783,
+            1777,
+            1633
+          ]
+        },
+        {
+          "place": "Jamestown",
+          "values": [
+            415,
+            587,
+            779,
+            715,
+            691,
+            690,
+            645,
+            598,
+            601,
+            644,
+            758,
+            894,
+            1167,
+            2051,
+            3018,
+            3389,
+            3249,
+            3269
+          ]
+        },
+        {
+          "place": "Millgrove",
+          "values": [
+            523,
+            835,
+            975,
+            1021,
+            934,
+            873,
+            933,
+            776,
+            746,
+            739,
+            875,
+            878,
+            1083,
+            1295,
+            1326,
+            1639,
+            1577,
+            1619
+          ]
+        },
+        {
+          "place": "Otsego",
+          "values": [
+            541,
+            1107,
+            1318,
+            1347,
+            1260,
+            1332,
+            1232,
+            1174,
+            1101,
+            1133,
+            1252,
+            1284,
+            1794,
+            2296,
+            1977,
+            2546,
+            2575,
+            2466
+          ]
+        },
+        {
+          "place": "Pleasant",
+          "values": [
+            734,
+            1222,
+            2071,
+            2484,
+            2971,
+            3235,
+            3517,
+            3470,
+            3652,
+            3946,
+            6664,
+            6778,
+            7804,
+            9387,
+            10874,
+            13312,
+            13704,
+            14424
+          ]
+        },
+        {
+          "place": "Richland",
+          "values": [
+            393,
+            653,
+            653,
+            664,
+            717,
+            687,
+            630,
+            471,
+            449,
+            444,
+            455,
+            396,
+            452,
+            480,
+            515,
+            538,
+            570,
+            415
+          ]
+        },
+        {
+          "place": "Salem",
+          "values": [
+            550,
+            1117,
+            1385,
+            1560,
+            1438,
+            1624,
+            1351,
+            1301,
+            1275,
+            1316,
+            1275,
+            1357,
+            1567,
+            1945,
+            1848,
+            2182,
+            2262,
+            2189
+          ]
+        },
+        {
+          "place": "Scott",
+          "values": [
+            490,
+            1144,
+            1024,
+            1154,
+            1100,
+            953,
+            898,
+            749,
+            814,
+            777,
+            680,
+            678,
+            745,
+            831,
+            865,
+            1123,
+            1111,
+            1197
+          ]
+        },
+        {
+          "place": "Steuben",
+          "values": [
+            645,
+            1076,
+            1253,
+            1657,
+            1596,
+            2256,
+            1731,
+            1732,
+            1728,
+            1683,
+            1818,
+            1880,
+            1986,
+            2352,
+            2456,
+            2878,
+            2835,
+            2844
+          ]
+        },
+        {
+          "place": "York",
+          "values": [
+            489,
+            636,
+            857,
+            1099,
+            964,
+            829,
+            754,
+            692,
+            635,
+            639,
+            625,
+            475,
+            544,
+            594,
+            491,
+            670,
+            733,
+            710
+          ]
+        }
+      ],
+      "note": "Pleasant includes Angola. The 1950 jump in Pleasant and Angola probably includes college students, whom the census began counting at school that year; check before saying so."
+    },
+    "land_in_farms": {
+      "unit": "acres",
+      "status": "documented",
+      "refs": [
+        "ag1880",
+        "ag1890",
+        "ag1900",
+        "ag1910",
+        "ag1920",
+        "ag1940",
+        "ag1950",
+        "agcensus1959",
+        "ag1964",
+        "ag1974",
+        "ag1982",
+        "ag1997",
+        "ag2007",
+        "ag2012",
+        "ag2017",
+        "ag2022"
+      ],
+      "points": [
+        [
+          1880,
+          181160
+        ],
+        [
+          1900,
+          185839
+        ],
+        [
+          1910,
+          183911
+        ],
+        [
+          1920,
+          183072
+        ],
+        [
+          1930,
+          179743
+        ],
+        [
+          1935,
+          179099
+        ],
+        [
+          1940,
+          172903
+        ],
+        [
+          1945,
+          186165
+        ],
+        [
+          1950,
+          180648
+        ],
+        [
+          1954,
+          171875
+        ],
+        [
+          1964,
+          155721
+        ],
+        [
+          1969,
+          151750
+        ],
+        [
+          1974,
+          142958
+        ],
+        [
+          1978,
+          147189
+        ],
+        [
+          1982,
+          142580
+        ],
+        [
+          1992,
+          121710
+        ],
+        [
+          1997,
+          123953
+        ],
+        [
+          2002,
+          112729
+        ],
+        [
+          2007,
+          106393
+        ],
+        [
+          2012,
+          104570
+        ],
+        [
+          2017,
+          120324
+        ],
+        [
+          2022,
+          96550
+        ]
+      ],
+      "note": "1890, 1959 and 1987 not read."
+    },
+    "town_population": {
+      "unit": "people",
+      "status": "documented",
+      "refs": [
+        "census1870",
+        "census1910",
+        "census1930",
+        "census1950",
+        "census1970",
+        "census1980",
+        "census2010",
+        "census2020"
+      ],
+      "rows": [
+        {
+          "place": "Angola",
+          "points": [
+            [
+              1850,
+              226
+            ],
+            [
+              1870,
+              1072
+            ],
+            [
+              1880,
+              1281
+            ],
+            [
+              1890,
+              1840
+            ],
+            [
+              1900,
+              2141
+            ],
+            [
+              1910,
+              2610
+            ],
+            [
+              1920,
+              2650
+            ],
+            [
+              1930,
+              2665
+            ],
+            [
+              1940,
+              3141
+            ],
+            [
+              1950,
+              5081
+            ],
+            [
+              1960,
+              4746
+            ],
+            [
+              1970,
+              5117
+            ],
+            [
+              1980,
+              5486
+            ],
+            [
+              1990,
+              5851
+            ],
+            [
+              2000,
+              7344
+            ],
+            [
+              2010,
+              8612
+            ]
+          ],
+          "note": "1880 calculated."
+        },
+        {
+          "place": "Fremont",
+          "points": [
+            [
+              1870,
+              392
+            ],
+            [
+              1880,
+              632
+            ],
+            [
+              1890,
+              672
+            ],
+            [
+              1900,
+              709
+            ],
+            [
+              1910,
+              694
+            ],
+            [
+              1920,
+              729
+            ],
+            [
+              1930,
+              802
+            ],
+            [
+              1940,
+              855
+            ],
+            [
+              1950,
+              947
+            ],
+            [
+              1960,
+              937
+            ],
+            [
+              1970,
+              1043
+            ],
+            [
+              1980,
+              1180
+            ],
+            [
+              1990,
+              1407
+            ],
+            [
+              2000,
+              1696
+            ],
+            [
+              2010,
+              2138
+            ]
+          ]
+        },
+        {
+          "place": "Orland",
+          "points": [
+            [
+              1920,
+              322
+            ],
+            [
+              1930,
+              310
+            ],
+            [
+              1940,
+              307
+            ],
+            [
+              1950,
+              386
+            ],
+            [
+              1960,
+              424
+            ],
+            [
+              1970,
+              457
+            ],
+            [
+              1980,
+              424
+            ],
+            [
+              1990,
+              361
+            ],
+            [
+              2000,
+              341
+            ],
+            [
+              2010,
+              434
+            ]
+          ]
+        },
+        {
+          "place": "Hamilton",
+          "points": [
+            [
+              1920,
+              387
+            ],
+            [
+              1930,
+              357
+            ],
+            [
+              1940,
+              392
+            ],
+            [
+              1950,
+              376
+            ],
+            [
+              1960,
+              380
+            ],
+            [
+              1970,
+              439
+            ],
+            [
+              1980,
+              466
+            ],
+            [
+              1990,
+              594
+            ],
+            [
+              2000,
+              947
+            ],
+            [
+              2010,
+              1288
+            ]
+          ],
+          "note": "Part in Steuben County."
+        },
+        {
+          "place": "Hudson",
+          "points": [
+            [
+              1900,
+              558
+            ],
+            [
+              1910,
+              390
+            ],
+            [
+              1920,
+              385
+            ],
+            [
+              1930,
+              431
+            ],
+            [
+              2020,
+              585
+            ]
+          ]
+        },
+        {
+          "place": "Ashley",
+          "points": [
+            [
+              1900,
+              542
+            ],
+            [
+              1910,
+              280
+            ],
+            [
+              1920,
+              275
+            ],
+            [
+              1930,
+              287
+            ],
+            [
+              1940,
+              325
+            ],
+            [
+              1950,
+              292
+            ],
+            [
+              1960,
+              301
+            ],
+            [
+              1970,
+              308
+            ],
+            [
+              1980,
+              313
+            ]
+          ],
+          "note": "Part in Steuben County. The county line is its main street."
+        },
+        {
+          "place": "Clear Lake",
+          "points": [
+            [
+              1940,
+              65
+            ],
+            [
+              1950,
+              151
+            ],
+            [
+              1960,
+              147
+            ],
+            [
+              1970,
+              271
+            ],
+            [
+              1980,
+              301
+            ],
+            [
+              1990,
+              272
+            ],
+            [
+              2000,
+              244
+            ],
+            [
+              2010,
+              339
+            ],
+            [
+              2020,
+              354
+            ]
+          ]
+        }
+      ],
+      "note": "Missing years are not found, not zero. Pleasant Lake, Metz and the other unincorporated places were not counted separately."
+    }
+  },
+  "references": {
+    "interstate1885": {
+      "text": "History of Steuben County, Indiana. 1885. Chicago: Inter-State Publishing Co. https://archive.org/details/historyofsteuben00inte"
+    },
+    "beers1880": {
+      "text": "J. H. Beers & Co. 1880. Atlas of Steuben County, Indiana. Chicago. https://archive.org/details/historicalatlassteu00beer. The maps are a record of 1880. The written histories in it look back and are reported."
+    },
+    "treaty1821": {
+      "text": "Treaty with the Ottawa, etc., 29 August 1821. https://treaties.okstate.edu/treaties/treaty-with-the-ottawa-etc-1821-0198"
+    },
+    "treaty1826": {
+      "text": "Treaty with the Potawatomi, 16 October 1826. https://treaties.okstate.edu/treaties/treaty-with-the-potawatomi-1826-0273"
+    },
+    "treaty1828": {
+      "text": "Treaty with the Potawatomi, 20 September 1828. https://treaties.okstate.edu/treaties/treaty-with-the-potawatomi-1828-0294"
+    },
+    "genealogytrails": {
+      "text": "Genealogy Trails. Steuben County history, transcribed from the 1885 history. http://genealogytrails.com/ind/steuben/history.html"
+    },
+    "wiki-bawbeese": {
+      "text": "Wikipedia. \"Baw Beese.\" Lead only. https://en.wikipedia.org/wiki/Baw_Beese"
+    },
+    "wiki-steuben": {
+      "text": "Wikipedia. \"Steuben County, Indiana.\" Census counts and lead only. https://en.wikipedia.org/wiki/Steuben_County,_Indiana"
+    },
+    "agcensus1959": {
+      "text": "US Bureau of the Census. 1959 Census of Agriculture, Indiana, County Table 1. https://www.nass.usda.gov/AgCensus/archive/files/1959-Indiana-CHAPTER_B_-_STATISTICS_FOR_COUNTIES-866-Table-01.pdf"
+    },
+    "agcensus2022": {
+      "text": "USDA NASS. 2022 Census of Agriculture, Indiana county data. https://www.nass.usda.gov/Publications/AgCensus/2022/Full_Report/Volume_1,_Chapter_2_County_Level/Indiana/st18_2_025_025.pdf"
+    },
+    "geswein2024": {
+      "text": "Steuben County, Indiana 2024 Land Values & Sales Report. https://gfarmland.com/blog/steuben-county-indiana-2024-land-values-sales-report/"
+    },
+    "remc": {
+      "text": "Steuben County REMC. \"The History of Steuben County REMC.\" https://remcsteuben.com/history-steuben-county-remc"
+    },
+    "berndt-kpc": {
+      "text": "KPC News. \"Lake James Railway inspires new book.\" https://www.kpcnews.com/heraldrepublican/article_f9533e8f-ee47-50f1-98df-b6b0227c7aa8.html"
+    },
+    "21alive": {
+      "text": "21Alive News. 2022. \"21Country: The Lake James Electric Railway.\" https://www.21alivenews.com/2022/04/05/21country-lake-james-electric-railway/"
+    },
+    "kpc-univertical": {
+      "text": "KPC News. \"Univertical might leave Angola.\" https://www.kpcnews.com/article_cbbcfe79-5d43-56fb-8c11-c3eec2a2d5cb.html"
+    },
+    "fwbiz2016": {
+      "text": "Greater Fort Wayne Business Weekly. \"Univertical receives abatement.\" https://www.fwbusiness.com/news/latest/businessweekly/article_1e8fa7e9-52f0-5fa0-b7fe-25ec1d64df8f.html"
+    },
+    "iib-carlisle": {
+      "text": "Inside INdiana Business. \"Plant to Close in Steuben County.\" https://www.insideindianabusiness.com/articles/plant-to-close-in-steuben-county"
+    },
+    "iib-vestil": {
+      "text": "Inside INdiana Business. \"Angola Manufacturer Breaks Ground on Expansion.\" https://www.insideindianabusiness.com/articles/angola-manufacturer-breaks-ground-on-expansion"
+    },
+    "kpc-tourism": {
+      "text": "KPC News. \"Tourism continues to grow in northeastern Indiana.\" https://www.kpcnews.com/heraldrepublican/article_7fad4cda-4ae8-11ef-8373-c7d1fa5fc63e.html"
+    },
+    "incontext2024": {
+      "text": "InContext, Nov-Dec 2024. https://www.incontext.indiana.edu/2024/nov-dec/article2.asp"
+    },
+    "metz2026": {
+      "text": "Ferrier, Spencer. 2026. Metz Interactive."
+    },
+    "palimpsest2026": {
+      "text": "Ferrier, Spencer. 2026. Steuben County Palimpsest. December 9. Built largely from secondary sources."
+    },
+    "census1870": {
+      "text": "US Census Office. 1872. Ninth Census, vol. 1, Population, Table III, 129."
+    },
+    "census1910": {
+      "text": "US Bureau of the Census. 1913. Thirteenth Census, vol. 2, Population, Indiana, 535-36."
+    },
+    "census1930": {
+      "text": "US Bureau of the Census. 1931. Fifteenth Census, Population, vol. 1, Indiana, 346-47."
+    },
+    "census1950": {
+      "text": "US Bureau of the Census. 1952. Census of Population 1950, vol. 1, chap. 14, Indiana."
+    },
+    "census1970": {
+      "text": "US Bureau of the Census. 1971. 1970 Census of Population, PC(1)-A16, Indiana, 16-29."
+    },
+    "census1980": {
+      "text": "US Bureau of the Census. 1982. 1980 Census of Population, PC80-1-A16, Indiana, Table 4."
+    },
+    "census2010": {
+      "text": "US Bureau of the Census. 2012. 2010 Census of Population and Housing, CPH-2-16, Indiana, 38."
+    },
+    "census2020": {
+      "text": "US Bureau of the Census. 2021. 2020 Census Redistricting Data (Public Law 94-171), Indiana."
+    },
+    "ag1880": {
+      "text": "US Census Office. 1883. Tenth Census, vol. 3, Agriculture, 114."
+    },
+    "ag1890": {
+      "text": "US Census Office. 1895. Eleventh Census, Agriculture, 138."
+    },
+    "ag1900": {
+      "text": "US Census Office. 1902. Twelfth Census, vol. 5, Agriculture, 78."
+    },
+    "ag1910": {
+      "text": "US Bureau of the Census. 1913. Thirteenth Census, vol. 6, Agriculture, 481."
+    },
+    "ag1920": {
+      "text": "US Bureau of the Census. 1922. Fourteenth Census, vol. 6, pt. 1, Agriculture, 341."
+    },
+    "ag1940": {
+      "text": "US Bureau of the Census. 1942. Sixteenth Census, Agriculture, vol. 1, Indiana, 554."
+    },
+    "ag1950": {
+      "text": "US Bureau of the Census. 1952. 1950 Census of Agriculture, Indiana. Reissued by USDA NASS, https://www.nass.usda.gov/publications/agcensus/archive/ County Table 1, 45."
+    },
+    "ag1964": {
+      "text": "US Bureau of the Census. 1967. 1964 Census of Agriculture, Indiana. Reissued by USDA NASS, https://www.nass.usda.gov/publications/agcensus/archive/ Table 1."
+    },
+    "ag1974": {
+      "text": "US Bureau of the Census. 1977. 1974 Census of Agriculture, Indiana. Reissued by USDA NASS, https://www.nass.usda.gov/publications/agcensus/archive/ (1969 and 1974 figures)."
+    },
+    "ag1982": {
+      "text": "US Bureau of the Census. 1984. 1982 Census of Agriculture, Indiana. Reissued by USDA NASS, https://www.nass.usda.gov/publications/agcensus/archive/ (1978 and 1982 figures)."
+    },
+    "ag1997": {
+      "text": "USDA NASS. 1999. 1997 Census of Agriculture, Indiana. Reissued by USDA NASS, https://www.nass.usda.gov/publications/agcensus/archive/ (1992 and 1997 figures)."
+    },
+    "ag2007": {
+      "text": "USDA NASS. 2009. 2007 Census of Agriculture, Indiana. Reissued by USDA NASS, https://www.nass.usda.gov/publications/agcensus/archive/ Table 8 (2002 and 2007 figures)."
+    },
+    "ag2012": {
+      "text": "USDA NASS. 2014. 2012 Census of Agriculture, Indiana. Reissued by USDA NASS, https://www.nass.usda.gov/publications/agcensus/archive/ Table 1."
+    },
+    "ag2017": {
+      "text": "USDA NASS. 2019. 2017 Census of Agriculture County Profile, Steuben County, Indiana."
+    },
+    "ag2022": {
+      "text": "USDA NASS. 2024. 2022 Census of Agriculture County Profile, Steuben County, Indiana."
+    },
+    "nhbp": {
+      "text": "Nottawaseppi Huron Band of the Potawatomi. Timeline, \"1821 Treaty of Chicago,\" \"1840 Forced Relocation,\" and \"1842 Return to the Nottawasippe Prairie.\" https://nhbp-nsn.gov/timeline/1840-forced-relocation/"
+    },
+    "pokagon": {
+      "text": "Pokagon Band of Potawatomi. \"Our Culture.\" https://www.pokagonband-nsn.gov/our-culture/"
+    },
+    "royce": {
+      "text": "Royce, Charles C. 1881. \"Cessions of Land by Indian Tribes to the United States: Illustrated by Those in the State of Indiana.\" First Annual Report of the Bureau of Ethnology. https://www.gutenberg.org/ebooks/17148"
+    },
+    "foxlake-nr": {
+      "text": "National Park Service. 2001 and 2026. National Register of Historic Places, Fox Lake, Steuben County, Indiana, nomination, and additional documentation and boundary increase (hp-Fox-Lake-Additional-Documentation-and-Boundary-Increase.pdf, in.gov)"
+    },
+    "kpc-valley": {
+      "text": "Berndt, Craig, quoted in KPC News. \"Cline Holds Talks on Railroad Ghost Towns around Angola.\" https://www.kpcnews.com/heraldrepublican/article_05cd1fd0-b26a-56c7-ac68-be892567a1b1.html"
+    },
+    "kpc-valley2": {
+      "text": "KPC News. \"Ghost of Railroads Past.\" https://www.kpcnews.com/article_6d37dd7b-1ff0-5852-9b34-999ac0228303.html"
+    },
+    "kpc-765": {
+      "text": "KPC News. 2026. \"Indiana Michigan Power to Build 765 Kilovolt Line through Region.\" https://www.kpcnews.com/thestar/article_9b43e897-c2b2-4a11-a893-bb18259d8f27.html"
+    },
+    "alive-765": {
+      "text": "21Alive News. 2026. Report on the Steuben County commissioners and the proposed line, November 18. https://www.21alivenews.com/"
+    },
+    "indot-ab": {
+      "text": "Indiana Department of Transportation. List of abandoned rail lines. https://www.in.gov/indot/"
+    },
+    "usgs1940": {
+      "text": "US Geological Survey. 1939-1942. 7.5-minute topographic sheets, first editions (Orland, Angola West, Angola East, Clear Lake, Stroh, Ashley, Hamilton, Metz)."
+    },
+    "usgs1960": {
+      "text": "US Geological Survey. 1959-1961. 7.5-minute topographic sheets, second editions (Orland, Angola West, Angola East, Clear Lake, Stroh, Ashley, Hamilton, Edon)."
+    },
+    "wiki-erie": {
+      "text": "Wikipedia. \"Erie Canal.\" Used as a finding aid. https://en.wikipedia.org/wiki/Erie_Canal"
+    },
+    "wiki-wabashcanal": {
+      "text": "Wikipedia. \"Wabash and Erie Canal.\" Used as a finding aid. https://en.wikipedia.org/wiki/Wabash_and_Erie_Canal"
+    },
+    "wiki-michsouthern": {
+      "text": "Wikipedia. \"Lake Shore and Michigan Southern Railway.\" Used as a finding aid. https://en.wikipedia.org/wiki/Lake_Shore_and_Michigan_Southern_Railway"
+    },
+    "wiki-ashley": {
+      "text": "Wikipedia. \"Ashley, Indiana.\" Used as a finding aid. https://en.wikipedia.org/wiki/Ashley,_Indiana"
+    },
+    "wiki-hudson": {
+      "text": "Wikipedia. \"Hudson, Indiana.\" Used as a finding aid. https://en.wikipedia.org/wiki/Hudson,_Indiana"
+    },
+    "wiki-fremont": {
+      "text": "Wikipedia. \"Fremont, Indiana.\" Used as a finding aid. https://en.wikipedia.org/wiki/Fremont,_Indiana"
+    },
+    "wiki-clearlake": {
+      "text": "Wikipedia. \"Clear Lake, Indiana.\" Used as a finding aid. https://en.wikipedia.org/wiki/Clear_Lake,_Indiana"
+    },
+    "wiki-lakejames": {
+      "text": "Wikipedia. \"Lake James (Indiana).\" Used as a finding aid. https://en.wikipedia.org/wiki/Lake_James_(Indiana)"
+    },
+    "wiki-pokagonpark": {
+      "text": "Wikipedia. \"Pokagon State Park.\" Used as a finding aid. https://en.wikipedia.org/wiki/Pokagon_State_Park"
+    },
+    "wiki-trine": {
+      "text": "Wikipedia. \"Trine University.\" Used as a finding aid. https://en.wikipedia.org/wiki/Trine_University"
+    },
+    "wiki-i69": {
+      "text": "Wikipedia. \"Interstate 69 in Michigan.\" Used as a finding aid. https://en.wikipedia.org/wiki/Interstate_69_in_Michigan"
+    },
+    "wiki-nevada": {
+      "text": "Wikipedia. \"Nevada Mills, Indiana.\" Used as a finding aid. https://en.wikipedia.org/wiki/Nevada_Mills,_Indiana"
+    }
+  },
+  "communities": [
+    {
+      "id": "angola",
+      "name": "Angola",
+      "first": [
+        1836,
+        "reported"
+      ],
+      "events": [
+        [
+          1836,
+          "first house"
+        ],
+        [
+          1838,
+          "surveyed 5 April; post office"
+        ],
+        [
+          1841,
+          "courthouse"
+        ],
+        [
+          1866,
+          "incorporated"
+        ],
+        [
+          1870,
+          "railroad"
+        ],
+        [
+          1884,
+          "college"
+        ],
+        [
+          1904,
+          "electric railway to Lake James"
+        ],
+        [
+          1907,
+          "St. Joseph Valley Railway"
+        ],
+        [
+          1918,
+          "both light lines stop"
+        ],
+        [
+          1967,
+          "I-69"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "berndt-kpc",
+        "kpc-valley",
+        "metz2026"
+      ]
+    },
+    {
+      "id": "orland",
+      "name": "Orland",
+      "first": [
+        1834,
+        "reported"
+      ],
+      "earlier_names": [
+        "Vermont Settlement"
+      ],
+      "events": [
+        [
+          1834,
+          "settled"
+        ],
+        [
+          1837,
+          "post office"
+        ],
+        [
+          1838,
+          "plat recorded 19 March; mill"
+        ],
+        [
+          1850,
+          "Literary Institute"
+        ],
+        [
+          1907,
+          "St. Joseph Valley Railway"
+        ],
+        [
+          1918,
+          "railway stops"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "kpc-valley"
+      ]
+    },
+    {
+      "id": "fremont",
+      "name": "Fremont",
+      "first": [
+        1835,
+        "reported"
+      ],
+      "earlier_names": "Renaming: 1851 in both old books, 11 November 1845 in the postmaster list, 1848 on Wikipedia.",
+      "events": [
+        [
+          1835,
+          "settled"
+        ],
+        [
+          1837,
+          "surveyed 8 January as Brockville"
+        ],
+        [
+          1851,
+          "post office renamed Fremont"
+        ],
+        [
+          1867,
+          "incorporated"
+        ],
+        [
+          1870,
+          "railroad"
+        ],
+        [
+          1956,
+          "Toll Road"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "wiki-fremont"
+      ]
+    },
+    {
+      "id": "hamilton",
+      "name": "Hamilton",
+      "first": [
+        1836,
+        "reported"
+      ],
+      "earlier_names": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled.",
+      "events": [
+        [
+          1836,
+          "platted as Enterprise"
+        ],
+        [
+          1839,
+          "post office"
+        ],
+        [
+          1849,
+          "post office renamed Hamilton"
+        ],
+        [
+          1873,
+          "railroad graded, then dropped"
+        ],
+        [
+          1892,
+          "Wabash line"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "palimpsest2026"
+      ]
+    },
+    {
+      "id": "pleasant_lake",
+      "name": "Pleasant Lake",
+      "first": [
+        1835,
+        "reported"
+      ],
+      "events": [
+        [
+          1835,
+          "platted as Steubenville, close by"
+        ],
+        [
+          1837,
+          "loses the county seat"
+        ],
+        [
+          1839,
+          "post office as Steubenville"
+        ],
+        [
+          1851,
+          "post office renamed Pleasant Lake"
+        ],
+        [
+          1870,
+          "laid out on the railroad"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ]
+    },
+    {
+      "id": "metz",
+      "name": "Metz",
+      "first": [
+        1854,
+        "reported"
+      ],
+      "events": [
+        [
+          1849,
+          "post office"
+        ],
+        [
+          1854,
+          "surveyed 22 August"
+        ],
+        [
+          1919,
+          "schools consolidated"
+        ],
+        [
+          1943,
+          "post office closed"
+        ],
+        [
+          1957,
+          "high school closed"
+        ],
+        [
+          1959,
+          "elementary school closed"
+        ]
+      ],
+      "refs": [
+        "metz2026",
+        "beers1880"
+      ]
+    },
+    {
+      "id": "clear_lake",
+      "name": "Clear Lake",
+      "first": [
+        1836,
+        "reported"
+      ],
+      "events": [
+        [
+          1836,
+          "settled"
+        ],
+        [
+          1858,
+          "eleven drown on the Fourth of July"
+        ],
+        [
+          1870,
+          "post office"
+        ],
+        [
+          1872,
+          "post office moves to Ray"
+        ],
+        [
+          1880,
+          "two hotels, by this year"
+        ],
+        [
+          1933,
+          "incorporated"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "wiki-clearlake"
+      ]
+    },
+    {
+      "id": "hudson",
+      "name": "Hudson",
+      "first": [
+        1868,
+        "reported"
+      ],
+      "events": [
+        [
+          1868,
+          "post office as North Benton"
+        ],
+        [
+          1873,
+          "enlarged for a railroad that stops"
+        ],
+        [
+          1875,
+          "post office as Hudson"
+        ],
+        [
+          1892,
+          "Wabash line; incorporated"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "wiki-hudson"
+      ],
+      "earlier_names": "First plat: 1867 in the 1885 history, August 1869 in the 1880 atlas."
+    },
+    {
+      "id": "ashley",
+      "name": "Ashley",
+      "first": [
+        1892,
+        "reported"
+      ],
+      "events": [
+        [
+          1892,
+          "platted and incorporated 18 July; Wabash line; post office"
+        ],
+        [
+          1985,
+          "track west of town abandoned"
+        ]
+      ],
+      "refs": [
+        "wiki-ashley",
+        "indot-ab"
+      ]
+    },
+    {
+      "id": "fox_lake",
+      "name": "Fox Lake",
+      "first": [
+        1924,
+        "documented"
+      ],
+      "events": [
+        [
+          1924,
+          "land company buys the shore"
+        ],
+        [
+          1926,
+          "opens 20 June"
+        ],
+        [
+          1936,
+          "electricity"
+        ],
+        [
+          1938,
+          "owners' association"
+        ],
+        [
+          2001,
+          "National Register"
+        ],
+        [
+          2026,
+          "listing enlarged"
+        ]
+      ],
+      "refs": [
+        "foxlake-nr"
+      ]
+    },
+    {
+      "id": "lake_james",
+      "name": "Lake James",
+      "first": [
+        1895,
+        "reported"
+      ],
+      "events": [
+        [
+          1895,
+          "part of Spring Point platted"
+        ],
+        [
+          1904,
+          "electric railway"
+        ],
+        [
+          1918,
+          "electric railway stops"
+        ],
+        [
+          1925,
+          "Pokagon State Park"
+        ],
+        [
+          1927,
+          "Potawatomi Inn"
+        ],
+        [
+          1934,
+          "CCC camp"
+        ],
+        [
+          1942,
+          "CCC leaves"
+        ]
+      ],
+      "refs": [
+        "berndt-kpc",
+        "wiki-lakejames",
+        "wiki-pokagonpark"
+      ],
+      "note": "The first cottage date is not found."
+    },
+    {
+      "id": "jamestown",
+      "name": "Jamestown",
+      "proposed": true,
+      "first": [
+        1835,
+        "reported"
+      ],
+      "earlier_names": [
+        "Eagleville"
+      ],
+      "events": [
+        [
+          1835,
+          "settled"
+        ],
+        [
+          1837,
+          "post office as Crooked Creek"
+        ],
+        [
+          1853,
+          "platted 21 April as Eagleville"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "note": "Post office closing not found. The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola."
+    },
+    {
+      "id": "flint",
+      "name": "Flint",
+      "proposed": true,
+      "first": [
+        1834,
+        "reported"
+      ],
+      "earlier_names": [
+        "Thompson's Mills"
+      ],
+      "events": [
+        [
+          1834,
+          "sawmill, about this year"
+        ],
+        [
+          1839,
+          "post office as Jackson Prairie"
+        ],
+        [
+          1850,
+          "post office renamed Flint"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "note": "Never platted. First mill owner is given as Griswold and as Gillette."
+    },
+    {
+      "id": "nevada_mills",
+      "name": "Nevada Mills",
+      "proposed": true,
+      "first": [
+        1867,
+        "reported"
+      ],
+      "earlier_names": [
+        "Millville"
+      ],
+      "events": [
+        [
+          1867,
+          "post office"
+        ],
+        [
+          1905,
+          "post office closed"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "wiki-nevada"
+      ]
+    },
+    {
+      "id": "ray",
+      "name": "Ray",
+      "proposed": true,
+      "first": [
+        1872,
+        "reported"
+      ],
+      "events": [
+        [
+          1872,
+          "post office"
+        ],
+        [
+          1873,
+          "laid out 26 May"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ]
+    },
+    {
+      "id": "steubenville",
+      "name": "Steubenville (second)",
+      "proposed": true,
+      "first": [
+        1873,
+        "reported"
+      ],
+      "events": [
+        [
+          1873,
+          "laid out 10 March at a railroad crossing never built"
+        ],
+        [
+          1880,
+          "in decline"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found."
+    }
+  ],
+  "moments": [
+    {
+      "year": 1821,
+      "scale": "region",
+      "place": "county north",
+      "title": "A line drawn from Lake Michigan",
+      "status": "documented",
+      "fact": "cession_north",
+      "lead": false,
+      "chapter": "A",
+      "text": "At Chicago, a treaty takes the land north of a line running due east from the foot of Lake Michigan. The line crosses this county."
+    },
+    {
+      "year": 1828,
+      "scale": "region",
+      "place": "county south",
+      "title": "The south is signed away",
+      "status": "documented",
+      "fact": "cession_south",
+      "lead": false,
+      "chapter": "A",
+      "text": "A second treaty, at the Carey Mission in Michigan, takes the land south of the line."
+    },
+    {
+      "year": 1831,
+      "scale": "county",
+      "place": "county",
+      "title": "Surveyors lay the grid",
+      "status": "reported",
+      "fact": "survey_1831",
+      "lead": false,
+      "chapter": "A",
+      "text": "Federal surveyors mark off square miles over prairie, oak openings, marsh and lakes. Every farm, road and town plat after this follows their lines."
+    },
+    {
+      "year": 1831,
+      "scale": "county",
+      "place": "Jackson Prairie",
+      "title": "First land entry",
+      "status": "reported",
+      "fact": "first_entry",
+      "lead": false,
+      "chapter": "A",
+      "text": "Gideon Langdon and the Stayner brothers settle on Jackson Prairie. On 17 September Langdon enters the first tract of land in the county."
+    },
+    {
+      "year": 1834,
+      "scale": "community",
+      "place": "Orland",
+      "title": "The Vermont Settlement",
+      "status": "reported",
+      "fact": null,
+      "lead": false,
+      "chapter": "A",
+      "text": "Families from Vermont choose burr-oak openings because open ground is easier to farm than forest. They name the village Orland after a hymn tune.",
+      "refs": [
+        "interstate1885",
+        "beers1880"
+      ]
+    },
+    {
+      "year": 1836,
+      "scale": "county",
+      "place": "Jamestown Township",
+      "title": "Land sells before towns grow",
+      "status": "reported",
+      "fact": "jamestown_entries",
+      "lead": false,
+      "chapter": "A",
+      "text": "In Jamestown Township buyers take about 2,200 acres in 1835 and almost 7,000 the next year."
+    },
+    {
+      "year": 1837,
+      "scale": "county",
+      "place": "Angola and Steubenville",
+      "title": "Two towns want the courthouse",
+      "status": "reported",
+      "fact": "seat_contest",
+      "lead": false,
+      "chapter": "A",
+      "text": "Steubenville offers $16,200. Thomas Gale and Cornelius Gilmore offer a site and a building at Angola, near the center of the county, and win."
+    },
+    {
+      "year": 1840,
+      "scale": "region",
+      "place": "county",
+      "title": "The Potawatomi are marched west",
+      "status": "reported",
+      "fact": "removal",
+      "lead": false,
+      "chapter": "A",
+      "text": "Soldiers gather the Potawatomi of this region and march them west in October. Some escape. Some come back. Their nations are still here."
+    },
+    {
+      "year": 1841,
+      "scale": "community",
+      "place": "Angola",
+      "title": "A courthouse in the woods",
+      "status": "reported",
+      "fact": "courthouse",
+      "lead": false,
+      "chapter": "B",
+      "text": "The first courthouse is finished for about $2,000. Angola is a county seat before it is much of a town."
+    },
+    {
+      "year": 1843,
+      "scale": "state",
+      "place": "Fort Wayne",
+      "title": "A canal passes to the south",
+      "status": "reported",
+      "fact": null,
+      "lead": false,
+      "chapter": "B",
+      "text": "The Wabash and Erie Canal opens from Toledo past Fort Wayne to Lafayette. The canal runs south of the county and does not touch it.",
+      "refs": [
+        "wiki-wabashcanal"
+      ]
+    },
+    {
+      "year": 1844,
+      "scale": "community",
+      "place": "Fish Creek",
+      "title": "The Pepper Mill",
+      "status": "reported",
+      "fact": "pepper_mill",
+      "lead": false,
+      "chapter": "B",
+      "text": "Andrew Ferrier builds a grist mill of hewn logs on Fish Creek. Neighbors joke that it cracks two grains of corn into three pieces."
+    },
+    {
+      "year": 1846,
+      "scale": "region",
+      "place": "Fremont to Toledo",
+      "title": "Wheat to Toledo by wagon",
+      "status": "reported",
+      "fact": "toledo_wheat",
+      "lead": false,
+      "chapter": "B",
+      "text": "Farmers near Fremont haul wheat to Toledo for 50 cents a bushel and bring home dried apples and salt.",
+      "when": "before the railroad, year not given"
+    },
+    {
+      "year": 1851,
+      "scale": "community",
+      "place": "Orland",
+      "title": "A stop on the Underground Railroad",
+      "status": "reported",
+      "fact": "barry",
+      "lead": false,
+      "chapter": "B",
+      "text": "Capt. Samuel Barry of Orland helps people escape slavery. He is arrested under the Fugitive Slave Law and taken to Indianapolis.",
+      "when": "after 1850, exact year not settled"
+    },
+    {
+      "year": 1852,
+      "scale": "region",
+      "place": "southern Michigan",
+      "title": "Trains pass to the north",
+      "status": "reported",
+      "fact": null,
+      "lead": false,
+      "chapter": "B",
+      "text": "A railroad across southern Michigan reaches Chicago. Once it reaches Coldwater, Fremont's mail comes from there.",
+      "refs": [
+        "wiki-michsouthern",
+        "interstate1885"
+      ]
+    },
+    {
+      "year": 1858,
+      "scale": "community",
+      "place": "Clear Lake",
+      "title": "The Fourth of July at Clear Lake",
+      "status": "reported",
+      "fact": "clear_lake_1858",
+      "lead": false,
+      "chapter": "B",
+      "text": "Eleven people drown when a picnic boat goes down. People were already coming to the lakes for pleasure."
+    },
+    {
+      "year": 1861,
+      "scale": "county",
+      "place": "county",
+      "title": "A day from the nearest train",
+      "status": "reported",
+      "fact": "remote_1861",
+      "lead": false,
+      "chapter": "B",
+      "text": "When war comes, the county is almost a day's travel from a railroad or a telegraph."
+    },
+    {
+      "year": 1870,
+      "scale": "region",
+      "place": "Angola",
+      "title": "The railroad arrives",
+      "status": "reported",
+      "fact": "rail_1870",
+      "lead": false,
+      "chapter": "C",
+      "text": "The Fort Wayne, Jackson & Saginaw cuts through the county from south to north. It runs through the fairground, and Angola puts up $96,475 of buildings in the year."
+    },
+    {
+      "year": 1873,
+      "scale": "county",
+      "place": "Hudson, Steubenville, Hamilton",
+      "title": "The railroad that stopped",
+      "status": "reported",
+      "fact": "canada_southern",
+      "lead": false,
+      "chapter": "C",
+      "text": "A line to Chicago is graded across the south. Towns lay out lots for it. Then the work stops."
+    },
+    {
+      "year": 1880,
+      "scale": "community",
+      "place": "Pleasant Lake",
+      "title": "A steamer, a mill and a train",
+      "status": "documented",
+      "fact": "pleasant_lake_1880",
+      "lead": false,
+      "chapter": "C",
+      "text": "An 1880 atlas draws all three in one view of Pleasant Lake. Two ice houses stand beside the track."
+    },
+    {
+      "year": 1883,
+      "scale": "county",
+      "place": "county",
+      "title": "Tile, wheat and sheep",
+      "status": "reported",
+      "fact": "tile_1883",
+      "lead": false,
+      "chapter": "C",
+      "text": "Farmers report 25,912 rods of clay tile, about 81 miles, under fields that had been too wet to plow."
+    },
+    {
+      "year": 1884,
+      "scale": "community",
+      "place": "Angola",
+      "title": "A college on the hill",
+      "status": "reported",
+      "fact": "college",
+      "lead": false,
+      "chapter": "C",
+      "text": "Tri-State Normal College opens in Angola."
+    },
+    {
+      "year": 1885,
+      "scale": "community",
+      "place": "Crooked Lake",
+      "title": "Fort Wayne looks at the shore",
+      "status": "reported",
+      "fact": "crooked_lake_1885",
+      "lead": false,
+      "chapter": "C",
+      "text": "A county history predicts summer houses on the lakes and says buyers from Fort Wayne are already asking about lots at Crooked Lake."
+    },
+    {
+      "year": 1892,
+      "scale": "region",
+      "place": "Hudson, Ashley, Hamilton",
+      "title": "The Wabash crosses the south",
+      "status": "reported",
+      "fact": "wabash",
+      "lead": false,
+      "chapter": "C",
+      "text": "Twenty years after the first try, a railroad does cross the south. Ashley is platted and incorporated the same summer."
+    },
+    {
+      "year": 1900,
+      "scale": "county",
+      "place": "county",
+      "title": "Population peaks, then falls",
+      "status": "documented",
+      "fact": "series.population",
+      "lead": false,
+      "chapter": "D",
+      "text": "The county counts 15,219 people. Over the next twenty years eleven of the twelve townships lose people."
+    },
+    {
+      "year": 1904,
+      "scale": "county",
+      "place": "Lake James",
+      "title": "Electric cars to the lake",
+      "status": "reported",
+      "fact": "electric_railway",
+      "lead": false,
+      "chapter": "D",
+      "text": "Cars run from Angola down Maumee Street and out to Paltytown on Lake James. The company also sells electricity."
+    },
+    {
+      "year": 1907,
+      "scale": "region",
+      "place": "Orland and Angola",
+      "title": "The Valley Line comes in",
+      "status": "reported",
+      "fact": "valley_line",
+      "lead": false,
+      "chapter": "D",
+      "text": "Herbert Bucklen's railway reaches Orland and Angola. Small stops such as Berlien and Inverness appear beside it."
+    },
+    {
+      "year": 1918,
+      "scale": "county",
+      "place": "Lake James and Orland",
+      "title": "Both small lines stop",
+      "status": "reported",
+      "fact": "valley_line",
+      "lead": false,
+      "chapter": "D",
+      "text": "The electric cars and the Valley Line both quit in the same year.",
+      "refs": [
+        "berndt-kpc",
+        "kpc-valley"
+      ]
+    },
+    {
+      "year": 1925,
+      "scale": "community",
+      "place": "Lake James",
+      "title": "The county gives a park",
+      "status": "reported",
+      "fact": "pokagon_park",
+      "lead": false,
+      "chapter": "D",
+      "text": "People in the county raise the money, buy land on Lake James and give it to the state. It becomes Pokagon State Park."
+    },
+    {
+      "year": 1926,
+      "scale": "community",
+      "place": "Fox Lake",
+      "title": "Opening day at Fox Lake",
+      "status": "documented",
+      "fact": "fox_lake",
+      "lead": false,
+      "chapter": "D",
+      "text": "On Sunday, 20 June, a $5 excursion bus comes from Indianapolis for the opening of a lake resort for Black families, at a time when white resorts mostly did not welcome them."
+    },
+    {
+      "year": 1934,
+      "scale": "community",
+      "place": "Lake James",
+      "title": "The CCC camp",
+      "status": "reported",
+      "fact": "pokagon_park",
+      "lead": false,
+      "chapter": "D",
+      "text": "Company 556 of the Civilian Conservation Corps moves into Pokagon and builds for eight years."
+    },
+    {
+      "year": 1937,
+      "scale": "county",
+      "place": "county",
+      "title": "Farmers form their own electric utility",
+      "status": "documented",
+      "fact": "remc",
+      "lead": false,
+      "chapter": "D",
+      "text": "Private power companies would not run wires to farms, so farmers incorporate a cooperative on 29 March."
+    },
+    {
+      "year": 1945,
+      "scale": "county",
+      "place": "county",
+      "title": "The last year of many farms",
+      "status": "documented",
+      "fact": "series.farms",
+      "lead": false,
+      "chapter": "E",
+      "text": "The county has 1,552 farms. By 1974 it will have half as many."
+    },
+    {
+      "year": 1956,
+      "scale": "region",
+      "place": "county north",
+      "title": "The Toll Road opens",
+      "status": "reported",
+      "fact": "tollroad",
+      "lead": false,
+      "chapter": "E",
+      "text": "The Toll Road opens across the north, partly over ground the 1939 map shows as marsh and farms."
+    },
+    {
+      "year": 1959,
+      "scale": "county",
+      "place": "county",
+      "title": "Farms are fewer and larger",
+      "status": "documented",
+      "fact": "farms_1959",
+      "lead": false,
+      "chapter": "E",
+      "text": "The census counts 1,086 farms, at 157 acres each. In 1900 the average was 95."
+    },
+    {
+      "year": 1961,
+      "scale": "community",
+      "place": "Clear Lake",
+      "title": "A marsh becomes a street of water",
+      "status": "documented",
+      "fact": "clear_lake_channels",
+      "lead": false,
+      "chapter": "E",
+      "text": "Clear Lake's west bay was marsh on the 1939 map. On the 1961 map it is dug channels lined with cottages."
+    },
+    {
+      "year": 1967,
+      "scale": "region",
+      "place": "county",
+      "title": "I-69 is finished through the county",
+      "status": "reported",
+      "fact": "i69",
+      "lead": false,
+      "chapter": "E",
+      "text": "The interstate meets the Toll Road in the county."
+    },
+    {
+      "year": 1973,
+      "scale": "region",
+      "place": "Pleasant Lake to Waterloo",
+      "title": "The track south is taken up",
+      "status": "reported",
+      "fact": "rail_1973",
+      "lead": false,
+      "chapter": "F",
+      "text": "The 1870 line loses its connection south of Pleasant Lake."
+    },
+    {
+      "year": 1980,
+      "scale": "county",
+      "place": "Jamestown Township",
+      "title": "The lake townships fill",
+      "status": "documented",
+      "fact": "jamestown_growth",
+      "lead": false,
+      "chapter": "F",
+      "text": "Jamestown Township, which holds much of Lake James, goes from 1,167 people in 1970 to 2,051 in 1980."
+    },
+    {
+      "year": 2007,
+      "scale": "county",
+      "place": "county",
+      "title": "More farms, and smaller ones",
+      "status": "documented",
+      "fact": "small_farms_2007",
+      "lead": false,
+      "chapter": "F",
+      "text": "The count of farms rises again, from 500 in 1992 to 719 in 2007, while the average farm shrinks. Part of the rise is how small farms are counted."
+    },
+    {
+      "year": 2020,
+      "scale": "county",
+      "place": "lakes",
+      "title": "Houses without year-round people",
+      "status": "documented",
+      "fact": "homes_2020",
+      "lead": false,
+      "chapter": "F",
+      "text": "In Clear Lake Township six homes in ten have no year-round household. In Richland, away from the lakes, it is one in ten."
+    },
+    {
+      "year": 2022,
+      "scale": "county",
+      "place": "county",
+      "title": "461 farms remain",
+      "status": "documented",
+      "fact": "farms_2022",
+      "lead": false,
+      "chapter": "F",
+      "text": "There were 1,956 in 1900. Seventeen of today's farms have 1,000 acres or more."
+    },
+    {
+      "year": 2026,
+      "scale": "region",
+      "place": "county",
+      "title": "Another line is proposed",
+      "status": "reported",
+      "fact": "line_765",
+      "lead": false,
+      "chapter": "F",
+      "text": "A 765 kV power line is planned from near Fort Wayne to the Michigan line. No route is chosen, and the county commissioners ask for a pause."
+    }
+  ],
+  "moments_note": "Each moment is a scene. chapter is the era key. text is draft wording for Spencer. when is given if the year is not exact and must show on the page. The three unsourced leads of the first list are settled: the Wabash and Erie Canal and the Michigan railroad are kept as sourced region scenes, and the Erie Canal is folded into the Butler family's 1838 journey in the profile.",
+  "changes_2026_12_22": [
+    "Added series.township_population and updated facts.townships_pop",
+    "Metz row: high school closed 1957, and the 1959 closing named as the elementary school",
+    "See changes_session_0"
+  ],
+  "changes_session_0": [
+    "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",
+    "Farm counts grew from 3 points to 24, 1880 to 2022. Land in farms and town population are new series.",
+    "The treaties are documented from their texts. The removal stays reported, now with the Nottawaseppi Huron Band as a source.",
+    "Every community has a first date. Orland, Fremont, Hudson, Ashley, Hamilton, Pleasant Lake, Clear Lake, Fox Lake and Lake James changed.",
+    "Fox Lake moved from 1928 to 1924 (land) and 1926 (opening).",
+    "Five small places are proposed as added rows: Jamestown, Flint, Nevada Mills, Ray and the second Steubenville.",
+    "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
+    "Moments went from 19 to 42. No moment is marked as a lead."
+  ]
+}
