@@ -508,7 +508,7 @@
     },
     "canada_southern": {
       "label": "Chicago & Canada Southern Railway",
-      "value": "surveyed and graded across the south of the county about 1873; never finished",
+      "value": "surveyed, and graded at least in part, across the south of the county about 1873; never finished",
       "status": "reported",
       "date": "1873",
       "refs": [
@@ -743,11 +743,11 @@
       "label": "Potawatomi cranberry trade",
       "value": "Joseph Tousley recalled \"squads of Indians carrying cranberries to Coldwater to market\"",
       "status": "reported",
-      "date": "before 1840, year not given",
+      "date": "about 1836",
       "refs": [
         "interstate1885"
       ],
-      "note": "PDF p. 288.",
+      "note": "PDF p. 288. He told it at an old settlers' reunion, about 39 years after he came. The year is worked out from the 1875 reunion.",
       "source": "History of Steuben County, Indiana"
     },
     "cranberry_marsh_1880": {
@@ -759,6 +759,18 @@
         "beers1880"
       ],
       "source": "J"
+    },
+    "tile_works_1880": {
+      "label": "Beil & Cole's Tile & Brick Manufactory, Angola",
+      "value": "works and kiln beside the railroad, next to a steam flour mill on a siding and a cooper shop",
+      "status": "documented",
+      "date": "1880",
+      "refs": [
+        "beers1880",
+        "interstate1885"
+      ],
+      "note": "Shows tile was made in Angola. Where the tile counted in 1883 came from is not stated.",
+      "source": "J; History of Steuben County, Indiana"
     },
     "enterprise_company": {
       "label": "Eastern money at Hamilton",
@@ -2992,6 +3004,17 @@
       "text": "An 1880 atlas draws all three in one view of Pleasant Lake. Two ice houses stand beside the track."
     },
     {
+      "year": 1880,
+      "scale": "community",
+      "place": "Angola",
+      "title": "Clay by the track",
+      "status": "documented",
+      "fact": "tile_works_1880",
+      "lead": false,
+      "chapter": "C",
+      "text": "A tile and brick works fires its kiln beside the railroad in Angola. Tile laid under a wet field lets it be plowed."
+    },
+    {
       "year": 1883,
       "scale": "county",
       "place": "county",
@@ -3263,6 +3286,6 @@
     "Fox Lake moved from 1928 to 1924 (land) and 1926 (opening).",
     "Five small places are proposed as added rows: Jamestown, Flint, Nevada Mills, Ray and the second Steubenville.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 42. No moment is marked as a lead."
+    "Moments went from 19 to 43. No moment is marked as a lead."
   ]
 }

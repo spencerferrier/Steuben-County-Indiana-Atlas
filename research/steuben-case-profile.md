@@ -1,0 +1,245 @@
+# Steuben County, Indiana: case profile
+
+Session 0, December 22, 2026. Waiting for Spencer's approval. Created by Spencer Ferrier.
+
+The facts, sources and statuses are in `src/cases/steuben/case.json`. This file says what they add up to. Statuses are documented, reported, inferred and not found (stored as "unknown").
+
+## 1. The storyline
+
+**The idea: six lines cross one county.** In each era, someone draws a line across Steuben County, usually from far away. A treaty line, a railroad, an electric car line, an interstate. Each line decides which ground is worth having, and people here bend it, miss it or live beside it. Underneath runs the water. It is marsh, then drained field, then ice, then beach, then a channel with a dock. The lines come and go. The lakes stay, and what they are for keeps changing.
+
+### Chapter 1. The line from the lake, 1821 to 1840
+*Map: the whole county as ground and water, with no roads or towns.*
+
+A treaty at Chicago in 1821 draws a line due east from the foot of Lake Michigan, and it crosses this county a little south of where Angola will stand. In 1828 a second treaty takes the land south of it. In 1831 surveyors lay a grid of square miles over all of it, and that September Gideon Langdon enters the first tract, on Jackson Prairie. Vermonters come to the burr-oak openings at Orland in 1834. In Jamestown Township, buyers take 2,200 acres in 1835 and almost 7,000 in 1836, before there is a town to speak of.
+
+The two peoples overlap here. Joseph Tousley, who settled in Jamestown Township about 1836, remembered Potawatomi people carrying cranberries to Coldwater to sell. By 1837 Steubenville and Angola are bidding for the courthouse. In 1840, soldiers march the Potawatomi of this region west. Some escape, some return, and the Pokagon Band never leaves southern Michigan.
+*Leads on: the owners have changed, the grid is drawn, and almost nothing is built.*
+
+### Chapter 2. A day from anywhere, 1841 to 1869
+*Map: mills on the creeks, a county seat, wagon tracks running off the edges toward Toledo and Coldwater.*
+
+The courthouse is finished in 1841 for about $2,000. Andrew Ferrier's mill on Fish Creek is so rough that neighbors say it cracks two grains of corn into three pieces. The Butler family has come from Vermont by the Erie Canal, a lake boat and ox teams. Farmers near Fremont haul wheat to Toledo at 50 cents a bushel and bring back dried apples and salt. A canal opens to the south in 1843 and a railroad to the north by 1852, and both miss the county.
+
+Distance hides things too. Orland is a stop on the Underground Railroad, and Capt. Samuel Barry is arrested for it. On the Fourth of July, 1858, a picnic boat goes down in Clear Lake and eleven people drown. In 1861 the county is still almost a day's travel from a train.
+*Leads on: nine years later the train comes.*
+
+### Chapter 3. The track comes through, 1870 to 1899
+*Map: the best-drawn moment before 1940. Every farm, owner, school and road of 1880.*
+
+The railroad arrives in 1870, runs straight through the fairground, and Angola puts up $96,475 of buildings that year. In 1873 a second line is graded across the south, and Hudson, Hamilton and a new Steubenville lay out lots for it. Then the work stops. In the 1880 atlas Steubenville is a grid of numbered lots with no buildings drawn.
+
+Along the track that did get built, an 1880 artist draws Pleasant Lake with a flour mill smoking, a train passing and a steamboat carrying passengers, all in one view. Two ice houses stand by the rails. In Angola a tile and brick works fires its kiln beside the siding. In 1883 farmers report 25,912 rods of clay tile, about 81 miles, draining wet fields for wheat, corn and 43,539 sheep. The college opens in 1884. In 1885 a county history remarks that buyers from Fort Wayne are already asking about lots at Crooked Lake. In 1892 the Wabash finally crosses the south, and Ashley is laid out as it comes.
+*Leads on: the lakes, once in the way of farming, start to look like the best land in the county.*
+
+### Chapter 4. Cars to the lake, 1900 to 1944
+*Map: Angola to Lake James, with the electric line between them.*
+
+The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Eleven of the twelve townships lose people. Only Pleasant, which holds Angola, grows. In the same years electric cars run down Maumee Street and out to Lake James, 45,492 riders in 1913. The Valley Line reaches Orland and Angola in 1907. Both lines stop in 1918.
+
+The lakes keep filling. In 1925 county people give the state a park on Lake James. On Sunday, June 20, 1926, a $5 excursion bus comes from Indianapolis for the opening of Fox Lake, a resort for Black families when most white resorts did not welcome them. The CCC camps at Pokagon from 1934 to 1942. In 1937, farmers the power companies would not serve form their own electric utility.
+*Leads on: the wires have started to reach the farms, and the next roads will be far wider.*
+
+### Chapter 5. The wide roads, 1945 to 1969
+*Map: the 1940 and 1960 sheets, laid one over the other.*
+
+There are 1,552 farms in 1945 and 892 in 1969. The county gains people as the farms go. The Toll Road opens across the north in 1956, partly over ground drawn as marsh and fields in 1939. The Dewey School, near today's interchange, is on the older map and not on the newer one. At Clear Lake, the west bay goes from marsh to dug channels lined with cottages. I-69 arrives in 1967.
+*Leads on: a lake that was a day's trip is now a place to keep a second house.*
+
+### Chapter 6. Homes on the water, 1970 to today
+*Map: homes, lakes and farms today, with the older lines showing through.*
+
+Jamestown Township nearly doubles in the 1970s and passes 3,300 people by 2000. The track south of Pleasant Lake comes up in 1973. By 2020 six homes in ten in Clear Lake Township have no year-round household, against one in ten in Richland, away from the lakes. The 1,956 farms of 1900 are 461. Seventeen of them have 1,000 acres or more, and almost half sell less than $2,500 a year.
+
+In 2026 another line is proposed. It is a 765 kV power line from near Fort Wayne to Michigan. No route is chosen, the county commissioners ask for a pause, and the story stops there, unfinished, with the 1821 line still faintly visible underneath.
+
+**Places we return to.** Pleasant Lake, Angola, Clear Lake and Fremont appear in most chapters, so a reader can watch the same shore or square change six times.
+
+## 2. The atlas plan
+
+| Plate | Shows | Drawn from | The one thing to notice |
+|---|---|---|---|
+| 1a County, 1821 | Relief, lakes, marsh, streams, treaty line | Terrain, today's water layers with ditches removed, treaty text | The line ignores the ground completely |
+| 1b County, 1836 | Survey grid, first entries, oak openings | Survey layer, 1885 history | A grid of owners before any town |
+| 1c Region, 1840 | Coldwater, Fort Wayne land office, removal route out of the region | Nottawaseppi Huron Band, 1885 history | Who was here, and which way they were taken |
+| 2a County, 1850 | Settlements, mills, creeks, post offices | Post office dates, atlas histories. Roads drawn pale | Mills sit where creeks leave lakes |
+| 2b Region, 1852 | Toledo, Coldwater, canal and railroad | Region sources | Everything passes, nothing stops |
+| 3a County, 1880 | Farms, owners, schools, roads, railroad, the unfinished line | 1880 atlas, traced on the survey grid | One solid track and one dashed one, and which towns are on each |
+| 3b Pleasant Lake, 1880 | Village plan, ice houses, mill, depot, steamer | 1880 atlas plan and view | Work and pleasure share one shore |
+| 4a County, about 1918 | Electric line, Valley Line, Wabash, lakes | News history, 1940 map for old grades | The lines last fourteen and eleven years |
+| 4b Lake James and Pokagon, 1940 | Paltytown, park, CCC camp, cottages | 1940 map | A shore already full before the highways |
+| 4c Fox Lake, 1926 and 1940 | Plat, cottages, hotel | National Register form, 1940 map | A shore for families other resorts turned away |
+| 5a County, 1940 against 1960 | Toll Road, houses, schools, channels | Both county maps | A strip of 1939 farms and marsh turned into road |
+| 5b Clear Lake, 1939 and 1961 | West bay | Both sheets | Marsh becomes channels |
+| 6a County, today | Homes, woods, farms, drains, every older line as a ghost | Today's layers, census | People and homes sit at the lakes, corn sits between |
+| 6b Region, 2026 | I-69, Toll Road, the two ends of the proposed power line, no route | News reports | The county as a place things cross |
+
+Charts under the slider: people (1840 to 2020), farms (1880 to 2022), average farm size, and township gains and losses.
+
+## 3. What the map can and cannot show
+
+| Era | Best map evidence | Can draw | Missing |
+|---|---|---|---|
+| 1. 1821 to 1840 | Survey grid layer, terrain, lakes, treaty text | Ground, water, grid, first entries by section where the books give one | The surveyors' own 1831 plats, with trails, prairie edges and marsh |
+| 2. 1841 to 1869 | None. No county map between 1831 and 1880 is in hand | Settlements, mills, post offices as points | Roads, fields, buildings. Draw them pale or not at all |
+| 3. 1870 to 1899 | **1880 atlas, now in hand.** County map, 12 township maps at 2 inches to the mile, 13 town and village plans | Roads, owners, houses, schools, churches, mills, lakes, ditches, both railroads | The Wabash and Ashley, which came later |
+| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. The electric line and Valley Line routes. The far north strip is blank |
+| 5. 1945 to 1969 | Eight sheets dated 1959 to 1961 | The same, twenty years on | A strip north of Angola East |
+| 6. 1970 to today | Today's layers, terrain, 1981 printings for the I-69 corridor | Today's woods, water, drains, structures | House dates and plats between 1960 and now |
+
+Rules that follow from this:
+
+- **Today's layers are not the past.** Use today's lakes and relief under every era, but not today's woods, drains or marsh before they are evidenced.
+- **The 1880 atlas can be placed exactly.** Every sheet carries the section grid, so it can be fitted to the survey layer corner by corner.
+- **Ditches now have a first date.** The Steuben, Scott and Otsego sheets label ditches already dug by 1880. Named drains elsewhere stay undated.
+- **The 1981 printings** are a later layer only, never evidence for 1960.
+- A building missing from a map is a lead, not proof it was gone.
+
+**1880 sheets, first pass**
+
+| Township | Schools numbered to | Worth drawing |
+|---|---|---|
+| Clear Lake | 4 | Clear Lake House and Island House on the north bank, Baptist church |
+| Fremont | 7 | Exchange Mills, new brick school, depot, Ray on the state line, survey station |
+| Jamestown | 7 | Jamestown mill, Nevada Mills and its pond |
+| Millgrove | 6 | Orland, mill race and dam, half-mile race course |
+| Jackson | 9 | Flint and its long millpond, United Brethren church |
+| Pleasant | 9 | Angola lot by lot, tile works, county farm, new fairground with race course, cranberry marsh at the tracks |
+| Scott | 9 | Two grange halls, brick yard, ditch into Pigeon Lake |
+| York | 7 | York Center, Free Church, Fish Creek |
+| Salem | 12 | Salem Center, Turkey Creek, unfinished railroad |
+| Steuben | 10 | Pleasant Lake, many ditches, Steubenville's empty grid |
+| Otsego | 10 | Hamilton and its millpond, Otsego Center |
+| Richland | 4 | Alvarado, Metz, grist mill, United Brethren church |
+
+School numbers were read at reduced size. Count them again when tracing.
+
+## 4. The eras: facts, readings and gaps
+
+**Proposed boundaries.** The names stand. The evidence suggests cleaner edges than the brief's.
+
+| Era | Slider year | Proposed span | Why |
+|---|---|---|---|
+| A Potawatomi country, ceded and surveyed | 1821 | 1821 to 1840 | Ends with the removal, after the county seat contest. The two overlapped |
+| B Mills, wood and water | 1850 | 1841 to 1869 | Ends when the train comes |
+| C Rail, grain and sheep | 1883 | 1870 to 1899 | People peak at the 1900 census |
+| D Lakes and leaving | 1920 | 1900 to 1944 | Twenty years of loss, then recovery |
+| E Highways and fewer farms | 1959 | 1945 to 1969 | Farm loss speeds up from 1945, not from 1956 |
+| F Second homes and corridors | 2026 | 1970 to today | The lake townships take off in the 1970s |
+
+**A.** Both treaties are now read from their texts. The position of the line on the ground is inferred. *Gaps:* the 1831 survey notes, Royce's map sheet, and a Potawatomi account of this county in particular.
+
+**B.** Founding, mill and post office dates are good. *Gaps:* roads, sawmill count, wood and water power, who owned what.
+
+**C.** The strongest era before 1940. In 1880 there were 1,887 farms at about 96 acres, with 126,875 acres improved and 49,034 in woodland. *Gaps:* coal, freight and ice shipped from the stations.
+
+**D.** From 1900 to 1920 the county lost 12.2% of its people. Outside Angola it lost 18.1%, 13,078 down to 10,710. Farms fell 8.6%, and the average farm only grew from 95 to 102 acres. *Gaps:* plat dates for the lakes, cottage counts, routes of the two small lines.
+
+**E.** Farms fell 43% from 1945 to 1969, while the county gained people. *Gaps:* factory opening dates, school consolidation, house plats.
+
+**F.** 5,071 of 18,837 homes, 26.9%, had no year-round household in 2020. Farms fell to 500 in 1992, rose to 719 in 2007 while the average shrank from 243 to 148 acres, then fell to 461. *Gaps:* who owns the lake homes, tax by township, wetland acres.
+
+## 5. Community dates
+
+| Place | Begins | Key dates | Open |
+|---|---|---|---|
+| Angola | 1836 first house | Surveyed 5 Apr 1838. Courthouse 1841. Incorporated 1866. Railroad 1870. College 1884 | |
+| Orland | 1834 | Post office 9 Mar 1837. Plat recorded 19 Mar 1838. Valley Line 1907 | |
+| Fremont | 1835 | Surveyed 8 Jan 1837 as Brockville. Incorporated 1867. Railroad 1870 | Year renamed |
+| Hamilton | 1836 as Enterprise | Post office 1839, renamed 1849. Failed railroad 1873. Wabash 1892 | Year incorporated |
+| Pleasant Lake | 1835 as Steubenville, close by | Post office renamed 1851. Laid out on the railroad 1870. Resort by 1880 | |
+| Metz | 1854, surveyed 22 Aug | Post office 1849 to 1943 | Own interactive |
+| Clear Lake | 1836 | Two hotels by 1880. Incorporated 1933 | |
+| Hudson | 1868 as North Benton | Enlarged 1873. Post office Hudson 1875. Wabash and incorporated 1892 | First plat 1867 or 1869 |
+| Ashley | 1892, 18 Jul | Platted and incorporated as the Wabash came | |
+| Lake James | 1895, part of Spring Point platted | Electric line 1904 to 1918. Park 1925 | First cottage |
+| Fox Lake | 1924, land bought | Opened 20 Jun 1926. National Register 2001 and 2026 | |
+
+**Proposed new rows, because they show places fading:** Jamestown (1835, platted 1853 as Eagleville), Flint (about 1834, never platted), Nevada Mills (post office 1867 to 1905), Ray (1872, laid out 26 May 1873) and the second Steubenville (10 Mar 1873). Closing dates are mostly missing.
+
+**Sizes given in the 1880 atlas** look rounded up. It gives Angola about 2,500 people, and the census of the same year works out to 1,281. Use the census where there is one.
+
+## 6. St1 to St7
+
+- **St1, property before towns. Holds.** First entry 1831, heavy buying in 1835 and 1836, towns platted 1835 to 1838. A store at Fremont, opened by a man from Fort Wayne in 1836 or 1837, sold mainly to Native customers, but that is after the survey.
+- **St2, rail chose the towns. Partly.** The unfinished line made and unmade towns. But Fremont had the railroad and grew only from 632 to 729 between 1880 and 1920, while Angola had the railroad, the courthouse and the college and doubled.
+- **St3, people left before farms merged. Holds, with one correction.** It was not only the countryside. Ashley and Hudson, both new railroad towns, lost people too after 1900.
+- **St4, lakes drew city money. Likely, not proven.** New York merchants bought the town that became Hamilton, Fort Wayne buyers were at Crooked Lake by 1885, and Fox Lake's company was from Fort Wayne, Marion and Kokomo. But county people gave the land for Pokagon. Owner records would decide it.
+- **St5, people and farming parted after 1959. The date is wrong.** People were rising and farms falling by the 1940s. The later rise in farm numbers to 2007 also breaks the straight line.
+- **St6, the county carries costs for flows that serve elsewhere. Open.** Toll Road, plant pollution and the proposed line support it. No figure yet for what the county gets back.
+- **St7, local institutions can bend the pattern. Supported, not tested.** The electric cooperative, the courthouse bid, the park gift and the Fox Lake owners' association are good evidence. No comparison county yet.
+
+## 7. Open conflicts
+
+| Question | Versions | Used now |
+|---|---|---|
+| Year of the removal | 1840 in the 1880 atlas, the 1885 history and the Nottawaseppi Huron Band. 1838 and 1839 elsewhere in the 1885 history | 1840 |
+| Fremont renamed | 1851 in both old books, 1845 in the postmaster list, 1848 on Wikipedia | 1851 |
+| Hudson first platted | 1867 (1885 history), August 1869 (atlas) | Post office 1868 |
+| John Stayner's 1831 tract | Southeast or southwest quarter. Both books contradict themselves | Section only |
+| Land sale year | Atlas says 1832, after the first entry it dates to 1831 | Both shown |
+| First mill at Flint | Edward Griswold or Gillette | Neither named |
+| Hamilton incorporated | 1914 or 1844 | Left open |
+| Last electric car | 8 September or 15 October 1918 | 1918 |
+| I-69 finished | November 1967 (Metz file), January 1968 link to Michigan | 1967 |
+| White Rose Mills owner, 1880 | J. G. Croxton on the view, Jacob Van Orden in the text | Neither named |
+| Size of the county farm | 315 acres (1885), about 400 (1880) | Left out |
+
+The atlas also says Baron Steuben died at Camden in 1780. That was another officer, so its older history needs care.
+
+## 8. What the page must handle with care
+
+- **Mounds and burial places.** Both old books say where some are. This file does not repeat the places, and the map must not show them. Speak with the Pokagon and Nottawaseppi Huron bands first.
+- **The power line.** No route, no owners, and no family property.
+- **Fox Lake** is a living community. Its owners' association should see that chapter before it is public.
+
+## 9. Gaps, most important first
+
+1. **1831 survey plats and notes.** The only map of the ground before farms. The federal land records site would not load from here.
+2. **Lake plat dates.** Without them the 1900 to 1940 lakes cannot be drawn growing.
+3. **Drain dates.**
+4. **A county map or plat book between 1880 and 1939,** ideally about 1912, for the electric line and Valley Line.
+5. **Air photos** from about 1938, and the 1960s to 1980s.
+6. **School closings** by township.
+7. **Freight and coal** at the stations, and ice shipped.
+8. **Owner addresses** for lake homes, and tax by township.
+9. The 1987 farm census, and Royce's map sheet from the Library of Congress, which also would not load.
+10. Publication years for the census volumes, to check before any go on the page.
+
+### To ask at the County Recorder
+- Recording date, name and page of every plat on Lake James, Crooked Lake, Clear Lake, Hamilton Lake, Lake Gage, Lake George, Jimmerson and Fox Lake. The first plat on each lake matters most.
+- Fox Lake Land Company plat, 1926 or 1927.
+- First plats of North Benton (Hudson), Brockville (Fremont), Enterprise (Hamilton) and both Steubenvilles.
+- Paltytown on Lake James, and the electric railway's right-of-way deeds.
+- Angola additions and subdivisions since 1945, with dates.
+
+### To ask at the County Surveyor
+- The list of regulated drains, with the year each was first ordered and its watershed.
+- Any map of drains before 1940.
+- Copies of the 1831 survey plats, if the office holds them.
+- The route of the St. Joseph Valley Railway and the electric line, if drawn on any old road plan.
+
+### From Spencer
+- The older Angola community study, photographs and postcards, especially Paltytown, Fox Lake, Pleasant Lake and the 1950s lakes.
+- Anything on the Toll Road's land taking in the north townships.
+- Local names for lakes and corners that the maps miss.
+
+## 10. The engine and the later sessions
+
+**Confirmed in the source.** `metz` is written in at `src/town.js` lines 40, 42 and 311, `src/school.js` line 100 and `scripts/build-town-site.mjs` line 14. The first year, 1835, is written in at `src/town.js` lines 395, 433 and 713 and `src/town.html` line 30, and in the geography scripts. The page opens on the village level at `src/town.js` line 329. County rail, town dates and streams carry placeholder years, as the brief says.
+
+**Found.** The county is drawn as a flat slab. The region level already knows how to draw relief, so the county can have it from `terrain-30m.tif`. There is no drawing style yet for reported or inferred, no fade across a gap in the record, no play button and no compare. There are no automated tests, so Metz needs reference pictures before anything changes.
+
+| Session | Work | Done when |
+|---|---|---|
+| 1. Look test | Two stills of the county, 1883 and about 1940, in three dimensions, with relief, water, track and type | Spencer picks the look |
+| 2. Case-neutral engine | Read case, years and opening level from the case file. Pictures of Metz before and after | Metz is identical |
+| 3. Trace 1880 | Fit the atlas to the grid. Roads, schools, mills, ditches, railroads | Plate 3a is real |
+| 4. County level | All six eras, corrected dates, four statuses, relief | The slider runs 1821 to today |
+| 5. Story | Chapters, scenes, links, community rows | It reads from start to end |
+| 6. Time lapse | Play, what changed, compare, reduced motion | It runs in about 50 seconds |
+| 7. Region and state | Shared slider, locator | Changing scale keeps the year |
+| 8. Community plates | Pleasant Lake, Clear Lake, Fox Lake, Angola first | Each opens from the map |
+| 9. Ledger, theory, checks | One tap away. Print, phone, full fact check | Spencer decides on publishing |
+
+The engine work does not start until Spencer approves this profile.
