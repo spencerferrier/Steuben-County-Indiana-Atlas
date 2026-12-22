@@ -155,7 +155,51 @@ School numbers were read at reduced size. Count them again when tracing.
 | Lake James | 1895, part of Spring Point platted | Electric line 1904 to 1918. Park 1925 | First cottage |
 | Fox Lake | 1924, land bought | Opened 20 Jun 1926. National Register 2001 and 2026 | |
 
-**Proposed new rows, because they show places fading:** Jamestown (1835, platted 1853 as Eagleville), Flint (about 1834, never platted), Nevada Mills (post office 1867 to 1905), Ray (1872, laid out 26 May 1873) and the second Steubenville (10 Mar 1873). Closing dates are mostly missing.
+**Every place on the county list is now in the file.** Spencer asked for all of them on 22 December 2026: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas. Fox Lake stays too, though it is not on that list. Each place has a map point from the federal names file.
+
+**Villages and crossroads**
+
+| Place | Township | Begins | Key dates | Open |
+|---|---|---|---|---|
+| Jamestown | Jamestown | 1835 | Post office 1837 as Crooked Creek. Platted 1853 as Eagleville | Post office closing |
+| Flint | Jackson | About 1834 | Post office 1839 as Jackson Prairie, closed 1907. Never platted | First mill owner |
+| York | York | 1839 or 1855 | Methodist meeting house 1853. Post office closed 1907 | Which post office year is right |
+| Salem Center | Salem | 1849 | Post office 1849 or 1852, closed 1903. Never platted | |
+| Turkey Creek | Salem | 1852 | Platted March 1857. Post office closed 1900 | |
+| Alvarado | Richland | 1855 | Also Richland Center. Post office closed 1904 | |
+| Otsego Center | Otsego | 1866, church | School and church by 1880 | First houses |
+| Nevada Mills | Jamestown | 1867 | Post office closed 1905 | |
+| Ray | Fremont | 1872 | Laid out 26 May 1873. Post office closed 1960 | |
+| Steubenville, the second | Steuben | 1873 | Laid out for a railroad that never came | Post office closing, given as 1932 |
+| Ellis | Scott | 1888 | Post office closed 1903 | |
+| Helmer | Salem | 1892 | Came with the Wabash. Spur to Stroh gone by 1959 | Post office closing |
+| Berlien | Scott | 1907 | Valley Line stop | |
+| Inverness | Jackson | 1907 | Valley Line stop | |
+| Courtney Corner | York | Not found | Named on the 1939 map | Start |
+
+**Lake places**
+
+| Lake | Places | What the maps show |
+|---|---|---|
+| Hamilton Lake | Cold Springs, Penn Park, Island Park, Forest Park, Oakwood, Russels Point, Fountain Park, Clarks Landing, Ravinia Oaks | Cold Springs starts in 1885 with one cottage. By 1939 it, Penn Park and Forest Park are lined with cottages. Fountain Park has none in 1939 and a full row in 1959. Ravinia Oaks is still fields in 1959 |
+| Big Turkey Lake | Wildwood, Westview, Meadow Shores Park, Lakeside Park | Wildwood has cottages in 1942. Westview has none then and a row in 1959. Meadow Shores has streets in 1959 and almost no houses |
+| Other lakes | Crooked Lake, Lake James, Moonlight on Long Lake, Panama on Lake Gage, Fox Lake | Cottages on all of these shores by the 1941 and 1942 maps |
+
+The lake parks have no founding dates, so their rows start open and dashed. The maps give the latest each could have begun, not when it did.
+
+**Lakeside Park is just over the line in LaGrange County**, by the federal names file. It is kept because it shares Big Turkey Lake with Wildwood, and it is marked as outside the county.
+
+**Townships.** Otsego dates to June 1837, York to November 1837, Richland to May 1839 and Scott to March 1849. The other eight have no formation date yet.
+
+**Protected areas.** Pokagon dates to 1925. The state calls the Cedar Lake property Cedar Swamp, 982 acres, and lists Marsh Lake with Crane Marsh at 659 acres. When the state took on either one is not found.
+
+**What the full list shows**
+
+- **The village post offices close together.** Seven shut between 1900 and 1907: Turkey Creek, Ellis, Salem Center, Alvarado, Nevada Mills, Flint and York. None was on the 1870 railroad. Mail carried out to farms is the likely reason, but no source here says so.
+- **Two waves of lake places.** Some shores were full by 1939. Others, such as Fountain Park, Westview and Meadow Shores, fill or are laid out between the two maps, with Ravinia Oaks after them.
+- **A lake that became marsh.** The 1880 atlas draws Cedar Lake near Fremont as open water with islands. The 1939 map draws it as marsh from shore to shore.
+
+**How forty-two rows stay readable.** Group them: towns, villages and crossroads, Hamilton Lake, Big Turkey Lake, other lakes. Towns open first. Each other group is one row until it is opened, and every place is always on the map.
 
 **Sizes given in the 1880 atlas** look rounded up. It gives Angola about 2,500 people, and the census of the same year works out to 1,281. Use the census where there is one.
 
@@ -180,6 +224,9 @@ School numbers were read at reduced size. Count them again when tracing.
 | Land sale year | Atlas says 1832, after the first entry it dates to 1831 | Both shown |
 | First mill at Flint | Edward Griswold or Gillette | Neither named |
 | Hamilton incorporated | 1914 or 1844 | Left open |
+| York post office opens | 1839 (Wikipedia, from a postal list), 6 November 1855 (1885 history) | Both shown |
+| Salem Center post office opens | Winter of 1848 to 1849, or 26 April 1852 | Both shown |
+| Steubenville post office closes | 1932 (Wikipedia). That record may mix the two Steubenvilles | Marked for checking |
 | Last electric car | 8 September or 15 October 1918 | 1918 |
 | I-69 finished | November 1967 (Metz file), January 1968 link to Michigan | 1967 |
 | White Rose Mills owner, 1880 | J. G. Croxton on the view, Jacob Van Orden in the text | Neither named |
@@ -198,7 +245,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 1. **1831 survey plats and notes.** The only map of the ground before farms. The federal land records site would not load from here.
 2. **Lake plat dates.** Without them the 1900 to 1940 lakes cannot be drawn growing.
 3. **Drain dates.**
-4. **A county map or plat book between 1880 and 1939,** ideally about 1912, for the electric line and Valley Line.
+4. **A county map or plat book between 1880 and 1939.** The best one is now known: Harvey Morley's *Atlas of Steuben County*, 1912, made while both small railways were running. The Indiana State Library has it, and also his 1954 county history, which reprints it. The library says the full 1912 images are on Ancestry. It also lists county maps of 1898 and 1899 and plat books of about 1920 and 1925.
 5. **Air photos** from about 1938, and the 1960s to 1980s.
 6. **School closings** by township.
 7. **Freight and coal** at the stations, and ice shipped.
@@ -210,18 +257,21 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 - Recording date, name and page of every plat on Lake James, Crooked Lake, Clear Lake, Hamilton Lake, Lake Gage, Lake George, Jimmerson and Fox Lake. The first plat on each lake matters most.
 - Fox Lake Land Company plat, 1926 or 1927.
 - First plats of North Benton (Hudson), Brockville (Fremont), Enterprise (Hamilton) and both Steubenvilles.
+- The lake parks one by one: Penn Park, Island Park, Forest Park, Russels Point, Oakwood, Circle Park, Fountain Park, Clarks Landing, Ravinia Oaks, Cold Springs, Wildwood, Westview, Meadow Shores Park, Moonlight, Panama and Glen Eden.
 - Paltytown on Lake James, and the electric railway's right-of-way deeds.
 - Angola additions and subdivisions since 1945, with dates.
 
 ### To ask at the County Surveyor
 - The list of regulated drains, with the year each was first ordered and its watershed.
 - Any map of drains before 1940.
+- What lowered Cedar Lake, east of Fremont, between 1880 and 1939.
 - Copies of the 1831 survey plats, if the office holds them.
 - The route of the St. Joseph Valley Railway and the electric line, if drawn on any old road plan.
 
 ### From Spencer
 - The older Angola community study, photographs and postcards, especially Paltytown, Fox Lake, Pleasant Lake and the 1950s lakes.
 - Anything on the Toll Road's land taking in the north townships.
+- Morley's 1912 atlas or his 1954 county history, if you own or can borrow either one. Photographs of the pages would do.
 - Local names for lakes and corners that the maps miss.
 
 ## 10. The engine and the later sessions

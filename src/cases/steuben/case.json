@@ -841,6 +841,35 @@
       ],
       "note": "County commissioners urged a pause in November 2026. Length is given as 50 or about 75 miles. Draw no route on the map.",
       "source": "KPC News; 21Alive News"
+    },
+    "village_post_offices": {
+      "label": "Village post offices that closed",
+      "value": "Turkey Creek 1900, Ellis 1903, Salem Center 1903, Alvarado 1904, Nevada Mills 1905, Flint 1907, York 1907",
+      "status": "reported",
+      "date": "1900 to 1907",
+      "refs": [
+        "wiki-turkeycreek",
+        "wiki-ellis",
+        "wiki-salemcenter",
+        "wiki-alvarado",
+        "wiki-nevada",
+        "wiki-flint",
+        "wiki-york"
+      ],
+      "note": "None of these seven places was on the 1870 railroad. That mail carried out to farms closed them is likely, but no source here says so. Check the years against postal records.",
+      "source": "Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia"
+    },
+    "cedar_lake_change": {
+      "label": "Cedar Lake, east of Fremont",
+      "value": "open lake with islands in 1880, marsh from shore to shore on the 1939 map",
+      "status": "documented",
+      "date": "1880 and 1939",
+      "refs": [
+        "beers1880",
+        "usgs1940"
+      ],
+      "note": "Two maps drawn to different rules. What lowered the water, and when, is not found. Ask the Surveyor.",
+      "source": "J; US Geological Survey"
     }
   },
   "series": {
@@ -2219,6 +2248,48 @@
     },
     "wiki-nevada": {
       "text": "Wikipedia. \"Nevada Mills, Indiana.\" Used as a finding aid. https://en.wikipedia.org/wiki/Nevada_Mills,_Indiana"
+    },
+    "gnis": {
+      "text": "US Geological Survey. Geographic Names Information System, Domestic Names, Indiana. https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip. Gives the official name and point for each place. It does not say when a place began."
+    },
+    "wiki-county": {
+      "text": "Wikipedia. \"Steuben County, Indiana,\" Communities. https://en.wikipedia.org/wiki/Steuben_County,_Indiana. The list of places Spencer asked to include in full."
+    },
+    "wiki-alvarado": {
+      "text": "Wikipedia. \"Alvarado, Indiana.\" https://en.wikipedia.org/wiki/Alvarado,_Indiana. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "wiki-ellis": {
+      "text": "Wikipedia. \"Ellis, Steuben County, Indiana.\" https://en.wikipedia.org/wiki/Ellis,_Steuben_County,_Indiana. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "wiki-flint": {
+      "text": "Wikipedia. \"Flint, Indiana.\" https://en.wikipedia.org/wiki/Flint,_Indiana. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "wiki-salemcenter": {
+      "text": "Wikipedia. \"Salem Center, Indiana.\" https://en.wikipedia.org/wiki/Salem_Center,_Indiana. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "wiki-turkeycreek": {
+      "text": "Wikipedia. \"Turkey Creek, Indiana.\" https://en.wikipedia.org/wiki/Turkey_Creek,_Indiana. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "wiki-york": {
+      "text": "Wikipedia. \"York, Indiana.\" https://en.wikipedia.org/wiki/York,_Indiana. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "wiki-steubenville": {
+      "text": "Wikipedia. \"Steubenville, Indiana.\" https://en.wikipedia.org/wiki/Steubenville,_Indiana. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "wiki-ray": {
+      "text": "Wikipedia. \"Ray, Indiana and Michigan.\" https://en.wikipedia.org/wiki/Ray,_Indiana_and_Michigan. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "wiki-helmer": {
+      "text": "Wikipedia. \"Helmer, Indiana.\" https://en.wikipedia.org/wiki/Helmer,_Indiana. Post office years there come from Jim Forte Postal History, not yet read directly."
+    },
+    "roadside-helmer": {
+      "text": "Roadside Thoughts. \"Helmer, Indiana.\" https://roadsidethoughts.com/in/helmer-xx-steuben-profile.htm. Read only through a search summary."
+    },
+    "hamiltonlake": {
+      "text": "Hamilton Lake Association. \"A Boat Ride around the Lake.\" https://www.hamiltonlake.org/a."
+    },
+    "dnr-pigeon": {
+      "text": "Indiana Department of Natural Resources. \"Pigeon River Fish & Wildlife Area.\" https://www.in.gov/dnr/fish-and-wildlife/properties/pigeon-river-fwa/."
     }
   },
   "communities": [
@@ -2276,8 +2347,17 @@
         "interstate1885",
         "berndt-kpc",
         "kpc-valley",
-        "metz2026"
-      ]
+        "metz2026",
+        "gnis"
+      ],
+      "kind": "city",
+      "group": "Towns",
+      "lonlat": [
+        -84.99941,
+        41.63477
+      ],
+      "gnis": 430179,
+      "township": "Pleasant"
     },
     {
       "id": "orland",
@@ -2318,8 +2398,17 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "kpc-valley"
-      ]
+        "kpc-valley",
+        "gnis"
+      ],
+      "kind": "town",
+      "group": "Towns",
+      "lonlat": [
+        -85.17164,
+        41.73061
+      ],
+      "gnis": 440699,
+      "township": "Millgrove"
     },
     {
       "id": "fremont",
@@ -2358,8 +2447,17 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "wiki-fremont"
-      ]
+        "wiki-fremont",
+        "gnis"
+      ],
+      "kind": "town",
+      "group": "Towns",
+      "lonlat": [
+        -84.93274,
+        41.73088
+      ],
+      "gnis": 434824,
+      "township": "Fremont"
     },
     {
       "id": "hamilton",
@@ -2394,8 +2492,17 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "palimpsest2026"
-      ]
+        "palimpsest2026",
+        "gnis"
+      ],
+      "kind": "town",
+      "group": "Towns",
+      "lonlat": [
+        -84.91274,
+        41.53366
+      ],
+      "gnis": 435635,
+      "township": "Otsego"
     },
     {
       "id": "pleasant_lake",
@@ -2428,8 +2535,17 @@
       ],
       "refs": [
         "beers1880",
-        "interstate1885"
-      ]
+        "interstate1885",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.01608,
+        41.57533
+      ],
+      "gnis": 441288,
+      "township": "Steuben"
     },
     {
       "id": "metz",
@@ -2466,8 +2582,17 @@
       ],
       "refs": [
         "metz2026",
-        "beers1880"
-      ]
+        "beers1880",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -84.8394,
+        41.61616
+      ],
+      "gnis": 439053,
+      "township": "York"
     },
     {
       "id": "clear_lake",
@@ -2505,8 +2630,17 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "wiki-clearlake"
-      ]
+        "wiki-clearlake",
+        "gnis"
+      ],
+      "kind": "town",
+      "group": "Towns",
+      "lonlat": [
+        -84.83329,
+        41.73755
+      ],
+      "gnis": 432626,
+      "township": "Clear Lake"
     },
     {
       "id": "hudson",
@@ -2536,9 +2670,18 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "wiki-hudson"
+        "wiki-hudson",
+        "gnis"
       ],
-      "earlier_names": "First plat: 1867 in the 1885 history, August 1869 in the 1880 atlas."
+      "earlier_names": "First plat: 1867 in the 1885 history, August 1869 in the 1880 atlas.",
+      "kind": "town",
+      "group": "Towns",
+      "lonlat": [
+        -85.08108,
+        41.53283
+      ],
+      "gnis": 436570,
+      "township": "Salem"
     },
     {
       "id": "ashley",
@@ -2559,8 +2702,18 @@
       ],
       "refs": [
         "wiki-ashley",
-        "indot-ab"
-      ]
+        "indot-ab",
+        "gnis"
+      ],
+      "kind": "town",
+      "group": "Towns",
+      "lonlat": [
+        -85.06678,
+        41.5262
+      ],
+      "gnis": 430312,
+      "township": "Steuben",
+      "note": "The town crosses the county line, and the federal names file lists it under DeKalb County."
     },
     {
       "id": "fox_lake",
@@ -2596,8 +2749,17 @@
         ]
       ],
       "refs": [
-        "foxlake-nr"
-      ]
+        "foxlake-nr",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Other lakes",
+      "lonlat": [
+        -85.02442,
+        41.62639
+      ],
+      "point_is": "the lake",
+      "township": "Pleasant"
     },
     {
       "id": "lake_james",
@@ -2639,14 +2801,22 @@
       "refs": [
         "berndt-kpc",
         "wiki-lakejames",
-        "wiki-pokagonpark"
+        "wiki-pokagonpark",
+        "gnis"
       ],
-      "note": "The first cottage date is not found."
+      "note": "The first cottage date is not found.",
+      "kind": "unincorporated",
+      "group": "Other lakes",
+      "lonlat": [
+        -85.0483,
+        41.70505
+      ],
+      "gnis": 437533,
+      "township": "Jamestown"
     },
     {
       "id": "jamestown",
       "name": "Jamestown",
-      "proposed": true,
       "first": [
         1835,
         "reported"
@@ -2670,14 +2840,22 @@
       ],
       "refs": [
         "beers1880",
-        "interstate1885"
+        "interstate1885",
+        "gnis"
       ],
-      "note": "Post office closing not found. The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola."
+      "note": "Post office closing not found. The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.01746,
+        41.74838
+      ],
+      "gnis": 436933,
+      "township": "Jamestown"
     },
     {
       "id": "flint",
       "name": "Flint",
-      "proposed": true,
       "first": [
         1834,
         "reported"
@@ -2697,18 +2875,31 @@
         [
           1850,
           "post office renamed Flint"
+        ],
+        [
+          1907,
+          "post office closed"
         ]
       ],
       "refs": [
         "beers1880",
-        "interstate1885"
+        "interstate1885",
+        "wiki-flint",
+        "gnis"
       ],
-      "note": "Never platted. First mill owner is given as Griswold and as Gillette."
+      "note": "Never platted. First mill owner is given as Griswold and as Gillette.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.12719,
+        41.65005
+      ],
+      "gnis": 434598,
+      "township": "Jackson"
     },
     {
       "id": "nevada_mills",
       "name": "Nevada Mills",
-      "proposed": true,
       "first": [
         1867,
         "reported"
@@ -2729,13 +2920,21 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "wiki-nevada"
-      ]
+        "wiki-nevada",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.08219,
+        41.72699
+      ],
+      "gnis": 440012,
+      "township": "Jamestown"
     },
     {
       "id": "ray",
       "name": "Ray",
-      "proposed": true,
       "first": [
         1872,
         "reported"
@@ -2748,17 +2947,28 @@
         [
           1873,
           "laid out 26 May"
+        ],
+        [
+          1960,
+          "post office closed"
         ]
       ],
       "refs": [
         "beers1880",
-        "interstate1885"
-      ]
+        "interstate1885",
+        "wiki-ray"
+      ],
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -84.8719,
+        41.75977
+      ],
+      "township": "Fremont"
     },
     {
       "id": "steubenville",
       "name": "Steubenville (second)",
-      "proposed": true,
       "first": [
         1873,
         "reported"
@@ -2771,13 +2981,955 @@
         [
           1880,
           "in decline"
+        ],
+        [
+          1932,
+          "post office closed, by one list"
         ]
       ],
       "refs": [
         "beers1880",
-        "interstate1885"
+        "interstate1885",
+        "wiki-steubenville",
+        "gnis"
       ],
-      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found."
+      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. Wikipedia gives a Steubenville post office from 1839 to 1932. The 1839 office was at the first Steubenville and was renamed Pleasant Lake in 1851, so 1932 needs checking.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.02274,
+        41.53227
+      ],
+      "gnis": 444135,
+      "township": "Steuben"
+    },
+    {
+      "id": "alvarado",
+      "name": "Alvarado",
+      "first": [
+        1855,
+        "reported"
+      ],
+      "earlier_names": [
+        "Richland Center"
+      ],
+      "events": [
+        [
+          1849,
+          "Methodist church built"
+        ],
+        [
+          1855,
+          "post office"
+        ],
+        [
+          1880,
+          "school and post office on the atlas"
+        ],
+        [
+          1904,
+          "post office closed"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "wiki-alvarado",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "The 1885 history prints the post office year as 1885, which must be a misprint because the atlas already shows it in 1880. Population counts given on Wikipedia, about 300 in 1890 and 5 in 1930, come from gazetteers and need checking.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -84.83774,
+        41.57672
+      ],
+      "gnis": 430126,
+      "township": "Richland"
+    },
+    {
+      "id": "salem_center",
+      "name": "Salem Center",
+      "first": [
+        1849,
+        "reported"
+      ],
+      "events": [
+        [
+          1849,
+          "mail route from Auburn to Orland, winter of 1848 to 1849"
+        ],
+        [
+          1852,
+          "post office, 26 April"
+        ],
+        [
+          1880,
+          "two stores; never platted"
+        ],
+        [
+          1903,
+          "post office closed"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "wiki-salemcenter",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "The 1885 history has a post office here on the 1849 mail route. The postmaster list says 1852.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.13969,
+        41.58505
+      ],
+      "gnis": 449727,
+      "township": "Salem"
+    },
+    {
+      "id": "turkey_creek",
+      "name": "Turkey Creek",
+      "first": [
+        1852,
+        "reported"
+      ],
+      "events": [
+        [
+          1852,
+          "post office, 18 May"
+        ],
+        [
+          1857,
+          "platted in March by Porter Johnson"
+        ],
+        [
+          1880,
+          "plan in the atlas"
+        ],
+        [
+          1900,
+          "post office closed"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "wiki-turkeycreek",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "The 1885 history says its one store saved the neighbors many miles of travel.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.1708,
+        41.55588
+      ],
+      "gnis": 444959,
+      "township": "Salem"
+    },
+    {
+      "id": "york",
+      "name": "York",
+      "first": [
+        1839,
+        "reported"
+      ],
+      "earlier_names": [
+        "York Center",
+        "Hathaway's Corners"
+      ],
+      "events": [
+        [
+          1839,
+          "post office, by one list"
+        ],
+        [
+          1853,
+          "Methodist meeting house"
+        ],
+        [
+          1855,
+          "post office, 6 November, by the 1885 list"
+        ],
+        [
+          1880,
+          "store and post office on the atlas"
+        ],
+        [
+          1907,
+          "post office closed"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "wiki-york",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "Post office opening is 1839 on Wikipedia and 6 November 1855 in the 1885 history. Not settled.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -84.82246,
+        41.68838
+      ],
+      "gnis": 449750,
+      "township": "York"
+    },
+    {
+      "id": "otsego_center",
+      "name": "Otsego Center",
+      "first": [
+        1866,
+        "reported"
+      ],
+      "events": [
+        [
+          1866,
+          "Methodist church"
+        ],
+        [
+          1880,
+          "school and church on the atlas"
+        ],
+        [
+          1959,
+          "named on the map, a crossroads"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "The 1939 map does not name it. The first houses here are not dated.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -84.90885,
+        41.57255
+      ],
+      "gnis": 440734,
+      "township": "Otsego"
+    },
+    {
+      "id": "ellis",
+      "name": "Ellis",
+      "first": [
+        1888,
+        "reported"
+      ],
+      "events": [
+        [
+          1888,
+          "post office"
+        ],
+        [
+          1903,
+          "post office closed"
+        ],
+        [
+          1939,
+          "named on the map, at US 20 and State Road 1"
+        ]
+      ],
+      "refs": [
+        "wiki-ellis",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "The post office closed before the Valley Line came in 1907. A stop here is likely but not found in a source.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -84.91524,
+        41.63255
+      ],
+      "gnis": 434105,
+      "township": "Scott"
+    },
+    {
+      "id": "courtney_corner",
+      "name": "Courtney Corner",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1939,
+          "named on the map, where two highways cross"
+        ],
+        [
+          1961,
+          "named on the map"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -84.83857,
+        41.62949
+      ],
+      "gnis": 433047,
+      "township": "York"
+    },
+    {
+      "id": "berlien",
+      "name": "Berlien",
+      "first": [
+        1907,
+        "reported"
+      ],
+      "events": [
+        [
+          1907,
+          "stop on the St. Joseph Valley Railway"
+        ],
+        [
+          1918,
+          "railway stops"
+        ],
+        [
+          1939,
+          "named on the map, a few houses"
+        ]
+      ],
+      "refs": [
+        "kpc-valley",
+        "kpc-valley2",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "The 1939 map spells it Berlein. One local history says the stop lasted only about three years.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -84.87663,
+        41.63672
+      ],
+      "gnis": 430846,
+      "township": "Scott"
+    },
+    {
+      "id": "inverness",
+      "name": "Inverness",
+      "first": [
+        1907,
+        "reported"
+      ],
+      "events": [
+        [
+          1907,
+          "stop on the St. Joseph Valley Railway"
+        ],
+        [
+          1918,
+          "railway stops"
+        ],
+        [
+          1941,
+          "named on the map, a few houses"
+        ]
+      ],
+      "refs": [
+        "kpc-valley",
+        "kpc-valley2",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.09358,
+        41.70061
+      ],
+      "gnis": 436820,
+      "township": "Jackson"
+    },
+    {
+      "id": "helmer",
+      "name": "Helmer",
+      "first": [
+        1892,
+        "reported"
+      ],
+      "events": [
+        [
+          1892,
+          "post office; Wabash line"
+        ],
+        [
+          1942,
+          "street grid and spur to Stroh on the map"
+        ],
+        [
+          1959,
+          "the spur is marked as an old grade"
+        ]
+      ],
+      "refs": [
+        "wiki-helmer",
+        "roadside-helmer",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "The 1892 post office comes from a gazetteer read only through a search summary. Closing year not found.",
+      "kind": "unincorporated",
+      "group": "Villages and crossroads",
+      "lonlat": [
+        -85.17025,
+        41.53116
+      ],
+      "gnis": 435996,
+      "township": "Salem"
+    },
+    {
+      "id": "crooked_lake",
+      "name": "Crooked Lake",
+      "first": [
+        1839,
+        "reported"
+      ],
+      "events": [
+        [
+          1839,
+          "post office, 5 May"
+        ],
+        [
+          1842,
+          "post office closed, 19 September"
+        ],
+        [
+          1885,
+          "Fort Wayne buyers ask about lots"
+        ],
+        [
+          1941,
+          "cottages on three shores"
+        ]
+      ],
+      "refs": [
+        "interstate1885",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "Wikipedia gives the post office as 1838 to 1843.",
+      "kind": "unincorporated",
+      "group": "Other lakes",
+      "lonlat": [
+        -85.03663,
+        41.67977
+      ],
+      "gnis": 452033,
+      "township": "Pleasant"
+    },
+    {
+      "id": "cold_springs",
+      "name": "Cold Springs",
+      "first": [
+        1885,
+        "reported"
+      ],
+      "events": [
+        [
+          1885,
+          "first cottage"
+        ],
+        [
+          1897,
+          "hotel, about this year"
+        ],
+        [
+          1904,
+          "dance hall"
+        ],
+        [
+          1939,
+          "a full shore on the map"
+        ]
+      ],
+      "refs": [
+        "hamiltonlake",
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "note": "The county tourism bureau gives 1899 for the hotel.",
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.90885,
+        41.55588
+      ],
+      "gnis": 432750,
+      "township": "Otsego"
+    },
+    {
+      "id": "penn_park",
+      "name": "Penn Park",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1939,
+          "named, with cottages along the whole point"
+        ],
+        [
+          1959,
+          "named on the map"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.92385,
+        41.54422
+      ],
+      "gnis": 440994,
+      "township": "Otsego"
+    },
+    {
+      "id": "island_park",
+      "name": "Island Park",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1939,
+          "named, with cottages"
+        ],
+        [
+          1959,
+          "named on the map"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.92107,
+        41.54088
+      ],
+      "gnis": 436852,
+      "township": "Otsego"
+    },
+    {
+      "id": "forest_park",
+      "name": "Forest Park",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "earlier_names": [
+        "Forest Park Beach"
+      ],
+      "events": [
+        [
+          1939,
+          "a row of cottages, named Forest Park Beach"
+        ],
+        [
+          1959,
+          "named on the map"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.92524,
+        41.55061
+      ],
+      "gnis": 434662,
+      "township": "Otsego"
+    },
+    {
+      "id": "russels_point",
+      "name": "Russels Point",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1939,
+          "not named on the map"
+        ],
+        [
+          1959,
+          "named, with a full row of cottages"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.92413,
+        41.55394
+      ],
+      "gnis": 442419,
+      "township": "Otsego"
+    },
+    {
+      "id": "oakwood",
+      "name": "Oakwood",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1939,
+          "cottages here, but only Circle Park is named"
+        ],
+        [
+          1959,
+          "named on the map"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.91357,
+        41.54977
+      ],
+      "gnis": 440485,
+      "township": "Otsego"
+    },
+    {
+      "id": "fountain_park",
+      "name": "Fountain Park",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1939,
+          "no cottages on the map"
+        ],
+        [
+          1959,
+          "named, with a row of cottages"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.91413,
+        41.56311
+      ],
+      "gnis": 434715,
+      "township": "Otsego"
+    },
+    {
+      "id": "clarks_landing",
+      "name": "Clarks Landing",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1939,
+          "not named, a few houses"
+        ],
+        [
+          1959,
+          "named on the map"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.91163,
+        41.55977
+      ],
+      "gnis": 449833,
+      "township": "Otsego"
+    },
+    {
+      "id": "ravinia_oaks",
+      "name": "Ravinia Oaks",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1959,
+          "fields and woods on the map, no houses"
+        ],
+        [
+          1993,
+          "entered in the federal names file"
+        ]
+      ],
+      "refs": [
+        "gnis",
+        "usgs1940",
+        "usgs1960"
+      ],
+      "kind": "unincorporated",
+      "group": "Hamilton Lake",
+      "lonlat": [
+        -84.90107,
+        41.56505
+      ],
+      "gnis": 451950,
+      "township": "Otsego"
+    },
+    {
+      "id": "wildwood",
+      "name": "Wildwood",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "earlier_names": [
+        "Wildwood Landing"
+      ],
+      "events": [
+        [
+          1942,
+          "cottages, named Wildwood Landing"
+        ],
+        [
+          1959,
+          "many more cottages, named Wildwood"
+        ],
+        [
+          2022,
+          "counted as a census place"
+        ]
+      ],
+      "refs": [
+        "gnis",
+        "usgs1940",
+        "usgs1960"
+      ],
+      "kind": "unincorporated",
+      "group": "Big Turkey Lake",
+      "lonlat": [
+        -85.18942,
+        41.59477
+      ],
+      "gnis": 446023,
+      "township": "Salem"
+    },
+    {
+      "id": "westview",
+      "name": "Westview",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1942,
+          "no houses on the map"
+        ],
+        [
+          1959,
+          "a row of houses, not named"
+        ],
+        [
+          1993,
+          "entered in the federal names file"
+        ]
+      ],
+      "refs": [
+        "gnis",
+        "usgs1940",
+        "usgs1960"
+      ],
+      "kind": "unincorporated",
+      "group": "Big Turkey Lake",
+      "lonlat": [
+        -85.18275,
+        41.58644
+      ],
+      "gnis": 451896,
+      "township": "Salem"
+    },
+    {
+      "id": "meadow_shores_park",
+      "name": "Meadow Shores Park",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1942,
+          "open ground on the map"
+        ],
+        [
+          1959,
+          "streets laid out, almost no houses yet, not named"
+        ],
+        [
+          1993,
+          "entered in the federal names file"
+        ]
+      ],
+      "refs": [
+        "gnis",
+        "usgs1940",
+        "usgs1960"
+      ],
+      "kind": "unincorporated",
+      "group": "Big Turkey Lake",
+      "lonlat": [
+        -85.19053,
+        41.58338
+      ],
+      "gnis": 451894,
+      "township": "Salem"
+    },
+    {
+      "id": "lakeside_park",
+      "name": "Lakeside Park",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis",
+        "wiki-county"
+      ],
+      "note": "On Wikipedia's county list, but the federal names file puts it just over the line in LaGrange County. It shares Big Turkey Lake with Wildwood.",
+      "kind": "unincorporated",
+      "group": "Big Turkey Lake",
+      "lonlat": [
+        -85.19553,
+        41.58755
+      ],
+      "gnis": 451893,
+      "township": null,
+      "outside_county": "LaGrange"
+    },
+    {
+      "id": "moonlight",
+      "name": "Moonlight",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1942,
+          "a row of cottages on Long Lake"
+        ],
+        [
+          1959,
+          "the row is longer"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Other lakes",
+      "lonlat": [
+        -85.03108,
+        41.58449
+      ],
+      "gnis": 439385,
+      "township": "Steuben"
+    },
+    {
+      "id": "panama",
+      "name": "Panama",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1941,
+          "cottage streets on Lake Gage"
+        ],
+        [
+          1960,
+          "named on the map"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "gnis"
+      ],
+      "kind": "unincorporated",
+      "group": "Other lakes",
+      "lonlat": [
+        -85.10747,
+        41.70644
+      ],
+      "gnis": 440852,
+      "township": "Millgrove"
     }
   ],
   "moments": [
@@ -3082,6 +4234,18 @@
     },
     {
       "year": 1907,
+      "scale": "county",
+      "place": "villages",
+      "title": "The village post offices close",
+      "status": "reported",
+      "fact": "village_post_offices",
+      "lead": false,
+      "chapter": "D",
+      "text": "In seven years Turkey Creek, Ellis, Salem Center, Alvarado, Nevada Mills, Flint and York all lose their post offices. None was on the 1870 railroad.",
+      "when": "1900 to 1907"
+    },
+    {
+      "year": 1907,
       "scale": "region",
       "place": "Orland and Angola",
       "title": "The Valley Line comes in",
@@ -3149,6 +4313,18 @@
       "lead": false,
       "chapter": "D",
       "text": "Private power companies would not run wires to farms, so farmers incorporate a cooperative on 29 March."
+    },
+    {
+      "year": 1939,
+      "scale": "county",
+      "place": "Cedar Lake",
+      "title": "A lake that turned to marsh",
+      "status": "documented",
+      "fact": "cedar_lake_change",
+      "lead": false,
+      "chapter": "D",
+      "text": "The 1880 atlas draws Cedar Lake near Fremont as open water with islands. The 1939 map draws it as marsh from shore to shore.",
+      "when": "between 1880 and 1939"
     },
     {
       "year": 1945,
@@ -3278,14 +4454,412 @@
     "Metz row: high school closed 1957, and the 1959 closing named as the elementary school",
     "See changes_session_0"
   ],
+  "townships": [
+    {
+      "id": "clear_lake_township",
+      "name": "Clear Lake Township",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis"
+      ],
+      "lonlat": [
+        -84.83294,
+        41.73119
+      ],
+      "gnis": 453223
+    },
+    {
+      "id": "fremont_township",
+      "name": "Fremont Township",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis"
+      ],
+      "lonlat": [
+        -84.91564,
+        41.73066
+      ],
+      "gnis": 453317
+    },
+    {
+      "id": "jackson_township",
+      "name": "Jackson Township",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis"
+      ],
+      "lonlat": [
+        -85.13901,
+        41.65652
+      ],
+      "gnis": 453469
+    },
+    {
+      "id": "jamestown_township",
+      "name": "Jamestown Township",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis"
+      ],
+      "lonlat": [
+        -85.02768,
+        41.73017
+      ],
+      "gnis": 453476
+    },
+    {
+      "id": "millgrove_township",
+      "name": "Millgrove Township",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis"
+      ],
+      "lonlat": [
+        -85.14,
+        41.72999
+      ],
+      "gnis": 453629
+    },
+    {
+      "id": "otsego_township",
+      "name": "Otsego Township",
+      "first": [
+        1837,
+        "reported"
+      ],
+      "events": [
+        [
+          1837,
+          "formed in June 1837"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "gnis"
+      ],
+      "lonlat": [
+        -84.9125,
+        41.57136
+      ],
+      "gnis": 453697
+    },
+    {
+      "id": "pleasant_township",
+      "name": "Pleasant Township",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis"
+      ],
+      "lonlat": [
+        -85.02665,
+        41.65699
+      ],
+      "gnis": 453749
+    },
+    {
+      "id": "richland_township",
+      "name": "Richland Township",
+      "first": [
+        1839,
+        "reported"
+      ],
+      "events": [
+        [
+          1839,
+          "separated from Otsego in May 1839"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "gnis"
+      ],
+      "lonlat": [
+        -84.83055,
+        41.57311
+      ],
+      "gnis": 453800
+    },
+    {
+      "id": "salem_township",
+      "name": "Salem Township",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis"
+      ],
+      "lonlat": [
+        -85.13797,
+        41.56968
+      ],
+      "gnis": 453825
+    },
+    {
+      "id": "scott_township",
+      "name": "Scott Township",
+      "first": [
+        1849,
+        "reported"
+      ],
+      "events": [
+        [
+          1849,
+          "formed in March 1849; a strip a mile wide went to York in 1850"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "interstate1885",
+        "gnis"
+      ],
+      "lonlat": [
+        -84.92401,
+        41.6577
+      ],
+      "gnis": 453838
+    },
+    {
+      "id": "steuben_township",
+      "name": "Steuben Township",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [],
+      "refs": [
+        "gnis"
+      ],
+      "lonlat": [
+        -85.0255,
+        41.57032
+      ],
+      "gnis": 453874
+    },
+    {
+      "id": "york_township",
+      "name": "York Township",
+      "first": [
+        1837,
+        "reported"
+      ],
+      "events": [
+        [
+          1837,
+          "formed in November 1837; part split off in March 1849"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "gnis"
+      ],
+      "lonlat": [
+        -84.84182,
+        41.65909
+      ],
+      "gnis": 454070
+    }
+  ],
+  "protected_areas": [
+    {
+      "id": "pokagon",
+      "name": "Pokagon State Park",
+      "first": [
+        1925,
+        "reported"
+      ],
+      "events": [
+        [
+          1925,
+          "county people give the land"
+        ],
+        [
+          1927,
+          "Potawatomi Inn"
+        ],
+        [
+          1934,
+          "CCC camp"
+        ],
+        [
+          1942,
+          "CCC leaves"
+        ]
+      ],
+      "refs": [
+        "wiki-pokagonpark",
+        "gnis"
+      ],
+      "lonlat": [
+        -85.02246,
+        41.70394
+      ],
+      "point_is": "the inn"
+    },
+    {
+      "id": "cedar_lake_wetlands",
+      "name": "Cedar Lake Wetlands Conservation Area",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1880,
+          "drawn as an open lake with islands"
+        ],
+        [
+          1939,
+          "drawn as marsh from shore to shore"
+        ],
+        [
+          1960,
+          "still marsh"
+        ]
+      ],
+      "refs": [
+        "beers1880",
+        "usgs1940",
+        "usgs1960",
+        "dnr-pigeon",
+        "gnis"
+      ],
+      "lonlat": [
+        -84.89302,
+        41.74116
+      ],
+      "note": "The state calls its 982-acre property here Cedar Swamp. That the two names mean one place is inferred. When the state bought it, and why the lake became marsh, are not found."
+    },
+    {
+      "id": "marsh_lake_wetlands",
+      "name": "Marsh Lake Wetlands State Fish and Wildlife Area",
+      "first": [
+        null,
+        "unknown"
+      ],
+      "events": [
+        [
+          1941,
+          "a small lake inside a wide marsh"
+        ],
+        [
+          1960,
+          "the same on the later map"
+        ]
+      ],
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "dnr-pigeon",
+        "gnis"
+      ],
+      "lonlat": [
+        -84.98656,
+        41.72044
+      ],
+      "note": "The state lists Marsh Lake and Crane Marsh together at 659 acres. When it was set aside is not found."
+    }
+  ],
+  "also_named": [
+    {
+      "name": "Circle Park",
+      "lonlat": [
+        -84.90996,
+        41.54977
+      ],
+      "gnis": 432529
+    },
+    {
+      "name": "Glen Eden",
+      "lonlat": [
+        -85.01719,
+        41.69116
+      ],
+      "gnis": 435103
+    },
+    {
+      "name": "Page",
+      "lonlat": [
+        -84.85968,
+        41.68755
+      ],
+      "gnis": 446716
+    },
+    {
+      "name": "Holiday Woods",
+      "lonlat": [
+        -85.071,
+        41.623
+      ],
+      "gnis": 2830286
+    },
+    {
+      "name": "Otter Lake",
+      "lonlat": [
+        -85.16475,
+        41.63955
+      ],
+      "gnis": 2830292
+    },
+    {
+      "name": "Indian Hills",
+      "lonlat": [
+        -85.1558,
+        41.62227
+      ],
+      "gnis": 451892
+    },
+    {
+      "name": "Eastpoint Terminal",
+      "lonlat": [
+        -84.85301,
+        41.66533
+      ],
+      "gnis": 446774
+    },
+    {
+      "name": "Valley Outlet Center",
+      "lonlat": [
+        -85.00302,
+        41.72866
+      ],
+      "gnis": 451878
+    }
+  ],
   "changes_session_0": [
     "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",
     "Farm counts grew from 3 points to 24, 1880 to 2022. Land in farms and town population are new series.",
     "The treaties are documented from their texts. The removal stays reported, now with the Nottawaseppi Huron Band as a source.",
     "Every community has a first date. Orland, Fremont, Hudson, Ashley, Hamilton, Pleasant Lake, Clear Lake, Fox Lake and Lake James changed.",
     "Fox Lake moved from 1928 to 1924 (land) and 1926 (opening).",
-    "Five small places are proposed as added rows: Jamestown, Flint, Nevada Mills, Ray and the second Steubenville.",
+    "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
+    "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 43. No moment is marked as a lead."
+    "Moments went from 19 to 45. No moment is marked as a lead."
   ]
 }
