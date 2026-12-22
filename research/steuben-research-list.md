@@ -1,0 +1,86 @@
+# Steuben County: research list
+
+For Spencer, December 22, 2026. Most useful first. You don't need to finish it. Any one of the first four would change the map.
+
+**For everything you find, send:** a photo or screenshot, the title and year, the page, and where it came from. For a newspaper, the paper's name and the date. A partial answer is fine, and so is "I looked and it isn't there."
+
+## Tonight, from home
+
+### 1. The Angola newspapers
+**Where:** INSPIRE, the state's free library site for Indiana residents, then its Newspapers.com link. It carries the *Steuben Republican* (1860 to 1964) and the *Angola Herald* (to 1963).
+
+| Search for | Years | It would settle |
+|---|---|---|
+| Paltytown, "Lake James" electric cars | 1903 to 1905, 1918 | The route, stops and last day |
+| "St. Joseph Valley" railway, Berlien, Inverness, Ellis | 1905 to 1918 | The route through the county and where it stopped |
+| "rural free delivery," "post office discontinued" | 1899 to 1908 | Whether mail routes closed seven village post offices |
+| "Cedar Lake" with ditch, drain or lowered | 1880 to 1939 | Why the lake became marsh |
+| "Toll Road" with farm, right of way or appraisers | 1953 to 1956 | Whose ground it took, in general terms |
+| "lots for sale" with Hamilton Lake, Clear Lake or Crooked Lake | 1895 to 1940 | First plats and who the buyers were |
+| "consolidated school," "school closed" | 1910 to 1964 | When the township schools went |
+| ice harvest, Pleasant Lake | 1880 to 1925 | How much ice left, and for where |
+
+### 2. The 1912 county atlas
+**What:** Harvey Morley, *Atlas of Steuben County*. It was made while both small railways were running.
+**Where:** Ancestry, in "U.S., Indexed County Land Ownership Maps, 1860-1918." Your library may offer Ancestry in the building. Morley's 1954 county history reprints the atlas.
+**Look for:** both railway lines, named lake plats, schools and post offices. All twelve township pages if you can. If not, start with Pleasant, Jamestown, Scott, Millgrove and Otsego.
+
+### 3. Your own boxes
+- The Angola community study used for Aton Revisited.
+- Photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, and any lake before 1970. A guess at the year helps.
+- Morley's 1954 history, or any county plat book from the 1960s to the 1990s.
+
+### 4. What you already know
+Answer in a line or two, with a rough year. I'll record each one as reported, from you, until a document backs it up.
+
+1. When did Fremont's outlet mall open, and what was there before?
+2. Which factories opened or closed in your lifetime, and where?
+3. When did the big stores come to the edges of Angola, and what happened to the square?
+4. Which schools do you remember closing?
+5. When did the lakes get sewers, and did building change after that?
+6. Which lakes changed from cottages to year-round houses first?
+7. Which places on the list of 42 do people still call by name, and which are only on maps?
+8. What do local people call places that the maps get wrong or miss?
+9. Which one place shows the change since 1970 best?
+
+### 5. The 1831 survey
+**Where:** glorecords.blm.gov, under Survey Plats and Field Notes. The site would not load for me.
+**Search:** Indiana, 2nd Principal Meridian, Townships 36, 37 and 38 North, Ranges 12, 13, 14 and 15 East.
+**Look for:** the plat image for each one, with its marsh, prairie, trails and lake outlines. Twelve sheets in all. Start with 37 North, 13 East, which is Angola.
+
+### 6. Post office dates
+**Where:** postalhistory.com, Indiana, Steuben County.
+**Look for:** a screenshot of the whole county list, with opening and closing years. It would check seven closings and fill in Jamestown, Helmer, York and Steubenville.
+
+## When the offices are open
+
+### 7. County Recorder
+- The first plat on each lake, with its recording date: James, Crooked, Clear, Hamilton, Gage, George, Jimmerson, Long, Big Turkey and Fox.
+- Then the named parks: Penn Park, Island Park, Forest Park, Russels Point, Oakwood, Circle Park, Fountain Park, Clarks Landing, Ravinia Oaks, Cold Springs, Wildwood, Westview, Meadow Shores Park, Moonlight, Panama and Glen Eden.
+- Subdivisions around Angola since 1945. A printed index of plats with dates would answer all three.
+
+### 8. County Surveyor
+- The list of regulated drains with the year each was ordered.
+- Anything on what lowered Cedar Lake, east of Fremont.
+- Any old plan showing the two small railways.
+
+### 9. Air photos
+**Where:** the Indiana State Archives lists Steuben sets for 1938, 1957, 1964 and 1973. The state geological survey runs an online index with a county menu.
+**Look for:** Clear Lake's west bay, Lake James, Hamilton Lake, the Toll Road and I-69 interchange, and Angola.
+
+### 10. The years after 1970
+This is now the thinnest part of the story.
+- The year the Steuben Lakes Regional Waste District formed, and when each lake was connected.
+- The year each school district formed and which high schools closed.
+- Opening years for the industrial parks and larger factories.
+- What share of lake homes have an owner outside the county. The county's online property map or the Assessor may show mailing addresses. Send only a count or a share. No names or addresses.
+
+## Please leave out
+- Burial places and mounds. If a source gives a location, tell me only that it exists.
+- Anything about family property and the power line.
+- Names of current private owners.
+
+## What I'm looking for, so you don't have to
+- The State Library's free scans: the 1902 map with owners, the 1910 rural mail map, the 1923 lake maps, and the road and cultural maps of about 1936.
+- Census and farm census figures.
+- Reading and placing anything you send on the map.

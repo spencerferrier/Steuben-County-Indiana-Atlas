@@ -4404,6 +4404,43 @@
       "text": "Jamestown Township, which holds much of Lake James, goes from 1,167 people in 1970 to 2,051 in 1980."
     },
     {
+      "year": 1985,
+      "scale": "region",
+      "place": "Ashley-Hudson to Wakarusa",
+      "title": "The Wabash track west is given up",
+      "status": "documented",
+      "fact": "ashley_1985",
+      "lead": false,
+      "chapter": "F",
+      "text": "The railroad that made Ashley abandons 47.71 miles of track west from Ashley and Hudson."
+    },
+    {
+      "year": 1992,
+      "scale": "county",
+      "place": "county",
+      "title": "Down to 500 farms",
+      "status": "documented",
+      "fact": "series.farms",
+      "lead": false,
+      "chapter": "F",
+      "text": "The count is 500, lower than in any farm census from 1880 to 1982. The average farm is 243 acres.",
+      "refs": [
+        "ag1997"
+      ]
+    },
+    {
+      "year": 2000,
+      "scale": "county",
+      "place": "Pleasant Township",
+      "title": "Growth goes back to town",
+      "status": "documented",
+      "fact": "townships_pop",
+      "lead": false,
+      "chapter": "G",
+      "text": "Every township gained people between 1970 and 2000. After that the county adds only 1,221 people in twenty years. Pleasant Township, which holds Angola, gains 1,112, and six townships lose people.",
+      "when": "2000 to 2020"
+    },
+    {
       "year": 2007,
       "scale": "county",
       "place": "county",
@@ -4411,7 +4448,7 @@
       "status": "documented",
       "fact": "small_farms_2007",
       "lead": false,
-      "chapter": "F",
+      "chapter": "G",
       "text": "The count of farms rises again, from 500 in 1992 to 719 in 2007, while the average farm shrinks. Part of the rise is how small farms are counted."
     },
     {
@@ -4422,7 +4459,7 @@
       "status": "documented",
       "fact": "homes_2020",
       "lead": false,
-      "chapter": "F",
+      "chapter": "G",
       "text": "In Clear Lake Township six homes in ten have no year-round household. In Richland, away from the lakes, it is one in ten."
     },
     {
@@ -4433,7 +4470,7 @@
       "status": "documented",
       "fact": "farms_2022",
       "lead": false,
-      "chapter": "F",
+      "chapter": "G",
       "text": "There were 1,956 in 1900. Seventeen of today's farms have 1,000 acres or more."
     },
     {
@@ -4444,7 +4481,7 @@
       "status": "reported",
       "fact": "line_765",
       "lead": false,
-      "chapter": "F",
+      "chapter": "G",
       "text": "A 765 kV power line is planned from near Fort Wayne to the Michigan line. No route is chosen, and the county commissioners ask for a pause."
     }
   ],
@@ -4860,6 +4897,73 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 45. No moment is marked as a lead."
-  ]
+    "Moments went from 19 to 48. No moment is marked as a lead.",
+    "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola."
+  ],
+  "eras": [
+    {
+      "key": "A",
+      "name": "Potawatomi country, ceded and surveyed",
+      "slider_year": 1821,
+      "span": [
+        1821,
+        1840
+      ]
+    },
+    {
+      "key": "B",
+      "name": "Mills, wood and water",
+      "slider_year": 1850,
+      "span": [
+        1841,
+        1869
+      ]
+    },
+    {
+      "key": "C",
+      "name": "Rail, grain and sheep",
+      "slider_year": 1883,
+      "span": [
+        1870,
+        1899
+      ]
+    },
+    {
+      "key": "D",
+      "name": "Lakes and leaving",
+      "slider_year": 1920,
+      "span": [
+        1900,
+        1944
+      ]
+    },
+    {
+      "key": "E",
+      "name": "Highways and fewer farms",
+      "slider_year": 1959,
+      "span": [
+        1945,
+        1969
+      ]
+    },
+    {
+      "key": "F",
+      "name": "Second homes",
+      "slider_year": 1985,
+      "span": [
+        1970,
+        1999
+      ]
+    },
+    {
+      "key": "G",
+      "name": "Corridors",
+      "slider_year": 2026,
+      "span": [
+        2000,
+        2026
+      ]
+    }
+  ],
+  "eras_note": "Spencer approved the first five spans on 22 December 2026 and asked for one more era after 1970. The break at 2000, and the names of F and G, are proposed."
 }

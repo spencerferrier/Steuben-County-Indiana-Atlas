@@ -6,7 +6,7 @@ The facts, sources and statuses are in `src/cases/steuben/case.json`. This file 
 
 ## 1. The storyline
 
-**The idea: six lines cross one county.** In each era, someone draws a line across Steuben County, usually from far away. A treaty line, a railroad, an electric car line, an interstate. Each line decides which ground is worth having, and people here bend it, miss it or live beside it. Underneath runs the water. It is marsh, then drained field, then ice, then beach, then a channel with a dock. The lines come and go. The lakes stay, and what they are for keeps changing.
+**The idea: lines cross one county.** In each era, someone draws a line across Steuben County, usually from far away. A treaty line, a railroad, an electric car line, an interstate. Each line decides which ground is worth having, and people here bend it, miss it or live beside it. Underneath runs the water. It is marsh, then drained field, then ice, then beach, then a channel with a dock. The lines come and go. The lakes stay, and what they are for keeps changing.
 
 ### Chapter 1. The line from the lake, 1821 to 1840
 *Map: the whole county as ground and water, with no roads or towns.*
@@ -46,14 +46,20 @@ The lakes keep filling. In 1925 county people give the state a park on Lake Jame
 There are 1,552 farms in 1945 and 892 in 1969. The county gains people as the farms go. The Toll Road opens across the north in 1956, partly over ground drawn as marsh and fields in 1939. The Dewey School, near today's interchange, is on the older map and not on the newer one. At Clear Lake, the west bay goes from marsh to dug channels lined with cottages. I-69 arrives in 1967.
 *Leads on: a lake that was a day's trip is now a place to keep a second house.*
 
-### Chapter 6. Homes on the water, 1970 to today
+### Chapter 6. Homes on the water, 1970 to 1999
+*Map: the 1981 printings near I-69, and the lake townships filling.*
+
+Every township gains people between 1970 and 2000, and the county goes from 20,159 to 33,214. Jamestown Township nearly doubles in the 1970s and passes 3,300 by 2000. The older lines are pulled up at the same time. The track south of Pleasant Lake goes in 1973 and the Wabash west of Ashley in 1985. Farms fall from 782 in 1974 to 500 in 1992.
+*Leads on: the growth stops spreading.*
+
+### Chapter 7. What crosses now, 2000 to today
 *Map: homes, lakes and farms today, with the older lines showing through.*
 
-Jamestown Township nearly doubles in the 1970s and passes 3,300 people by 2000. The track south of Pleasant Lake comes up in 1973. By 2020 six homes in ten in Clear Lake Township have no year-round household, against one in ten in Richland, away from the lakes. The 1,956 farms of 1900 are 461. Seventeen of them have 1,000 acres or more, and almost half sell less than $2,500 a year.
+The county adds only 1,221 people in twenty years. Pleasant Township, which holds Angola, gains 1,112 and six townships lose people. By 2020 six homes in ten in Clear Lake Township have no year-round household, against one in ten in Richland, away from the lakes. The 1,956 farms of 1900 are 461. Seventeen of them have 1,000 acres or more, and almost half sell less than $2,500 a year.
 
 In 2026 another line is proposed. It is a 765 kV power line from near Fort Wayne to Michigan. No route is chosen, the county commissioners ask for a pause, and the story stops there, unfinished, with the 1821 line still faintly visible underneath.
 
-**Places we return to.** Pleasant Lake, Angola, Clear Lake and Fremont appear in most chapters, so a reader can watch the same shore or square change six times.
+**Places we return to.** Pleasant Lake, Angola, Clear Lake and Fremont appear in most chapters, so a reader can watch the same shore or square change again and again.
 
 ## 2. The atlas plan
 
@@ -71,8 +77,9 @@ In 2026 another line is proposed. It is a 765 kV power line from near Fort Wayne
 | 4c Fox Lake, 1926 and 1940 | Plat, cottages, hotel | National Register form, 1940 map | A shore for families other resorts turned away |
 | 5a County, 1940 against 1960 | Toll Road, houses, schools, channels | Both county maps | A strip of 1939 farms and marsh turned into road |
 | 5b Clear Lake, 1939 and 1961 | West bay | Both sheets | Marsh becomes channels |
-| 6a County, today | Homes, woods, farms, drains, every older line as a ghost | Today's layers, census | People and homes sit at the lakes, corn sits between |
-| 6b Region, 2026 | I-69, Toll Road, the two ends of the proposed power line, no route | News reports | The county as a place things cross |
+| 6a County, about 1985 | Lake townships filling, both abandoned tracks, I-69 | Census, 1981 printings, 1982 plat book if found | Every township grows while the old tracks come up |
+| 7a County, today | Homes, woods, farms, drains, every older line as a ghost | Today's layers, census | People and homes sit at the lakes, corn sits between |
+| 7b Region, 2026 | I-69, Toll Road, the two ends of the proposed power line, no route | News reports | The county as a place things cross |
 
 Charts under the slider: people (1840 to 2020), farms (1880 to 2022), average farm size, and township gains and losses.
 
@@ -85,7 +92,8 @@ Charts under the slider: people (1840 to 2020), farms (1880 to 2022), average fa
 | 3. 1870 to 1899 | **1880 atlas, now in hand.** County map, 12 township maps at 2 inches to the mile, 13 town and village plans | Roads, owners, houses, schools, churches, mills, lakes, ditches, both railroads | The Wabash and Ashley, which came later |
 | 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. The electric line and Valley Line routes. The far north strip is blank |
 | 5. 1945 to 1969 | Eight sheets dated 1959 to 1961 | The same, twenty years on | A strip north of Angola East |
-| 6. 1970 to today | Today's layers, terrain, 1981 printings for the I-69 corridor | Today's woods, water, drains, structures | House dates and plats between 1960 and now |
+| 6. 1970 to 1999 | 1981 printings for the I-69 corridor only | The corridor, abandoned track, township counts | A county map or air photos. House and plat dates |
+| 7. 2000 to today | Today's layers and terrain | Today's woods, water, drains, structures | House and plat dates, warehouse and store opening dates |
 
 Rules that follow from this:
 
@@ -116,16 +124,17 @@ School numbers were read at reduced size. Count them again when tracing.
 
 ## 4. The eras: facts, readings and gaps
 
-**Proposed boundaries.** The names stand. The evidence suggests cleaner edges than the brief's.
+**Spencer approved these dates on 22 December 2026** and asked for one more era after 1970. The break at 2000 is proposed.
 
-| Era | Slider year | Proposed span | Why |
+| Era | Slider year | Span | Why |
 |---|---|---|---|
 | A Potawatomi country, ceded and surveyed | 1821 | 1821 to 1840 | Ends with the removal, after the county seat contest. The two overlapped |
 | B Mills, wood and water | 1850 | 1841 to 1869 | Ends when the train comes |
 | C Rail, grain and sheep | 1883 | 1870 to 1899 | People peak at the 1900 census |
 | D Lakes and leaving | 1920 | 1900 to 1944 | Twenty years of loss, then recovery |
 | E Highways and fewer farms | 1959 | 1945 to 1969 | Farm loss speeds up from 1945, not from 1956 |
-| F Second homes and corridors | 2026 | 1970 to today | The lake townships take off in the 1970s |
+| F Second homes | 1985 | 1970 to 1999 | The lake townships take off in the 1970s, and every township grows |
+| G Corridors | 2026 | 2000 to today | Growth slows from 13,055 people in thirty years to 1,221 in twenty, nearly all of it around Angola |
 
 **A.** Both treaties are now read from their texts. The position of the line on the ground is inferred. *Gaps:* the 1831 survey notes, Royce's map sheet, and a Potawatomi account of this county in particular.
 
@@ -137,7 +146,9 @@ School numbers were read at reduced size. Count them again when tracing.
 
 **E.** Farms fell 43% from 1945 to 1969, while the county gained people. *Gaps:* factory opening dates, school consolidation, house plats.
 
-**F.** 5,071 of 18,837 homes, 26.9%, had no year-round household in 2020. Farms fell to 500 in 1992, rose to 719 in 2007 while the average shrank from 243 to 148 acres, then fell to 461. *Gaps:* who owns the lake homes, tax by township, wetland acres.
+**F.** Farms fell to 500 in 1992, and the average reached 243 acres. *Gaps:* this is now the thinnest era. Subdivision and lake plats, sewers, schools, factories and stores all lack dates.
+
+**G.** 5,071 of 18,837 homes, 26.9%, had no year-round household in 2020. Farms rose to 719 in 2007 while the average shrank to 148 acres, then fell to 461. *Gaps:* who owns the lake homes, tax by township, wetland acres.
 
 ## 5. Community dates
 
@@ -245,8 +256,8 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 1. **1831 survey plats and notes.** The only map of the ground before farms. The federal land records site would not load from here.
 2. **Lake plat dates.** Without them the 1900 to 1940 lakes cannot be drawn growing.
 3. **Drain dates.**
-4. **A county map or plat book between 1880 and 1939.** The best one is now known: Harvey Morley's *Atlas of Steuben County*, 1912, made while both small railways were running. The Indiana State Library has it, and also his 1954 county history, which reprints it. The library says the full 1912 images are on Ancestry. It also lists county maps of 1898 and 1899 and plat books of about 1920 and 1925.
-5. **Air photos** from about 1938, and the 1960s to 1980s.
+4. **A county map or plat book between 1880 and 1939.** The best one is now known: Harvey Morley's *Atlas of Steuben County*, 1912, made while both small railways were running. The Indiana State Library has it, and also his 1954 county history, which reprints it. The library says the full 1912 images are on Ancestry. It also lists free scans of a 1902 map with owners, a 1910 rural mail map, 1923 lake maps and two county maps of about 1936.
+5. **Air photos.** The State Archives lists sets for 1938, 1957, 1964 and 1973.
 6. **School closings** by township.
 7. **Freight and coal** at the stations, and ice shipped.
 8. **Owner addresses** for lake homes, and tax by township.
@@ -285,7 +296,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 | 1. Look test | Two stills of the county, 1883 and about 1940, in three dimensions, with relief, water, track and type | Spencer picks the look |
 | 2. Case-neutral engine | Read case, years and opening level from the case file. Pictures of Metz before and after | Metz is identical |
 | 3. Trace 1880 | Fit the atlas to the grid. Roads, schools, mills, ditches, railroads | Plate 3a is real |
-| 4. County level | All six eras, corrected dates, four statuses, relief | The slider runs 1821 to today |
+| 4. County level | All seven eras, corrected dates, four statuses, relief | The slider runs 1821 to today |
 | 5. Story | Chapters, scenes, links, community rows | It reads from start to end |
 | 6. Time lapse | Play, what changed, compare, reduced motion | It runs in about 50 seconds |
 | 7. Region and state | Shared slider, locator | Changing scale keeps the year |
