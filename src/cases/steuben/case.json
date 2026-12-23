@@ -2055,22 +2055,219 @@
     },
     "paltytown": {
       "label": "Paltytown",
-      "value": "the electric company's resort on the south end of the first basin of Lake James, now the grounds of Lake James Christian Assembly",
-      "status": "reported",
-      "date": "1904 to the 1920s",
+      "value": "a resort on the south end of the first basin of Lake James, now the grounds of Lake James Christian Assembly",
+      "status": "documented",
+      "date": "on the map by 1899",
       "refs": [
+        "map1899",
+        "lj1923",
         "ljca",
         "berndt-kpc",
         "wiki-lakejames",
         "census-addr",
         "ferrier-palty"
       ],
-      "note": "The camp's own history says its grounds were the resort. Its address, 1880 West 275 North, falls on the shore road at the south end of the lake. The map point is that address, not the hotel. By 1914 it had cottages, a supply store, a photo gallery, a dance pavilion and the Lake James Hotel. Waller's House is the only original building left. Sources disagree on the sale: 1922 and 1928 by one account, 1929 by the camp's own. The camp says its first youth weeks came in the summer of 1931.",
-      "source": "Lake James Christian Assembly; KPC News; Wikipedia; US Census Bureau; Ferrier, Spencer",
+      "note": "A map copyrighted 1899 names it, five years before the electric cars. So the electric company did not start it. A state survey of 1923 calls it Lake James Beach (Paltytown) and draws the hotel, the dance hall and the grocery. The survey fits the section corners well, but it draws this end of the shore about 215 feet too far south. So the buildings were placed by the shoreline beside them. Their spots are inferred, good to about 100 feet. By 1914 it also had cottages, a photo gallery and a dance pavilion. Waller's House is reported to be the only original building left. Sources disagree on the sale: 1922 and 1928 by one account, 1929 by the camp's own. The camp says its first youth weeks came in the summer of 1931.",
+      "source": "Rakestraw, O; Tucker, W; Lake James Christian Assembly; KPC News; Wikipedia; US Census Bureau; Ferrier, Spencer",
+      "buildings_1923": {
+        "status": "inferred",
+        "within_feet": 100,
+        "points": {
+          "hotel": [
+            -85.02456,
+            41.68207
+          ],
+          "dance_hall": [
+            -85.02512,
+            41.68203
+          ],
+          "grocery": [
+            -85.02454,
+            41.68181
+          ]
+        }
+      },
       "lonlat": [
-        -85.02396,
-        41.68096
+        -85.02456,
+        41.68207
       ]
+    },
+    "lake_places_1899": {
+      "label": "Lake places named in 1899",
+      "value": "Paltytown, Spring Point and one more on Lake James; Pleasant Hill on Crooked Lake; Spring Bank on Lake George; Oakwood, Lakewood and Oak Park on Clear Lake; Cold Springs on Fish Lake, now Hamilton Lake",
+      "status": "documented",
+      "date": "1899",
+      "refs": [
+        "map1899"
+      ],
+      "note": "The second name on Lake James is too worn to read for certain.",
+      "source": "Rakestraw, O"
+    },
+    "lake_james_1923": {
+      "label": "Lake James and Snow Lake, surveyed",
+      "value": "1,318 acres and 86 feet deep, with cottages along much of the shore",
+      "status": "documented",
+      "date": "1923",
+      "refs": [
+        "lj1923"
+      ],
+      "note": "The survey names Weldons Landing, Roby Place, Uncle Toms Plat, Bay View, Pleasant Point, Spring Point, Hickory Point, Baileys Landing, Glen Eyre Beach, Glen Eden Springs, Red Sand Beach, Bankhead, Grand View and Paltytown. Each cottage is drawn as a small square, so they can be traced. The shoreline mostly fits today's, except at the south end, where it is off by about 215 feet. Some shore drawn as swamp in 1923 is open water or channels in today's elevation data.",
+      "source": "Tucker, W"
+    },
+    "lake_depths": {
+      "label": "Depth of county lakes today",
+      "value": "19 lakes mapped, the deepest being Crooked Lake at 85 feet",
+      "status": "reported",
+      "date": "surveys mostly 2007 to 2019",
+      "refs": [
+        "lakedepths",
+        "lj1923"
+      ],
+      "note": "A private site built from state surveys. It leaves out Lake James and Clear Lake, so its deepest lake is the deepest of the 19 only. The 1923 survey found 86 feet in Lake James. Get the state surveys before printing these.",
+      "source": "Goklani Advisory; Tucker, W",
+      "lakes": [
+        {
+          "name": "Hamilton Lake",
+          "max_depth_ft": 70,
+          "acres": 830
+        },
+        {
+          "name": "Crooked Lake",
+          "max_depth_ft": 85,
+          "acres": 805
+        },
+        {
+          "name": "Lake Gage",
+          "max_depth_ft": 69,
+          "acres": 335
+        },
+        {
+          "name": "Silver Lake",
+          "max_depth_ft": 38,
+          "acres": 213
+        },
+        {
+          "name": "Fox Lake",
+          "max_depth_ft": 58,
+          "acres": 146
+        },
+        {
+          "name": "West Otter Lake",
+          "max_depth_ft": 29,
+          "acres": 120
+        },
+        {
+          "name": "Barton Lake",
+          "max_depth_ft": 31,
+          "acres": 108
+        },
+        {
+          "name": "Ball Lake",
+          "max_depth_ft": 64,
+          "acres": 89
+        },
+        {
+          "name": "Long Lake",
+          "max_depth_ft": 35,
+          "acres": 84
+        },
+        {
+          "name": "Big Otter Lake",
+          "max_depth_ft": 40,
+          "acres": 70
+        },
+        {
+          "name": "Bell Lake",
+          "max_depth_ft": 25,
+          "acres": 48
+        },
+        {
+          "name": "McClish Lake",
+          "max_depth_ft": 58,
+          "acres": 36
+        },
+        {
+          "name": "Round Lake",
+          "max_depth_ft": 24,
+          "acres": 34
+        },
+        {
+          "name": "Little Lime Lake",
+          "max_depth_ft": 28,
+          "acres": 30
+        },
+        {
+          "name": "Green Lake",
+          "max_depth_ft": 35,
+          "acres": 25
+        },
+        {
+          "name": "Gentian/Failing Lake",
+          "max_depth_ft": 49,
+          "acres": 24
+        },
+        {
+          "name": "Gooseneck Lake",
+          "max_depth_ft": 37,
+          "acres": 24
+        },
+        {
+          "name": "Henry Lake",
+          "max_depth_ft": 20,
+          "acres": 23
+        },
+        {
+          "name": "Lake Arrowhead",
+          "max_depth_ft": 32,
+          "acres": 16
+        }
+      ]
+    },
+    "rural_delivery_1910": {
+      "label": "Rural mail routes",
+      "value": "22 routes from nine post offices: Angola 6, Fremont 3, Hamilton 3, Helmer, Orland, Pleasant Lake and Ray 2 each, Ashley and Hudson 1 each",
+      "status": "documented",
+      "date": "about 1910",
+      "refs": [
+        "map1910"
+      ],
+      "note": "Counted from the list on the map, on a small copy. Check against the full-size scan.",
+      "source": "US Post Office Department"
+    },
+    "valley_stations_1910": {
+      "label": "Valley Line names on the mail map",
+      "value": "Crooked Lake (Sta) and Lake James (Sta), side by side on the line northwest of Angola",
+      "status": "inferred",
+      "date": "about 1910",
+      "refs": [
+        "map1910"
+      ],
+      "note": "The map prints the names. That they are railway stops is inferred, because (Sta) could also mean a branch post office.",
+      "source": "US Post Office Department"
+    },
+    "roads_1936": {
+      "label": "Hard-surfaced through roads",
+      "value": "US 20 from LaGrange County to Ohio and US 27 from DeKalb County to Michigan, crossing at the Angola circle",
+      "status": "documented",
+      "date": "about 1936",
+      "refs": [
+        "roads1936"
+      ],
+      "note": "Both are drawn all the way across in the map's highest class, which covers concrete, brick and the better asphalt. Most county roads are drawn as gravel, stone or earth.",
+      "source": "Indiana Highway Survey Commission"
+    },
+    "lake_james_drain": {
+      "label": "Drain into the south end of Lake James",
+      "value": "drawn on the map dated 1902, not on the 1899 map",
+      "status": "inferred",
+      "date": "by about 1902",
+      "refs": [
+        "map1902",
+        "map1899",
+        "usgs-3dep"
+      ],
+      "note": "It runs southeast from Paltytown along a ditch that still shows in the ground. A line missing from the 1899 map is a lead, not proof that it was not there.",
+      "source": "Map of Steuben County, Indiana; Rakestraw, O; US Geological Survey"
     },
     "rail_1973": {
       "label": "Track south of Steubenville taken out",
@@ -2449,15 +2646,16 @@
     },
     "cedar_lake_change": {
       "label": "Cedar Lake, east of Fremont",
-      "value": "open lake with islands in 1880, marsh from shore to shore on the 1939 map",
+      "value": "open lake with islands in 1880; marsh, labeled \"what was once called Cedar Lake,\" in 1899",
       "status": "documented",
-      "date": "1880 and 1939",
+      "date": "between 1880 and 1899",
       "refs": [
         "beers1880",
+        "map1899",
         "usgs1940"
       ],
-      "note": "Two maps drawn to different rules. What lowered the water, and when, is not found. Ask the Surveyor.",
-      "source": "J; US Geological Survey"
+      "note": "The 1939 map also draws marsh from shore to shore. What lowered the water, and when, is not found. Ask the Surveyor.",
+      "source": "J; Rakestraw, O; US Geological Survey"
     },
     "factory_peak": {
       "label": "Factory jobs",
@@ -5222,6 +5420,27 @@
     "ferrier-palty": {
       "text": "Ferrier, Spencer. Search results for Paltytown, sent 23 December 2026. A lead to the camp and its address."
     },
+    "map1899": {
+      "text": "Rakestraw, O. F. 1899. Map of Steuben County, Ind. Drafted by A. R. Parker. Indiana University, Historic Indiana Maps. https://iuidigital.contentdm.oclc.org/digital/collection/HIM/id/238"
+    },
+    "map1902": {
+      "text": "Map of Steuben County, Indiana. Dated 1902 by the Indiana State Library. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/1066. Read from a small copy."
+    },
+    "map1910": {
+      "text": "US Post Office Department. Map of Steuben County, Indiana, Showing Rural Delivery Service. Dated 1910 by the Indiana State Library. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/990. Read from a small copy."
+    },
+    "lj1923": {
+      "text": "Tucker, W. M., and S. R. Ashby. 1923. Map of Lake James Showing Depth Contours and Adjacent Topography. Indiana Department of Conservation, Division of Fish and Game. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/1170"
+    },
+    "roads1936": {
+      "text": "Indiana Highway Survey Commission. Map of Steuben County (roads). Dated about 1936 by the Indiana State Library. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/836"
+    },
+    "cult1936": {
+      "text": "Indiana Highway Survey Commission. Map of Steuben County (cultural). Dated about 1936 by the Indiana State Library. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/919. Read from a small copy."
+    },
+    "lakedepths": {
+      "text": "Goklani Advisory. Indiana Lake Depths, Steuben County. Built from Indiana Department of Natural Resources depth surveys. https://indianalakedepths.com/steuben/. Read 23 December 2026."
+    },
     "gnis": {
       "text": "US Geological Survey. Geographic Names Information System, Domestic Names, Indiana. https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip. Gives the official name and point for each place. It does not say when a place began."
     },
@@ -5733,6 +5952,10 @@
           "two hotels, by this year"
         ],
         [
+          1899,
+          "Oakwood, Lakewood and Oak Park named on the map"
+        ],
+        [
           1933,
           "incorporated"
         ]
@@ -5741,6 +5964,7 @@
         "beers1880",
         "interstate1885",
         "wiki-clearlake",
+        "map1899",
         "gnis"
       ],
       "kind": "town",
@@ -5898,12 +6122,20 @@
           "part of Spring Point platted"
         ],
         [
+          1899,
+          "Paltytown and Spring Point named on the map"
+        ],
+        [
           1904,
           "electric railway"
         ],
         [
           1918,
           "electric railway stops"
+        ],
+        [
+          1923,
+          "state survey draws the cottages, and Paltytown's hotel and dance hall"
         ],
         [
           1925,
@@ -5930,6 +6162,8 @@
         "berndt-kpc",
         "wiki-lakejames",
         "wiki-pokagonpark",
+        "map1899",
+        "lj1923",
         "gnis"
       ],
       "note": "The first cottage date is not found.",
@@ -6630,6 +6864,10 @@
           "hotel, about this year"
         ],
         [
+          1899,
+          "named on the map"
+        ],
+        [
           1904,
           "dance hall"
         ],
@@ -6640,6 +6878,7 @@
       ],
       "refs": [
         "hamiltonlake",
+        "map1899",
         "usgs1940",
         "usgs1960",
         "gnis"
@@ -7401,6 +7640,29 @@
       "text": "The county counts 72 brick school-houses and 22 of wood. They stand close enough together that no child should have to walk more than about two and a half miles."
     },
     {
+      "year": 1899,
+      "scale": "county",
+      "place": "Cedar Lake",
+      "title": "What was once called Cedar Lake",
+      "status": "documented",
+      "fact": "cedar_lake_change",
+      "lead": false,
+      "chapter": "C",
+      "text": "The 1880 atlas draws Cedar Lake near Fremont as open water with islands. The 1899 map draws marsh and prints the words \"what was once called Cedar Lake.\"",
+      "when": "between 1880 and 1899"
+    },
+    {
+      "year": 1899,
+      "scale": "county",
+      "place": "the lakes",
+      "title": "The shores get names",
+      "status": "documented",
+      "fact": "lake_places_1899",
+      "lead": false,
+      "chapter": "C",
+      "text": "A map names Paltytown on Lake James, Oakwood on Clear Lake and Cold Springs near Hamilton. The electric cars are still five years away."
+    },
+    {
       "year": 1900,
       "scale": "county",
       "place": "county",
@@ -7456,6 +7718,18 @@
       "chapter": "D",
       "text": "The Valley Line runs down Wayne Street to the circle, and the electric cars leave it by Maumee. In these years downtown Angola has both.",
       "when": "1907 to 1918"
+    },
+    {
+      "year": 1910,
+      "scale": "county",
+      "place": "county",
+      "title": "The mail goes out to the farms",
+      "status": "documented",
+      "fact": "rural_delivery_1910",
+      "lead": false,
+      "chapter": "D",
+      "text": "A postal map shows 22 routes running out from nine post offices. Seven village offices had closed by 1907.",
+      "when": "about 1910"
     },
     {
       "year": 1915,
@@ -7562,6 +7836,18 @@
       "text": "Company 556 of the Civilian Conservation Corps moves into Pokagon and builds for eight years."
     },
     {
+      "year": 1936,
+      "scale": "county",
+      "place": "Angola",
+      "title": "Two hard roads cross at the circle",
+      "status": "documented",
+      "fact": "roads_1936",
+      "lead": false,
+      "chapter": "D",
+      "text": "US 20 and US 27 are hard-surfaced all the way across the county. They meet at the Angola circle. Most other roads are still gravel or earth.",
+      "when": "about 1936"
+    },
+    {
       "year": 1937,
       "scale": "county",
       "place": "county",
@@ -7571,18 +7857,6 @@
       "lead": false,
       "chapter": "D",
       "text": "Private power companies would not run wires to farms, so farmers incorporate a cooperative on 29 March."
-    },
-    {
-      "year": 1939,
-      "scale": "county",
-      "place": "Cedar Lake",
-      "title": "A lake that turned to marsh",
-      "status": "documented",
-      "fact": "cedar_lake_change",
-      "lead": false,
-      "chapter": "D",
-      "text": "The 1880 atlas draws Cedar Lake near Fremont as open water with islands. The 1939 map draws it as marsh from shore to shore.",
-      "when": "between 1880 and 1939"
     },
     {
       "year": 1943,
@@ -8201,6 +8475,10 @@
           "drawn as an open lake with islands"
         ],
         [
+          1899,
+          "drawn as marsh, \"what was once called Cedar Lake\""
+        ],
+        [
           1939,
           "drawn as marsh from shore to shore"
         ],
@@ -8211,6 +8489,7 @@
       ],
       "refs": [
         "beers1880",
+        "map1899",
         "usgs1940",
         "usgs1960",
         "dnr-pigeon",
@@ -8574,7 +8853,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 66. No moment is marked as a lead.",
+    "Moments went from 19 to 69. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back."

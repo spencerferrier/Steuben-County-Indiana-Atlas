@@ -9,15 +9,25 @@ For Spencer, December 22, 2026. For the gaps ranked by era, see `steuben-weakest
 ### Start here. Free maps to download
 The Indiana State Library has scanned these. The site turns away automated readers, so I can't fetch them, but a normal browser should open them. Use the download button and pick the largest size. A screenshot is too small to read.
 
-| Map | Why it matters | Link |
+**Done, thank you:** 1899 county, about 1936 roads, 1923 Lake James.
+
+**Found, but too small to read.** These three came through at about 1,000 pixels wide, because their links end in `size/large`. These links ask for the full size.
+
+| Map | What the full size would give | Full-size link |
 |---|---|---|
-| About 1936, cultural | Homes, churches, schools, factories and cemeteries, drawn from a road survey. **Get this one first** | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/919 |
-| 1902, with property owners | The county before both small railways | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/1066 |
-| 1910, rural mail delivery | The mail routes, three years after the last of the seven village post offices closed. It should also show if the small railways were drawn | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/990 |
-| About 1936, roads | Which roads were paved | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/836 |
-| 1899 | The county just after the Wabash came | https://iuidigital.contentdm.oclc.org/digital/collection/HIM/id/238 |
-| 1923, Lake James | The shore between 1880 and 1939 | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/1170 |
-| 1923, Lake George, Lake Gage, Crooked Lake | The same, for three more lakes | The same address, ending in 6015, 5991 and 2271 |
+| About 1936, cultural. **First** | Every home, store, church, school, factory, sawmill and hotel, and the school bus routes | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/919/size/full |
+| 1902, with property owners | Owners, schools, and the torn title note about something electric | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/1066/size/full |
+| 1910, rural mail delivery | Houses, schools, churches, open and closed post offices, and any electric line | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/990/size/full |
+
+**Still to find.** Three more 1923 lake surveys like the Lake James one, which draw each cottage.
+
+| Map | Link |
+|---|---|
+| Lake George | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/6015 |
+| Lake Gage | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/5991 |
+| Crooked Lake | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271 |
+
+**Lake depths:** the site you sent covers 19 lakes but not Lake James or Clear Lake. A state depth map of Clear Lake would fill the gap.
 
 ### 1. The Angola newspapers
 **Where:** INSPIRE, the state's free library site for Indiana residents, then its Newspapers.com link. It carries the *Steuben Republican* (1860 to 1964) and the *Angola Herald* (to 1963).
@@ -27,7 +37,7 @@ The Indiana State Library has scanned these. The site turns away automated reade
 | Paltytown, "Lake James" electric cars, "right of way" | 1903 to 1905, 1918 | The stops, the last day, proof that the bank by Center Lake is the line, and the sale of the resort (1922, 1928 or 1929) |
 | "St. Joseph Valley" railway, Berlien, Inverness, Ellis | 1905 to 1918 | Where it stopped. The route is done |
 | "rural free delivery," "post office discontinued" | 1899 to 1908 | Whether mail routes closed seven village post offices |
-| "Cedar Lake" with ditch, drain or lowered | 1880 to 1939 | Why the lake became marsh |
+| "Cedar Lake" with ditch, drain or lowered | 1880 to 1899 | Why the lake became marsh |
 | "Toll Road" with farm, right of way or appraisers | 1953 to 1956 | Whose ground it took, in general terms |
 | "lots for sale" with Hamilton Lake, Clear Lake or Crooked Lake | 1895 to 1940 | First plats and who the buyers were |
 | "consolidated school," "school closed" | 1910 to 1950 | When the one-room schools went. The high schools are done |

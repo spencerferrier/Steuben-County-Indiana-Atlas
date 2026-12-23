@@ -41,7 +41,7 @@ Along the track that did get built, an 1880 artist draws Pleasant Lake with a fl
 ### Chapter 4. Cars to the lake, 1900 to 1944
 *Map: Angola to Lake James, with the electric line between them.*
 
-The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Eleven of the twelve townships lose people. Only Pleasant, which holds Angola, grows. In the same years electric cars run down Maumee Street and out to Lake James, 45,492 riders in 1913. Herbert Bucklen, who made his fortune selling a salve, spends it on a railway meant to join Chicago and Toledo. His Valley Line reaches Orland and Angola in 1907 and Columbia, just over the Ohio line, in 1915. It gets no farther. In early 1918 it owes $1,286,318 and owns $1,994. Both small lines stop that year. For a few years before that, downtown Angola has two railways at its circle, the Valley Line on Wayne Street and the electric cars on Maumee, and a stop called North Metz stands a mile and a half or more north of Metz.
+The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Eleven of the twelve townships lose people. Only Pleasant, which holds Angola, grows. In the same years electric cars run down Maumee Street and out to Lake James, where a resort is already on the 1899 map, 45,492 riders in 1913. Herbert Bucklen, who made his fortune selling a salve, spends it on a railway meant to join Chicago and Toledo. His Valley Line reaches Orland and Angola in 1907 and Columbia, just over the Ohio line, in 1915. It gets no farther. In early 1918 it owes $1,286,318 and owns $1,994. Both small lines stop that year. For a few years before that, downtown Angola has two railways at its circle, the Valley Line on Wayne Street and the electric cars on Maumee, and a stop called North Metz stands a mile and a half or more north of Metz.
 
 Its bed is still in the ground. The county maps of 1939 to 1942 draw its banks without a track, and today's elevation data shows about 14 of its 22 miles in the county.
 
@@ -107,8 +107,8 @@ Charts under the slider: factory jobs and clothing stores (1986 to 2023), people
 |---|---|---|---|
 | 1. 1821 to 1840 | Survey grid layer, terrain, lakes, treaty text | Ground, water, grid, first entries by section where the books give one | The surveyors' own 1831 plats, with trails, prairie edges and marsh |
 | 2. 1841 to 1869 | None. No county map between 1831 and 1880 is in hand | Settlements, mills, post offices as points | Roads, fields, buildings. Draw them pale or not at all |
-| 3. 1870 to 1899 | **1880 atlas, now in hand.** County map, 12 township maps at 2 inches to the mile, 13 town and village plans | Roads, owners, houses, schools, churches, mills, lakes, ditches, both railroads | The Wabash and Ashley, which came later |
-| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. A map of the whole electric line. Craig Berndt's map draws its first half mile in Angola, and the likely rest is traced from the ground. The Valley Line route is now set from its own bed, seen on about 14 of 22 miles. The far north strip is blank |
+| 3. 1870 to 1899 | **1880 atlas, now in hand.** County map, 12 township maps at 2 inches to the mile, 13 town and village plans | Roads, owners, houses, schools, churches, mills, lakes, ditches, both railroads | Only small detail. The 1899 county map now shows the Wabash, Ashley, schools, churches and village post offices |
+| 4. 1900 to 1944 | Eight sheets published 1939 to 1942. A 1923 survey of Lake James. State maps of about 1902, 1910 and 1936, so far in small copies except the roads sheet | Every road, building symbol, school, cottage row, rail line and marsh | Buildings between 1900 and 1938, until the full-size 1902, 1910 and 1936 maps are read. A map of the whole electric line. Craig Berndt's map draws its first half mile in Angola, and the likely rest is traced from the ground. The Valley Line route is now set from its own bed, seen on about 14 of 22 miles. The far north strip is blank |
 | 5. 1945 to 1969 | Eight sheets dated 1959 to 1961 | The same, twenty years on | A strip north of Angola East |
 | 6. 1970 to 1999 | 1981 printings for the I-69 corridor only | The corridor, abandoned track, township counts | A county map or air photos. House and plat dates |
 | 7. 2000 to today | Today's layers and terrain | Today's woods, water, drains, structures | House and plat dates, warehouse and store opening dates |
@@ -254,9 +254,11 @@ The lake parks have no founding dates, so their rows start open and dashed. The 
 
 **What the full list shows**
 
-- **The village post offices close together.** Seven shut between 1900 and 1907: Turkey Creek, Ellis, Salem Center, Alvarado, Nevada Mills, Flint and York. None was on the 1870 railroad. Mail carried out to farms is the likely reason, but no source here says so.
+- **The village post offices close together.** Seven shut between 1900 and 1907: Turkey Creek, Ellis, Salem Center, Alvarado, Nevada Mills, Flint and York. None was on the 1870 railroad. Mail carried out to farms is the likely reason, but no source here says so. A postal map of about 1910 shows 22 rural routes from nine post offices, which fits.
 - **Two waves of lake places.** Some shores were full by 1939. Others, such as Fountain Park, Westview and Meadow Shores, fill or are laid out between the two maps, with Ravinia Oaks after them.
-- **A lake that became marsh.** The 1880 atlas draws Cedar Lake near Fremont as open water with islands. The 1939 map draws it as marsh from shore to shore.
+- **A lake that became marsh.** The 1880 atlas draws Cedar Lake near Fremont as open water with islands. The 1899 map draws marsh and prints the words "what was once called Cedar Lake."
+- **Lake resorts came before the electric cars.** The 1899 map already names Paltytown and Spring Point on Lake James, Oakwood, Lakewood and Oak Park on Clear Lake, and Cold Springs on what is now Hamilton Lake. The cars came in 1904.
+- **Two hard roads cross at Angola by about 1936.** US 20 and US 27 are hard-surfaced across the whole county. Most county roads are gravel or earth. This is the access corridor, twenty years before the Toll Road.
 
 **How forty-two rows stay readable.** Group them: towns, villages and crossroads, Hamilton Lake, Big Turkey Lake, other lakes. Towns open first. Each other group is one row until it is opened, and every place is always on the map.
 
@@ -329,10 +331,10 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 ### To ask at the County Surveyor
 - The list of regulated drains, with the year each was first ordered and its watershed.
 - Any map of drains before 1940.
-- What lowered Cedar Lake, east of Fremont, between 1880 and 1939.
+- What lowered Cedar Lake, east of Fremont, between 1880 and 1899. Look for a ditch order in those years.
 - Copies of the 1831 survey plats, if the office holds them.
 - Proof of the electric line's route: any old map, road plan or deed that draws it north of town. The first half mile is on Craig Berndt's map. A shelf on a hillside, a curved bank in the marsh west of Center Lake and a fence row across County Road 100 North carry it on, but that link is inferred. The path measures 3.87 miles against a reported 3.9.
-- When Paltytown was sold. One account gives 1922 and 1928, and the camp that owns it now gives 1929. Its site is settled: Spencer found that it is Lake James Christian Assembly, on the south end of the lake. Where the hotel and dance hall stood is not found.
+- When Paltytown was sold. One account gives 1922 and 1928, and the camp that owns it now gives 1929. Its site is settled: Spencer found that it is Lake James Christian Assembly, on the south end of the lake. A 1923 state survey draws the hotel, the dance hall and the grocery. They are placed by the shoreline, good to about 100 feet.
 - The Valley Line is settled. Spencer found its bank at Fish Creek, and the federal elevation data shows the rest.
 - How much of the 1873 grading lies under the Wabash. The line drawn in 1880 and the Wabash bed run within about 250 feet of each other at all 23 points checked, and no second grade shows. Railroad right-of-way deeds of 1872 to 1874 and 1891 to 1893 at the Recorder could settle it.
 - When the track south of Steubenville came up. One source says 1973. Another suggests the 1960s, before the Penn Central merger. The map of about 1960 still draws it. Only 0.27 mile of it is in the county.
