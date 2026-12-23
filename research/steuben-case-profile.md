@@ -181,8 +181,8 @@ School numbers were read at reduced size. Count them again when tracing.
 | Hamilton | 1909 to today, with gaps | Building is on the DeKalb County side. Listed as Bellefountain 1957 to 1959, a reading |
 | Hudson | 1915 to 1922 | No successor on file |
 | Helmer | 1919 to 1921 | No successor on file |
-| Jackson Township | 1928-29 only | Probably Flint, which is missing that same season |
-| Scott Center | 1921 to 1955 | Into Angola |
+| Jackson Township | 1928-29 only | This is Flint, listed by mistake under the township's name. Confirmed by Spencer |
+| Scott Center | 1921 to 1955 | Into Angola. At a crossroads in the middle of Scott Township, on both county maps |
 | Metz | 1919 to 1957 | Into Angola, with some students to Hamilton |
 | Pleasant Lake | 1914 to 1958 | Into Angola |
 | Flint | 1918 to 1959 | Into Orland |
@@ -292,7 +292,7 @@ The lake parks have no founding dates, so their rows start open and dashed. The 
 | I-69 finished | November 1967 (Metz file), January 1968 link to Michigan | 1967 |
 | White Rose Mills owner, 1880 | J. G. Croxton on the view, Jacob Van Orden in the text | Neither named |
 | Where Metz high school students went in 1957 | Angola (Spencer's data bank), Angola and Hamilton (Metz file) | Both shown |
-| Jackson Township High School, 1928-29 | A separate school, or Flint under the township's name | Probably Flint |
+| Jackson Township High School, 1928-29 | Settled. Spencer confirms it was Flint, a clerical error | Flint |
 | Size of the county farm | 315 acres (1885), about 400 (1880) | Left out |
 
 The atlas also says Baron Steuben died at Camden in 1780. That was another officer, so its older history needs care.

@@ -1163,13 +1163,14 @@
     "jackson_flint": {
       "label": "Jackson Township High School",
       "value": "on the list for one season, 1928-29, the same season Flint is missing",
-      "status": "inferred",
+      "status": "reported",
       "date": "1928-29",
       "refs": [
+        "ferrier-1223",
         "ferrier-hs"
       ],
-      "note": "Flint is in Jackson Township, so this is probably Flint listed under the township's name. A yearbook or newspaper would settle it.",
-      "source": "Ferrier, Spencer"
+      "note": "This is Flint under the township's name. Spencer Ferrier confirms it and says it was a clerical error.",
+      "source": "Spencer Ferrier; Ferrier, Spencer"
     },
     "school_consol": {
       "label": "High school consolidation",
@@ -1192,6 +1193,19 @@
       "date": "",
       "refs": [],
       "note": "Known so far: Jamestown Township Nos. 1, 3 and 4, in 1940, 1943 and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found."
+    },
+    "scott_center_school": {
+      "label": "Scott Center School",
+      "value": "at a crossroads in the middle of Scott Township, on the line between sections 16 and 21",
+      "status": "documented",
+      "date": "by 1942 to at least 1959",
+      "refs": [
+        "usgs1940",
+        "usgs1960",
+        "ferrier-1223"
+      ],
+      "note": "The school is still drawn on the newer map, after its high school closed in 1955. That suggests lower grades stayed, which is not confirmed.",
+      "source": "US Geological Survey; US Geological Survey; Spencer Ferrier"
     },
     "school_districts_2023": {
       "label": "School districts today",
@@ -6782,11 +6796,18 @@
     },
     {
       "name": "Scott Center",
-      "lonlat": null,
+      "lonlat": [
+        -84.9253,
+        41.6583
+      ],
       "gnis": null,
-      "note": "High school from 1921 to 1955 on the state athletic list. No point in the federal names file. Not placed on the map yet.",
+      "township": "Scott",
+      "note": "High school from 1921 to 1955 on the state athletic list. The 1939 to 1942 and 1959 to 1961 maps both draw Scott Center School at a crossroads in the middle of the township. The point is read from the map. The federal names file does not list it.",
       "refs": [
-        "ferrier-hs"
+        "ferrier-hs",
+        "ferrier-1223",
+        "usgs1940",
+        "usgs1960"
       ]
     }
   ],
@@ -7019,7 +7040,7 @@
       }
     ],
     "status": "reported",
-    "note": "Seasons show when a school was on the state athletic list, not when it opened. Hamilton and Prairie Heights stand outside the county and teach students from it. Springfield Township is in LaGrange County and is here because it joined Prairie Heights. Two rows are readings: Bellefountain is taken to be Hamilton under another name, and Jackson Township is probably Flint."
+    "note": "Seasons show when a school was on the state athletic list, not when it opened. Hamilton and Prairie Heights stand outside the county and teach students from it. Springfield Township is in LaGrange County and is here because it joined Prairie Heights. Jackson Township, 1928-29, is Flint listed by mistake under the township's name, so Flint runs unbroken from 1918 to 1959. One row is a reading: Bellefountain is taken to be Hamilton under another name."
   },
   "changes_session_0": [
     "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",

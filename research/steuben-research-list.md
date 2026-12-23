@@ -49,7 +49,7 @@ Answer in a line or two, with a rough year. I'll record each one as reported, fr
 1. When did Fremont's outlet mall open, and what was there before?
 2. Which factories opened or closed in your lifetime, and where?
 3. When did the big stores come to the edges of Angola, and what happened to the square?
-4. Which grade schools do you remember closing, and which buildings still stand? Was the 1928-29 Jackson Township team really Flint? Where exactly was Scott Center School?
+4. Which grade schools do you remember closing, and which buildings still stand? Did Scott Center keep its lower grades after the high school closed in 1955?
 5. When did the lakes get sewers, and did building change after that?
 6. Which lakes changed from cottages to year-round houses first?
 7. Which places on the list of 42 do people still call by name, and which are only on maps?
