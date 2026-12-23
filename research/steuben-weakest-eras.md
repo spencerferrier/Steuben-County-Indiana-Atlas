@@ -16,7 +16,7 @@ The strong ones are 1870 to 1899, because of the 1880 atlas, and 1945 to 1969, b
 
 **Tonight**
 1. **The Fremont outlets.** Year opened, the first four stores, the best year, and when stores began to leave. The name Valley Outlet Center was in use by July 1993.
-2. **The big stores on the north side of Angola.** You gave Walmart's Supercenter in 2001, then Meijer, then Menards. The federal counts show one supercenter already open by March 2000, so Meijer may have come first. Menards looks like 2004 or early 2005. An opening ad or news story for Meijer would settle it. Did a Kmart or another big store come before them?
+2. **The big stores on the north side of Angola.** Settled, thanks to you: Meijer in 1999, the Walmart Supercenter in 2001, then Menards. Still useful are the year Menards opened, which looks like 2004 or early 2005, and any Kmart or other big store that came before them.
 3. **What you remember.** The plants people worked at, the shops that left the square in Angola, and which lakes turned year-round first. A rough year is fine.
 
 **Tomorrow**
@@ -38,7 +38,7 @@ The strong ones are 1870 to 1899, because of the 1880 atlas, and 1945 to 1969, b
 2. **Morley's 1912 atlas**, for the electric line, the Valley Line and lake plats.
 3. **Newspapers** for 1904, 1907, 1911, 1915 and 1918. Look for the Valley Line reaching Angola, Berlien and Columbia, the wreck at Inverness, and the last trains.
 4. **The Valley Line's own timetables.** The Indiana Historical Society has two, from 1908 and 1915, in collection P 0676. They would list every stop. It also has photographs at Orland, Angola, Berlien and Crooked Lake. Ask the library for scans of the two timetables, and ask about permission before any picture goes on the page.
-5. **Railroads of Indiana**, by Richard Simons and Francis Parker (1997), for a map of the route. Your library may have it.
+5. **The book or booklet your Valley Line map came from.** The map gives us the route. The title page would let us cite it, and other pages may list all 21 stops in the county, North Metz among them.
 6. **Postcards**, if they show a place name or a postmark year.
 
 ## 4. The years 2000 to today

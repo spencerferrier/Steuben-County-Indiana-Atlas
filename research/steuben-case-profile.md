@@ -39,7 +39,7 @@ Along the track that did get built, an 1880 artist draws Pleasant Lake with a fl
 ### Chapter 4. Cars to the lake, 1900 to 1944
 *Map: Angola to Lake James, with the electric line between them.*
 
-The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Eleven of the twelve townships lose people. Only Pleasant, which holds Angola, grows. In the same years electric cars run down Maumee Street and out to Lake James, 45,492 riders in 1913. Herbert Bucklen, who made his fortune selling a salve, spends it on a railway meant to join Chicago and Toledo. His Valley Line reaches Orland and Angola in 1907 and Columbia, just over the Ohio line, in 1915. It gets no farther. In early 1918 it owes $1,286,318 and owns $1,994. Both small lines stop that year.
+The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Eleven of the twelve townships lose people. Only Pleasant, which holds Angola, grows. In the same years electric cars run down Maumee Street and out to Lake James, 45,492 riders in 1913. Herbert Bucklen, who made his fortune selling a salve, spends it on a railway meant to join Chicago and Toledo. His Valley Line reaches Orland and Angola in 1907 and Columbia, just over the Ohio line, in 1915. It gets no farther. In early 1918 it owes $1,286,318 and owns $1,994. Both small lines stop that year. For a few years before that, downtown Angola has two railways at its circle, the Valley Line on Wayne Street and the electric cars on Maumee, and a stop called North Metz stands a mile and a half or more north of Metz.
 
 It is the second railroad to fail here. The first was graded across the south in 1873 and never finished. Both were meant to cross the county on the way to somewhere bigger.
 
@@ -63,7 +63,7 @@ The older lines are pulled up at the same time. The track south of Pleasant Lake
 ### Chapter 7. What crosses now, 2000 to today
 *Map: homes, lakes, plants and farms today, with the older lines showing through.*
 
-The turn is sharp. Factory jobs fall from 7,890 in 1999 to 3,605 in 2010. By 2023 they are at 4,463, almost exactly where they stood in 1986. Clothing stores trace the outlets' rise and fall, 18 in 1986, 49 in 1998 and 18 again in 2023. Shopping moves to the north side of Angola, where Walmart becomes a Supercenter in 2001 and Meijer and Menards are built in the same few years. Warehouses are announced at Ashley in 2011, just over the county line.
+The turn is sharp. Factory jobs fall from 7,890 in 1999 to 3,605 in 2010. By 2023 they are at 4,463, almost exactly where they stood in 1986. Clothing stores trace the outlets' rise and fall, 18 in 1986, 49 in 1998 and 18 again in 2023. Shopping moves to the north side of Angola, where Meijer opens in 1999, Walmart becomes a Supercenter in 2001 and Menards follows. Warehouses are announced at Ashley in 2011, just over the county line.
 
 People stop spreading out too. The county adds only 1,221 in twenty years. Pleasant Township, which holds Angola, gains 1,112 and six townships lose people. By 2020 six homes in ten in Clear Lake Township have no year-round household, against one in ten in Richland, away from the lakes. The 1,956 farms of 1900 are 461.
 
@@ -82,7 +82,7 @@ In 2026 another line is proposed. It is a 765 kV power line from near Fort Wayne
 | 2b Region, 1852 | Toledo, Coldwater, canal and railroad | Region sources | Everything passes, nothing stops |
 | 3a County, 1880 | Farms, owners, schools, roads, railroad, the unfinished line | 1880 atlas, traced on the survey grid | One solid track and one dashed one, and which towns are on each |
 | 3b Pleasant Lake, 1880 | Village plan, ice houses, mill, depot, steamer | 1880 atlas plan and view | Work and pleasure share one shore |
-| 4a County, about 1918 | Electric line, Valley Line, Wabash, lakes | News history, 1940 map for old grades | The lines last fourteen and eleven years |
+| 4a County, about 1918 | Electric line, Valley Line, Wabash, lakes | Bristol and Baier map of the Valley Line, news history | The lines last fourteen and eleven years |
 | 4b Lake James and Pokagon, 1940 | Paltytown, park, CCC camp, cottages | 1940 map | A shore already full before the highways |
 | 4c Fox Lake, 1926 and 1940 | Plat, cottages, hotel | National Register form, 1940 map | A shore for families other resorts turned away |
 | 5a County, 1940 against 1960 | Toll Road, houses, schools, channels | Both county maps | A strip of 1939 farms and marsh turned into road |
@@ -100,7 +100,7 @@ Charts under the slider: factory jobs and clothing stores (1986 to 2023), people
 | 1. 1821 to 1840 | Survey grid layer, terrain, lakes, treaty text | Ground, water, grid, first entries by section where the books give one | The surveyors' own 1831 plats, with trails, prairie edges and marsh |
 | 2. 1841 to 1869 | None. No county map between 1831 and 1880 is in hand | Settlements, mills, post offices as points | Roads, fields, buildings. Draw them pale or not at all |
 | 3. 1870 to 1899 | **1880 atlas, now in hand.** County map, 12 township maps at 2 inches to the mile, 13 town and village plans | Roads, owners, houses, schools, churches, mills, lakes, ditches, both railroads | The Wabash and Ashley, which came later |
-| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. The electric line and Valley Line routes. The far north strip is blank |
+| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. The exact electric line route. The Valley Line route is approximate. The far north strip is blank |
 | 5. 1945 to 1969 | Eight sheets dated 1959 to 1961 | The same, twenty years on | A strip north of Angola East |
 | 6. 1970 to 1999 | 1981 printings for the I-69 corridor only | The corridor, abandoned track, township counts | A county map or air photos. House and plat dates |
 | 7. 2000 to today | Today's layers and terrain | Today's woods, water, drains, structures | House and plat dates, warehouse and store opening dates |
@@ -152,7 +152,7 @@ School numbers were read at reduced size. Count them again when tracing.
 
 **C.** The strongest era before 1940. In 1880 there were 1,887 farms at about 96 acres, with 126,875 acres improved and 49,034 in woodland. *Gaps:* coal, freight and ice shipped from the stations.
 
-**D.** From 1900 to 1920 the county lost 12.2% of its people. Outside Angola it lost 18.1%, 13,078 down to 10,710. Farms fell 8.6%, and the average farm only grew from 95 to 102 acres. *Gaps:* plat dates for the lakes, cottage counts, routes of the two small lines.
+**D.** From 1900 to 1920 the county lost 12.2% of its people. Outside Angola it lost 18.1%, 13,078 down to 10,710. Farms fell 8.6%, and the average farm only grew from 95 to 102 acres. *Gaps:* plat dates for the lakes, cottage counts, the exact route of the electric line.
 
 **E.** Farms fell 43% from 1945 to 1969, while the county gained people. *Gaps:* factory opening dates, school consolidation, house plats.
 
@@ -247,7 +247,8 @@ The lake parks have no founding dates, so their rows start open and dashed. The 
 | Hamilton incorporated | 1914 or 1844 | Left open |
 | York post office opens | 1839 (Wikipedia, from a postal list), 6 November 1855 (1885 history) | Both shown |
 | Salem Center post office opens | Winter of 1848 to 1849, or 26 April 1852 | Both shown |
-| Order of the big stores in Angola | Spencer recalls Walmart's 2001 Supercenter first, then Meijer, then Menards. The yearly counts show one supercenter already open by March 2000 | Walmart 2001, no order given |
+| Order of the big stores in Angola | Settled. Spencer confirms Meijer came first, in 1999, and the yearly counts agree | Meijer 1999, Walmart Supercenter 2001, then Menards |
+| Where Berlien stood | The Valley Line map puts it nearly three miles farther west than the 1939 county map | The 1939 map |
 | Steubenville post office closes | 1932 (Wikipedia). That record may mix the two Steubenvilles | Marked for checking |
 | Valley Line reaches Columbia, Ohio | 1915 (state historical society). An AI summary Spencer sent says about 1908 | 1915 |
 | Herbert Bucklen's death | 1916 (state historical society), 1917 (Craig Berndt) | Both shown |
@@ -290,7 +291,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 - Any map of drains before 1940.
 - What lowered Cedar Lake, east of Fremont, between 1880 and 1939.
 - Copies of the 1831 survey plats, if the office holds them.
-- The route of the St. Joseph Valley Railway and the electric line, if drawn on any old road plan.
+- The exact route of the electric line, if drawn on any old road plan, and any plan that improves the Valley Line route.
 
 ### From Spencer
 - The older Angola community study, photographs and postcards, especially Paltytown, Fox Lake, Pleasant Lake and the 1950s lakes.

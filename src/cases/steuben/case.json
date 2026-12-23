@@ -506,7 +506,7 @@
         "kpc-valley2",
         "fwrailfan"
       ],
-      "note": "Paid for by Herbert E. Bucklen of Elkhart, who made his money from a patent salve and wanted to join the Chicago and Toledo electric lines. Only about nine miles, Elkhart to Bristol, were electric. In this county it ran steam and gas trains, with freight and passengers. The historical society gives his death as 1916, Berndt as 1917. The 1911 date is a lead. No grade stands out on the maps of 1939 to 1942, so the route is not traced.",
+      "note": "Paid for by Herbert E. Bucklen of Elkhart, who made his money from a patent salve and wanted to join the Chicago and Toledo electric lines. Only about nine miles, Elkhart to Bristol, were electric. In this county it ran steam and gas trains, with freight and passengers. The historical society gives his death as 1916, Berndt as 1917. The 1911 date is a lead. No grade stands out on the maps of 1939 to 1942. See valley_route for the path.",
       "source": "Indiana Historical Society; Berndt, Craig, quoted in KPC News; KPC News; The Fort Wayne Railfan forum"
     },
     "valley_debt": {
@@ -519,6 +519,125 @@
       ],
       "note": "Goshen Weekly News-Times, 8 February 1918, as quoted by KPC News. It called the railway \"an immensely costly plaything for the late Mr. Bucklen.\"",
       "source": "KPC News"
+    },
+    "valley_route": {
+      "label": "Path of the Valley Line through the county",
+      "value": "through Orland, past Lake Gage to Inverness, along the north side of Crooked Lake, over the north edge of Angola, then straight east through Berlien and North Metz to Ohio",
+      "status": "reported",
+      "date": "as drawn on a later map",
+      "refs": [
+        "bristol-baier"
+      ],
+      "note": "Traced from a small printed map and moved to fit Orland, Inverness and Berlien, so it is approximate. Lengths agree with the fare table, 4.7 miles traced against 5 for Orland to Inverness. The map sets Berlien nearly three miles too far west; the county map of 1939 is used for its place. Draw it see-through.",
+      "source": "Bristol, S",
+      "line": [
+        [
+          -85.18842,
+          41.72048
+        ],
+        [
+          -85.17164,
+          41.73061
+        ],
+        [
+          -85.14889,
+          41.72814
+        ],
+        [
+          -85.1373,
+          41.7265
+        ],
+        [
+          -85.12671,
+          41.72161
+        ],
+        [
+          -85.10656,
+          41.71081
+        ],
+        [
+          -85.09358,
+          41.70061
+        ],
+        [
+          -85.08074,
+          41.69247
+        ],
+        [
+          -85.06635,
+          41.68394
+        ],
+        [
+          -85.04561,
+          41.67908
+        ],
+        [
+          -85.03526,
+          41.67711
+        ],
+        [
+          -85.02462,
+          41.66395
+        ],
+        [
+          -85.00759,
+          41.65222
+        ],
+        [
+          -84.99712,
+          41.64541
+        ],
+        [
+          -84.98286,
+          41.64153
+        ],
+        [
+          -84.96991,
+          41.63841
+        ],
+        [
+          -84.84065,
+          41.63605
+        ],
+        [
+          -84.80741,
+          41.63542
+        ]
+      ]
+    },
+    "valley_fares": {
+      "label": "One-way fares from Elkhart",
+      "value": "Orland 47 miles, 95 cents; Inverness 52 miles, $1.05; Angola 59 miles, $1.20",
+      "status": "reported",
+      "date": "year not given",
+      "refs": [
+        "bristol-baier"
+      ],
+      "note": "About two cents a mile by this table. The sheet itself says fares averaged about 2 1/2 cents a mile and calls them rather high.",
+      "source": "Bristol, S"
+    },
+    "valley_angola": {
+      "label": "Two small railways in downtown Angola",
+      "value": "the Valley Line came down Wayne Street to the circle and looped by Gilmore, Martha and Maumee; the electric cars left the circle west on Maumee",
+      "status": "reported",
+      "date": "between 1907 and 1918",
+      "refs": [
+        "bristol-baier",
+        "kpc-valley2"
+      ],
+      "note": "The map also draws a track across the north edge of town that skips downtown. When each piece was built is not found.",
+      "source": "Bristol, S; KPC News"
+    },
+    "north_metz": {
+      "label": "North Metz",
+      "value": "a stop on the Valley Line, on or near the Metz road",
+      "status": "reported",
+      "date": "about 1915 to 1918",
+      "refs": [
+        "bristol-baier"
+      ],
+      "note": "About a mile and a half to two miles north of Metz, measured from the map, so approximate. The dates are inferred from the line reaching Columbia, Ohio, in 1915. Not on the maps of 1939 to 1942. Whether it had a depot is not found.",
+      "source": "Bristol, S"
     },
     "canada_southern": {
       "label": "Chicago & Canada Southern Railway",
@@ -922,7 +1041,7 @@
     },
     "big_box": {
       "label": "The big stores on the north side of Angola",
-      "value": "Walmart opened in 1991 and became a Supercenter in 2001; Meijer and Menards were built around the same years",
+      "value": "Walmart opened in 1991; Meijer in 1999; Walmart became a Supercenter in 2001; Menards came later, in the early 2000s",
       "status": "reported",
       "date": "1991 to about 2005",
       "refs": [
@@ -930,7 +1049,7 @@
         "kpc-walmart",
         "bluepages-walmart"
       ],
-      "note": "Walmart 2001 is from Spencer, and a community wiki gives 18 July 2001. Spencer recalls Meijer after Walmart, then Menards. The counts raise a question about that order. See big_box_counts.",
+      "note": "Meijer first, in 1999, is from Spencer, 23 December 2026, and corrects an earlier order. Walmart 2001 is from Spencer, and a community wiki gives 18 July 2001. The yearly counts fit this order. See big_box_counts.",
       "source": "Spencer Ferrier; KPC News; Bluepages (a community wiki)"
     },
     "big_box_counts": {
@@ -941,7 +1060,7 @@
       "refs": [
         "cbp"
       ],
-      "note": "The counts do not name stores. General store jobs went from 334 in March 1999 to 585 in March 2000 and 756 in March 2001, all before July 2001, so Walmart's expansion does not explain that rise. Meijer may have opened first, by early 2000. The home center fits Menards opening between March 2004 and March 2005. Both are inferred.",
+      "note": "The counts do not name stores. General store jobs went from 334 in March 1999 to 585 in March 2000 and 756 in March 2001. The first rise fits Meijer opening in 1999. The home center fits Menards opening between March 2004 and March 2005. Both matches are inferred.",
       "source": "US Bureau of the Census"
     },
     "ashley_warehouses": {
@@ -3463,6 +3582,9 @@
     "fwrailfan": {
       "text": "The Fort Wayne Railfan forum. \"Saint Joseph Valley Railway.\" http://fwarailfan.net/community/viewtopic.php?f=8&t=91. A lead, read only through a search summary."
     },
+    "bristol-baier": {
+      "text": "Bristol, S. F., and Wm. H. Baier. n.d. Map of the St. Joseph Valley Railway, with a fare table and a 1909 annual pass owned by Joe Galloway. Printed sheet, publication not yet known. Scan sent by Spencer Ferrier, 23 December 2026."
+    },
     "gnis": {
       "text": "US Geological Survey. Geographic Names Information System, Domestic Names, Indiana. https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip. Gives the official name and point for each place. It does not say when a place began."
     },
@@ -5494,6 +5616,18 @@
       "text": "Herbert Bucklen made a fortune selling salve. He spends it on a railway meant to join Chicago and Toledo, and it reaches Orland and Angola this year."
     },
     {
+      "year": 1908,
+      "scale": "community",
+      "place": "Angola",
+      "title": "Two railways at the circle",
+      "status": "reported",
+      "fact": "valley_angola",
+      "lead": false,
+      "chapter": "D",
+      "text": "The Valley Line runs down Wayne Street to the circle, and the electric cars leave it by Maumee. In these years downtown Angola has both.",
+      "when": "1907 to 1918"
+    },
+    {
       "year": 1915,
       "scale": "region",
       "place": "Columbia, Ohio",
@@ -5502,7 +5636,11 @@
       "fact": "valley_line",
       "lead": false,
       "chapter": "D",
-      "text": "The Valley Line reaches Columbia, just across the Ohio line. It never makes the link to Toledo."
+      "text": "The Valley Line reaches Columbia, just across the Ohio line. It never makes the link to Toledo. A stop on the way is called North Metz, a mile and a half or more from the village.",
+      "refs": [
+        "ihs-p0676",
+        "bristol-baier"
+      ]
     },
     {
       "year": 1918,
@@ -5739,12 +5877,12 @@
       "fact": "big_box",
       "lead": false,
       "chapter": "G",
-      "text": "Walmart grows into a Supercenter on the north side of Angola. Meijer and Menards are built in the same few years. The county has 237 shops of all kinds in 1998 and 153 in 2023.",
+      "text": "Meijer opens first, in 1999. Walmart grows into a Supercenter in 2001, and Menards follows. The county has 237 shops of all kinds in 1998 and 153 in 2023.",
       "refs": [
         "ferrier-1223",
         "cbp"
       ],
-      "when": "about 2000 to 2005"
+      "when": "1999 to about 2005"
     },
     {
       "year": 2007,
@@ -6225,7 +6363,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 55. No moment is marked as a lead.",
+    "Moments went from 19 to 56. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame."
   ],
