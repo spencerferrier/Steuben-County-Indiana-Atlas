@@ -1,6 +1,6 @@
 # Steuben County: the weakest eras
 
-For Spencer, December 22, 2026. Weakest first. Links and office lists are in `steuben-research-list.md`.
+For Spencer. Updated December 23, 2026. Weakest first. Links and office lists are in `steuben-research-list.md`.
 
 | Rank | Era | What is solid | What is missing |
 |---|---|---|---|
@@ -16,7 +16,7 @@ The strong ones are 1870 to 1899, because of the 1880 atlas, and 1945 to 1969, b
 
 **Tonight**
 1. **The Fremont outlets.** Year opened, the first four stores, the best year, and when stores began to leave. The name Valley Outlet Center was in use by July 1993.
-2. **The big store of about 2000.** Jobs in general stores jump from 334 in 1999 to 756 in 2001. Was that Walmart becoming a Supercenter? Was there a Kmart or another store before it, and where?
+2. **The big stores on the north side of Angola.** You gave Walmart's Supercenter in 2001, then Meijer, then Menards. The federal counts show one supercenter already open by March 2000, so Meijer may have come first. Menards looks like 2004 or early 2005. An opening ad or news story for Meijer would settle it. Did a Kmart or another big store come before them?
 3. **What you remember.** The plants people worked at, the shops that left the square in Angola, and which lakes turned year-round first. A rough year is fine.
 
 **Tomorrow**

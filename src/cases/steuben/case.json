@@ -908,16 +908,28 @@
       "source": "KPC News; Spencer Ferrier; US Geological Survey"
     },
     "big_box": {
-      "label": "Jobs in general merchandise stores",
-      "value": "334 in 1999, 756 in 2001",
-      "status": "documented",
-      "date": "1999 to 2001",
+      "label": "The big stores on the north side of Angola",
+      "value": "Walmart opened in 1991 and became a Supercenter in 2001; Meijer and Menards were built around the same years",
+      "status": "reported",
+      "date": "1991 to about 2005",
       "refs": [
-        "cbp",
-        "ferrier-1222"
+        "ferrier-1223",
+        "kpc-walmart",
+        "bluepages-walmart"
       ],
-      "note": "The jump fits a very large store opening about 2000. Which store is not found. Spencer reports that retail moved to big box stores.",
-      "source": "US Bureau of the Census; Spencer Ferrier"
+      "note": "Walmart 2001 is from Spencer, and a community wiki gives 18 July 2001. Spencer recalls Meijer after Walmart, then Menards. The counts raise a question about that order. See big_box_counts.",
+      "source": "Spencer Ferrier; KPC News; Bluepages (a community wiki)"
+    },
+    "big_box_counts": {
+      "label": "Large stores in the yearly counts",
+      "value": "one supercenter with 250 to 499 workers by March 2000 and two by March 2003; one home center with 100 to 249 workers by March 2005",
+      "status": "documented",
+      "date": "2000 to 2005",
+      "refs": [
+        "cbp"
+      ],
+      "note": "The counts do not name stores. General store jobs went from 334 in March 1999 to 585 in March 2000 and 756 in March 2001, all before July 2001, so Walmart's expansion does not explain that rise. Meijer may have opened first, by early 2000. The home center fits Menards opening between March 2004 and March 2005. Both are inferred.",
+      "source": "US Bureau of the Census"
     },
     "ashley_warehouses": {
       "label": "Warehouses at Ashley",
@@ -3485,6 +3497,15 @@
     },
     "ashley-dc": {
       "text": "Area Development. 19 January 2011. \"Family Dollar, Ashley, Indiana.\" https://www.areadevelopment.com/newsitems/1-19-2011/family-dollar-ashley-indiana11928.shtml; Trade & Industry Development. 28 February 2011. \"Ashley Lands Second New Distribution Center in Weeks.\" Both read only through search summaries."
+    },
+    "kpc-walmart": {
+      "text": "KPC News. 2010. \"Angola Walmart Reopens.\" https://www.kpcnews.com/article_2921543d-02fb-5e75-b2c1-d2d5b6f670bc.html. Read only through a search summary."
+    },
+    "bluepages-walmart": {
+      "text": "Bluepages (a community wiki). \"Walmart Supercenter 1709.\" https://bluepages.miraheze.org/wiki/Walmart_Supercenter_1709. A lead, read only through a search summary."
+    },
+    "ferrier-1223": {
+      "text": "Spencer Ferrier. Personal communication, 22 to 23 December 2026. Local knowledge of Steuben County."
     }
   },
   "communities": [
@@ -5663,15 +5684,19 @@
     },
     {
       "year": 2001,
-      "scale": "county",
-      "place": "county",
-      "title": "Shopping moves to big stores",
-      "status": "documented",
+      "scale": "community",
+      "place": "Angola",
+      "title": "Shopping moves to the north side",
+      "status": "reported",
       "fact": "big_box",
       "lead": false,
       "chapter": "G",
-      "text": "Jobs in general stores more than double in two years, from 334 to 756. The county has 237 shops of all kinds in 1998 and 153 in 2023.",
-      "when": "1999 to 2001"
+      "text": "Walmart grows into a Supercenter on the north side of Angola. Meijer and Menards are built in the same few years. The county has 237 shops of all kinds in 1998 and 153 in 2023.",
+      "refs": [
+        "ferrier-1223",
+        "cbp"
+      ],
+      "when": "about 2000 to 2005"
     },
     {
       "year": 2007,
@@ -6204,7 +6229,7 @@
     },
     {
       "key": "F",
-      "name": "Second homes and new plants",
+      "name": "Lake homes and factory work",
       "slider_year": 1985,
       "span": [
         1970,

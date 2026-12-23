@@ -50,7 +50,7 @@ The lakes keep filling. In 1925 county people give the state a park on Lake Jame
 There are 1,552 farms in 1945 and 892 in 1969. The county gains people as the farms go. The Toll Road opens across the north in 1956, partly over ground drawn as marsh and fields in 1939. The Dewey School, near today's interchange, is on the older map and not on the newer one. At Clear Lake, the west bay goes from marsh to dug channels lined with cottages. I-69 arrives in 1967.
 *Leads on: a lake that was a day's trip is now a place to keep a second house.*
 
-### Chapter 6. Lakers, plants and outlets, 1970 to 1999
+### Chapter 6. Lake homes and factory work, 1970 to 1999
 *Map: the 1981 printings near I-69, the lake townships filling, plants and outlets at the interchanges.*
 
 Two economies grow side by side. One belongs to the lakes and the people known here as lakers. Every township gains people between 1970 and 2000, and Jamestown Township nearly doubles in the 1970s. The other belongs to the highways. Factory jobs climb from 4,482 in 1986 to 7,890 in 1999, the highest year from 1986 to 2023. Near Fremont, where the Toll Road meets I-69, outlet stores go from four to 55.
@@ -61,7 +61,7 @@ The older lines are pulled up at the same time. The track south of Pleasant Lake
 ### Chapter 7. What crosses now, 2000 to today
 *Map: homes, lakes, plants and farms today, with the older lines showing through.*
 
-The turn is sharp. Factory jobs fall from 7,890 in 1999 to 3,605 in 2010. By 2023 they are at 4,463, almost exactly where they stood in 1986. Clothing stores trace the outlets' rise and fall, 18 in 1986, 49 in 1998 and 18 again in 2023. Shopping moves to big stores. Warehouses are announced at Ashley in 2011, just over the county line.
+The turn is sharp. Factory jobs fall from 7,890 in 1999 to 3,605 in 2010. By 2023 they are at 4,463, almost exactly where they stood in 1986. Clothing stores trace the outlets' rise and fall, 18 in 1986, 49 in 1998 and 18 again in 2023. Shopping moves to the north side of Angola, where Walmart becomes a Supercenter in 2001 and Meijer and Menards are built in the same few years. Warehouses are announced at Ashley in 2011, just over the county line.
 
 People stop spreading out too. The county adds only 1,221 in twenty years. Pleasant Township, which holds Angola, gains 1,112 and six townships lose people. By 2020 six homes in ten in Clear Lake Township have no year-round household, against one in ten in Richland, away from the lakes. The 1,956 farms of 1900 are 461.
 
@@ -141,7 +141,7 @@ School numbers were read at reduced size. Count them again when tracing.
 | C Rail, grain and sheep | 1883 | 1870 to 1899 | People peak at the 1900 census |
 | D Lakes and leaving | 1920 | 1900 to 1944 | Twenty years of loss, then recovery |
 | E Highways and fewer farms | 1959 | 1945 to 1969 | Farm loss speeds up from 1945, not from 1956 |
-| F Second homes and new plants | 1985 | 1970 to 1999 | The lake townships take off in the 1970s, every township grows, and factory jobs climb to their peak in 1999 |
+| F Lake homes and factory work | 1985 | 1970 to 1999 | The lake townships take off in the 1970s, every township grows, and factory jobs climb to their peak in 1999 |
 | G Corridors | 2026 | 2000 to today | Growth slows from 13,055 people in thirty years to 1,221 in twenty, nearly all of it around Angola. Factory jobs more than halve by 2010 |
 
 **A.** Both treaties are now read from their texts. The position of the line on the ground is inferred. *Gaps:* the 1831 survey notes, Royce's map sheet, and a Potawatomi account of this county in particular.
@@ -245,6 +245,7 @@ The lake parks have no founding dates, so their rows start open and dashed. The 
 | Hamilton incorporated | 1914 or 1844 | Left open |
 | York post office opens | 1839 (Wikipedia, from a postal list), 6 November 1855 (1885 history) | Both shown |
 | Salem Center post office opens | Winter of 1848 to 1849, or 26 April 1852 | Both shown |
+| Order of the big stores in Angola | Spencer recalls Walmart's 2001 Supercenter first, then Meijer, then Menards. The yearly counts show one supercenter already open by March 2000 | Walmart 2001, no order given |
 | Steubenville post office closes | 1932 (Wikipedia). That record may mix the two Steubenvilles | Marked for checking |
 | Last electric car | 8 September or 15 October 1918 | 1918 |
 | I-69 finished | November 1967 (Metz file), January 1968 link to Michigan | 1967 |
