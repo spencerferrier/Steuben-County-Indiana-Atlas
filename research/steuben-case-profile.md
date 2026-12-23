@@ -53,7 +53,7 @@ There are 1,552 farms in 1945 and 892 in 1969. The county gains people as the fa
 ### Chapter 6. Lakers, plants and outlets, 1970 to 1999
 *Map: the 1981 printings near I-69, the lake townships filling, plants and outlets at the interchanges.*
 
-Two economies grow side by side. One belongs to the lakes and the people known here as lakers. Every township gains people between 1970 and 2000, and Jamestown Township nearly doubles in the 1970s. The other belongs to the highways. Factory jobs climb from 4,482 in 1986 to 7,890 in 1999, the most on record. Near Fremont, where the Toll Road meets I-69, outlet stores go from four to 55.
+Two economies grow side by side. One belongs to the lakes and the people known here as lakers. Every township gains people between 1970 and 2000, and Jamestown Township nearly doubles in the 1970s. The other belongs to the highways. Factory jobs climb from 4,482 in 1986 to 7,890 in 1999, the highest year from 1986 to 2023. Near Fremont, where the Toll Road meets I-69, outlet stores go from four to 55.
 
 The older lines are pulled up at the same time. The track south of Pleasant Lake goes in 1973 and the Wabash west of Ashley in 1985. Farms fall from 782 in 1974 to 500 in 1992.
 *Leads on: a county that lives by access learns what happens when the traffic changes.*
