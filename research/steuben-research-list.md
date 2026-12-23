@@ -26,31 +26,28 @@ The Indiana State Library has scanned these. The site turns away automated reade
 ### 1. The Angola newspapers
 **Where:** INSPIRE, the state's free library site for Indiana residents, then its Newspapers.com link. It carries the *Steuben Republican* (1860 to 1964) and the *Angola Herald* (to 1963).
 
-Your findings of 23 December answered most of the first list. They are saved in `steuben-newspaper-findings.md`. What is left:
+Your updated findings of 23 December answered nearly all of it. They are saved in `steuben-newspaper-findings.md`. What is left:
 
-| Search for | Years | It would settle |
+| Look for | Where | It would settle |
 |---|---|---|
-| "Cedar Lake" with ditch or drain | 1870 to 1889 | Who drained the lake |
-| "Fort Wayne Water Power Company" with Fish Lake or Hamilton | 1885 to 1900 | Whether the city's reservoir was ever used, and who owned the lake after |
-| "Shrimplin ditch" or "Pigeon Creek" with dredge | 1901 to 1905 | Whose land was drained, who paid, and any map |
-| "Lake James" electric cars | September to November 1918, and 1922 | The last car and the Paltytown sale |
-| "post office discontinued," with Page, Gage or Crooked Creek | 1902 and 1903 | Whether the mail routes closed the village offices |
-| "refrigerator factory" | 1906 to 1910 | The stock sale that failed in Angola |
-| Pleasant Lake, ice houses and cars | January and February, 1890 to 1915 | How much ice left, and for whom |
-| "Toll Road" with farm, right of way or appraisers | 1953 to 1956 | Whose ground it took, in general terms |
+| Who asked for the first Cedar Lake drain, 1880 to 1889 | Commissioners' ditch records | Who drained the lake |
+| The Shrimplin assessment list and map | County Drainage Board | Whose land was drained, and who paid |
+| Hamilton Lake deeds, 1889 to 1916 | County Recorder | Who bought the lake from the failed company |
+| The refrigerator company's name, 1907 to 1909 | *Steuben Republican*, or the Angola fire insurance maps | The stock sale that failed |
+| Post offices at Page, Gage and Crooked Creek, 1902 and 1903 | *Postal Bulletin* | Whether the mail routes closed them |
 
 **The 1915 Valley Line timetable** at the Indiana Historical Society, collection P 0676, should list every stop. That is the next best single find.
 
 ### 2. The 1912 county atlas
 **What:** Harvey Morley, *Atlas of Steuben County*. It was made while both small railways were running.
-**Where:** Ancestry, in "U.S., Indexed County Land Ownership Maps, 1860-1918." Your library may offer Ancestry in the building. Morley's 1954 county history reprints the atlas.
+**Where:** Ancestry, in "U.S., Indexed County Land Ownership Maps, 1860-1918." Your library may offer Ancestry in the building.
 **Look for:** both railway lines, named lake plats, schools and post offices. All twelve township pages if you can. If not, start with Pleasant, Jamestown, Scott, Millgrove and Otsego.
 
 ### 3. Your own boxes
 - Done: Newell Sims, *A Hoosier Village* (1912), the Aton study. Anything you wrote for Aton Revisited would still help.
 - Craig Berndt's book on the Lake James railway, if the library has it. It may map the whole line and the Paltytown grounds. For it Berndt used deed records at the Recorder and air photos at the Surveyor. In 2021 the news story said a second book, on the Valley Line, was nearly done.
 - Photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, and any lake before 1970. A guess at the year helps.
-- Morley's 1954 history, or any county plat book from the 1960s to the 1990s.
+- Any county plat book from the 1960s to the 1990s. Morley's 1955 history is done. It is free on the Internet Archive.
 
 ### 4. What you already know
 Answer in a line or two, with a rough year. I'll record each one as reported, from you, until a document backs it up.
@@ -76,13 +73,12 @@ Answer in a line or two, with a rough year. I'll record each one as reported, fr
 **Look for:** the plat image for each one, with its marsh, prairie, trails and lake outlines. Twelve sheets in all. Start with 37 North, 13 East, which is Angola.
 
 ### 6. Post office dates
-**Where:** postalhistory.com, Indiana, Steuben County.
-**Look for:** a screenshot of the whole county list, with opening and closing years. It would check seven closings and fill in Jamestown, Helmer, York and Steubenville.
+Done, thank you.
 
 ## When the offices are open
 
 ### 7. County Recorder
-- The first plat on each lake, with its recording date: James, Crooked, Clear, Hamilton, Gage, George, Jimmerson, Long, Big Turkey and Fox.
+- Lake James first: the recording date of every plat. Then the first plats on Jimmerson, Long, Big Turkey and Fox. The first ones on Crooked, Clear, Hamilton, Gage and George are found.
 - Then the named parks: Penn Park, Island Park, Forest Park, Russels Point, Oakwood, Circle Park, Fountain Park, Clarks Landing, Ravinia Oaks, Cold Springs, Wildwood, Westview, Meadow Shores Park, Moonlight, Panama and Glen Eden.
 - Subdivisions around Angola since 1945. A printed index of plats with dates would answer all three.
 - Railroad right-of-way deeds: 1872 to 1874 and 1891 to 1893 across the south, and 1903 to 1904 between Angola and Lake James. The last set would prove the electric line's route.

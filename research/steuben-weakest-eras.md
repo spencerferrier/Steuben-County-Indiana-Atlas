@@ -5,8 +5,8 @@ For Spencer. Updated December 23, 2026. Weakest first. Links and office lists ar
 | Rank | Era | What is solid | What is missing |
 |---|---|---|---|
 | 1 | 1970 to 1999 | People, farms, and jobs by year from 1986 | Any county map, and nearly every date on the ground |
-| 2 | 1841 to 1869 | Town, mill and post office dates | Any county map. Roads, sawmills, what was shipped |
-| 3 | 1900 to 1938 | People, farms, the main railway dates | Where the two small railways ran, and when the lake lots were platted |
+| 2 | 1841 to 1869 | Town, mill and post office dates. The 1876 map as a near guide | Which roads were open before 1870. Sawmills, what was shipped |
+| 3 | 1900 to 1938 | People, farms, the main railway dates, where the Valley Line ran, the first plat on most big lakes | Proof of the electric line's route, and the rest of the lake plats |
 | 4 | 2000 to today | People, homes, farms, jobs | Opening and closing dates for stores, plants and warehouses |
 | 5 | 1821 to 1840 | Treaties, first settlers, first land entry | The 1831 survey plats. The Potawatomi account waits for your conversations with the bands |
 
@@ -27,7 +27,7 @@ The strong ones are 1870 to 1899, because of the 1880 atlas, and 1945 to 1969, b
 
 ## 2. The years 1841 to 1869
 
-1. **Any county map from before 1880.** Try the 1876 illustrated atlas of Indiana by Baskin, Forster & Company, which has county maps. It is six years after the railroad, but its roads would mostly be older.
+1. **Done, thank you.** Your "1870 map" is from the 1876 atlas of Indiana. It is in hand at full size, with four town plans. Any map from before 1870 would still be new.
 2. **Road records.** The county commissioners' minutes record each road as it was opened. The Auditor or Clerk may hold them. The road from Fremont toward Coldwater and Toledo, and the roads out of Angola, matter most.
 3. **Mills.** The federal industry schedules of 1850, 1860 and 1870 list mills with their power, workers and output. Ancestry has many of them under non-population schedules.
 4. **The newspaper from 1860.** The *Steuben Republican* for wheat, wool, lumber, stage lines and mail routes.

@@ -1,145 +1,185 @@
-# Steuben County: findings on the eight newspaper questions
+# Steuben County: findings on the newspaper questions
 
-Searched 23 December 2026. Labels match the case file: documented, reported, inferred, not found.
+Updated 23 December 2026. Replaces the earlier version of this note. Labels match the case file: documented, reported, inferred, not found.
 
-**Limit on this pass.** The Steuben Republican (1860-1964) and Angola Herald (1910-1963) are digitized on Newspapers.com and reachable through INSPIRE for Indiana residents. Newspapers.com refuses automated visits, so the papers themselves were not searched. Newspaper items below come from search excerpts or from later writers who quoted the papers. Nothing here has been checked against a page image.
+## Limits
+
+- The Steuben Republican and Angola Herald were not searched. They are on Newspapers.com, which refuses automated visits. Hoosier State Chronicles would not load past its security check.
+- What was searched instead: the Internet Archive, which holds 10,323 issues tagged Fort Wayne Sentinel, plus the 1955 county history, the 1920 regional history, and *A Hoosier Village* (1912).
+- The 1955 history is local memory, written 35 to 70 years after most of these events. Treat it as reported, not documented.
 
 ## Summary
 
 | Question | Result |
 |---|---|
-| Lake James electric line | Stops, last day and sale sequence found. Bank by Center Lake not proven |
-| St. Joseph Valley stops | Berlien Station located. Inverness supported. Ellis not found |
-| Rural mail and post offices | 12 closures, not 7. Timing fits rural delivery. Cause still inferred |
-| Cedar Lake | Drained before summer 1889, earlier than the 1903 dredging |
-| Toll Road land | Not found |
-| Lake plats | Clear Lake about 1890, Lake James 1895. Hamilton and Crooked not found |
-| One-room schools | Partial: 1919 to 1943 |
-| Pleasant Lake ice | Destination and operators found. Tonnage and dates not found |
+| Who drained Cedar Lake | County drain work about 1885 or before. Gone by summer 1889. Names of the first petitioners not found |
+| Hamilton Lake reservoir | Bought by 1889, no evidence it was ever used. In foreclosure 1900. Next owners partly traced |
+| Shrimplin ditch | Contractor, engineer, route and method found. Assessment roll and map not found |
+| Lake James cars | Abandonment granted for 15 October 1918. 1922 sale has no new detail |
+| Post offices | Rural delivery named as the cause by a 1920 history. No order found for Page, Gage or Crooked Creek |
+| Refrigerator factory | Scale and outcome found. Company name not found |
+| Pleasant Lake ice | Buyer found: Moran of Fort Wayne. Quantity not found |
+| Toll Road land | Route found on a 1955 surveyor's map: five townships |
 
-## 1. Lake James electric line
+## 1. Cedar Lake
 
-- Stops: Hotel Hendry, the Fort Wayne & Jackson crossing, C.R. 100 North, C.R. 200 North, Lake James. Reported (KPC on Craig Berndt).
-- Route: down the middle of Maumee Street, across the Fort Wayne & Jackson, then northwest. 3.9 miles. Reported (KPC).
-- First regular service: 14 July 1904. Reported (Wikipedia, citing Electric Railway Historical Society Bulletin 15, p. 32).
-- Last day, sources conflict:
-  - 15 October 1918, last regularly scheduled trip (Wikipedia, citing Bulletin 15, p. 34).
-  - 1918 season given as 1 May to 8 September (KPC on Berndt).
-  - Check the Republican for September to November 1918.
-- Dismantled and properties sold 1919. Reported (same bulletin, p. 34). KPC gives $10,000 for the resort and three miles of rail.
-- Resort sale. The dates look like separate events, not a contradiction:
-  - 1919: company sells after abandonment.
-  - 1922: Paltytown properties sold (Wikipedia, citing Somers and Cupp, A History of Lake James, 2011, p. 35).
-  - 1928: church group agrees to buy (Wikipedia).
-  - 1929: date the Lake James Christian Assembly gives on its own site, with an $800 personal loan for the down payment and twelve men signing the mortgage.
-- Bank by Center Lake: not proven. No source read names Center Lake on the route. Berndt says roadbed survives, and points to a fence row at C.R. 100 North. Caution: Dryer found Center Lake already cut down by ditching in 1889, so a bank there could be drainage work.
-- Citation warning: Wikipedia dates Bulletin 15 to 1914, but the bulletin describes 1918 and 1919. The year is wrong. Find the bulletin before citing it.
+- About 1885 or before, the Pigeon Creek water course became an established drain. Contracts were let to dig it deeper and wider, by hand and with horses and scrapers. It did not give a proper outlet. Reported (1955 history, p. 43).
+- By summer 1889 most of the lake had been drawn off by artificial drainage, leaving a floating bog meadow. Documented (Dryer, pp. 116, 125).
+- Reading: the 1880s county drain most likely emptied the lake, and the 1902 to 1904 dredge finished the work. Inferred.
+- Conflict: Lee Duguid's family history says the big ditch of the 1890s and early 1900s made the lake disappear. Dryer saw it in 1889, so his account carries more weight.
+- Still to find: the petitioners. Look in Commissioners' ditch records for 1880 to 1889.
 
-## 2. St. Joseph Valley stops
+## 2. Shrimplin ditch (Pigeon Creek)
 
-- Berlien Station: south side of C.R. 50, a little over half a mile west of C.R. 600. The railroad bought 4.22 acres from Jonathan Berlien and built a station, grain elevator and stock pens. The station was not at the platted village. Reported (Fort Wayne Railfan forum, working from railroad plat maps, read in excerpt).
-- Track is said to have reached Berlien in 1911 and was extended to Columbia, Ohio in 1915. Reported (forum; Indiana Historical Society for 1915).
-- Inverness: the Republican of 12 August 1914 has Angola Sunday school scholars going to Inverness and returning on the Valley Line. Supports a stop there. Inferred, from damaged machine-read text.
-- Ellis: not found.
-- Best next source: Indiana Historical Society collection P 0676 holds 1908 and 1915 timetables. The 1915 one should list every stop.
+- Petition by George Shrimplin and others, Steuben Circuit Court, 1901. Route: south side of Cedar Lake, Pigeon Lake, Pleasant Lake, Golden Lake, Flint, Mongo. Reported (1955 history, p. 43).
+- Contractor: Hugh Harding. Engineer, later superintendent: Thomas P. French.
+- Two dredge boats. The history says digging began fall 1902. KPC, citing the Republican, says February and March 1903. Finished fall 1904.
+- The northern boat sank for two weeks in summer 1903, half a mile east of Scott Center school.
+- Land drained: mostly Scott Township, the "Great Swamp." Several thousand acres reclaimed. Pigeon Lake fell five feet.
+- Who paid: landowners, through assessments of benefits. KPC puts construction at about 42 percent of estimated benefits.
+- Sims (1912, p. 109) says the county ditch law, which could compel neighbors to join, was unpopular. Useful for contestation out.
+- Not found: the assessment roll and the map. The Steuben County Drainage Board still maintains this as the George Shrimplin Regulated Drain, so ask there first.
 
-## 3. Rural mail and post offices
+## 3. Hamilton Lake and the Fort Wayne Water Power Company
 
-First rural routes in the county. Documented (USPS table, read from the page):
+- 1837: a dam raised the lake nine feet and joined three lakes. Reported (US Fish Commission; 1955 history).
+- August 1888: company organized. By 1889 it owned Fish Lake and Ball's Lake, planning to use them as reservoirs for Fort Wayne, forty miles away. Documented (Dryer, p. 129).
+- July 1889: telephone line being extended to Hamilton for the company. Documented (Sentinel, 18 July 1889).
+- April 1890: the Fort Wayne plant "proven a failure" after repeated tests, with about $40,000 spent. Documented (Sentinel, 17 April 1890).
+- 1 December 1899: stockholder George A. Wilbur sues. 29 May 1900: Fort Wayne Trust Company named receiver.
+- August 1900: American Trust Company sues for $300,000. Property listed: feeder canal, power plant, and 800 acres in Steuben County embracing Hamilton Lake, the grist mill, dam, water power and houses. Checked on the page scan (Sentinel, 31 August 1900, p. 6).
+- 1908: a new company of the same name, tied to the Fort Wayne & Wabash Valley Traction lines, had bought the feeder canal and other property. Whether the lake came with it is not stated (Electrical World, 25 July 1908).
+- Later: Girt L. Gnagy and Dr. Frank Cameron bought the water power and made electricity. The State Highway Department took over the water rights when State Road 1 was built. Reported (1955 history, p. 129).
+- 30 September 1916: Steuben Circuit Court set the lake level after a dispute between property owners and mill owners (Order Book 41, p. 530).
+- Was the reservoir ever used? No evidence found that Hamilton water was ever sent. Inferred: planned and wired, but the plant failed first.
+- Still open: the deed out of receivership, about 1901 to 1910. The recorder will have it.
+- Why it matters: city capital held a whole lake as standby power. This is strong evidence for St4 and St6.
 
-| Office | First rural route |
+## 4. Lake James electric line
+
+- Abandonment was petitioned in 1918, granted, and took place 15 October 1918. Reported (Electric Railways of Indiana, vol. 3, 1960).
+- This explains the two dates: cars may have stopped 8 September, the end date KPC gives for the season, and the line legally ended 15 October. Inferred.
+- Built by Charles Pilliod Sr. and financed by the Kinney bank. The National Mills supplied power. Reported (1955 history, p. 186).
+- The town end moved: public square, then Stiefel's corner, then the Methodist Church corner.
+- Sidings: Berndt believes there were some. The 1960 book says none.
+- Sims says the idea came from men in a neighboring city (1912, p. 174).
+- "Palty-town" was in use as a lake club name from about 1895, before the railway (Sims, Table XXIII, p. 117).
+- 1922 sale: no new detail. The dance hall outlived the line. Tri-State seniors danced there in May 1926.
+- Resort sale sequence, from the first round: properties sold 1919, Paltytown sold 1922, church group agreed to buy 1928, and the Christian Assembly dates its purchase to 1929.
+- Center Lake: the 1955 map puts the Center Lakes just northwest of Angola, toward Lake James, so the bank could be the line. Still not proven. Dryer found that lake shrunk by ditching in 1889.
+
+## 5. Post offices and rural mail
+
+First rural routes. Documented (USPS): Pleasant Lake 2 October 1899; Angola 1 September 1900; Fremont and Hudson 15 October 1900; Hamilton 1 October 1901; Helmer 1 November 1902; Ashley and Ray 2 November 1903.
+
+Closed. Reported (Jim Forte list): Oufa and Turkeycreek 1900; Gage 1902; Clear Lake, Crooked Creek, Ellis, Page and Salem Center 1903; Alvarado 1904; Nevada Mills 1905; Flint and York 1907. Twelve in all.
+
+- Cause: the 1920 History of Northeast Indiana (p. 255) says rural delivery replaced "scores of small offices" in Steuben County. Reported.
+- Salem fits: the office closed in 1903, and the 1955 history says the rural route from Helmer began in 1904.
+- Not found: the order for Page, Gage or Crooked Creek. The Postal Bulletin has them.
+- Conflicts to check: Metz (Forte: closed 1934, reopened 1943-44; case file: closed 1943). Ray (Forte: 1960; Duguid: contract office closing 1 September 1987).
+
+## 6. The refrigerator factory
+
+- All from Sims (1912, pp. 35, 41, 79). Reported, by a writer close to the event.
+- 1906: Angola raised $50,000 to bring the east-west railroad.
+- The Commercial Club followed, with about 350 members.
+- It brought in a refrigerator plant from a distant city. About 500 citizens bought $70,000 of stock.
+- Buildings went up and more than 600 people came to a "Big Booster Banquet." The company was bankrupt and the plant never ran.
+- Date: about 1907 to 1909. Inferred.
+- Company name: not found. A May 1908 receiver story that looked like a match is about an Elkhart automobile company. Do not use it.
+- Next: Sanborn fire maps of Angola, which name factories. One exists for 1907.
+
+## 7. Pleasant Lake ice
+
+- J. T. and Steven Ransburg built an ice house on the east end of Long Lake and supplied Pleasant Lake and Fort Wayne. Fort Wayne wagons advertised Pleasant Lake ice. Reported (1955 history).
+- Moran and Company of Fort Wayne then built four very large ice houses and shipped to Fort Wayne for many years, until artificial ice ended it.
+- August 1911: the Moran Artificial Ice Company still drew on its Pleasant Lake houses when its plant was overtaxed. Documented (Sentinel, 12 August 1911).
+- Ice up to 22 inches thick on Long Lake.
+- Quantity: not found. Freight records of the Lake Shore road would show it.
+
+## 8. Toll Road
+
+- Route: County Surveyor Don Gilbert's map, 1955 history, p. 442. It crosses Millgrove, Jamestown, Fremont, Scott and York Townships, from north of Orland to the Ohio line near U.S. 20. Documented.
+- Whose ground: mostly privately owned farm tracts, read by eye from the township owner maps that follow it, pp. 443 to 450. Inferred. Owners' names are there but should stay off the public page.
+- Width: 300 feet. Reported (1955 history).
+- The map marks where the road goes over or under local roads, and puts a question mark where "no structure planned." About five local roads carry the mark, all in Millgrove and Jamestown. These may be roads that were cut. Good evidence for St6.
+- One deed, for 7.4 acres in section 33, Fremont Township, was first rejected because the state had left out the section, township and range.
+- Not found: prices, appraisers or court cases.
+
+## 9. Lake plats (earlier question, now mostly answered)
+
+| Lake | First plats |
 |---|---|
-| Pleasant Lake | 2 October 1899 |
-| Angola | 1 September 1900 |
-| Fremont | 15 October 1900 |
-| Hudson | 15 October 1900 |
-| Hamilton | 1 October 1901 |
-| Helmer | 1 November 1902 |
-| Ashley | 2 November 1903 |
-| Ray | 2 November 1903 |
+| Lake George | Spring Bank, 1888 or 1889 |
+| Clear Lake | Oakwood, about 1890 |
+| Hamilton Lake | Cold Springs, 1895; the Island, 1913; Penn Park, 1916, 89 lots |
+| Lake James | Part of Spring Point, 1895 |
+| Lake Gage | Oak Dale, 1905; South Side, 1924 |
+| Crooked Lake | Not found |
 
-Orland and Metz are not in the table, which stops at the end of 1904.
+Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 
-Offices that closed. Reported (Jim Forte post office list):
+## 10. Schools (earlier question, now mostly answered)
 
-| Closed | Offices |
+| Township | Consolidated |
 |---|---|
-| 1900 | Oufa, Turkeycreek |
-| 1902 | Gage |
-| 1903 | Clear Lake, Crooked Creek, Ellis, Page, Salem Center |
-| 1904 | Alvarado |
-| 1905 | Nevada Mills |
-| 1907 | Flint, York |
+| Jackson (Flint) | 1909, nine schools into one, four buses |
+| Millgrove (Orland) | New building 1909, grades joined within a few years |
+| Salem | High school 1911; township building 1926 |
+| Fremont | Joint town and township building 1912 |
+| Steuben (Pleasant Lake) | 1914 |
+| York and Richland (Metz) | 1915 |
+| Scott | February 1918 |
+| Jamestown, Clear Lake | Sent pupils elsewhere |
+| Pleasant, Otsego | No date found |
 
-- That is 12 closures, all after rural delivery began in the county. Five fall in 1903.
-- Cause: inferred, not documented. The Postal Bulletin order for each closing would say where the mail went. The Postal Bulletins site did not load.
-- Forte shows Clear Lake, Nevada Mills and York with breaks in service, so their closing years need a check.
-- Conflict with the case file: Forte lists Metz as 1849-1934, reopened 1943-1944, then a rural station 1957-1959. The case file says the office closed in 1943.
+- Reported (1955 history). Collins School, Jamestown, lasted to 1943.
+- Conflict: the case file dates Metz consolidation to 1919. The 1955 history says 1915.
 
-## 4. Cedar Lake
+## 11. What A Hoosier Village adds (Sims, 1912)
 
-- By summer 1889 it was already gone. Charles Dryer surveyed the county's lakes that summer and found most of the water drawn off by artificial drainage, with a floating bog meadow left. Documented (Dryer, Report upon the Geology of Steuben County, pp. 116, 125).
-- So the 1903 dredge did not make the marsh. It deepened a drainage already under way.
-- 1901: George Shrimplin and others petitioned to make Pigeon Creek a regulated drain from Cedar Lake to Mongo. Bid accepted 1902. Dredging ran February or March 1903 to October 1904. Reported (KPC, citing the Republican of 29 October 1902 and 7 January 1903).
-- Later pasture. Ducks Unlimited helped buy it in 1989. Now the 400-acre Cedar Swamp Wetland Conservation Area.
-- Still open: who dug the first ditch, and when. Search 1870 to 1889, not 1880 to 1939.
-- Same report: Center, Loon, Tamarack and Silver Lakes were lowered or shrunk by drainage by 1889, and Clear Lake slightly.
-- For the drainage ledger: Hogback Lake fell from 307 to 146 acres. A 2014 watershed plan estimates 38,700 acres of historic wetland in the Pigeon Creek watershed, with about 20,700 acres converted. This is a watershed figure, not a county one, but it starts to fill the "wetland" gap.
+"Aton" is Angola, per Spencer. Figures checked on page scans are marked with a star.
 
-## 5. Toll Road land
+- **This cuts against St4.** In 1885 there were 23 cottages on the lakes near Angola. By about 1910 there were over 300, worth more than $250,000, and 76 percent was owned by Angola people.* (p. 111)
+- So lake money near Angola was mostly local at first. Clear Lake and the Hamilton Lake company point the other way. St4 should be split by lake and by date.
+- Angola population: 166 (1840), 266 (1850), 1,072 (1870), 1,280 (1880), 1,644 (1890), 2,140 (1900), 2,610 (1910). The town grew while the county shrank after 1900. This supports St3.
+- County wool, pounds: 142,060 (1876), 152,842 (1880), 251,263 (1890), 241,360 (1900), 245,684 (1910).* First in Indiana since 1880, by his account.
+- Freight out of Angola: over 16 million pounds in 1880, 13 million in 1908. Useful for the coal and freight gap.
+- College income to the town: at least $75,000 a year.
 
-Not found. Searches returned no story on takings, farms or appraisers. Try the Republican for 1953 to 1955, the county recorder's deeds to the Indiana Toll Road Commission, and the commission's right of way plans.
+## Where to look next
 
-## 6. Lake plats and buyers
-
-- Clear Lake, first cottages about 1875 on the east shore. Reported (The Clear Lake Story, 1982).
-- Oakwood, about 1890: Eugene Hardendorf, with Root and Thieme of Fort Wayne, bought two oak groves on the west shore and laid out 40-foot lots. Reported (same, p. 10).
-- Lakewood: laid out by J. H. Adams. The booklet contradicts itself, about 1890 on p. 9 and before 1878 on p. 25.
-- Buyers named: families from Fort Wayne, Toledo, Dayton, Pioneer (Ohio) and Hillsdale (Michigan). One lot sold for $500 in 1912. This supports proposition St4, that lakes drew city money, for one lake.
-- Lake James: part of Spring Point platted 1895. Reported (Wikipedia, citing an aquatic vegetation study, p. 16).
-- Hamilton Lake and Crooked Lake: not found.
-- Correction for the case file: the booklet dates the Town of Clear Lake to 1 February 1932, after a refused petition in 1928 and a lost vote in 1929. The case file says 1933.
-- The booklet was read only to about p. 28.
-
-## 7. One-room schools
-
-- 1919: York and Richland schools consolidated at Metz (already in the case file).
-- 1943: Collins School, built 1877, closed, described as among the last rural schools open in the county. Reported (Indiana Bicentennial Commission).
-- A local writer says townships around Orland gave up one-room schools by the end of the 1930s. Reported, no source given.
-- Reading: the closings ran across roughly 1919 to 1943, township by township. Inferred. No township list found.
-
-## 8. Pleasant Lake ice
-
-- A Fort Wayne company built several large ice houses and shipped ice to Fort Wayne for many years. Reported (Keith Wagner, INGenWeb, no source cited).
-- Ransburg Brothers had an ice house on the east end of Long Lake, supplying Pleasant Lake and Fort Wayne. Whether they connect to the later Ransburg plant is not established.
-- Eugene Aldrich ran a smaller house for local customers.
-- Ended by artificial ice and electric refrigerators.
-- Tonnage, dates and company name: not found.
-
-## Where to look next, most useful first
-
-1. 1915 St. Joseph Valley timetable, IHS collection P 0676.
-2. Republican, September to November 1918, for the last car. Then 1922 for the Paltytown sale.
-3. Republican, November 1903, for the Ashley and Ray routes and the offices closed that year.
-4. Republican, 1870 to 1889, "Cedar Lake" with ditch, and commissioners' ditch records.
-5. A 1938 to 1940 aerial photograph of Center Lake, with the company's right of way deeds.
-6. Republican, January and February, 1890 to 1915, "Pleasant Lake" with ice and cars.
+1. Steuben County Drainage Board: Shrimplin assessment roll and map.
+2. County Recorder: Hamilton Lake deeds 1889 to 1916, and Toll Road deeds 1954 to 1956.
+3. Commissioners' ditch records, 1880 to 1889, for Cedar Lake.
+4. Steuben Republican, 1907 to 1909, for the refrigerator company, and 1922 for Paltytown.
+5. Postal Bulletin, 1902 and 1903, for Page, Gage and Crooked Creek.
 
 ## Sources
 
-- KPC News, Lake James Railway: https://www.kpcnews.com/heraldrepublican/article_f9533e8f-ee47-50f1-98df-b6b0227c7aa8.html
+- 1955 History of Steuben County (Morley): https://archive.org/details/1955historyofste00morl
+- History of Northeast Indiana, 1920: https://archive.org/details/historyofnorthea0001vari
+- A Hoosier Village (Sims, 1912): https://archive.org/details/cu31924073913141
+- Historical sketches of N.E. Fremont Twp. (Duguid): https://archive.org/details/historicalsketch02dugu
+- Hamilton Retrospections: https://archive.org/details/hamiltonretrospe00unse
+- Electric Railways of Indiana, vol. 3: https://archive.org/details/electricrailways00cent_2
+- Fort Wayne Sentinel, 18 July 1889: https://archive.org/details/fort-wayne-sentinel-1889-07-18
+- Fort Wayne Sentinel, 17 April 1890: https://archive.org/details/fort-wayne-sentinel-1890-04-17
+- Fort Wayne Sentinel, 1 December 1899: https://archive.org/details/fort-wayne-sentinel-1899-12-01
+- Fort Wayne Sentinel, 29 May 1900: https://archive.org/details/fort-wayne-sentinel-1900-05-29
+- Fort Wayne Sentinel, 31 August 1900: https://archive.org/details/fort-wayne-sentinel-1900-08-31
+- Fort Wayne Sentinel, 12 August 1911: https://archive.org/details/fort-wayne-sentinel-1911-08-12
+- Electrical World, 25 July 1908: https://archive.org/details/sim_electrical-world_1908-07-25_52_4
+- Dryer, Geology of Steuben County: https://scholarworks.iu.edu/dspace/bitstreams/4899e36d-1e96-44fe-afec-ed63809bc84d/download
+- US Fish Commission, Fish Lake: https://spo.nmfs.noaa.gov/sites/default/files/pdf-content/fish-bull/fb14.21.pdf
 - KPC News, dredging: https://www.kpcnews.com/features/life/article_4ae3c03b-d611-52d9-ab49-2a2ee1fb8f3e.html
+- KPC News, Lake James Railway: https://www.kpcnews.com/heraldrepublican/article_f9533e8f-ee47-50f1-98df-b6b0227c7aa8.html
 - Wikipedia, Lake James: https://en.wikipedia.org/wiki/Lake_James_(Indiana)
 - Lake James Christian Assembly: https://ljca.org/who-we-are/
-- Fort Wayne Railfan: http://www.fwarailfan.net/community/viewtopic.php?t=91&start=30
-- Indiana Historical Society P 0676: https://indianahistory.org/wp-content/uploads/st-joseph-valley-railway-photographs.pdf
-- Steuben Republican, 12 August 1914, p. 5: https://www.newspapers.com/newspage/105483739/
-- USPS first rural routes, Indiana: https://about.usps.com/who/profile/history/pdf/first-rfd-indiana.pdf
-- Jim Forte, Steuben County post offices: https://www.postalhistory.com/postoffices.asp?task=display&state=IN&county=Steuben
-- Dryer, Geology of Steuben County: https://scholarworks.iu.edu/dspace/bitstreams/4899e36d-1e96-44fe-afec-ed63809bc84d/download
-- Ducks Unlimited, Cedar Swamp: https://www.ducks.org/conservation/conservation-projects/new-tools-for-better-habitat-at-cedar-swamp
+- USPS first rural routes: https://about.usps.com/who/profile/history/pdf/first-rfd-indiana.pdf
+- Jim Forte, post offices: https://www.postalhistory.com/postoffices.asp?task=display&state=IN&county=Steuben
 - The Clear Lake Story: https://clearlakeindiana.org/history/clear-lake-story.pdf
 - Collins Schoolhouse: https://www.in.gov/ibc/legacyprojects/3495.htm
-- One-room schools near Orland: https://pastoralreflectionsfrompastortom.substack.com/p/a-one-room-schoolhouse
-- Pleasant Lake history: http://ingenweb.org/insteuben/Township/pleasantlake.html
-- Newspaper access: https://blog.newspapers.library.in.gov/digitized-newspapers/access/
+- St. Joseph Valley: Berlien Station stood on the south side of C.R. 50, a little over half a mile west of C.R. 600 (Fort Wayne Railfan: http://www.fwarailfan.net/community/viewtopic.php?t=91&start=30). Inverness as a stop is inferred from the Republican, 12 August 1914. Ellis not found. The 1915 timetable is in Indiana Historical Society P 0676.
+- The Town of Clear Lake dates its incorporation to 1 February 1932. The case file says 1933.

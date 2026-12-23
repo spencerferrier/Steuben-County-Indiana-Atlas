@@ -72,9 +72,10 @@
       "date": "1831",
       "refs": [
         "interstate1885",
-        "beers1880"
+        "beers1880",
+        "atlas1876"
       ],
-      "note": "John Stayner entered land in the same section ten days later. Both books give the southeast quarter in one place and the southwest in another. The federal land records would settle it."
+      "note": "John Stayner entered land in the same section ten days later. Both books give the southeast quarter in one place and the southwest in another. The federal land records would settle it. The 1876 atlas agrees on the day, the man and the tract, but puts the entry in 1832, the year after he built his cabin."
     },
     "jamestown_entries": {
       "label": "Land entered in Jamestown Township",
@@ -119,9 +120,11 @@
       "refs": [
         "interstate1885",
         "beers1880",
-        "sims1912"
+        "sims1912",
+        "atlas1876",
+        "stevens1942"
       ],
-      "note": "Confirmed on the page image, PDF p. 277. The first Steubenville was platted in November 1835 near the present Pleasant Lake. Sims (1912) adds that a row of townships was cut off the south to move the center. See seat_line."
+      "note": "Confirmed on the page image, PDF p. 277. The first Steubenville was platted in November 1835 near the present Pleasant Lake. Sims (1912) adds that a row of townships was cut off the south to move the center. See seat_line. The 1876 atlas gives the same $16,200. Stevens (1942) says two southern tiers of townships were dropped to bring the center near Angola, and that the founders of the two towns had quarreled over religion."
     },
     "courthouse": {
       "label": "Courthouse",
@@ -222,9 +225,11 @@
       "refs": [
         "berndt-kpc",
         "21alive",
-        "sims1912"
+        "sims1912",
+        "morley1955",
+        "ferrier-news9"
       ],
-      "note": "Service began 14 July 1904 and the last season ended in autumn 1918; sources give 8 September or 15 October. 38,251 riders in 1907-08, 45,492 in 1913, 29,521 in 1916. Sold at auction February 1919. The same company ran a resort at Paltytown, power generation and the city water pumps. Stops: Hotel Hendry, the railroad crossing, County Road 100 North, County Road 200 North and Lake James. The resort seems to have been sold more than once, in 1919, 1922 and 1928 or 1929. Wikipedia dates its railway bulletin to 1914, but the bulletin describes 1919, so that year is wrong."
+      "note": "Service began 14 July 1904 and the last season ended in autumn 1918; sources give 8 September or 15 October. 38,251 riders in 1907-08, 45,492 in 1913, 29,521 in 1916. Sold at auction February 1919. The same company ran a resort at Paltytown, power generation and the city water pumps. Stops: Hotel Hendry, the railroad crossing, County Road 100 North, County Road 200 North and Lake James. The resort seems to have been sold more than once, in 1919, 1922 and 1928 or 1929. Wikipedia dates its railway bulletin to 1914, but the bulletin describes 1919, so that year is wrong. The 1955 history says Charles Pilliod Sr. built it, the Kinney bank paid for it and the National Mills supplied the power. On holidays and Sundays the railroad would leave fifteen to twenty passenger cars from Fort Wayne at Angola for the day. Abandonment is reported for 15 October 1918, so the cars may have stopped with the season in September."
     },
     "remc": {
       "label": "Steuben County REMC",
@@ -348,9 +353,11 @@
       "source": "Metz Interactive case text",
       "date": "1956",
       "refs": [
-        "metz2026"
+        "metz2026",
+        "morley1955",
+        "ferrier-news9"
       ],
-      "note": "The statewide road opened in stages from August to November 1956 and was dedicated 17 September. The 16 August date comes from the Metz file. Whose farms the road took is not found. Spencer searched on 23 December 2026."
+      "note": "The statewide road opened in stages from August to November 1956 and was dedicated 17 September. The 16 August date comes from the Metz file. The county surveyor's map in the 1955 history draws the route through Millgrove, Jamestown, Fremont, Scott and York Townships. Land buying in the county began in February 1954. The road took a strip 300 feet wide. Prices and court cases are not found."
     },
     "i69": {
       "label": "I-69",
@@ -373,9 +380,10 @@
       "refs": [
         "interstate1885",
         "beers1880",
-        "sims1912"
+        "sims1912",
+        "atlas1876"
       ],
-      "note": "The Fort Wayne, Jackson & Saginaw. 1885 history, PDF pp. 659-60. $96,475 of building in Angola that year. The line cut through the first fairground. Sims (1912) gives 1869 for the arrival. The two older books and this file keep 1870."
+      "note": "The Fort Wayne, Jackson & Saginaw. 1885 history, PDF pp. 659-60. $96,475 of building in Angola that year. The line cut through the first fairground. Sims (1912) gives 1869 for the arrival. The two older books and this file keep 1870. The 1876 atlas also gives 1870, and says the line spoiled the fairground."
     },
     "wabash": {
       "label": "Wabash line across the south",
@@ -452,13 +460,18 @@
       "note": " Sims counts the first coal dealer in Angola in 1885 and three by 1900. No tons."
     },
     "plats": {
-      "label": "Plat dates and lot counts for lake plats and Angola subdivisions",
-      "value": null,
-      "status": "unknown",
-      "source": "not found",
-      "date": "",
-      "refs": [],
-      "note": "Orland, Fremont, Jamestown, Metz, Ray and Angola now have plat or survey dates from the 1880 atlas. Lake plats and later subdivisions are still not found. Ask the Recorder."
+      "label": "First lake lots",
+      "value": "Pleasant Hill on Crooked Lake 12 March 1888; Spring Bank on Lake George 1888 or 1889; Oakwood 9 September 1890, Lakewood 1 June 1891 and Oak Park 18 March 1897 on Clear Lake; Cold Springs on Hamilton Lake 1895; Spring Point on Lake James 1895; Oak Dale on Lake Gage 1905",
+      "status": "reported",
+      "date": "1888 to 1905",
+      "refs": [
+        "nei1920",
+        "morley1955",
+        "wiki-lakejames",
+        "ferrier-news9"
+      ],
+      "note": "Four of the dates come from the plat list in the 1920 history. The 1955 history calls Lakewood of 1891 the first lake plat, but the 1920 list has two before it. On Hamilton Lake, the Island followed in 1913 and Penn Park in 1916. The 1955 history draws 30 or so of the lake plats lot by lot. Lake James needs more dates from the Recorder.",
+      "source": "History of Northeast Indiana; Morley, Harvey W., ed; Wikipedia; Ferrier, Spencer"
     },
     "potawatomi_today": {
       "label": "Potawatomi nations with ties to this ground",
@@ -1483,9 +1496,10 @@
       "date": "1873",
       "refs": [
         "beers1880",
-        "interstate1885"
+        "interstate1885",
+        "atlas1876"
       ],
-      "note": "The 1880 atlas draws it as \"proposed\" on the county map and five other sheets. The 1885 history says it was graded through the south of Richland Township. It is the reason for the second Steubenville and for most of Hudson's lots. No separate grade shows in the elevation data. See canada_southern_reused.",
+      "note": "The 1880 atlas draws it as \"proposed\" on the county map and five other sheets. The 1885 history says it was graded through the south of Richland Township. It is the reason for the second Steubenville and for most of Hudson's lots. No separate grade shows in the elevation data. See canada_southern_reused. The 1876 atlas says it was graded, but not completed. See canada_southern_1876.",
       "source": "J; History of Steuben County, Indiana"
     },
     "canada_southern_reused": {
@@ -2655,9 +2669,11 @@
         "wiki-alvarado",
         "wiki-nevada",
         "wiki-flint",
-        "wiki-york"
+        "wiki-york",
+        "nei1920",
+        "ferrier-news9"
       ],
-      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. The timing fits mail carried out to farms, but no source says it was the reason. The Postal Bulletin order for each closing would. Oufa has not been placed on the map. Clear Lake, Nevada Mills and York had earlier breaks in service.",
+      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. Oufa has not been placed on the map. Clear Lake, Nevada Mills and York had earlier breaks in service. The 1920 history says rural delivery replaced \"scores of small offices,\" which supports the cause. The exact order for each closing is not found.",
       "source": "Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia"
     },
     "cedar_lake_change": {
@@ -2670,9 +2686,12 @@
         "dryer1889",
         "map1899",
         "usgs1940",
-        "ferrier-news8"
+        "ferrier-news8",
+        "atlas1876",
+        "morley1955",
+        "ferrier-news9"
       ],
-      "note": "Dryer, p. 125: \"at the present time there is no lake there,\" and \"most of the water has been drawn off by artificial drainage.\" He says maps still showed it more than a mile across, so the 1880 atlas may have copied an older outline and the draining could have begun before 1880. Who dug the first ditch is not found.",
+      "note": "Dryer, p. 125: \"at the present time there is no lake there,\" and \"most of the water has been drawn off by artificial drainage.\" He says maps still showed it more than a mile across, so the 1880 atlas may have copied an older outline and the draining could have begun before 1880. Who dug the first ditch is not found. The 1876 map also draws a full lake, with Cedar Isle in it. The 1955 history says the creek through Scott Township was made a county drain and dug out by hand and horse scraper in 1885 or before. That most likely started the draining, though the book does not name the lake.",
       "source": "J; Rakestraw, O; US Geological Survey"
     },
     "factory_peak": {
@@ -2868,8 +2887,11 @@
       "status": "unknown",
       "source": "not found",
       "date": "",
-      "refs": [],
-      "note": "Known so far: Jamestown Township Nos. 1, 3 and 4, in 1940, 1943 and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found. The state calls Collins, closed 1943, among the last rural schools open in the county. A local writer says the townships around Orland gave theirs up by the end of the 1930s. So the closings ran from about 1919 to 1946, township by township."
+      "refs": [
+        "morley1955",
+        "ferrier-news9"
+      ],
+      "note": "Known so far: Jamestown Township Nos. 1, 3 and 4, in 1940, 1943 and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found. The state calls Collins, closed 1943, among the last rural schools open in the county. A local writer says the townships around Orland gave theirs up by the end of the 1930s. So the closings ran from about 1919 to 1946, township by township. The townships joined their schools between 1909 and 1926. See township_consolidation."
     },
     "scott_center_school": {
       "label": "Scott Center School",
@@ -2948,9 +2970,10 @@
       "status": "reported",
       "date": "1837",
       "refs": [
-        "sims1912"
+        "sims1912",
+        "stevens1942"
       ],
-      "note": "Sims, pp. 21-22, written about 75 years later and without a source. He gives Steubenville's offer as $16,000, against $16,200 in the 1885 history. The act of 1837 and the bills before it would settle it.",
+      "note": "Sims, pp. 21-22, written about 75 years later and without a source. He gives Steubenville's offer as $16,000, against $16,200 in the 1885 history. The act of 1837 and the bills before it would settle it. Stevens (1942) also says it, from a different source, and makes it two tiers of townships.",
       "source": "Sims, Newell LeRoy"
     },
     "rail_subsidy_1869": {
@@ -3014,9 +3037,10 @@
       "status": "reported",
       "date": "1880 to 1910",
       "refs": [
-        "sims1912"
+        "sims1912",
+        "ferrier-news9"
       ],
-      "note": "Sims, pp. 154-55, citing the US Department of Agriculture. He says more than 30 percent of farmers raised wool, mostly on the rougher ground, Pleasant Township included. Check against the census volumes.",
+      "note": "Sims, pp. 154-55, citing the US Department of Agriculture. He says more than 30 percent of farmers raised wool, mostly on the rougher ground, Pleasant Township included. Check against the census volumes. The pounds are in wool_pounds.",
       "source": "Sims, Newell LeRoy"
     },
     "town_plat_growth": {
@@ -3025,9 +3049,10 @@
       "status": "reported",
       "date": "1838 to 1904",
       "refs": [
-        "sims1912"
+        "sims1912",
+        "nei1920"
       ],
-      "note": "Sims, Table VI. None between 1873 and 1889. His text says eleven for 1869 to 1873, with some 600 lots, and his table adds up to twelve.",
+      "note": "Sims, Table VI. None between 1873 and 1889. His text says eleven for 1869 to 1873, with some 600 lots, and his table adds up to twelve. The 1920 history gives 28 June 1838 for Angola, where the 1880 atlas has 5 April.",
       "source": "Sims, Newell LeRoy"
     },
     "college_economy": {
@@ -3058,9 +3083,10 @@
       "status": "reported",
       "date": "1906 to about 1908",
       "refs": [
-        "sims1912"
+        "sims1912",
+        "ferrier-news9"
       ],
-      "note": "Sims, pp. 34-35, 78-79 and 176-77. A rival village wanted the railway, probably Fremont. A neighboring city offered the college a bonus to move. The factory company was bankrupt when it came. About five hundred people had bought stock.",
+      "note": "Sims, pp. 34-35, 78-79 and 176-77. A rival village wanted the railway, probably Fremont. A neighboring city offered the college a bonus to move. The factory company was bankrupt when it came. About five hundred people had bought stock. More than 600 people came to a \"Big Booster Banquet\" for the refrigerator factory. Its name is not found.",
       "source": "Sims, Newell LeRoy"
     },
     "cottages_1910": {
@@ -3170,9 +3196,11 @@
       "date": "petition 1901; dug February or March 1903 to October 1904",
       "refs": [
         "kpc-dredge",
-        "ferrier-news8"
+        "ferrier-news8",
+        "morley1955",
+        "ferrier-news9"
       ],
-      "note": "Today it is the George Shrimplin Regulated Drain. It was planned to lower Long, Golden and Hogback Lakes about nine feet each and Bower Lake six. The day and night crews lived on a boat behind the dredge. Two wells went dry in Flint. Hippensteel found no newspaper story against it, while Sims says about 1910 that the ditch law was unpopular.",
+      "note": "Today it is the George Shrimplin Regulated Drain. It was planned to lower Long, Golden and Hogback Lakes about nine feet each and Bower Lake six. The day and night crews lived on a boat behind the dredge. Two wells went dry in Flint. Hippensteel found no newspaper story against it, while Sims says about 1910 that the ditch law was unpopular. The 1955 history has the digging start in the fall of 1902 with two boats, one near Fremont and one near Pleasant Lake. The petitioner was George Shrimplin and the contractor Hugh Harding. Landowners paid by assessment. The list of who paid is not found.",
       "source": "Hippensteel, Pete; Ferrier, Spencer"
     },
     "hogback_shrinks": {
@@ -3278,31 +3306,39 @@
       "date": "by summer 1889",
       "refs": [
         "dryer1889",
-        "ferrier-news8"
+        "ferrier-news8",
+        "atlas1876"
       ],
-      "note": "Dryer, pp. 122-30. Silver Lake was down three feet. Center Lake was nearly all meadow and tamarack swamp. So a bank near Center Lake could be drainage work and not the electric railway.",
+      "note": "Dryer, pp. 122-30. Silver Lake was down three feet. Center Lake was nearly all meadow and tamarack swamp. So a bank near Center Lake could be drainage work and not the electric railway. All of these but the Failing chain are drawn as open lakes in 1876, with a marsh already south of Center Lake.",
       "source": "Dryer, Charles R; Ferrier, Spencer"
     },
     "hamilton_dam": {
       "label": "The dam that raised Hamilton Lake",
-      "value": "raised \"about fifty years ago\" by a dam on its outlet",
+      "value": "raised nine feet by a dam in 1837, which joined three lakes into one",
       "status": "reported",
-      "date": "about 1839",
+      "date": "1837",
       "refs": [
-        "dryer1889"
+        "dryer1889",
+        "morley1955",
+        "ferrier-news9"
       ],
-      "note": "Dryer, p. 128, writing in 1889. It fits a town platted in 1836 with a mill. So the lake was smaller before the town.",
+      "note": "Reported in the 1955 history. Dryer wrote in 1889 that the dam was about fifty years old, which fits. The 1955 history says a group of eastern investors, the Steuben County Company, bought the water rights first. So the lake's shape before 1837 is not known.",
       "source": "Dryer, Charles R"
     },
     "hamilton_reservoir": {
       "label": "A Fort Wayne company owns two lakes",
       "value": "the Fort Wayne Water Power Company owned Fish Lake, now Hamilton Lake, and Ball Lake, and planned to store water there for Fort Wayne, forty miles away",
       "status": "documented",
-      "date": "1889",
+      "date": "1888 to 1900",
       "refs": [
-        "dryer1889"
+        "dryer1889",
+        "sentinel1889",
+        "sentinel1890",
+        "sentinel1900",
+        "morley1955",
+        "ferrier-news9"
       ],
-      "note": "Dryer, p. 129. What came of the plan, and when the company sold, are not found. Ask the Recorder.",
+      "note": "Dryer, p. 129. In July 1889 a telephone line was to be extended to Hamilton for the company. In April 1890 the Sentinel said the company's plant in Fort Wayne had \"after repeated tests proven a failure,\" with about $40,000 spent. In 1900 it was in receivership and sued for $300,000. The property listed was 800 acres in Steuben County with the lake, the mill, the dam and the water power. No sign is found that the lake ever sent water to Fort Wayne. Two local men later bought the power and made electricity, and the State Highway Department took over the rights when State Road 1 was built. Who bought the lake out of receivership is not found.",
       "source": "Dryer, Charles R"
     },
     "first_rural_routes": {
@@ -3324,22 +3360,25 @@
       "date": "about 1890",
       "refs": [
         "clearlakestory",
-        "ferrier-news8"
+        "ferrier-news8",
+        "nei1920"
       ],
-      "note": "First cottages about 1875, on the east shore. Buyers came from Fort Wayne, Toledo, Dayton, Pioneer and Hillsdale. One lot sold for $500 in 1912. Lakewood was laid out by J. H. Adams, and the booklet gives two dates for it.",
+      "note": "First cottages about 1875, on the east shore. Buyers came from Fort Wayne, Toledo, Dayton, Pioneer and Hillsdale. One lot sold for $500 in 1912. Lakewood was laid out by J. H. Adams, and the booklet gives two dates for it. The 1920 history gives 9 September 1890 for Oakwood and 1 June 1891 for Lakewood, which settles both.",
       "source": "The Clear Lake Story; Ferrier, Spencer"
     },
     "pleasant_lake_ice": {
       "label": "Ice from Pleasant Lake",
-      "value": "a Fort Wayne company built several large ice houses and shipped ice there for many years",
+      "value": "Moran and Company of Fort Wayne built four very large ice houses and shipped ice there for many years",
       "status": "reported",
-      "date": "years not given",
+      "date": "to at least 1911",
       "refs": [
+        "morley1955",
+        "sentinel1911",
         "wagner-pl",
-        "ferrier-news8",
+        "ferrier-news9",
         "beers1880"
       ],
-      "note": "The 1880 atlas draws two ice houses by the track. Ransburg Brothers had another on Long Lake. It ended with artificial ice and electric refrigerators. Tons, dates and the company's name are not found.",
+      "note": "The Ransburg brothers had an ice house on Long Lake first, and Fort Wayne wagons advertised Pleasant Lake ice. In August 1911 Moran's artificial ice company still drew on its houses here. The 1880 atlas draws two ice houses by the track. Tons are not found.",
       "source": "Wagner, Keith; Ferrier, Spencer; J"
     },
     "cultural_1936": {
@@ -3386,9 +3425,10 @@
       "date": "about 1936",
       "refs": [
         "cult1936",
-        "roads1936"
+        "roads1936",
+        "morley1955"
       ],
-      "note": "Counted by eye. More stand along US 27 north of town. The legend calls them small stores or business establishments and gives no names. Look in the newspaper for filling stations, cabins and roadside stands.",
+      "note": "Counted by eye. More stand along US 27 north of town. The legend calls them small stores or business establishments and gives no names. Look in the newspaper for filling stations, cabins and roadside stands. A list of 1955 names some of the stations on this road. See stations_1955.",
       "source": "Indiana Highway Survey Commission; Indiana Highway Survey Commission"
     },
     "airfields_1936": {
@@ -3425,6 +3465,378 @@
       ],
       "note": "If the notes mean the Pigeon Creek dredging and the electric railway, the map was revised about 1902 to 1904: the dredging contract was let in 1902, and the cars ran from July 1904. The library dates it 1902.",
       "source": "Map of Steuben County, Indiana; Hippensteel, Pete"
+    },
+    "atlas_1876": {
+      "label": "The earliest county map in hand",
+      "value": "roads, schools, churches, mills, lakes, creeks and villages, with street plans of Angola, Fremont, Orland and Pleasant Lake",
+      "status": "documented",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "Sent by Spencer as an 1870 map. The atlas is dated 1876, and the map shows the railroad of 1870, the Ray post office of 1872 and the unfinished line of 1873. Its history lists the county officers of November 1875. It names only some landowners. It is six years younger than the railroad, so it is not proof of a road before 1870, though most of its farm roads are likely older.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "jackson_prairie_1876": {
+      "label": "Jackson Prairie, outlined",
+      "value": "about 1,000 acres in the northwest of Jackson Township",
+      "status": "inferred",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "The map draws a dotted line around the prairie. It was traced from the scan and placed by the section corners, good to about 300 feet. That measures the tracing, not how well the mapmaker knew the prairie. The history says the first settlers mostly chose this ground because it was rich and easy to break, and that poorer neighbors came here for corn for years.",
+      "source": "Illustrated Historical Atlas of the State of Indiana",
+      "outline": [
+        [
+          -85.17924,
+          41.69386
+        ],
+        [
+          -85.17568,
+          41.69438
+        ],
+        [
+          -85.17091,
+          41.69431
+        ],
+        [
+          -85.16736,
+          41.6949
+        ],
+        [
+          -85.16417,
+          41.69437
+        ],
+        [
+          -85.16175,
+          41.69312
+        ],
+        [
+          -85.15974,
+          41.69187
+        ],
+        [
+          -85.15651,
+          41.68985
+        ],
+        [
+          -85.15408,
+          41.68813
+        ],
+        [
+          -85.15125,
+          41.6858
+        ],
+        [
+          -85.15019,
+          41.68331
+        ],
+        [
+          -85.14972,
+          41.68051
+        ],
+        [
+          -85.15006,
+          41.67833
+        ],
+        [
+          -85.15121,
+          41.67662
+        ],
+        [
+          -85.15534,
+          41.67507
+        ],
+        [
+          -85.16009,
+          41.67446
+        ],
+        [
+          -85.16387,
+          41.67509
+        ],
+        [
+          -85.16689,
+          41.67649
+        ],
+        [
+          -85.16989,
+          41.67774
+        ],
+        [
+          -85.17371,
+          41.67945
+        ],
+        [
+          -85.17614,
+          41.68132
+        ],
+        [
+          -85.17779,
+          41.68365
+        ],
+        [
+          -85.17943,
+          41.68599
+        ],
+        [
+          -85.18068,
+          41.68817
+        ],
+        [
+          -85.18191,
+          41.68957
+        ],
+        [
+          -85.18202,
+          41.69097
+        ],
+        [
+          -85.18119,
+          41.69252
+        ],
+        [
+          -85.17924,
+          41.69386
+        ]
+      ]
+    },
+    "canada_southern_1876": {
+      "label": "The unfinished railroad in 1876",
+      "value": "\"graded, but not completed, through the extreme southern part of the county\"",
+      "status": "documented",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "History, p. 290. The county map prints \"Proposed C. & C. S. R. R.\" along the line. This is the nearest account in time, written about two years after the work stopped.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "eating_station": {
+      "label": "Where the trains stopped for meals",
+      "value": "the Morse House in Angola was \"the eating station for the Ft. Wayne, Jackson & Saginaw Railway\"",
+      "status": "reported",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "One of three hotels in town. The atlas calls it one of the largest in northeastern Indiana. Atlases of this kind flattered the people who paid for them.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "angola_1876": {
+      "label": "Angola six years after the railroad",
+      "value": "two banks, a flour mill, a grain elevator, two foundries, a sawmill, a stave factory and a woolen mill",
+      "status": "reported",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "History, p. 290.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "settlers_came_round": {
+      "label": "How settlers got in",
+      "value": "many settlers coming from the east had to go past the county and turn back, by way of LaGrange County or southern Michigan",
+      "status": "reported",
+      "date": "1830s",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "The history blames \"the want of roads leading from the older settled regions.\" John Stealy crossed the Black Swamp in winter, in February 1836, because the ground was easier then.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "defiance_road_bridge": {
+      "label": "First bridge in the county",
+      "value": "near the Hogback Hills, on the Defiance road",
+      "status": "reported",
+      "date": "year not given",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "The plan of Pleasant Lake also names a Defiance Road and a Northport Road, and Orland has a Toledo Road and a Fort Wayne Road. The names show where each road was meant to go.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "grass_lakes": {
+      "label": "Lakes already filling in",
+      "value": "the shallow \"grass lakes\" had \"decreased visibly in size since the advent of the first settlers\"",
+      "status": "reported",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "Thirteen years before Dryer's survey. The atlas does not say why. Dryer blames ditches.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "apples_1876": {
+      "label": "Apples sent out of the county",
+      "value": "noted for fine apples, exported in large quantities, mostly from the north",
+      "status": "reported",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "No tons or barrels are given.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "state_line_station": {
+      "label": "State Line Station",
+      "value": "the railroad's name for the stop at Ray, with Ray as the post office",
+      "status": "documented",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "note": "Printed on the county map at the Michigan line.",
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "benton_1876": {
+      "label": "Benton, with Hudson as the post office",
+      "value": "both names are printed for one village",
+      "status": "documented",
+      "date": "1876",
+      "refs": [
+        "atlas1876"
+      ],
+      "source": "Illustrated Historical Atlas of the State of Indiana"
+    },
+    "vanished_towns": {
+      "label": "Towns that were sold and never lasted",
+      "value": "eight towns laid out from November 1835 to May 1838, all gone",
+      "status": "reported",
+      "date": "1835 to 1838",
+      "refs": [
+        "stevens1942",
+        "morley1955"
+      ],
+      "note": "Steubenville, Old Jamestown, East Steuben, Julius, Bowensburg, Winchester, Jackson and Concord. Stevens worked from the deed books. Four of them stood on the Defiance and White Pigeon Road. Angola, Orland and Fremont, laid out in the same years, are the ones that lasted.",
+      "source": "Stevens, Orville; Morley, Harvey W., ed"
+    },
+    "white_pigeon_road": {
+      "label": "The first road through the county",
+      "value": "the Defiance and White Pigeon Road, an old trail that ran northwest through Steubenville, Julius, Winchester and Jackson to LaGrange County",
+      "status": "reported",
+      "date": "1830s",
+      "refs": [
+        "stevens1942",
+        "atlas1876"
+      ],
+      "note": "The first bridge in the county was on it, between Silver Lake and Hogback Lake. Stevens calls it a former Indian trail that kept to the ridges. The line between the four towns is inferred. Draw it pale.",
+      "source": "Stevens, Orville; Illustrated Historical Atlas of the State of Indiana"
+    },
+    "first_county_road": {
+      "label": "First public road opened by the county",
+      "value": "petition of September 1837, from south of Pleasant Lake to half a mile south of Angola",
+      "status": "reported",
+      "date": "1837",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "County Surveyor Don Gilbert, from the Commissioners' record. He says it bent to miss a swamp.",
+      "source": "Morley, Harvey W., ed"
+    },
+    "lake_lots_1953": {
+      "label": "Lake lots on the tax books",
+      "value": "10,055",
+      "status": "documented",
+      "date": "March 1953",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "From county records, by Alvin Williams, read on the page scan, p. 160. Lake property was valued at $4,040,200 of $17,620,110 for all land and buildings, and paid 20.2 percent of the real estate tax. Pleasant Township had 2,680 lots, Otsego 2,242, Jamestown 1,812, Clear Lake 1,343, Millgrove 812, Salem 612, Jackson 309 and Steuben 245.",
+      "unit": "lots",
+      "source": "Morley, Harvey W., ed",
+      "by_township": {
+        "Pleasant": 2680,
+        "Otsego": 2242,
+        "Jamestown": 1812,
+        "Clear Lake": 1343,
+        "Millgrove": 812,
+        "Salem": 612,
+        "Jackson": 309,
+        "Steuben": 245
+      }
+    },
+    "hamilton_level": {
+      "label": "Who sets the level of Hamilton Lake",
+      "value": "the Steuben Circuit Court fixed it on 30 September 1916, after cottage owners and mill owners disagreed",
+      "status": "reported",
+      "date": "1916",
+      "refs": [
+        "morley1955",
+        "ferrier-news9"
+      ],
+      "note": "Order Book 41, p. 530. Lake property had become strong enough to argue with the mill.",
+      "source": "Morley, Harvey W., ed; Ferrier, Spencer"
+    },
+    "tollroad_cuts": {
+      "label": "Roads the Toll Road had no crossing for",
+      "value": "five local roads marked \"no structure planned,\" three in Millgrove Township and two in Jamestown",
+      "status": "documented",
+      "date": "1955",
+      "refs": [
+        "morley1955",
+        "ferrier-news9"
+      ],
+      "note": "Counted on the surveyor's map, p. 442. The map shows the plan. Whether each road was cut is not confirmed. Compare the 1939 and 1960 maps.",
+      "source": "Morley, Harvey W., ed; Ferrier, Spencer"
+    },
+    "tollroad_place": {
+      "label": "Why the Toll Road came here",
+      "value": "Ohio was building its road to a point on the line east of Angola, so Indiana had to meet it",
+      "status": "reported",
+      "date": "1955",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "W. Hobart Duncan, who supervised the land buying in the county. He told readers that lakefront lots would be \"at a premium\" and industry would follow. He worked for the project.",
+      "source": "Morley, Harvey W., ed"
+    },
+    "roads_by_whom": {
+      "label": "Who kept the roads",
+      "value": "the township until 1932, then the county; the state took the main roads from 1921",
+      "status": "reported",
+      "date": "1921 to 1932",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "Gilbert says laws of 1905 to 1919 let townships and the county borrow for gravel roads, and that this gave the county year-round roads.",
+      "source": "Morley, Harvey W., ed"
+    },
+    "stations_1955": {
+      "label": "Filling stations along US 20",
+      "value": "outside Angola, Wards Cut Rate, the Pines, Morgans, Fifth Wheel Sinclair and Arnolds Shell, with a Gulf station at the nine mile corner and two called Midway",
+      "status": "reported",
+      "date": "1955",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "From a list of the county's stations. Only Arnolds is printed as on Road 20, west. The rest are placed by their order in the list, so ask someone who remembers them. The first drive-in station in Angola was built between 1916 and 1918. The list does not say which stood in 1936.",
+      "source": "Morley, Harvey W., ed"
+    },
+    "township_consolidation": {
+      "label": "When the townships joined their schools",
+      "value": "Jackson 1909, at Flint; Millgrove 1909, at Orland; Fremont 1912 to 1914; Steuben 1914, at Pleasant Lake; York and Richland 1915, at Metz; Scott 1917 to 1918; Salem 1911 to 1926",
+      "status": "reported",
+      "date": "1909 to 1926",
+      "refs": [
+        "morley1955",
+        "ferrier-news9"
+      ],
+      "note": "Jackson joined nine schools into one. Millgrove opened its building in 1909 and joined the rest within a few years. The 1955 history gives 1912 for Fremont on p. 416 and 1914 in the township chapter. Jamestown and Clear Lake sent pupils elsewhere. No date is found for Pleasant and Otsego. The Metz file has 1919 for York and Richland, so both years are shown.",
+      "source": "Morley, Harvey W., ed; Ferrier, Spencer"
+    },
+    "wool_pounds": {
+      "label": "Wool clipped in the county",
+      "value": "142,060 pounds in 1876; 152,842 in 1880; 251,263 in 1890; 241,360 in 1900; 245,684 in 1910",
+      "status": "reported",
+      "date": "1876 to 1910",
+      "refs": [
+        "sims1912",
+        "ferrier-news9"
+      ],
+      "note": "Checked by Spencer on the page scan. Compare with the census volumes.",
+      "source": "Sims, Newell LeRoy; Ferrier, Spencer"
     }
   },
   "series": {
@@ -6508,7 +6920,7 @@
       "text": "Ferrier, Spencer. Personal communication, 23 December 2026. Aton is Angola."
     },
     "ferrier-news8": {
-      "text": "Ferrier, Spencer. \"Steuben County: Findings on the Eight Newspaper Questions.\" Research notes, 23 December 2026. research/steuben-newspaper-findings.md."
+      "text": "Ferrier, Spencer. \"Steuben County: Findings on the Eight Newspaper Questions.\" Research notes, 23 December 2026, first version. Replaced by the updated notes, and kept in the history of research/steuben-newspaper-findings.md."
     },
     "dryer1889": {
       "text": "Dryer, Charles R. \"Report upon the Geology of Steuben County.\" In the annual report of the State Geologist of Indiana, 114-34. Survey made in the summer of 1889. https://scholarworks.iu.edu/dspace/bitstreams/4899e36d-1e96-44fe-afec-ed63809bc84d/download. Volume and year of the report still to be checked."
@@ -6530,6 +6942,33 @@
     },
     "wagner-pl": {
       "text": "Wagner, Keith. \"Pleasant Lake.\" INGenWeb. http://ingenweb.org/insteuben/Township/pleasantlake.html. Cited by Spencer. Not opened from here."
+    },
+    "atlas1876": {
+      "text": "Illustrated Historical Atlas of the State of Indiana. 1876. Chicago: Baskin, Forster & Co. Steuben County map, 23; plans of Fremont, Pleasant Lake, Angola and Orland, 24; history, 289-90; patrons, 421. https://archive.org/details/historicalatlasindi00unse. A smaller scan was sent by Spencer."
+    },
+    "ferrier-news9": {
+      "text": "Ferrier, Spencer. \"Steuben County: Findings on the Newspaper Questions.\" Research notes, updated 23 December 2026. research/steuben-newspaper-findings.md."
+    },
+    "morley1955": {
+      "text": "Morley, Harvey W., ed. 1956. The 1955 History, Complete County Atlas, Pictorial and Biographical Album of Steuben County, Indiana. https://archive.org/details/1955historyofste00morl. Local memory, much of it written decades after the events. Do not reprint its maps or pictures until the copyright is checked."
+    },
+    "stevens1942": {
+      "text": "Stevens, Orville. 1942. Articles on the vanished towns of Steuben County, from the county deed records. Angola Herald, 9 January to 20 March 1942. Reprinted in Morley 1956, 360-68."
+    },
+    "nei1920": {
+      "text": "History of Northeast Indiana. 1920. Steuben County chapters, 255-57. https://archive.org/details/historyofnorthea0001vari"
+    },
+    "sentinel1889": {
+      "text": "Fort Wayne Sentinel, 18 July 1889. https://archive.org/details/fort-wayne-sentinel-1889-07-18"
+    },
+    "sentinel1890": {
+      "text": "Fort Wayne Sentinel, 17 April 1890. https://archive.org/details/fort-wayne-sentinel-1890-04-17"
+    },
+    "sentinel1900": {
+      "text": "Fort Wayne Sentinel, 31 August 1900, 6. https://archive.org/details/fort-wayne-sentinel-1900-08-31"
+    },
+    "sentinel1911": {
+      "text": "Fort Wayne Sentinel, 12 August 1911. https://archive.org/details/fort-wayne-sentinel-1911-08-12"
     }
   },
   "communities": [
@@ -6568,6 +7007,10 @@
         [
           1870,
           "railroad"
+        ],
+        [
+          1876,
+          "three hotels, two banks and a meal stop for the trains"
         ],
         [
           1884,
@@ -6631,7 +7074,8 @@
         "gnis",
         "ferrier-hs",
         "trine-history",
-        "sims1912"
+        "sims1912",
+        "atlas1876"
       ],
       "kind": "city",
       "group": "Towns",
@@ -6676,12 +7120,20 @@
           "Literary Institute"
         ],
         [
+          1876,
+          "street plan, at the Toledo and Fort Wayne roads"
+        ],
+        [
           1878,
           "academy joins the common schools"
         ],
         [
           1907,
           "St. Joseph Valley Railway"
+        ],
+        [
+          1909,
+          "new school building"
         ],
         [
           1918,
@@ -6702,7 +7154,9 @@
         "kpc-valley",
         "gnis",
         "ferrier-hs",
-        "sims1912"
+        "sims1912",
+        "atlas1876",
+        "morley1955"
       ],
       "kind": "town",
       "group": "Towns",
@@ -6750,8 +7204,16 @@
           "railroad"
         ],
         [
+          1876,
+          "street plan, with additions down to the railroad"
+        ],
+        [
           1877,
           "brick school, after a fire"
+        ],
+        [
+          1912,
+          "joint town and township school"
         ],
         [
           1918,
@@ -6767,7 +7229,9 @@
         "interstate1885",
         "wiki-fremont",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "atlas1876",
+        "morley1955"
       ],
       "note": "Renaming: 1851 in both old books, 11 November 1845 in the postmaster list, 1848 on Wikipedia. A second list also gives 1848.",
       "kind": "town",
@@ -6795,6 +7259,10 @@
           "platted as Enterprise"
         ],
         [
+          1837,
+          "dam raises the lake nine feet"
+        ],
+        [
           1839,
           "post office"
         ],
@@ -6819,8 +7287,16 @@
           "Wabash line"
         ],
         [
+          1900,
+          "the Fort Wayne company fails"
+        ],
+        [
           1909,
           "high school on the athletic list, by this year"
+        ],
+        [
+          1916,
+          "a court sets the lake level"
         ],
         [
           1936,
@@ -6835,7 +7311,9 @@
         "ferrier-hs",
         "dryer1889",
         "forte",
-        "cult1936"
+        "cult1936",
+        "morley1955",
+        "sentinel1900"
       ],
       "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled. One post office list has Enterprise from 1837 and Hamilton from 1844.",
       "kind": "town",
@@ -6884,6 +7362,10 @@
           "graded school, by this year"
         ],
         [
+          1876,
+          "street plan, with lots along the railroad ground"
+        ],
+        [
           1914,
           "high school on the athletic list, by this year"
         ],
@@ -6897,7 +7379,8 @@
         "interstate1885",
         "gnis",
         "ferrier-hs",
-        "forte"
+        "forte",
+        "atlas1876"
       ],
       "earlier_names": [
         "Steubenville"
@@ -6957,7 +7440,8 @@
         41.61616
       ],
       "gnis": 439053,
-      "township": "York"
+      "township": "York",
+      "note": "The 1955 history dates the joined school to 1915, not 1919."
     },
     {
       "id": "clear_lake",
@@ -6993,7 +7477,15 @@
         ],
         [
           1890,
-          "Oakwood lots laid out, about this year"
+          "Oakwood lots laid out 9 September"
+        ],
+        [
+          1891,
+          "Lakewood lots laid out 1 June"
+        ],
+        [
+          1897,
+          "Oak Park lots laid out 18 March"
         ],
         [
           1899,
@@ -7021,7 +7513,8 @@
         "dryer1889",
         "clearlakestory",
         "forte",
-        "cult1936"
+        "cult1936",
+        "nei1920"
       ],
       "kind": "town",
       "group": "Towns",
@@ -7054,6 +7547,10 @@
           "post office as Hudson"
         ],
         [
+          1876,
+          "mapped as Benton, with Hudson as the post office"
+        ],
+        [
           1892,
           "Wabash line; incorporated"
         ],
@@ -7071,7 +7568,8 @@
         "interstate1885",
         "wiki-hudson",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "atlas1876"
       ],
       "earlier_names": [
         "North Benton",
@@ -7262,6 +7760,10 @@
           "platted 21 April as Eagleville"
         ],
         [
+          1876,
+          "on the county map, with Crooked Creek as the post office"
+        ],
+        [
           1903,
           "post office closed, still named Crooked Creek"
         ]
@@ -7271,7 +7773,8 @@
         "interstate1885",
         "gnis",
         "ferrier-hs",
-        "forte"
+        "forte",
+        "atlas1876"
       ],
       "note": "The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
       "kind": "unincorporated",
@@ -7307,8 +7810,16 @@
           "post office renamed Flint"
         ],
         [
+          1887,
+          "platted 5 December"
+        ],
+        [
           1907,
           "post office closed"
+        ],
+        [
+          1909,
+          "nine schools joined in one brick building"
         ],
         [
           1918,
@@ -7324,9 +7835,11 @@
         "interstate1885",
         "wiki-flint",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "nei1920",
+        "morley1955"
       ],
-      "note": "Never platted. First mill owner is given as Griswold and as Gillette.",
+      "note": "Not platted when the 1880 atlas was made. The 1920 history gives 5 December 1887. First mill owner is given as Griswold and as Gillette.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -7388,6 +7901,10 @@
           "laid out 26 May"
         ],
         [
+          1876,
+          "State Line Station on the county map"
+        ],
+        [
           1960,
           "post office closed"
         ]
@@ -7395,7 +7912,8 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "wiki-ray"
+        "wiki-ray",
+        "atlas1876"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -7850,6 +8368,10 @@
           "post office; Wabash line"
         ],
         [
+          1892,
+          "platted 4 May"
+        ],
+        [
           1919,
           "high school on the athletic list, by this year"
         ],
@@ -7872,7 +8394,8 @@
         "usgs1940",
         "usgs1960",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "nei1920"
       ],
       "note": "The 1892 post office comes from a gazetteer read only through a search summary. Closing year not found.",
       "kind": "unincorporated",
@@ -7905,6 +8428,10 @@
           "Fort Wayne buyers ask about lots"
         ],
         [
+          1888,
+          "Pleasant Hill lots laid out 12 March"
+        ],
+        [
           1941,
           "cottages on three shores"
         ]
@@ -7913,7 +8440,8 @@
         "interstate1885",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "nei1920"
       ],
       "note": "Wikipedia gives the post office as 1838 to 1843.",
       "kind": "unincorporated",
@@ -7942,6 +8470,10 @@
           "springs described by the state geologist"
         ],
         [
+          1895,
+          "lake lots laid out"
+        ],
+        [
           1897,
           "hotel, about this year"
         ],
@@ -7964,7 +8496,8 @@
         "usgs1940",
         "usgs1960",
         "gnis",
-        "dryer1889"
+        "dryer1889",
+        "morley1955"
       ],
       "note": "The county tourism bureau gives 1899 for the hotel.",
       "kind": "unincorporated",
@@ -7985,6 +8518,10 @@
       ],
       "events": [
         [
+          1916,
+          "lake lots laid out, 89 of them"
+        ],
+        [
           1939,
           "named, with cottages along the whole point"
         ],
@@ -7996,7 +8533,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "ferrier-news9"
       ],
       "kind": "unincorporated",
       "group": "Hamilton Lake",
@@ -8016,6 +8554,10 @@
       ],
       "events": [
         [
+          1913,
+          "lots laid out; hotel and bridge"
+        ],
+        [
           1939,
           "named, with cottages"
         ],
@@ -8027,7 +8569,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Hamilton Lake",
@@ -8498,6 +9041,28 @@
       "text": "In Jamestown Township buyers take about 2,200 acres in 1835 and almost 7,000 the next year."
     },
     {
+      "year": 1836,
+      "scale": "region",
+      "place": "Black Swamp to Angola",
+      "title": "The long way in",
+      "status": "reported",
+      "fact": "settlers_came_round",
+      "lead": false,
+      "chapter": "A",
+      "text": "There are few roads from the east. Many settlers go past the county and turn back, by way of LaGrange County or Michigan. John Stealy crosses the Black Swamp in the winter, when the ground is easier to cross."
+    },
+    {
+      "year": 1836,
+      "scale": "county",
+      "place": "White Pigeon Road",
+      "title": "Towns on paper",
+      "status": "reported",
+      "fact": "vanished_towns",
+      "lead": false,
+      "chapter": "A",
+      "text": "Investors lay out one town after another along a road from Defiance, Ohio, to White Pigeon, Michigan. Julius has more lots than Angola will. Eight of them do not last."
+    },
+    {
       "year": 1837,
       "scale": "county",
       "place": "Angola and Steubenville",
@@ -8651,6 +9216,17 @@
       "text": "A line to Chicago is graded across the south. Towns lay out lots for it. Then the work stops."
     },
     {
+      "year": 1876,
+      "scale": "community",
+      "place": "Angola",
+      "title": "The train stops for dinner",
+      "status": "reported",
+      "fact": "eating_station",
+      "lead": false,
+      "chapter": "C",
+      "text": "The Morse House is the railroad's eating station. Passengers get down, eat and go on."
+    },
+    {
       "year": 1880,
       "scale": "community",
       "place": "Pleasant Lake",
@@ -8718,6 +9294,17 @@
       "text": "A county history predicts summer houses on the lakes and says buyers from Fort Wayne are already asking about lots at Crooked Lake."
     },
     {
+      "year": 1888,
+      "scale": "community",
+      "place": "Crooked Lake",
+      "title": "The first lots on a lake",
+      "status": "reported",
+      "fact": "plats",
+      "lead": false,
+      "chapter": "C",
+      "text": "Pleasant Hill is laid out on Crooked Lake in March. It is the earliest lake plat found so far. By 1897 Clear Lake has three."
+    },
+    {
       "year": 1889,
       "scale": "county",
       "place": "Cedar Lake",
@@ -8749,7 +9336,18 @@
       "fact": "hamilton_reservoir",
       "lead": false,
       "chapter": "C",
-      "text": "Hamilton's lake belongs to the Fort Wayne Water Power Company. It wants to store water here for a city forty miles away. What came of the plan is not known."
+      "text": "Hamilton's lake belongs to the Fort Wayne Water Power Company. It wants to store water here for a city forty miles away."
+    },
+    {
+      "year": 1890,
+      "scale": "region",
+      "place": "Hamilton to Fort Wayne",
+      "title": "The water plan fails",
+      "status": "documented",
+      "fact": "hamilton_reservoir",
+      "lead": false,
+      "chapter": "C",
+      "text": "The company has spent about $40,000, and its Fort Wayne plant does not work. Ten years later creditors sue for the lake, the dam and the mill."
     },
     {
       "year": 1892,
@@ -9082,6 +9680,28 @@
       "lead": false,
       "chapter": "E",
       "text": "Tri-State College has 170 students in 1945. A year later it has more than 1,300, most of them back from the war."
+    },
+    {
+      "year": 1953,
+      "scale": "county",
+      "place": "the lakes",
+      "title": "Ten thousand lake lots",
+      "status": "documented",
+      "fact": "lake_lots_1953",
+      "lead": false,
+      "chapter": "E",
+      "text": "The tax books list 10,055 lots on the lakes. They pay a fifth of the county's real estate tax."
+    },
+    {
+      "year": 1954,
+      "scale": "region",
+      "place": "county north",
+      "title": "A road to meet Ohio",
+      "status": "reported",
+      "fact": "tollroad_place",
+      "lead": false,
+      "chapter": "E",
+      "text": "In February agents begin buying ground here for the Indiana Toll Road. Ohio is building toward a point east of Angola, so the road has to meet it there."
     },
     {
       "year": 1956,
@@ -10306,6 +10926,114 @@
     ],
     "note": "As listed by Jim Forte. A blank closing means open, or not given. \"Break in service\" means the two years are the first and last, with at least one gap between them. Crooked Creek is Jamestown."
   },
+  "vanished_towns": {
+    "status": "reported",
+    "point_status": "inferred",
+    "refs": [
+      "stevens1942",
+      "morley1955",
+      "ferrier-news9"
+    ],
+    "rows": [
+      {
+        "name": "Steuben, or Steubenville",
+        "platted": 1835,
+        "date": "platted 12 November",
+        "where": "three-quarters of a mile north of the main street in Pleasant Lake",
+        "lonlat": [
+          -85.0161,
+          41.5862
+        ],
+        "note": "Forty or fifty houses. It lost the courthouse in 1837 and emptied. This is the first Steubenville.",
+        "road": "Defiance and White Pigeon Road"
+      },
+      {
+        "name": "Old Jamestown",
+        "platted": 1836,
+        "date": "surveyed 22 May",
+        "where": "southwest of the present Jamestown, sections 15 and 22",
+        "lonlat": [
+          -85.02258,
+          41.74418
+        ],
+        "note": "At least nine lots sold.",
+        "road": "Vistula or Toledo Road"
+      },
+      {
+        "name": "East Steuben",
+        "platted": 1836,
+        "date": "recorded 2 August",
+        "where": "at the northeast corner of section 15, Steuben Township",
+        "lonlat": [
+          -85.00963,
+          41.58495
+        ],
+        "note": "Sixty lots, and no sale on record.",
+        "road": "Perrysburg Road"
+      },
+      {
+        "name": "Julius",
+        "platted": 1836,
+        "date": "platted in August",
+        "where": "on what is now US 20, six miles west of Angola",
+        "lonlat": [
+          -85.1127,
+          41.6355
+        ],
+        "note": "152 lots, more than Angola had. The dam could not raise enough water for a mill.",
+        "road": "Defiance and White Pigeon Road"
+      },
+      {
+        "name": "Bowensburg",
+        "platted": 1836,
+        "date": "dedicated 7 November",
+        "where": "northwest corner of section 21, Clear Lake Township",
+        "lonlat": [
+          -84.81745,
+          41.74343
+        ],
+        "note": "No lot sales on record.",
+        "road": null
+      },
+      {
+        "name": "Winchester",
+        "platted": 1837,
+        "date": "platted about April",
+        "where": "on Jackson Prairie, section 7, Jackson Township",
+        "lonlat": [
+          -85.18755,
+          41.67849
+        ],
+        "note": "Its buildings were moved to Orland.",
+        "road": "Defiance and White Pigeon Road"
+      },
+      {
+        "name": "Jackson",
+        "platted": 1837,
+        "date": "platted 14 September",
+        "where": "by Beaver Dam Lake, section 6, Jackson Township",
+        "lonlat": [
+          -85.19086,
+          41.69755
+        ],
+        "note": "104 lots. A store may have stood here in 1833.",
+        "road": "Defiance and White Pigeon Road"
+      },
+      {
+        "name": "Concord",
+        "platted": 1838,
+        "date": "platted 1 May",
+        "where": "section 1, Jackson Township, just southwest of Inverness",
+        "lonlat": [
+          -85.09314,
+          41.69612
+        ],
+        "note": "155 lots, the most of any early town. Too little water for power.",
+        "road": null
+      }
+    ],
+    "note": "Eight towns laid out from 1835 to 1838 and gone. Each point is set from the section named in the article and is good to about a quarter mile. The sites are on private land."
+  },
   "changes_session_0": [
     "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",
     "Farm counts grew from 3 points to 24, 1880 to 2022. Land in farms and town population are new series.",
@@ -10315,14 +11043,16 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 78. No moment is marked as a lead.",
+    "Moments went from 19 to 85. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back.",
     "Added Newell Sims's 1912 study of Angola, under the name Aton: freight, students, cottages, the subsidies and the graduates who left.",
     "Added Spencer's findings on the eight newspaper questions, with Dryer's 1889 lake survey, the 1903 dredging of Pigeon Creek, forty-one post office records and the first rural mail routes.",
     "Correction: today's shorelines do not stand for the past on Pigeon Creek. The dredging of 1903 and 1904 lowered the lakes there.",
-    "Read the full-size cultural map of about 1936: cottage rows on a dozen lakes, school bus routes, roadside stores. Checked the drain on the 1902 map against the elevation data."
+    "Read the full-size cultural map of about 1936: cottage rows on a dozen lakes, school bus routes, roadside stores. Checked the drain on the 1902 map against the elevation data.",
+    "Added the 1876 state atlas: the earliest county map in hand, an outline of Jackson Prairie, four town plans and a county history.",
+    "Added Spencer's updated findings, checked against the 1955 and 1920 histories and the Fort Wayne Sentinel: eight vanished towns, the first lake plats, 10,055 lake lots, the end of the Hamilton Lake plan and the Toll Road's route."
   ],
   "eras": [
     {
