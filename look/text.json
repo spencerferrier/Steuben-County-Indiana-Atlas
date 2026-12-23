@@ -10,8 +10,8 @@
   "Normal",
   "Fast"
  ],
- "gone": "Show what's gone",
- "about": "How to read this map",
+ "gone": "What's gone",
+ "about": "How to read",
  "close": "Close",
  "sources": "Where this comes from",
  "on": "On the map in",
@@ -262,5 +262,65 @@
    "near": 62
   }
  ],
- "data": "Older maps are the 1880 county atlas and the sheets of the U.S. Geological Survey. Today's buildings are from Microsoft's US Building Footprints, under the Open Database License. Today's roads are from the U.S. Census Bureau."
+ "data": "Older maps are the 1880 county atlas and the sheets of the U.S. Geological Survey. Today's buildings are from Microsoft's US Building Footprints, under the Open Database License. Today's roads are from the U.S. Census Bureau.",
+ "compare": "Compare",
+ "kinds": {
+  "mail": "Post office",
+  "school": "School",
+  "rail": "Railroad",
+  "gov": "Town or county government",
+  "road": "Main highway"
+ },
+ "kindAt": {
+  "mail": [
+   "Post offices at {p}",
+   "Post offices at {p}"
+  ],
+  "school": [
+   "Schools on file at {p}",
+   "Schools on file at {p}"
+  ],
+  "rail": [
+   "Rail service at {p}",
+   "Rail service at {p}"
+  ],
+  "gov": [
+   "Town or county government at {p}",
+   "Town or county government at {p}"
+  ],
+  "road": [
+   "A main highway through {p}",
+   "A main highway through {p}"
+  ]
+ },
+ "cmp": {
+  "title": "What changed from {a} to {b}",
+  "added": "New",
+  "lost": "Gone",
+  "both": "Came and went",
+  "renamed": "Renamed",
+  "places": "Places first on record: {p}",
+  "became": "{a} became {b}",
+  "longer": "{n}, made longer",
+  "count": "{a} {w} in {ya} became {b} in {yb}.",
+  "one": "{b} {w} were counted in {yb}.",
+  "none": "Nothing on file changed between these years.",
+  "key": "Red is new, dashed is gone, and faint lines were there in both years. Houses are left out, because each old map draws them by its own rules. Only events with a year on file are counted."
+ },
+ "rows": {
+  "button": "Communities",
+  "title": "Communities through time",
+  "note": "A thicker bar means a place held more of these at once. Pale means no end date has been found, or no starting date. Tap a place for its story.",
+  "groups": [
+   "Towns, villages and crossroads",
+   "Lake places"
+  ],
+  "nodate": "no date found",
+  "unknown": "start not found",
+  "to": "to",
+  "noend": "no end found",
+  "show": "Show {n} on the map",
+  "was": "Earlier names were {n}."
+ },
+ "about_title": "How to read this map"
 }

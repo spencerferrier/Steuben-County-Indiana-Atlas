@@ -1,13 +1,14 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Steuben County</title><link rel="stylesheet" href="./look.css"></head><body>
 <canvas id="c" aria-label="Map of Steuben County in relief"></canvas><div id="labels" aria-hidden="true"></div>
-<header><p id="eyebrow"></p><h1 id="title"></h1><p id="deck"></p><p id="status"></p><details id="src"><summary></summary><ul></ul></details></header>
+<header><p id="eyebrow"></p><h1 id="title"></h1><p id="deck"></p><p id="status"></p><div id="diff"></div><details id="src"><summary></summary><ul></ul></details></header>
 <nav id="views" aria-label="Places"></nav>
+<section id="rows" hidden aria-labelledby="rowtitle"><div id="rowhead"><h2 id="rowtitle"></h2><button id="rowclose"></button><p id="rownote"></p><ul id="rowkey"></ul></div><div id="rowlist"></div></section>
 <footer>
  <div id="bar">
   <div id="now"><output id="year"></output><p id="counts"></p></div>
-  <div id="track"><svg id="chart" preserveAspectRatio="none" aria-hidden="true"></svg><input id="slider" type="range" step="1" aria-label="Year"><div id="eras"></div></div>
-  <div id="ctl"><button id="prev"></button><button id="play"></button><button id="next"></button><button id="speed"></button><p id="key"></p><button id="gone" aria-pressed="false"></button><button id="about"></button></div>
+  <div id="track"><svg id="chart" preserveAspectRatio="none" aria-hidden="true"></svg><input id="from" type="range" step="1" aria-label="Compare from" hidden><input id="slider" type="range" step="1" aria-label="Year"><div id="eras"></div></div>
+  <div id="ctl"><button id="prev"></button><button id="play"></button><button id="next"></button><button id="speed"></button><p id="key"></p><button id="compare" aria-pressed="false"></button><button id="places" aria-pressed="false"></button><button id="gone" aria-pressed="false"></button><button id="about"></button></div>
  </div>
 </footer>
 <dialog id="panel"><h2></h2><div id="how"></div><h3></h3><ul id="list"></ul><dl id="legend"></dl><p id="data"></p><p id="credit"></p><form method="dialog"><button id="close"></button></form></dialog>
