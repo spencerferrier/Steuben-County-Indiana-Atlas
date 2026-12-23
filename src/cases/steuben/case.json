@@ -10,7 +10,8 @@
       "reported",
       "inferred",
       "unknown"
-    ]
+    ],
+    "framing": "An access corridor in the Great Lakes, not a hub. Spencer, 22 December 2026."
   },
   "facts": {
     "cession_north": {
@@ -870,6 +871,88 @@
       ],
       "note": "Two maps drawn to different rules. What lowered the water, and when, is not found. Ask the Surveyor.",
       "source": "J; US Geological Survey"
+    },
+    "factory_peak": {
+      "label": "Factory jobs",
+      "value": "4,482 in 1986, 7,890 in 1999, 3,605 in 2010, 4,463 in 2023",
+      "status": "documented",
+      "date": "1986 to 2023",
+      "refs": [
+        "cbp"
+      ],
+      "note": "The peak is 120 plants in 1999. The low is 84 plants in 2010. Which plants closed is not found.",
+      "source": "US Bureau of the Census"
+    },
+    "clothing_stores": {
+      "label": "Clothing stores in the county",
+      "value": "18 in 1986, 49 in 1998, 18 in 2023",
+      "status": "documented",
+      "date": "1986 to 2023",
+      "refs": [
+        "cbp"
+      ],
+      "note": "The whole county, not only the outlets at Fremont. Definitions shift a little in 1998.",
+      "source": "US Bureau of the Census"
+    },
+    "outlets": {
+      "label": "Outlet stores at the Toll Road and I-69",
+      "value": "started with four stores and had 55 by its sale to Prime in 1998; later called The Outlet Shoppes at Fremont",
+      "status": "reported",
+      "date": "1998",
+      "refs": [
+        "kpc-outlets",
+        "ferrier-1222",
+        "gnis"
+      ],
+      "note": "Opening year not found. The name Valley Outlet Center was in the federal names file by July 1993. Spencer reports that the outlets rose and fell with the economy.",
+      "source": "KPC News; Spencer Ferrier; US Geological Survey"
+    },
+    "big_box": {
+      "label": "Jobs in general merchandise stores",
+      "value": "334 in 1999, 756 in 2001",
+      "status": "documented",
+      "date": "1999 to 2001",
+      "refs": [
+        "cbp",
+        "ferrier-1222"
+      ],
+      "note": "The jump fits a very large store opening about 2000. Which store is not found. Spencer reports that retail moved to big box stores.",
+      "source": "US Bureau of the Census; Spencer Ferrier"
+    },
+    "ashley_warehouses": {
+      "label": "Warehouses at Ashley",
+      "value": "two distribution centers announced early in 2011, one of 815,000 square feet with up to 350 jobs",
+      "status": "reported",
+      "date": "2011",
+      "refs": [
+        "ashley-dc",
+        "ferrier-1222"
+      ],
+      "note": "Reports place them on the DeKalb County side of Ashley, so their jobs are not in the Steuben counts. Opening dates not found.",
+      "source": "Area Development; Spencer Ferrier"
+    },
+    "growth_push": {
+      "label": "The push for warehousing, logistics and advanced manufacturing",
+      "value": "local leaders sought them while retail moved to big box stores",
+      "status": "reported",
+      "date": "after 1970",
+      "refs": [
+        "ferrier-1222"
+      ],
+      "note": "From Spencer. The counts support the factory part before 2000. Inside the county, warehouse jobs are few, and trucking grows from 94 jobs in 2004 to 798 in 2020.",
+      "source": "Spencer Ferrier"
+    },
+    "access_corridor": {
+      "label": "The county as an access corridor",
+      "value": "a way through the Great Lakes region with good access and no regional center of its own",
+      "status": "inferred",
+      "date": "2026",
+      "refs": [
+        "ferrier-1222",
+        "incontext2024"
+      ],
+      "note": "Spencer's reading, and the frame for the story. For it: the canal passed south, the Michigan railroad passed north, and the Toll Road and I-69 cross here. Against it: 65.2% of resident workers had jobs in the county in 2020, and Angola is a real center for the county itself.",
+      "source": "Spencer Ferrier; InContext, Nov-Dec 2024"
     }
   },
   "series": {
@@ -2042,6 +2125,1106 @@
         }
       ],
       "note": "Missing years are not found, not zero. Pleasant Lake, Metz and the other unincorporated places were not counted separately."
+    },
+    "jobs": {
+      "unit": "[year, paid jobs in mid-March, places of business]",
+      "status": "documented",
+      "refs": [
+        "cbp"
+      ],
+      "manufacturing": [
+        [
+          1986,
+          4482,
+          71
+        ],
+        [
+          1987,
+          4600,
+          82
+        ],
+        [
+          1988,
+          5055,
+          84
+        ],
+        [
+          1989,
+          5586,
+          89
+        ],
+        [
+          1990,
+          5321,
+          94
+        ],
+        [
+          1991,
+          5559,
+          99
+        ],
+        [
+          1992,
+          5902,
+          101
+        ],
+        [
+          1993,
+          6053,
+          96
+        ],
+        [
+          1994,
+          6664,
+          104
+        ],
+        [
+          1995,
+          7487,
+          107
+        ],
+        [
+          1996,
+          7313,
+          113
+        ],
+        [
+          1997,
+          7046,
+          113
+        ],
+        [
+          1998,
+          7702,
+          119
+        ],
+        [
+          1999,
+          7890,
+          120
+        ],
+        [
+          2000,
+          7768,
+          114
+        ],
+        [
+          2001,
+          7106,
+          110
+        ],
+        [
+          2002,
+          5783,
+          106
+        ],
+        [
+          2003,
+          5512,
+          100
+        ],
+        [
+          2004,
+          5421,
+          101
+        ],
+        [
+          2005,
+          5323,
+          99
+        ],
+        [
+          2006,
+          5409,
+          98
+        ],
+        [
+          2007,
+          4732,
+          95
+        ],
+        [
+          2008,
+          4476,
+          92
+        ],
+        [
+          2009,
+          3632,
+          89
+        ],
+        [
+          2010,
+          3605,
+          84
+        ],
+        [
+          2011,
+          3868,
+          91
+        ],
+        [
+          2012,
+          4086,
+          94
+        ],
+        [
+          2013,
+          4291,
+          94
+        ],
+        [
+          2014,
+          4731,
+          91
+        ],
+        [
+          2015,
+          5138,
+          93
+        ],
+        [
+          2016,
+          5116,
+          87
+        ],
+        [
+          2017,
+          5504,
+          89
+        ],
+        [
+          2018,
+          5570,
+          88
+        ],
+        [
+          2019,
+          5247,
+          88
+        ],
+        [
+          2020,
+          5185,
+          84
+        ],
+        [
+          2021,
+          4819,
+          82
+        ],
+        [
+          2022,
+          4623,
+          87
+        ],
+        [
+          2023,
+          4463,
+          83
+        ]
+      ],
+      "retail": [
+        [
+          1986,
+          1734,
+          209
+        ],
+        [
+          1987,
+          2104,
+          215
+        ],
+        [
+          1988,
+          2277,
+          208
+        ],
+        [
+          1989,
+          2398,
+          222
+        ],
+        [
+          1990,
+          2624,
+          244
+        ],
+        [
+          1991,
+          2573,
+          235
+        ],
+        [
+          1992,
+          2698,
+          265
+        ],
+        [
+          1993,
+          2848,
+          265
+        ],
+        [
+          1994,
+          3067,
+          288
+        ],
+        [
+          1995,
+          3203,
+          280
+        ],
+        [
+          1996,
+          3334,
+          296
+        ],
+        [
+          1997,
+          3281,
+          297
+        ],
+        [
+          1998,
+          2437,
+          237
+        ],
+        [
+          1999,
+          2459,
+          232
+        ],
+        [
+          2000,
+          2711,
+          231
+        ],
+        [
+          2001,
+          2657,
+          240
+        ],
+        [
+          2002,
+          2576,
+          223
+        ],
+        [
+          2003,
+          2475,
+          223
+        ],
+        [
+          2004,
+          2378,
+          219
+        ],
+        [
+          2005,
+          2648,
+          197
+        ],
+        [
+          2006,
+          2704,
+          201
+        ],
+        [
+          2007,
+          2543,
+          199
+        ],
+        [
+          2008,
+          2369,
+          195
+        ],
+        [
+          2009,
+          2242,
+          191
+        ],
+        [
+          2010,
+          2165,
+          184
+        ],
+        [
+          2011,
+          2023,
+          187
+        ],
+        [
+          2012,
+          2026,
+          186
+        ],
+        [
+          2013,
+          2109,
+          184
+        ],
+        [
+          2014,
+          2142,
+          182
+        ],
+        [
+          2015,
+          2126,
+          175
+        ],
+        [
+          2016,
+          2139,
+          178
+        ],
+        [
+          2017,
+          2124,
+          175
+        ],
+        [
+          2018,
+          2125,
+          175
+        ],
+        [
+          2019,
+          2123,
+          170
+        ],
+        [
+          2020,
+          2121,
+          166
+        ],
+        [
+          2021,
+          2104,
+          159
+        ],
+        [
+          2022,
+          2067,
+          155
+        ],
+        [
+          2023,
+          2062,
+          153
+        ]
+      ],
+      "clothing_stores": [
+        [
+          1986,
+          76,
+          18
+        ],
+        [
+          1987,
+          null,
+          22
+        ],
+        [
+          1988,
+          156,
+          25
+        ],
+        [
+          1989,
+          180,
+          29
+        ],
+        [
+          1990,
+          185,
+          30
+        ],
+        [
+          1991,
+          212,
+          32
+        ],
+        [
+          1992,
+          217,
+          35
+        ],
+        [
+          1993,
+          211,
+          36
+        ],
+        [
+          1994,
+          265,
+          44
+        ],
+        [
+          1995,
+          356,
+          44
+        ],
+        [
+          1996,
+          319,
+          44
+        ],
+        [
+          1997,
+          327,
+          44
+        ],
+        [
+          1998,
+          390,
+          49
+        ],
+        [
+          1999,
+          391,
+          48
+        ],
+        [
+          2000,
+          406,
+          46
+        ],
+        [
+          2001,
+          353,
+          46
+        ],
+        [
+          2002,
+          400,
+          44
+        ],
+        [
+          2003,
+          305,
+          37
+        ],
+        [
+          2004,
+          287,
+          34
+        ],
+        [
+          2005,
+          280,
+          32
+        ],
+        [
+          2006,
+          295,
+          31
+        ],
+        [
+          2007,
+          299,
+          32
+        ],
+        [
+          2008,
+          307,
+          33
+        ],
+        [
+          2009,
+          293,
+          38
+        ],
+        [
+          2010,
+          334,
+          34
+        ],
+        [
+          2011,
+          320,
+          32
+        ],
+        [
+          2012,
+          269,
+          33
+        ],
+        [
+          2013,
+          286,
+          33
+        ],
+        [
+          2014,
+          261,
+          34
+        ],
+        [
+          2015,
+          266,
+          30
+        ],
+        [
+          2016,
+          281,
+          30
+        ],
+        [
+          2017,
+          316,
+          31
+        ],
+        [
+          2018,
+          301,
+          31
+        ],
+        [
+          2019,
+          312,
+          31
+        ],
+        [
+          2020,
+          271,
+          28
+        ],
+        [
+          2021,
+          197,
+          22
+        ],
+        [
+          2022,
+          179,
+          20
+        ],
+        [
+          2023,
+          182,
+          18
+        ]
+      ],
+      "general_merchandise": [
+        [
+          1986,
+          85,
+          5
+        ],
+        [
+          1987,
+          null,
+          3
+        ],
+        [
+          1988,
+          179,
+          4
+        ],
+        [
+          1989,
+          null,
+          3
+        ],
+        [
+          1990,
+          null,
+          4
+        ],
+        [
+          1991,
+          null,
+          5
+        ],
+        [
+          1992,
+          null,
+          3
+        ],
+        [
+          1993,
+          283,
+          4
+        ],
+        [
+          1994,
+          295,
+          5
+        ],
+        [
+          1995,
+          316,
+          5
+        ],
+        [
+          1996,
+          331,
+          7
+        ],
+        [
+          1997,
+          342,
+          5
+        ],
+        [
+          1998,
+          347,
+          5
+        ],
+        [
+          1999,
+          334,
+          6
+        ],
+        [
+          2000,
+          585,
+          7
+        ],
+        [
+          2001,
+          756,
+          8
+        ],
+        [
+          2002,
+          775,
+          8
+        ],
+        [
+          2003,
+          653,
+          7
+        ],
+        [
+          2004,
+          653,
+          7
+        ],
+        [
+          2005,
+          599,
+          7
+        ],
+        [
+          2006,
+          638,
+          7
+        ],
+        [
+          2007,
+          579,
+          10
+        ],
+        [
+          2008,
+          606,
+          11
+        ],
+        [
+          2009,
+          653,
+          11
+        ],
+        [
+          2010,
+          655,
+          11
+        ],
+        [
+          2011,
+          623,
+          13
+        ],
+        [
+          2012,
+          623,
+          12
+        ],
+        [
+          2013,
+          628,
+          12
+        ],
+        [
+          2014,
+          676,
+          12
+        ],
+        [
+          2015,
+          640,
+          11
+        ],
+        [
+          2016,
+          643,
+          13
+        ],
+        [
+          2017,
+          603,
+          12
+        ],
+        [
+          2018,
+          634,
+          12
+        ],
+        [
+          2019,
+          648,
+          12
+        ],
+        [
+          2020,
+          656,
+          13
+        ],
+        [
+          2021,
+          700,
+          14
+        ],
+        [
+          2022,
+          678,
+          14
+        ],
+        [
+          2023,
+          652,
+          15
+        ]
+      ],
+      "trucking": [
+        [
+          1998,
+          440,
+          24
+        ],
+        [
+          1999,
+          446,
+          23
+        ],
+        [
+          2000,
+          201,
+          26
+        ],
+        [
+          2001,
+          215,
+          27
+        ],
+        [
+          2002,
+          330,
+          26
+        ],
+        [
+          2003,
+          90,
+          26
+        ],
+        [
+          2004,
+          94,
+          27
+        ],
+        [
+          2005,
+          193,
+          31
+        ],
+        [
+          2006,
+          217,
+          30
+        ],
+        [
+          2007,
+          236,
+          28
+        ],
+        [
+          2008,
+          210,
+          32
+        ],
+        [
+          2009,
+          222,
+          32
+        ],
+        [
+          2010,
+          270,
+          30
+        ],
+        [
+          2011,
+          340,
+          30
+        ],
+        [
+          2012,
+          null,
+          25
+        ],
+        [
+          2013,
+          null,
+          27
+        ],
+        [
+          2014,
+          null,
+          26
+        ],
+        [
+          2015,
+          331,
+          33
+        ],
+        [
+          2016,
+          335,
+          36
+        ],
+        [
+          2017,
+          447,
+          36
+        ],
+        [
+          2018,
+          608,
+          36
+        ],
+        [
+          2019,
+          740,
+          33
+        ],
+        [
+          2020,
+          798,
+          35
+        ],
+        [
+          2021,
+          653,
+          36
+        ],
+        [
+          2022,
+          425,
+          33
+        ],
+        [
+          2023,
+          433,
+          32
+        ]
+      ],
+      "hotels": [
+        [
+          1986,
+          111,
+          10
+        ],
+        [
+          1987,
+          147,
+          10
+        ],
+        [
+          1988,
+          220,
+          10
+        ],
+        [
+          1989,
+          254,
+          10
+        ],
+        [
+          1990,
+          146,
+          10
+        ],
+        [
+          1991,
+          132,
+          9
+        ],
+        [
+          1992,
+          125,
+          12
+        ],
+        [
+          1993,
+          137,
+          14
+        ],
+        [
+          1994,
+          146,
+          15
+        ],
+        [
+          1995,
+          165,
+          15
+        ],
+        [
+          1996,
+          183,
+          15
+        ],
+        [
+          1997,
+          192,
+          15
+        ],
+        [
+          1998,
+          202,
+          17
+        ],
+        [
+          1999,
+          182,
+          16
+        ],
+        [
+          2000,
+          160,
+          16
+        ],
+        [
+          2001,
+          150,
+          15
+        ],
+        [
+          2002,
+          157,
+          15
+        ],
+        [
+          2003,
+          120,
+          15
+        ],
+        [
+          2004,
+          130,
+          16
+        ],
+        [
+          2005,
+          119,
+          16
+        ],
+        [
+          2006,
+          113,
+          14
+        ],
+        [
+          2007,
+          81,
+          13
+        ],
+        [
+          2008,
+          100,
+          15
+        ],
+        [
+          2009,
+          101,
+          16
+        ],
+        [
+          2010,
+          103,
+          15
+        ],
+        [
+          2011,
+          134,
+          15
+        ],
+        [
+          2012,
+          119,
+          13
+        ],
+        [
+          2013,
+          123,
+          15
+        ],
+        [
+          2014,
+          null,
+          14
+        ],
+        [
+          2015,
+          122,
+          15
+        ],
+        [
+          2016,
+          123,
+          13
+        ],
+        [
+          2017,
+          127,
+          14
+        ],
+        [
+          2018,
+          144,
+          14
+        ],
+        [
+          2019,
+          114,
+          11
+        ],
+        [
+          2020,
+          115,
+          11
+        ],
+        [
+          2021,
+          87,
+          10
+        ],
+        [
+          2022,
+          88,
+          12
+        ],
+        [
+          2023,
+          69,
+          12
+        ]
+      ],
+      "note": "Private employers with paid staff only. Government, farms and the self-employed are left out, so the inn at Pokagon may not be counted. Industry groups were redrawn in 1998, which moved restaurants out of retail, so do not compare retail across that year. From 2007 the Census Bureau alters small counts slightly to protect employers. A blank job count was withheld. Clothing includes shoe and jewelry stores from 1998."
     }
   },
   "references": {
@@ -2290,6 +3473,18 @@
     },
     "dnr-pigeon": {
       "text": "Indiana Department of Natural Resources. \"Pigeon River Fish & Wildlife Area.\" https://www.in.gov/dnr/fish-and-wildlife/properties/pigeon-river-fwa/."
+    },
+    "cbp": {
+      "text": "US Bureau of the Census. 1986 to 2023. County Business Patterns, Steuben County, Indiana (FIPS 18151). https://www.census.gov/programs-surveys/cbp.html"
+    },
+    "ferrier-1222": {
+      "text": "Spencer Ferrier. Personal communication, 22 December 2026. Local knowledge of Steuben County."
+    },
+    "kpc-outlets": {
+      "text": "KPC News. \"Prime Outlets Sold.\" https://www.kpcnews.com/article_2caed97c-993e-58ba-b974-e97359bbff1f.html. Read only through a search summary."
+    },
+    "ashley-dc": {
+      "text": "Area Development. 19 January 2011. \"Family Dollar, Ashley, Indiana.\" https://www.areadevelopment.com/newsitems/1-19-2011/family-dollar-ashley-indiana11928.shtml; Trade & Industry Development. 28 February 2011. \"Ashley Lands Second New Distribution Center in Weeks.\" Both read only through search summaries."
     }
   },
   "communities": [
@@ -4429,6 +5624,32 @@
       ]
     },
     {
+      "year": 1998,
+      "scale": "community",
+      "place": "Fremont",
+      "title": "Outlet stores where two highways meet",
+      "status": "reported",
+      "fact": "outlets",
+      "lead": false,
+      "chapter": "F",
+      "text": "The outlet stores near Fremont grow from four shops to 55. The county counts 49 clothing stores this year. In 1986 it had 18.",
+      "refs": [
+        "kpc-outlets",
+        "cbp"
+      ]
+    },
+    {
+      "year": 1999,
+      "scale": "county",
+      "place": "county",
+      "title": "The most factory jobs on record",
+      "status": "documented",
+      "fact": "factory_peak",
+      "lead": false,
+      "chapter": "F",
+      "text": "The county counts 7,890 factory jobs in 120 plants, up from 4,482 in 1986. The highest year comes just before the fall."
+    },
+    {
       "year": 2000,
       "scale": "county",
       "place": "Pleasant Township",
@@ -4441,6 +5662,18 @@
       "when": "2000 to 2020"
     },
     {
+      "year": 2001,
+      "scale": "county",
+      "place": "county",
+      "title": "Shopping moves to big stores",
+      "status": "documented",
+      "fact": "big_box",
+      "lead": false,
+      "chapter": "G",
+      "text": "Jobs in general stores more than double in two years, from 334 to 756. The county has 237 shops of all kinds in 1998 and 153 in 2023.",
+      "when": "1999 to 2001"
+    },
+    {
       "year": 2007,
       "scale": "county",
       "place": "county",
@@ -4450,6 +5683,28 @@
       "lead": false,
       "chapter": "G",
       "text": "The count of farms rises again, from 500 in 1992 to 719 in 2007, while the average farm shrinks. Part of the rise is how small farms are counted."
+    },
+    {
+      "year": 2010,
+      "scale": "county",
+      "place": "county",
+      "title": "Half the factory jobs are gone",
+      "status": "documented",
+      "fact": "factory_peak",
+      "lead": false,
+      "chapter": "G",
+      "text": "Factory jobs fall from 7,890 in 1999 to 3,605. Some come back, but never the 1999 number."
+    },
+    {
+      "year": 2011,
+      "scale": "region",
+      "place": "Ashley",
+      "title": "Warehouses at the county line",
+      "status": "reported",
+      "fact": "ashley_warehouses",
+      "lead": false,
+      "chapter": "G",
+      "text": "Two distribution centers are announced at Ashley beside I-69. Reports place both just over the line in DeKalb County."
     },
     {
       "year": 2020,
@@ -4897,8 +6152,9 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 48. No moment is marked as a lead.",
-    "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola."
+    "Moments went from 19 to 53. No moment is marked as a lead.",
+    "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
+    "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame."
   ],
   "eras": [
     {
@@ -4948,7 +6204,7 @@
     },
     {
       "key": "F",
-      "name": "Second homes",
+      "name": "Second homes and new plants",
       "slider_year": 1985,
       "span": [
         1970,
@@ -4965,5 +6221,5 @@
       ]
     }
   ],
-  "eras_note": "Spencer approved the first five spans on 22 December 2026 and asked for one more era after 1970. The break at 2000, and the names of F and G, are proposed."
+  "eras_note": "Spencer approved the first five spans on 22 December 2026 and asked for one more era after 1970. He accepted the break at 2000 the same day. The names of F and G are still proposed."
 }

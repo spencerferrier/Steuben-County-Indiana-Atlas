@@ -1,0 +1,51 @@
+# Steuben County: the weakest eras
+
+For Spencer, December 22, 2026. Weakest first. Links and office lists are in `steuben-research-list.md`.
+
+| Rank | Era | What is solid | What is missing |
+|---|---|---|---|
+| 1 | 1970 to 1999 | People, farms, and jobs by year from 1986 | Any county map, and nearly every date on the ground |
+| 2 | 1841 to 1869 | Town, mill and post office dates | Any county map. Roads, sawmills, what was shipped |
+| 3 | 1900 to 1938 | People, farms, the main railway dates | Where the two small railways ran, and when the lake lots were platted |
+| 4 | 2000 to today | People, homes, farms, jobs | Opening and closing dates for stores, plants and warehouses |
+| 5 | 1821 to 1840 | Treaties, first settlers, first land entry | The 1831 survey plats. The Potawatomi account waits for your conversations with the bands |
+
+The strong ones are 1870 to 1899, because of the 1880 atlas, and 1945 to 1969, because of the 1960 maps.
+
+## 1. The years 1970 to 1999
+
+**Tonight**
+1. **The Fremont outlets.** Year opened, the first four stores, the best year, and when stores began to leave. The name Valley Outlet Center was in use by July 1993.
+2. **The big store of about 2000.** Jobs in general stores jump from 334 in 1999 to 756 in 2001. Was that Walmart becoming a Supercenter? Was there a Kmart or another store before it, and where?
+3. **What you remember.** The plants people worked at, the shops that left the square in Angola, and which lakes turned year-round first. A rough year is fine.
+
+**Tomorrow**
+4. **Old phone books or city directories** at the library in Angola. Photograph the pages for manufacturers, resorts and department stores in about 1975, 1985, 1995 and 2005. Four sets would date most of the shops and plants.
+5. **A county plat book** from about 1970 to 1996, for lake lots and subdivisions.
+6. **Plant openings and closings.** The Herald-Republican on microfilm or in its archive for 1986 to 1999, when more than 3,000 factory jobs arrived, and for 2000 to 2010, when more than 4,000 left. Ask the economic development office for a list of its industrial parks with opening years.
+7. **Sewers and schools.** The year the lakes sewer district formed, and when the high schools merged.
+
+## 2. The years 1841 to 1869
+
+1. **Any county map from before 1880.** Try the 1876 illustrated atlas of Indiana by Baskin, Forster & Company, which has county maps. It is six years after the railroad, but its roads would mostly be older.
+2. **Road records.** The county commissioners' minutes record each road as it was opened. The Auditor or Clerk may hold them. The road from Fremont toward Coldwater and Toledo, and the roads out of Angola, matter most.
+3. **Mills.** The federal industry schedules of 1850, 1860 and 1870 list mills with their power, workers and output. Ancestry has many of them under non-population schedules.
+4. **The newspaper from 1860.** The *Steuben Republican* for wheat, wool, lumber, stage lines and mail routes.
+
+## 3. The years 1900 to 1938
+
+1. **The free 1936 and 1902 maps**, first in the research list.
+2. **Morley's 1912 atlas**, for the electric line, the Valley Line and lake plats.
+3. **Newspapers** for 1904, 1907 and 1918, when those two lines opened and closed.
+4. **Postcards**, if they show a place name or a postmark year.
+
+## 4. The years 2000 to today
+
+1. When the Family Dollar warehouse at Ashley opened, and other warehouses near I-69.
+2. Which plants closed between 2000 and 2010. The county lost half its factory jobs in those years.
+3. Which outlet stores or buildings are still in use, and for what.
+4. Photographs from the road of the outlets, the big stores, the industrial parks and the interchange. Date them. They would become records themselves.
+
+## A question to carry with you
+
+If the county is an access corridor and not a hub, where does the money stop? Look for anything that shows who owned the plants, the outlets and the lake lots, and in which cities. A company's home town is enough. No private names.

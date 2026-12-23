@@ -8,6 +8,10 @@ The facts, sources and statuses are in `src/cases/steuben/case.json`. This file 
 
 **The idea: lines cross one county.** In each era, someone draws a line across Steuben County, usually from far away. A treaty line, a railroad, an electric car line, an interstate. Each line decides which ground is worth having, and people here bend it, miss it or live beside it. Underneath runs the water. It is marsh, then drained field, then ice, then beach, then a channel with a dock. The lines come and go. The lakes stay, and what they are for keeps changing.
 
+**The county is an access corridor, not a hub.** This is Spencer's reading, and it is what the lines add up to. The Great Lakes cities pull from every side: Fort Wayne, Toledo, Detroit, Chicago. The canal passed to the south and the first Michigan railroad to the north. When lines did cross the county, they carried things through. What the county sells is access, to a train, a lake or an interchange.
+
+Two facts push back, and the page should show them. In 2020, 65.2% of working residents had jobs inside the county. And Angola has been a real center for the county since 1837. The county has a center. The region does not find its center here.
+
 ### Chapter 1. The line from the lake, 1821 to 1840
 *Map: the whole county as ground and water, with no roads or towns.*
 
@@ -46,16 +50,20 @@ The lakes keep filling. In 1925 county people give the state a park on Lake Jame
 There are 1,552 farms in 1945 and 892 in 1969. The county gains people as the farms go. The Toll Road opens across the north in 1956, partly over ground drawn as marsh and fields in 1939. The Dewey School, near today's interchange, is on the older map and not on the newer one. At Clear Lake, the west bay goes from marsh to dug channels lined with cottages. I-69 arrives in 1967.
 *Leads on: a lake that was a day's trip is now a place to keep a second house.*
 
-### Chapter 6. Homes on the water, 1970 to 1999
-*Map: the 1981 printings near I-69, and the lake townships filling.*
+### Chapter 6. Lakers, plants and outlets, 1970 to 1999
+*Map: the 1981 printings near I-69, the lake townships filling, plants and outlets at the interchanges.*
 
-Every township gains people between 1970 and 2000, and the county goes from 20,159 to 33,214. Jamestown Township nearly doubles in the 1970s and passes 3,300 by 2000. The older lines are pulled up at the same time. The track south of Pleasant Lake goes in 1973 and the Wabash west of Ashley in 1985. Farms fall from 782 in 1974 to 500 in 1992.
-*Leads on: the growth stops spreading.*
+Two economies grow side by side. One belongs to the lakes and the people known here as lakers. Every township gains people between 1970 and 2000, and Jamestown Township nearly doubles in the 1970s. The other belongs to the highways. Factory jobs climb from 4,482 in 1986 to 7,890 in 1999, the most on record. Near Fremont, where the Toll Road meets I-69, outlet stores go from four to 55.
+
+The older lines are pulled up at the same time. The track south of Pleasant Lake goes in 1973 and the Wabash west of Ashley in 1985. Farms fall from 782 in 1974 to 500 in 1992.
+*Leads on: a county that lives by access learns what happens when the traffic changes.*
 
 ### Chapter 7. What crosses now, 2000 to today
-*Map: homes, lakes and farms today, with the older lines showing through.*
+*Map: homes, lakes, plants and farms today, with the older lines showing through.*
 
-The county adds only 1,221 people in twenty years. Pleasant Township, which holds Angola, gains 1,112 and six townships lose people. By 2020 six homes in ten in Clear Lake Township have no year-round household, against one in ten in Richland, away from the lakes. The 1,956 farms of 1900 are 461. Seventeen of them have 1,000 acres or more, and almost half sell less than $2,500 a year.
+The turn is sharp. Factory jobs fall from 7,890 in 1999 to 3,605 in 2010. By 2023 they are at 4,463, almost exactly where they stood in 1986. Clothing stores trace the outlets' rise and fall, 18 in 1986, 49 in 1998 and 18 again in 2023. Shopping moves to big stores. Warehouses are announced at Ashley in 2011, just over the county line.
+
+People stop spreading out too. The county adds only 1,221 in twenty years. Pleasant Township, which holds Angola, gains 1,112 and six townships lose people. By 2020 six homes in ten in Clear Lake Township have no year-round household, against one in ten in Richland, away from the lakes. The 1,956 farms of 1900 are 461.
 
 In 2026 another line is proposed. It is a 765 kV power line from near Fort Wayne to Michigan. No route is chosen, the county commissioners ask for a pause, and the story stops there, unfinished, with the 1821 line still faintly visible underneath.
 
@@ -81,7 +89,7 @@ In 2026 another line is proposed. It is a 765 kV power line from near Fort Wayne
 | 7a County, today | Homes, woods, farms, drains, every older line as a ghost | Today's layers, census | People and homes sit at the lakes, corn sits between |
 | 7b Region, 2026 | I-69, Toll Road, the two ends of the proposed power line, no route | News reports | The county as a place things cross |
 
-Charts under the slider: people (1840 to 2020), farms (1880 to 2022), average farm size, and township gains and losses.
+Charts under the slider: factory jobs and clothing stores (1986 to 2023), people (1840 to 2020), farms (1880 to 2022), average farm size, and township gains and losses.
 
 ## 3. What the map can and cannot show
 
@@ -124,7 +132,7 @@ School numbers were read at reduced size. Count them again when tracing.
 
 ## 4. The eras: facts, readings and gaps
 
-**Spencer approved these dates on 22 December 2026** and asked for one more era after 1970. The break at 2000 is proposed.
+**Spencer approved these dates on 22 December 2026** and asked for one more era after 1970. He accepted the break at 2000 the same day.
 
 | Era | Slider year | Span | Why |
 |---|---|---|---|
@@ -133,8 +141,8 @@ School numbers were read at reduced size. Count them again when tracing.
 | C Rail, grain and sheep | 1883 | 1870 to 1899 | People peak at the 1900 census |
 | D Lakes and leaving | 1920 | 1900 to 1944 | Twenty years of loss, then recovery |
 | E Highways and fewer farms | 1959 | 1945 to 1969 | Farm loss speeds up from 1945, not from 1956 |
-| F Second homes | 1985 | 1970 to 1999 | The lake townships take off in the 1970s, and every township grows |
-| G Corridors | 2026 | 2000 to today | Growth slows from 13,055 people in thirty years to 1,221 in twenty, nearly all of it around Angola |
+| F Second homes and new plants | 1985 | 1970 to 1999 | The lake townships take off in the 1970s, every township grows, and factory jobs climb to their peak in 1999 |
+| G Corridors | 2026 | 2000 to today | Growth slows from 13,055 people in thirty years to 1,221 in twenty, nearly all of it around Angola. Factory jobs more than halve by 2010 |
 
 **A.** Both treaties are now read from their texts. The position of the line on the ground is inferred. *Gaps:* the 1831 survey notes, Royce's map sheet, and a Potawatomi account of this county in particular.
 
@@ -146,7 +154,7 @@ School numbers were read at reduced size. Count them again when tracing.
 
 **E.** Farms fell 43% from 1945 to 1969, while the county gained people. *Gaps:* factory opening dates, school consolidation, house plats.
 
-**F.** Farms fell to 500 in 1992, and the average reached 243 acres. *Gaps:* this is now the thinnest era. Subdivision and lake plats, sewers, schools, factories and stores all lack dates.
+**F.** Farms fell to 500 in 1992, and the average reached 243 acres. Factory jobs rose 76% from 1986 to 1999. Hotels never held more than about 254 paid jobs, so the lake economy looks like second homes far more than hotels. *Gaps:* this is now the thinnest era. Yearly counts are good from 1986, but there is no county map, and subdivisions, sewers, schools, factories and stores all lack dates.
 
 **G.** 5,071 of 18,837 homes, 26.9%, had no year-round household in 2020. Farms rose to 719 in 2007 while the average shrank to 148 acres, then fell to 461. *Gaps:* who owns the lake homes, tax by township, wetland acres.
 

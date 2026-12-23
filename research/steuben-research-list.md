@@ -1,6 +1,6 @@
 # Steuben County: research list
 
-For Spencer, December 22, 2026. Most useful first. You don't need to finish it. Any one of the first five would change the map.
+For Spencer, December 22, 2026. For the gaps ranked by era, see `steuben-weakest-eras.md`. Most useful first. You don't need to finish it. Any one of the first five would change the map.
 
 **For everything you find, send:** a photo or screenshot, the title and year, the page, and where it came from. For a newspaper, the paper's name and the date. A partial answer is fine, and so is "I looked and it isn't there."
 
