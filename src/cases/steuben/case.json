@@ -1739,52 +1739,113 @@
     },
     "electric_route": {
       "label": "Path of the electric railway to Lake James",
-      "value": "west on Maumee Street from the circle, northwest over the marsh by Center Lake, north across County Road 100 North, then on to the south shore of Lake James",
+      "value": "from the circle west along Maumee Street, over the railroad, then north beside the city water and light plant, northwest over the marsh by Center Lake, north across County Road 100 North, and on to Paltytown",
       "status": "inferred",
       "date": "1904 to 1918",
       "refs": [
-        "usgs-3dep",
+        "berndt-map",
         "berndt-kpc",
-        "kpc-valley2"
+        "kpc-valley2",
+        "usgs-3dep",
+        "ljca",
+        "census-addr"
       ],
-      "note": "A narrow curved bank, 0.57 mile long, crosses the marsh west of Center Lake in the place and direction the news accounts describe. A low fence row runs on from there across County Road 100 North, where the news story places the old roadbed. The fence row also follows a survey line, so it could be only a property line. The rest is joined up by eye. No map found so far names the bank or draws the line. The path measures about 4 miles; the news accounts give 3.75 and 3.9. Its north end is a guess, because the exact site of Paltytown is not found.",
-      "source": "US Geological Survey; KPC News; KPC News",
+      "note": "The first half mile is reported: a published map draws it, leaving Maumee just west of the railroad. After that a narrow shelf along a hillside lines up with a curved bank 0.57 mile long in the marsh west of Center Lake, and a low fence row runs on across County Road 100 North, where the news story places the old roadbed. Those pieces show in the elevation data, but that they are the electric line is inferred. The fence row also follows a survey line. About 1.9 miles are joined up by eye. The path measures 3.87 miles; the news accounts give 3.75 and 3.9.",
+      "source": "Berndt, Craig; KPC News; KPC News; US Geological Survey; Lake James Christian Assembly; US Census Bureau",
       "runs": [
         {
           "status": "reported",
-          "basis": "street",
-          "miles": 0.74,
+          "basis": "drawn on a published map",
+          "miles": 0.52,
           "line": [
             [
-              -84.99941,
-              41.63494
+              -84.99938,
+              41.63479
             ],
             [
-              -85.00639,
-              41.63512
+              -85.00424,
+              41.63486
             ],
             [
-              -85.01365,
-              41.63529
+              -85.00651,
+              41.63508
+            ],
+            [
+              -85.00683,
+              41.63515
+            ],
+            [
+              -85.00693,
+              41.63535
+            ],
+            [
+              -85.007,
+              41.63608
+            ],
+            [
+              -85.00709,
+              41.63701
             ]
           ]
         },
         {
           "status": "inferred",
           "basis": "joined by eye",
-          "miles": 0.46,
+          "miles": 0.26,
           "line": [
             [
-              -85.01365,
-              41.63529
+              -85.00709,
+              41.63701
             ],
             [
-              -85.0135,
-              41.63898
+              -85.00739,
+              41.6377
             ],
             [
-              -85.01364,
-              41.64123
+              -85.00832,
+              41.63853
+            ],
+            [
+              -85.01057,
+              41.63954
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "shelf on the hillside",
+          "miles": 0.13,
+          "line": [
+            [
+              -85.01057,
+              41.63954
+            ],
+            [
+              -85.01115,
+              41.64007
+            ],
+            [
+              -85.01165,
+              41.64051
+            ],
+            [
+              -85.01214,
+              41.64093
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "joined by eye",
+          "miles": 0.11,
+          "line": [
+            [
+              -85.01214,
+              41.64093
+            ],
+            [
+              -85.0128,
+              41.64147
             ],
             [
               -85.0138,
@@ -1931,8 +1992,12 @@
         {
           "status": "inferred",
           "basis": "joined by eye",
-          "miles": 0.21,
+          "miles": 0.25,
           "line": [
+            [
+              -85.02255,
+              41.66796
+            ],
             [
               -85.02281,
               41.6685
@@ -1982,10 +2047,29 @@
             ],
             [
               -85.02379,
-              41.68095
+              41.68093
             ]
           ]
         }
+      ]
+    },
+    "paltytown": {
+      "label": "Paltytown",
+      "value": "the electric company's resort on the south end of the first basin of Lake James, now the grounds of Lake James Christian Assembly",
+      "status": "reported",
+      "date": "1904 to the 1920s",
+      "refs": [
+        "ljca",
+        "berndt-kpc",
+        "wiki-lakejames",
+        "census-addr",
+        "ferrier-palty"
+      ],
+      "note": "The camp's own history says its grounds were the resort. Its address, 1880 West 275 North, falls on the shore road at the south end of the lake. The map point is that address, not the hotel. By 1914 it had cottages, a supply store, a photo gallery, a dance pavilion and the Lake James Hotel. Waller's House is the only original building left. Sources disagree on the sale: 1922 and 1928 by one account, 1929 by the camp's own. The camp says its first youth weeks came in the summer of 1931.",
+      "source": "Lake James Christian Assembly; KPC News; Wikipedia; US Census Bureau; Ferrier, Spencer",
+      "lonlat": [
+        -85.02396,
+        41.68096
       ]
     },
     "rail_1973": {
@@ -5126,6 +5210,18 @@
     "abrails": {
       "text": "Abandoned Rails. \"Steubenville to Fort Wayne.\" https://www.abandonedrails.com/steubenville-to-fort-wayne. Read 23 December 2026. Photographs by Richard Roberts, 3 May 2012."
     },
+    "berndt-map": {
+      "text": "Berndt, Craig. Research map of the Lake James Electric Railway in Angola, drawn over an old lot map and printed with KPC News, \"Lake James Railway Inspires New Book,\" 27 July 2021. https://www.kpcnews.com/heraldrepublican/article_f9533e8f-ee47-50f1-98df-b6b0227c7aa8.html"
+    },
+    "ljca": {
+      "text": "Lake James Christian Assembly. \"Who We Are: Our History.\" https://ljca.org/who-we-are/. Read 23 December 2026."
+    },
+    "census-addr": {
+      "text": "US Census Bureau. 2023. TIGER/Line address ranges, Steuben County. https://www2.census.gov/geo/tiger/TIGER2023/ADDRFEAT/"
+    },
+    "ferrier-palty": {
+      "text": "Ferrier, Spencer. Search results for Paltytown, sent 23 December 2026. A lead to the camp and its address."
+    },
     "gnis": {
       "text": "US Geological Survey. Geographic Names Information System, Domestic Names, Indiana. https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip. Gives the official name and point for each place. It does not say when a place began."
     },
@@ -5816,6 +5912,10 @@
         [
           1927,
           "Potawatomi Inn"
+        ],
+        [
+          1929,
+          "Paltytown resort sold to church members, by the camp's account"
         ],
         [
           1934,
@@ -7437,6 +7537,20 @@
       "text": "On Sunday, 20 June, a $5 excursion bus comes from Indianapolis for the opening of a lake resort for Black families, at a time when white resorts mostly did not welcome them."
     },
     {
+      "year": 1929,
+      "scale": "community",
+      "place": "Lake James",
+      "title": "A dance resort becomes a church camp",
+      "status": "reported",
+      "fact": "paltytown",
+      "lead": false,
+      "chapter": "D",
+      "text": "With the cars gone, members of an Angola church buy Paltytown. One of them borrows $800 for the down payment. Youth camp starts in the summer of 1931.",
+      "refs": [
+        "ljca"
+      ]
+    },
+    {
       "year": 1934,
       "scale": "community",
       "place": "Lake James",
@@ -8460,7 +8574,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 65. No moment is marked as a lead.",
+    "Moments went from 19 to 66. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back."

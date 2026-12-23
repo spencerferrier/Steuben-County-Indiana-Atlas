@@ -24,7 +24,7 @@ The Indiana State Library has scanned these. The site turns away automated reade
 
 | Search for | Years | It would settle |
 |---|---|---|
-| Paltytown, "Lake James" electric cars, "right of way" | 1903 to 1905, 1918 | The stops, the last day, and proof that the bank by Center Lake is the line |
+| Paltytown, "Lake James" electric cars, "right of way" | 1903 to 1905, 1918 | The stops, the last day, proof that the bank by Center Lake is the line, and the sale of the resort (1922, 1928 or 1929) |
 | "St. Joseph Valley" railway, Berlien, Inverness, Ellis | 1905 to 1918 | Where it stopped. The route is done |
 | "rural free delivery," "post office discontinued" | 1899 to 1908 | Whether mail routes closed seven village post offices |
 | "Cedar Lake" with ditch, drain or lowered | 1880 to 1939 | Why the lake became marsh |
@@ -40,6 +40,7 @@ The Indiana State Library has scanned these. The site turns away automated reade
 
 ### 3. Your own boxes
 - The Angola community study used for Aton Revisited.
+- Craig Berndt's book on the Lake James railway, if the library has it. It may map the whole line and the Paltytown grounds. For it Berndt used deed records at the Recorder and air photos at the Surveyor. In 2021 the news story said a second book, on the Valley Line, was nearly done.
 - Photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, and any lake before 1970. A guess at the year helps.
 - Morley's 1954 history, or any county plat book from the 1960s to the 1990s.
 

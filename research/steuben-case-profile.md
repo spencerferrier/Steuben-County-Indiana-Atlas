@@ -49,7 +49,7 @@ It is the second railroad to fail here. The first was graded across the south in
 
 Even crossroads places have a high school of their own. From 1922 to 1955 the state athletic list shows eight in the county: Angola, Fremont, Orland, Pleasant Lake, Metz, Flint, Salem Center and Scott Center. One-room schools are still open late in this era. Collins School in Jamestown Township closes in 1943.
 
-The lakes keep filling. In 1925 county people give the state a park on Lake James. On Sunday, June 20, 1926, a $5 excursion bus comes from Indianapolis for the opening of Fox Lake, a resort for Black families when most white resorts did not welcome them. The CCC camps at Pokagon from 1934 to 1942. In 1937, farmers the power companies would not serve form their own electric utility.
+The lakes keep filling. In 1925 county people give the state a park on Lake James. At the lake's south end, Paltytown had a hotel, a dance pavilion and boats for hire when the cars ran. By 1929 members of an Angola church have bought it, and it becomes a youth camp. On Sunday, June 20, 1926, a $5 excursion bus comes from Indianapolis for the opening of Fox Lake, a resort for Black families when most white resorts did not welcome them. The CCC camps at Pokagon from 1934 to 1942. In 1937, farmers the power companies would not serve form their own electric utility.
 *Leads on: the wires have started to reach the farms, and the next roads will be far wider.*
 
 ### Chapter 5. The wide roads, 1945 to 1969
@@ -108,7 +108,7 @@ Charts under the slider: factory jobs and clothing stores (1986 to 2023), people
 | 1. 1821 to 1840 | Survey grid layer, terrain, lakes, treaty text | Ground, water, grid, first entries by section where the books give one | The surveyors' own 1831 plats, with trails, prairie edges and marsh |
 | 2. 1841 to 1869 | None. No county map between 1831 and 1880 is in hand | Settlements, mills, post offices as points | Roads, fields, buildings. Draw them pale or not at all |
 | 3. 1870 to 1899 | **1880 atlas, now in hand.** County map, 12 township maps at 2 inches to the mile, 13 town and village plans | Roads, owners, houses, schools, churches, mills, lakes, ditches, both railroads | The Wabash and Ashley, which came later |
-| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. A map that names the electric line. Its likely route is now traced from a bank by Center Lake. The Valley Line route is now set from its own bed, seen on about 14 of 22 miles. The far north strip is blank |
+| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. A map of the whole electric line. Craig Berndt's map draws its first half mile in Angola, and the likely rest is traced from the ground. The Valley Line route is now set from its own bed, seen on about 14 of 22 miles. The far north strip is blank |
 | 5. 1945 to 1969 | Eight sheets dated 1959 to 1961 | The same, twenty years on | A strip north of Angola East |
 | 6. 1970 to 1999 | 1981 printings for the I-69 corridor only | The corridor, abandoned track, township counts | A county map or air photos. House and plat dates |
 | 7. 2000 to today | Today's layers and terrain | Today's woods, water, drains, structures | House and plat dates, warehouse and store opening dates |
@@ -331,7 +331,8 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 - Any map of drains before 1940.
 - What lowered Cedar Lake, east of Fremont, between 1880 and 1939.
 - Copies of the 1831 survey plats, if the office holds them.
-- Proof of the electric line's route: any old map, road plan or deed that draws it. A curved bank 0.57 mile long in the marsh west of Center Lake, and a fence row across County Road 100 North, fit the news accounts. That match is inferred. The site of Paltytown is still not found.
+- Proof of the electric line's route: any old map, road plan or deed that draws it north of town. The first half mile is on Craig Berndt's map. A shelf on a hillside, a curved bank in the marsh west of Center Lake and a fence row across County Road 100 North carry it on, but that link is inferred. The path measures 3.87 miles against a reported 3.9.
+- When Paltytown was sold. One account gives 1922 and 1928, and the camp that owns it now gives 1929. Its site is settled: Spencer found that it is Lake James Christian Assembly, on the south end of the lake. Where the hotel and dance hall stood is not found.
 - The Valley Line is settled. Spencer found its bank at Fish Creek, and the federal elevation data shows the rest.
 - How much of the 1873 grading lies under the Wabash. The line drawn in 1880 and the Wabash bed run within about 250 feet of each other at all 23 points checked, and no second grade shows. Railroad right-of-way deeds of 1872 to 1874 and 1891 to 1893 at the Recorder could settle it.
 - When the track south of Steubenville came up. One source says 1973. Another suggests the 1960s, before the Penn Central merger. The map of about 1960 still draws it. Only 0.27 mile of it is in the county.
