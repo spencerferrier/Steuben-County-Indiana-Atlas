@@ -1,0 +1,102 @@
+"""Turn the case file into what the map page needs: moments with a camera spot, dated lines, places and the two count lines.
+Usage: python scripts/story.py METZ_COUNTY_JSON LAYERS_DIR ROADS_SHP"""
+import json,sys,os,re,numpy as np,pyproj,shapefile
+from shapely.geometry import LineString,Polygon,Point
+from shapely.ops import linemerge
+HERE=os.path.dirname(os.path.abspath(__file__))+'/../'; case=json.load(open(HERE+'../src/cases/steuben/case.json')); G=json.load(open(HERE+'geo/county.json')); V=json.load(open(HERE+'story-views.json')); F=case['facts']; R=case['references']
+metz=json.load(open(sys.argv[1])); LAY=sys.argv[2].rstrip('/')+'/'
+CX,CY=666524.92,4612124.58; T=pyproj.Transformer.from_crs(4326,26916,always_xy=True).transform
+county=Polygon(G['outline']).buffer(0)
+def loc(p): a=np.asarray(p,float); e,n=T(a[:,0],a[:,1]); return np.c_[np.asarray(e)-CX,-(np.asarray(n)-CY)].round().astype(int).tolist()
+one=lambda p:loc([p])[0]
+C={c['id']:c for c in case['communities']}; pt={i:one(c['lonlat']) for i,c in C.items() if c.get('lonlat')}
+special={'cedar_lake':[-84.915,41.72,7],'fish_creek':[-84.82,41.62,9]}
+for p in case['protected_areas']:
+    if p['id'].startswith('cedar') and p.get('lonlat'): special['cedar_lake']=p['lonlat']+[7]
+def cam(place):
+    v=V[place]
+    if v=='county': return None
+    if isinstance(v,str): v=special.get(v) or [*C[v]['lonlat'],7]
+    return one(v[:2])+[v[2]]
+def short(k):                                            # a reference in a line, for the tap
+    s=R[k] if isinstance(R[k],str) else R[k].get('text',''); s=re.sub(r'\s*https?://\S+','',s); return ' '.join(q for q in re.split(r'(?<=[.])\s+(?=[A-Z])',s) if not re.match(r'(Read |Both read|A smaller scan|The maps are a record|The written histor|Local knowledge|Sent by|Supplied by)',q)).strip()   # working remarks stay in the case file
+def slug(s): return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
+M=[]; seen={}
+for m in case['moments']:
+    s=slug(m['title']); assert s not in seen,s; seen[s]=1; f=m['fact']; src=[]
+    if f and f in F: src=[short(r) for r in F[f]['refs']]
+    elif f: src=[short(r) for r in case['series'][f.split('.')[1]].get('refs',[])]
+    M.append(dict(id=s,y=m['year'],when=m.get('when'),era=m['chapter'],place=m['place'],scale=m['scale'],title=m['title'],text=m['text'],st=m['status'],at=cam(m['place']),src=src[:6]))
+held=[e['key'] for e in case['eras'] if e['key']=='A']   # waits for the Potawatomi bands. The public build leaves it out
+L=[]
+def once(lines,d=45):                                   # one road, one line, though the source repeats it under each of its names
+    out=[]; cover=None
+    for g in sorted((LineString(l) for l in lines),key=lambda q:-q.length):
+        r=g if cover is None else g.difference(cover)
+        out+=[list(q.coords) for q in getattr(r,'geoms',[r]) if q.geom_type=='LineString' and q.length>120]
+        cover=g.buffer(d) if cover is None else cover.union(g.buffer(d))
+    return out
+def add(id,label,lines,y0,y1,st,kind,note=''):
+    out=[]
+    for l in lines:
+        for q in getattr(LineString(l).intersection(county.buffer(30)),'geoms',[LineString(l).intersection(county.buffer(30))]):
+            if q.geom_type=='LineString' and q.length>40: out.append([[round(a),round(b)] for a,b in q.simplify(3).coords])
+    assert out,id; L.append(dict(id=id,label=label,y0=y0,y1=y1,st=st,kind=kind,note=note,lines=out))
+tl=[[x,41.615] for x in np.linspace(-85.25,-84.75,40)]
+add('treaty','Treaty line of 1821, place inferred',[loc(tl)],1821,1841,'inferred','treaty')
+sec=[]
+for f in json.load(open(LAY+'survey-sections.geojson'))['features']:
+    g=f['geometry']; P=g['coordinates'] if g['type']=='MultiPolygon' else [g['coordinates']]
+    for p in P: sec.append(loc(p[0]))
+seg={}
+for r in sec:
+    for a,b in zip(r,r[1:]): seg[tuple(sorted((tuple(a),tuple(b))))]=1
+import shapely
+u=shapely.unary_union([LineString(r).simplify(12) for r in sec]); u=linemerge(u) if u.geom_type!='LineString' else u
+add('survey','The federal survey grid',[list(q.coords) for q in getattr(u,'geoms',[u])],1831,1870,'reported','grid')
+wp=[next(v['lonlat'] for v in case['vanished_towns']['rows'] if v['name'].startswith(n)) for n in('Steuben,','Julius','Winchester','Jackson')]
+add('pigeon-road','White Pigeon Road, joined between four towns',[loc(wp)],1835,1870,'inferred','trail')
+south=[loc(r['line']) for r in F['rail_1973']['runs']]; box=LineString(south[0]).buffer(40)
+keep=[l for l in G['rail1870'] if LineString(l).difference(box).length>60]
+main=[]
+for l in keep:
+    d=LineString(l).difference(box); main+= [list(q.coords) for q in getattr(d,'geoms',[d])]
+add('rail-1870','Railroad from Fort Wayne to Michigan',main,1870,2027,'reported','rail')
+add('rail-south','The same railroad, south of Steubenville',south,1870,1973,'reported','rail','Lifted sometime between about 1960 and 1973')
+wab=[r['line'] for r in G['wabash']]
+add('canada-southern','The railroad that was graded and never finished',wab,1873,1892,'inferred','unfinished')
+add('wabash','The Wabash railroad',wab,1892,2027,'documented','rail')
+xa=pt['angola'][0]; xb=pt['berlien'][0]
+for st in ('documented','inferred'):
+    for nm,lo,hi,y0 in (('valley-west',-1e9,xa,1907),('valley-mid',xa,xb,1911),('valley-east',xb,1e9,1915)):
+        ls=[]
+        for r in G['valley']:
+            if (r['st']=='documented')!=(st=='documented'): continue
+            g=LineString(r['line']).intersection(shapely.box(lo if lo>-1e8 else -4e4,-4e4,hi if hi<1e8 else 4e4,4e4))
+            ls+=[list(q.coords) for q in getattr(g,'geoms',[g]) if q.geom_type=='LineString' and q.length>20]
+        if ls: add(nm+('' if st=='documented' else '-gap'),'The Valley Line',ls,y0,1918,st,'light','Its bed is still in the ground')
+for st in ('reported','inferred'): add('electric-'+st,'Electric cars to Lake James',[r['line'] for r in G['electric'] if r['st']==st],1904,1918,st,'light')
+import collections; hw=collections.defaultdict(list)
+for l in metz['lines']:
+    if l['cls'] in('us20','state') and l['spans'][0][0]<=1937: hw[(l['spans'][0][0],'highway')].append(l['pts'])
+    if l['cls']=='toll': hw[(1956,'toll')].append(l['pts'])
+    if l['cls']=='interstate': hw[(1967,'interstate')].append(l['pts'])
+nm={1917:'US 20 and the road west',1918:'US 27, now State Road 127',1930:'State Road 1',1937:'State Road 120',1956:'Indiana Toll Road',1967:'Interstate 69'}
+for (y,k),ls in sorted(hw.items()): add(f'{k}-{y}',nm[y],once(ls),y,2027,'reported',k)
+tr=pyproj.Transformer.from_crs(4269,26916,always_xy=True).transform; rd=[]
+for s in shapefile.Reader(sys.argv[3]).iterShapeRecords():
+    if s.record['MTFCC'] in('S1400','S1200'):
+        a=np.array(s.shape.points); x,y=tr(a[:,0],a[:,1]); rd.append(LineString(np.c_[np.asarray(x)-CX,-(np.asarray(y)-CY)]).simplify(7))
+rd=[[[round(a),round(b)] for a,b in q.coords] for q in rd if q.length>60 and q.intersects(county)]
+TW=[]
+for i,c in C.items():
+    if not c.get('lonlat'): continue
+    y=[e[0] for e in c['events'] if e[0]]; f=(c.get('first') or [None])[0] or (min(y) if y else None)
+    TW.append(dict(id=i,name=c['name'],was=c.get('earlier_names') or [],group=c.get('group'),at=pt[i],y0=f,ev=[[e[0],e[1]] for e in c['events']]))
+VT=[dict(name=v['name'].split(',')[0]+(', the first' if v['name'].startswith('Steuben,') else ''),at=one(v['lonlat']),y0=v['platted']) for v in case['vanished_towns']['rows']]
+S=case['series']; pop=S['population']['points']; fk=next(k for k in S if k=='farms'); farms=[p[:2] for p in S[fk]['points'] if p[1]]
+D=dict(range=[1821,2026],held=held,eras=[dict(k=e['key'],name=e['name'],a=e['span'][0],b=e['span'][1]) for e in case['eras']],moments=M,lines=L,towns=TW,vanished=VT,pop=pop,farms=farms)
+json.dump(D,open(HERE+'geo/story.json','w'),ensure_ascii=False,separators=(',',':')); json.dump(rd,open(HERE+'geo/roads-2024.json','w'),separators=(',',':'))
+print(len(M),'moments',len(L),'lines',len(TW),'towns',len(rd),'roads today',{k:os.path.getsize(HERE+'geo/'+k)//1024 for k in('story.json','roads-2024.json')})
+for l in L: print(l['id'],l['y0'],l['y1'],l['st'],len(l['lines']),round(sum(LineString(q).length for q in l['lines'])/1000,1),'km')
+print([t['name'] for t in TW if not t['y0']],farms)

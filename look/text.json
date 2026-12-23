@@ -1,68 +1,114 @@
 {
- "1883": {
-  "button": "1883",
-  "eyebrow": "Steuben County, Indiana",
-  "title": "Farms fill the county",
-  "deck": "Farmhouses stand along nearly every road. One railroad runs through Angola, and the county seat has outgrown every other town.",
-  "count": "About 2,500 farmhouses, drawn where the 1880 atlas marks them.",
-  "key": "Roads and lakes are the ones mapped in 1880. Hills are raised eight times."
+ "county": "Steuben County, Indiana",
+ "credit": "Created by Spencer Ferrier",
+ "play": "Play",
+ "pause": "Pause",
+ "prev": "Earlier",
+ "next": "Later",
+ "speeds": [
+  "Slow",
+  "Normal",
+  "Fast"
+ ],
+ "gone": "Show what's gone",
+ "about": "How to read this map",
+ "close": "Close",
+ "sources": "Where this comes from",
+ "on": "On the map in",
+ "status": {
+  "documented": "Documented",
+  "reported": "Reported",
+  "inferred": "Inferred",
+  "unknown": "Not found"
  },
- "1940": {
-  "button": "About 1940",
-  "eyebrow": "Steuben County, Indiana",
-  "title": "Cottages crowd the lakes",
-  "deck": "A second railroad crosses the south. State and federal highways meet at Angola, and rows of cottages line the shores.",
-  "count": "About 6,200 buildings, drawn where the government survey marks them.",
-  "key": "The hatched strip was not surveyed. Hills are raised eight times."
+ "statusNote": {
+  "documented": "Seen in a record, map or count made at the time.",
+  "reported": "Told by a later writer, or by someone who knows the place.",
+  "inferred": "Worked out from other evidence. It could be wrong.",
+  "unknown": "Looked for, and not found yet."
  },
+ "how": [
+  "Drag to turn the map. Pinch or scroll to move in. Slide through the years, or step from moment to moment.",
+  "Hills are raised eight times. They are measured from today's ground, so highway cuts show in every year.",
+  "Houses and roads were read from the old maps by computer and checked by eye in samples. Some are missing, and a few are mistakes.",
+  "Lines glow red for ten years after they are built."
+ ],
+ "people": "people",
+ "farms": "farms",
+ "counted": "counted in",
  "views": {
   "county": "Whole county",
   "lakes": "Lake James",
   "angola": "Angola",
   "south": "The south"
  },
+ "bands": [
+  {
+   "from": 1821,
+   "ground": "1821",
+   "key": "Only the ground, the lakes and Jackson Prairie. No county map from these years has been found, so no houses are drawn. Loon and Silver Lakes were larger than this, and Hamilton Lake was smaller before its dam of 1837."
+  },
+  {
+   "from": 1870,
+   "ground": "1883",
+   "key": "The 1880 atlas marks about 2,500 houses outside the towns. They stay pale until the year they were mapped. Seven lakes keep their 1880 shape. The others, Loon and Silver among them, follow today's shore."
+  },
+  {
+   "from": 1880,
+   "ground": "1883",
+   "key": "About 2,500 houses outside the towns, and the roads, as the 1880 atlas marks them. Seven lakes keep their 1880 shape. The others, Loon and Silver among them, follow today's shore."
+  },
+  {
+   "from": 1900,
+   "ground": "1910",
+   "key": "The pale houses and roads are from 1880. No map with every house has been read for these years. The lakes follow today's shore."
+  },
+  {
+   "from": 1936,
+   "ground": "1940",
+   "key": "About 6,200 buildings, as a government survey of 1939 to 1942 marks them. The survey left out the hatched strip. The lakes follow today's shore."
+  },
+  {
+   "from": 1945,
+   "ground": "1940",
+   "key": "The pale buildings, the woods and the marsh are from about 1940. The maps of about 1960 are not on here yet."
+  },
+  {
+   "from": 1970,
+   "ground": "1910",
+   "key": "No map with every house has been read for these years. The pale buildings and roads are from about 1940."
+  },
+  {
+   "from": 2000,
+   "ground": "2026",
+   "key": "Roads are from 2024. Woods and lakes are today's. Buildings are not on here yet."
+  }
+ ],
+ "renamed": {
+  "Fremont": [
+   "Brockville",
+   1848
+  ],
+  "Hamilton": [
+   "Enterprise",
+   1849
+  ],
+  "Hudson": [
+   "North Benton",
+   1875
+  ]
+ },
+ "major": [
+  "Angola",
+  "Fremont",
+  "Orland",
+  "Hamilton",
+  "Pleasant Lake",
+  "Metz",
+  "Hudson",
+  "Ashley"
+ ],
  "labels": [
-  {
-   "text": "Angola",
-   "town": "Angola",
-   "cls": "seat"
-  },
-  {
-   "text": "Fremont",
-   "town": "Fremont"
-  },
-  {
-   "text": "Orland",
-   "town": "Orland"
-  },
-  {
-   "text": "Hamilton",
-   "town": "Hamilton"
-  },
-  {
-   "text": "Pleasant Lake",
-   "town": "Pleasant Lake"
-  },
-  {
-   "text": "Metz",
-   "town": "Metz"
-  },
-  {
-   "text": "Hudson",
-   "town": "Hudson"
-  },
-  {
-   "text": "Ashley",
-   "town": "Ashley",
-   "years": [
-    1892,
-    2026
-   ]
-  },
-  {
-   "text": "Steubenville",
-   "town": "Steubenville (second)"
-  },
   {
    "text": "Lake James",
    "at": [
@@ -95,7 +141,7 @@
    ],
    "cls": "water",
    "years": [
-    1880,
+    1821,
     1899
    ]
   },
@@ -117,7 +163,8 @@
     -787,
     -12304
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Lake Gage",
@@ -125,7 +172,8 @@
     -9670,
     -6347
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Big Turkey Lake",
@@ -133,52 +181,8 @@
     -15538,
     6794
    ],
-   "cls": "water"
-  },
-  {
-   "text": "Flint",
-   "town": "Flint",
-   "cls": "small"
-  },
-  {
-   "text": "Jamestown",
-   "town": "Jamestown",
-   "cls": "small"
-  },
-  {
-   "text": "Nevada Mills",
-   "town": "Nevada Mills",
-   "cls": "small"
-  },
-  {
-   "text": "Ray",
-   "town": "Ray",
-   "cls": "small"
-  },
-  {
-   "text": "Alvarado",
-   "town": "Alvarado",
-   "cls": "small"
-  },
-  {
-   "text": "Salem Center",
-   "town": "Salem Center",
-   "cls": "small"
-  },
-  {
-   "text": "Turkey Creek",
-   "town": "Turkey Creek",
-   "cls": "small"
-  },
-  {
-   "text": "York",
-   "town": "York",
-   "cls": "small"
-  },
-  {
-   "text": "Otsego Center",
-   "town": "Otsego Center",
-   "cls": "small"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Golden Lake",
@@ -186,7 +190,8 @@
     -5262,
     4625
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Silver Lake",
@@ -194,7 +199,8 @@
     -5505,
     1643
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Hogback Lake",
@@ -202,7 +208,8 @@
     -7057,
     2351
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Fox Lake",
@@ -210,7 +217,8 @@
     -2083,
     1886
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Loon Lake",
@@ -218,7 +226,8 @@
     -4257,
     -761
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Long Lake",
@@ -226,7 +235,8 @@
     -2223,
     6955
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Lake Pleasant",
@@ -234,7 +244,8 @@
     -7347,
     -12210
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   },
   {
    "text": "Ball Lake",
@@ -242,7 +253,8 @@
     4777,
     11606
    ],
-   "cls": "water"
+   "cls": "water",
+   "near": 62
   }
  ]
 }
