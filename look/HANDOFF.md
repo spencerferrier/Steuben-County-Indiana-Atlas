@@ -18,7 +18,7 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 
 - An old map is solid in the years it records and pale on either side: 1880 to 1899, 1936 to 1944, 1957 to 1965, 1978 to 1985. No county map means no houses.
 - Lines turn on and off by their dates. Solid is documented, see-through is reported, pale is inferred. They glow red for ten years after they are built.
-- From 2000 the roads, woods and lakes are today's. Buildings of today are not on the map yet.
+- From 2000 the roads, woods and lakes are today's. So are the buildings, traced from air photographs, most of October 2019; they are pale before 2011.
 
 ## What is here
 
@@ -27,6 +27,11 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 | `geo/county.json` | Outline, terrain grid, 1880 and 1940 roads, about 2,500 farmhouses (1880), about 6,200 buildings (about 1940), 1880 town blocks, railroads, highways, creeks, places |
 | `geo/ground-1883.jpg`, `ground-1940.jpg` | The painted ground for each moment |
 | `geo/trees-1940.json` | Points for the drawn trees |
+| `geo/story.json` | Moments, dated lines, towns, population and farms, made by `scripts/story.py` from the case file |
+| `geo/map1960.json` | About 8,100 houses and other buildings and the roads of 1959 to 1961, and about 2,000 buildings added by about 1981, made by `scripts/year1960.py` |
+| `geo/buildings-now.json` | 26,130 buildings, `[x, z, length, width, angle]`, made by `scripts/today.py` from Microsoft's US Building Footprints, version 2, Open Database License. Barns and sheds are in it, so never set the count beside 1940 or 1960 |
+| `geo/ground-1821.jpg`, `ground-1910.jpg`, `ground-1960.jpg`, `ground-2026.jpg`, `trees-1960.json`, `roads-2024.json` | More grounds, made by `scripts/grounds_more.py` and `scripts/year1960.py`; today's roads from the Census |
+| `evidence/1960/` | For each sheet, the marks kept as houses, the marks added by 1981, and road scores. `cover-8m.png` uses the 1940 key |
 | `evidence/1880/` | For each atlas township map: `houses` and `roads` in `NAME.json`, traced dark areas (lakes, plats, and many false ones) in `NAME-areas.json`. `lakes-and-plats-8m.png` has 1 for lake, 2 for plat, 3 for both |
 | `evidence/1940/` | For each sheet, every mark before filtering, `[east, north, length m, width m, angle]`, and road scores. `cover-8m.png` has 0 open, 1 woods, 2 marsh, 3 lake (today's shape), 4 not on these sheets |
 | `scripts/` | How the ground and `county.json` were made |
@@ -35,11 +40,6 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 **Frame.** UTM zone 16N, EPSG:26916, centre 666524.92, 4612124.58. In `geo/`, x is metres east of the centre and z is metres south. In `evidence/`, positions are plain UTM. The two 8 m pictures start at x -16702.5, z -13430.9 and are 4175 by 3357 pixels.
 
 **Road scores** run from 0 to about 0.9 for each 200 m of today's road. Above about 0.3 the old map clearly draws a double line there. A row holds score, offset, points, name and class in 1880, and road number, piece, score, points and name in 1940.
-
-| `geo/story.json` | Moments, dated lines, towns, population and farms, made by `scripts/story.py` from the case file |
-| `geo/map1960.json` | About 8,100 houses and other buildings and the roads of 1959 to 1961, and about 2,000 buildings added by about 1981, made by `scripts/year1960.py` |
-| `geo/ground-1821.jpg`, `ground-1910.jpg`, `ground-1960.jpg`, `ground-2026.jpg`, `trees-1960.json`, `roads-2024.json` | More grounds, made by `scripts/grounds_more.py` and `scripts/year1960.py`; today's roads from the Census |
-| `evidence/1960/` | For each sheet, the marks kept as houses, the marks added by 1981, and road scores. `cover-8m.png` uses the 1940 key |
 
 ## Limits to keep on the page or in the notes
 
@@ -59,7 +59,6 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 
 ## Suggested next steps
 
-1. Buildings of today, from an open building map.
-2. Compare two years, and one row per community under the map.
-3. Region and state levels on the same slider.
-4. Print pictures and a recorded time lapse.
+1. Compare two years, and one row per community under the map.
+2. Region and state levels on the same slider.
+3. Print pictures and a recorded time lapse.

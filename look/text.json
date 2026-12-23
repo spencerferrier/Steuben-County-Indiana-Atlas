@@ -86,7 +86,7 @@
   {
    "from": 2000,
    "ground": "2026",
-   "key": "Roads are from 2024. Woods and lakes are today's. Buildings are not on here yet."
+   "key": "About 26,000 buildings traced from air photographs, most of them taken in October 2019, and pale in earlier years. Orange marks the largest, such as stores, schools and factories. Barns and sheds are in this count, so it cannot be set beside the older maps. Roads are from 2024, and woods and lakes are today's."
   }
  ],
  "renamed": {
@@ -261,5 +261,6 @@
    "cls": "water",
    "near": 62
   }
- ]
+ ],
+ "data": "Older maps are the 1880 county atlas and the sheets of the U.S. Geological Survey. Today's buildings are from Microsoft's US Building Footprints, under the Open Database License. Today's roads are from the U.S. Census Bureau."
 }
