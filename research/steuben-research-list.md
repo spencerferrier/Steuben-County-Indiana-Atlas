@@ -9,15 +9,9 @@ For Spencer, December 22, 2026. For the gaps ranked by era, see `steuben-weakest
 ### Start here. Free maps to download
 The Indiana State Library has scanned these. The site turns away automated readers, so I can't fetch them, but a normal browser should open them. Use the download button and pick the largest size. A screenshot is too small to read.
 
-**Done, thank you:** 1899 county, about 1936 roads, 1923 Lake James.
+**Done, thank you:** 1899 county, about 1936 roads, about 1936 cultural, 1923 Lake James.
 
-**Found, but too small to read.** These three came through at about 1,000 pixels wide, because their links end in `size/large`. These links end in `size/full`. If the app shrinks the picture when you add it, send it as a file or a zip instead of a photo.
-
-| Map | What the full size would give | Full-size link |
-|---|---|---|
-| About 1936, cultural. **First** | Every home, store, church, school, factory, sawmill and hotel, and the school bus routes | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/919/size/full |
-| 1902, with property owners | Owners, schools, and the torn title note about something electric | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/1066/size/full |
-| 1910, rural mail delivery | The 22 routes, houses, schools, churches, open and closed post offices, and any electric line | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/990/size/full |
+**The 1902 and 1910 maps** only come small, and that is all right. They are read as far as they can be. If you ever visit the Indiana State Library, ask to see two things: the 1902 map's torn corner, which mentions something electric, and any electric line drawn north of Angola.
 
 **Still to find.** Three more 1923 lake surveys like the Lake James one, which draw each cottage.
 

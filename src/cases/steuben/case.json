@@ -2277,7 +2277,7 @@
         "map1899",
         "usgs-3dep"
       ],
-      "note": "It runs southeast from Paltytown along a ditch that still shows in the ground. A line missing from the 1899 map is a lead, not proof that it was not there.",
+      "note": "It runs southeast from Paltytown along a ditch that still shows in the ground. A line missing from the 1899 map is a lead, not proof that it was not there. Checked against the elevation data: the ditch bottoms fall about 50 feet, without a rise except at modern road banks, from the road north of Angola to the lake. So water runs this way, and a drain is the likely reading. The line has no label, and the torn corner of the map mentions something electric, so an early plan for the electric railway is not ruled out.",
       "source": "Map of Steuben County, Indiana; Rakestraw, O; US Geological Survey"
     },
     "rail_1973": {
@@ -3341,6 +3341,90 @@
       ],
       "note": "The 1880 atlas draws two ice houses by the track. Ransburg Brothers had another on Long Lake. It ended with artificial ice and electric refrigerators. Tons, dates and the company's name are not found.",
       "source": "Wagner, Keith; Ferrier, Spencer; J"
+    },
+    "cultural_1936": {
+      "label": "What the highway survey drew",
+      "value": "homes one by one, rows of cottages, stores, schools, churches, sawmills, bus routes and mail routes",
+      "status": "documented",
+      "date": "about 1936",
+      "refs": [
+        "cult1936"
+      ],
+      "note": "The library dates it \"1936?\". It draws the CCC camp at Pokagon, which was there from 1934 to 1942, so it was made in 1934 or later. The insides of Angola, Fremont, Orland, Hamilton, Hudson and Ashley are left blank, so it cannot be used for buildings in town. Symbols are about 80 feet to the pixel in the copy in hand: good for which side of a road, not for an exact spot. School, church and store symbols are close in shape. Check each against the 1939 to 1942 sheets before drawing it.",
+      "source": "Indiana Highway Survey Commission"
+    },
+    "cottage_rows_1936": {
+      "label": "Lakes with rows of cottages",
+      "value": "at least a dozen: James, Jimerson, Snow, Gage, Crooked, Clear, Hamilton, Silver, Bass, Fox, Golden and Long, and probably George",
+      "status": "documented",
+      "date": "about 1936",
+      "refs": [
+        "cult1936"
+      ],
+      "note": "Counted by eye from the symbol for a row or group of dwellings. The map does not say which homes were used only in summer.",
+      "source": "Indiana Highway Survey Commission"
+    },
+    "school_bus_1936": {
+      "label": "School buses on the farm roads",
+      "value": "a bus route, a mail route or both on most county roads",
+      "status": "documented",
+      "date": "about 1936",
+      "refs": [
+        "cult1936"
+      ],
+      "note": "The bus routes reach every township. This is years before the last one-room school closed in 1946, and before the high schools joined from 1955 to 1964. Which school each bus served is not marked.",
+      "source": "Indiana Highway Survey Commission",
+      "related": [
+        "district_school_closings",
+        "collins_school"
+      ]
+    },
+    "roadside_1936": {
+      "label": "Stores along US 20 west of Angola",
+      "value": "about a dozen store symbols in the four miles from Bass Lake to Angola",
+      "status": "documented",
+      "date": "about 1936",
+      "refs": [
+        "cult1936",
+        "roads1936"
+      ],
+      "note": "Counted by eye. More stand along US 27 north of town. The legend calls them small stores or business establishments and gives no names. Look in the newspaper for filling stations, cabins and roadside stands.",
+      "source": "Indiana Highway Survey Commission; Indiana Highway Survey Commission"
+    },
+    "airfields_1936": {
+      "label": "Two airport symbols",
+      "value": "one beside Bass Lake on US 20, one northwest of Helmer",
+      "status": "inferred",
+      "date": "about 1936",
+      "refs": [
+        "cult1936"
+      ],
+      "note": "Read from the shape of the symbol, which the legend gives to commercial or municipal airports. Neither is named. Needs a second source.",
+      "source": "Indiana Highway Survey Commission"
+    },
+    "village_names_1936": {
+      "label": "Village names that outlast their post offices",
+      "value": "Page, York, Ellis, Alvarado, Flint, Nevada Mills, Jamestown and Salem Center are still named",
+      "status": "documented",
+      "date": "about 1936",
+      "refs": [
+        "cult1936",
+        "forte"
+      ],
+      "note": "All eight had lost their post offices by 1907.",
+      "source": "Indiana Highway Survey Commission; Forte, Jim"
+    },
+    "map1902_revised": {
+      "label": "The torn corner of the 1902 map",
+      "value": "five lines saying where its revisions came from. One begins \"Pigeon C\" and ends \"Surveyor\", one begins \"New High\" and ends \"Auditor\", and the last begins \"Electric\"",
+      "status": "inferred",
+      "date": "about 1902 to 1904",
+      "refs": [
+        "map1902",
+        "kpc-dredge"
+      ],
+      "note": "If the notes mean the Pigeon Creek dredging and the electric railway, the map was revised about 1902 to 1904: the dredging contract was let in 1902, and the cars ran from July 1904. The library dates it 1902.",
+      "source": "Map of Steuben County, Indiana; Hippensteel, Pete"
     }
   },
   "series": {
@@ -6334,7 +6418,7 @@
       "text": "Indiana Highway Survey Commission. Map of Steuben County (roads). Dated about 1936 by the Indiana State Library. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/836"
     },
     "cult1936": {
-      "text": "Indiana Highway Survey Commission. Map of Steuben County (cultural). Dated about 1936 by the Indiana State Library. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/919. Read from a small copy."
+      "text": "Indiana Highway Survey Commission. Map of Steuben County (cultural). Dated about 1936 by the Indiana State Library. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/919."
     },
     "lakedepths": {
       "text": "Goklani Advisory. Indiana Lake Depths, Steuben County. Built from Indiana Department of Natural Resources depth surveys. https://indianalakedepths.com/steuben/. Read 23 December 2026."
@@ -6737,6 +6821,10 @@
         [
           1909,
           "high school on the athletic list, by this year"
+        ],
+        [
+          1936,
+          "rows of cottages along the lake, about this year"
         ]
       ],
       "refs": [
@@ -6746,7 +6834,8 @@
         "gnis",
         "ferrier-hs",
         "dryer1889",
-        "forte"
+        "forte",
+        "cult1936"
       ],
       "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled. One post office list has Enterprise from 1837 and Hamilton from 1844.",
       "kind": "town",
@@ -6917,6 +7006,10 @@
         [
           1932,
           "incorporated 1 February, by the town booklet"
+        ],
+        [
+          1936,
+          "rows of cottages on the highway survey map, about this year"
         ]
       ],
       "refs": [
@@ -6927,7 +7020,8 @@
         "gnis",
         "dryer1889",
         "clearlakestory",
-        "forte"
+        "forte",
+        "cult1936"
       ],
       "kind": "town",
       "group": "Towns",
@@ -7117,6 +7211,10 @@
           "CCC camp"
         ],
         [
+          1936,
+          "rows of cottages on three shores, about this year"
+        ],
+        [
           1942,
           "CCC leaves"
         ]
@@ -7127,7 +7225,8 @@
         "wiki-pokagonpark",
         "map1899",
         "lj1923",
-        "gnis"
+        "gnis",
+        "cult1936"
       ],
       "note": "The first cottage date is not found.",
       "kind": "unincorporated",
@@ -7426,6 +7525,10 @@
           "high school on the athletic list, by this year"
         ],
         [
+          1936,
+          "stores and homes at the crossroads, about this year"
+        ],
+        [
           1964,
           "high school joins Prairie Heights"
         ]
@@ -7437,7 +7540,8 @@
         "usgs1940",
         "usgs1960",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "cult1936"
       ],
       "note": "The 1885 history has a post office here on the 1849 mail route. The postmaster list says 1852.",
       "kind": "unincorporated",
@@ -8914,6 +9018,28 @@
       "when": "about 1936"
     },
     {
+      "year": 1936,
+      "scale": "county",
+      "place": "the lakes",
+      "title": "Cottages line a dozen lakes",
+      "status": "documented",
+      "fact": "cottage_rows_1936",
+      "lead": false,
+      "chapter": "D",
+      "text": "State surveyors draw every home in the countryside. On at least a dozen lakes the cottages stand so close that they draw a solid bar instead of dots."
+    },
+    {
+      "year": 1936,
+      "scale": "county",
+      "place": "county",
+      "title": "The school bus reaches the farms",
+      "status": "documented",
+      "fact": "school_bus_1936",
+      "lead": false,
+      "chapter": "D",
+      "text": "A school bus or a mail carrier now travels most county roads. Some one-room schools are still open."
+    },
+    {
       "year": 1937,
       "scale": "county",
       "place": "county",
@@ -10189,13 +10315,14 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 76. No moment is marked as a lead.",
+    "Moments went from 19 to 78. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back.",
     "Added Newell Sims's 1912 study of Angola, under the name Aton: freight, students, cottages, the subsidies and the graduates who left.",
     "Added Spencer's findings on the eight newspaper questions, with Dryer's 1889 lake survey, the 1903 dredging of Pigeon Creek, forty-one post office records and the first rural mail routes.",
-    "Correction: today's shorelines do not stand for the past on Pigeon Creek. The dredging of 1903 and 1904 lowered the lakes there."
+    "Correction: today's shorelines do not stand for the past on Pigeon Creek. The dredging of 1903 and 1904 lowered the lakes there.",
+    "Read the full-size cultural map of about 1936: cottage rows on a dozen lakes, school bus routes, roadside stores. Checked the drain on the 1902 map against the elevation data."
   ],
   "eras": [
     {

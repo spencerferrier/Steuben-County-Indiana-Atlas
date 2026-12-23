@@ -34,7 +34,7 @@ The strong ones are 1870 to 1899, because of the 1880 atlas, and 1945 to 1969, b
 
 ## 3. The years 1900 to 1938
 
-1. **The free 1936 and 1902 maps**, first in the research list.
+1. **Names for the roadside.** The 1936 map draws about a dozen stores along US 20 between Bass Lake and Angola but does not name them. Look for filling stations, cabins and stands in the newspaper.
 2. **Morley's 1912 atlas**, for the electric line, the Valley Line and lake plats.
 3. **Newspapers** for 1904, 1907, 1911, 1915 and 1918. Look for the Valley Line reaching Angola, Berlien and Columbia, the wreck at Inverness, and the last trains.
 4. **The Valley Line's own timetables.** The Indiana Historical Society has two, from 1908 and 1915, in collection P 0676. They would list every stop. It also has photographs at Orland, Angola, Berlien and Crooked Lake. Ask the library for scans of the two timetables, and ask about permission before any picture goes on the page.
