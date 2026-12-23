@@ -118,9 +118,10 @@
       "date": "1837",
       "refs": [
         "interstate1885",
-        "beers1880"
+        "beers1880",
+        "sims1912"
       ],
-      "note": "Confirmed on the page image, PDF p. 277. The first Steubenville was platted in November 1835 near the present Pleasant Lake."
+      "note": "Confirmed on the page image, PDF p. 277. The first Steubenville was platted in November 1835 near the present Pleasant Lake. Sims (1912) adds that a row of townships was cut off the south to move the center. See seat_line."
     },
     "courthouse": {
       "label": "Courthouse",
@@ -220,9 +221,10 @@
       "date": "1904 to 1918",
       "refs": [
         "berndt-kpc",
-        "21alive"
+        "21alive",
+        "sims1912"
       ],
-      "note": "Service began 14 July 1904 and the last season ended in autumn 1918; sources give 8 September or 15 October. 38,251 riders in 1907-08, 45,492 in 1913, 29,521 in 1916. Sold at auction February 1919. The same company ran a resort at Paltytown, power generation and the city water pumps."
+      "note": "Service began 14 July 1904 and the last season ended in autumn 1918; sources give 8 September or 15 October. 38,251 riders in 1907-08, 45,492 in 1913, 29,521 in 1916. Sold at auction February 1919. The same company ran a resort at Paltytown, power generation and the city water pumps. Stops: Hotel Hendry, the railroad crossing, County Road 100 North, County Road 200 North and Lake James. The resort seems to have been sold more than once, in 1919, 1922 and 1928 or 1929. Wikipedia dates its railway bulletin to 1914, but the bulletin describes 1919, so that year is wrong."
     },
     "remc": {
       "label": "Steuben County REMC",
@@ -348,7 +350,7 @@
       "refs": [
         "metz2026"
       ],
-      "note": "The statewide road opened in stages from August to November 1956 and was dedicated 17 September. The 16 August date comes from the Metz file."
+      "note": "The statewide road opened in stages from August to November 1956 and was dedicated 17 September. The 16 August date comes from the Metz file. Whose farms the road took is not found. Spencer searched on 23 December 2026."
     },
     "i69": {
       "label": "I-69",
@@ -370,9 +372,10 @@
       "date": "1870",
       "refs": [
         "interstate1885",
-        "beers1880"
+        "beers1880",
+        "sims1912"
       ],
-      "note": "The Fort Wayne, Jackson & Saginaw. 1885 history, PDF pp. 659-60. $96,475 of building in Angola that year. The line cut through the first fairground."
+      "note": "The Fort Wayne, Jackson & Saginaw. 1885 history, PDF pp. 659-60. $96,475 of building in Angola that year. The line cut through the first fairground. Sims (1912) gives 1869 for the arrival. The two older books and this file keep 1870."
     },
     "wabash": {
       "label": "Wabash line across the south",
@@ -428,12 +431,16 @@
     },
     "wetland": {
       "label": "Wetland acres drained",
-      "value": null,
-      "status": "unknown",
-      "source": "not found",
-      "date": "",
-      "refs": [],
-      "note": "No acreage found. The 1880 atlas draws marsh, and ditches already cut through it. The 1940 and 1960 sheets show marsh around the lakes, some of it turned to channels between them."
+      "value": "about 20,700 of 38,700 acres in the Pigeon Creek watershed",
+      "status": "reported",
+      "source": "KPC News, quoting the 2014 Pigeon Creek Watershed Management Plan",
+      "date": "before settlement to today",
+      "refs": [
+        "kpc-dredge",
+        "ferrier-news8"
+      ],
+      "note": "From a 2014 watershed plan, quoted by Hippensteel. It covers the watershed, which runs outside the county, so it is not a county figure. No county acreage is found.",
+      "unit": "acres"
     },
     "coal": {
       "label": "Coal and freight tonnage by rail",
@@ -441,7 +448,8 @@
       "status": "unknown",
       "source": "not found",
       "date": "",
-      "refs": []
+      "refs": [],
+      "note": " Sims counts the first coal dealer in Angola in 1885 and three by 1900. No tons."
     },
     "plats": {
       "label": "Plat dates and lot counts for lake plats and Angola subdivisions",
@@ -496,7 +504,8 @@
         "ihs-p0676",
         "kpc-valley",
         "kpc-valley2",
-        "fwrailfan"
+        "fwrailfan",
+        "sims1912"
       ],
       "note": "Paid for by Herbert E. Bucklen of Elkhart, who made his money from a patent salve and wanted to join the Chicago and Toledo electric lines. Only about nine miles, Elkhart to Bristol, were electric. In this county it ran steam and gas trains, with freight and passengers. The historical society gives his death as 1916, Berndt as 1917. The 1911 date is a lead. The maps of 1939 to 1942 draw no track, but they do draw its banks. See valley_route for the path.",
       "source": "Indiana Historical Society; Berndt, Craig, quoted in KPC News; KPC News; The Fort Wayne Railfan forum"
@@ -1748,9 +1757,11 @@
         "kpc-valley2",
         "usgs-3dep",
         "ljca",
-        "census-addr"
+        "census-addr",
+        "dryer1889",
+        "ferrier-news8"
       ],
-      "note": "The first half mile is reported: a published map draws it, leaving Maumee just west of the railroad. After that a narrow shelf along a hillside lines up with a curved bank 0.57 mile long in the marsh west of Center Lake, and a low fence row runs on across County Road 100 North, where the news story places the old roadbed. Those pieces show in the elevation data, but that they are the electric line is inferred. The fence row also follows a survey line. About 1.9 miles are joined up by eye. The path measures 3.87 miles; the news accounts give 3.75 and 3.9.",
+      "note": "The first half mile is reported: a published map draws it, leaving Maumee just west of the railroad. After that a narrow shelf along a hillside lines up with a curved bank 0.57 mile long in the marsh west of Center Lake, and a low fence row runs on across County Road 100 North, where the news story places the old roadbed. Those pieces show in the elevation data, but that they are the electric line is inferred. The fence row also follows a survey line. About 1.9 miles are joined up by eye. The path measures 3.87 miles; the news accounts give 3.75 and 3.9. Dryer found Center Lake already ditched in 1889, so the bank there could be drainage work. No source yet names Center Lake on the route.",
       "source": "Berndt, Craig; KPC News; KPC News; US Geological Survey; Lake James Christian Assembly; US Census Bureau",
       "runs": [
         {
@@ -2123,7 +2134,7 @@
         "lakedepths",
         "lj1923"
       ],
-      "note": "A private site built from state surveys. It leaves out Lake James and Clear Lake, so its deepest lake is the deepest of the 19 only. The 1923 survey found 86 feet in Lake James. Get the state surveys before printing these.",
+      "note": "A private site built from state surveys. It leaves out Lake James and Clear Lake, so its deepest lake is the deepest of the 19 only. The 1923 survey found 86 feet in Lake James. Get the state surveys before printing these. Clear Lake was sounded at 101 feet in 1889. See lakes_1889.",
       "source": "Goklani Advisory; Tucker, W",
       "lakes": [
         {
@@ -2461,7 +2472,8 @@
       "refs": [
         "trine-history",
         "interstate1885",
-        "wiki-trine"
+        "wiki-trine",
+        "sims1912"
       ],
       "note": "Founded at a meeting on 23 July 1883 and opened in June 1884. The founders were local people who gave the money and, the 1885 history says, \"do not hope to profit by their investment.\" The land cost $4,200 for six acres. Names are from the university's own history.",
       "source": "Trine University; History of Steuben County, Indiana; Wikipedia"
@@ -2552,7 +2564,8 @@
       "date": "1880",
       "refs": [
         "beers1880",
-        "interstate1885"
+        "interstate1885",
+        "sims1912"
       ],
       "note": "Shows tile was made in Angola. Where the tile counted in 1883 came from is not stated.",
       "source": "J; History of Steuben County, Indiana"
@@ -2629,10 +2642,13 @@
     },
     "village_post_offices": {
       "label": "Village post offices that closed",
-      "value": "Turkey Creek 1900, Ellis 1903, Salem Center 1903, Alvarado 1904, Nevada Mills 1905, Flint 1907, York 1907",
+      "value": "Oufa and Turkey Creek 1900; Gage 1902; Clear Lake, Crooked Creek (Jamestown), Ellis, Page and Salem Center 1903; Alvarado 1904; Nevada Mills 1905; Flint and York 1907",
       "status": "reported",
       "date": "1900 to 1907",
       "refs": [
+        "forte",
+        "usps-rfd",
+        "ferrier-news8",
         "wiki-turkeycreek",
         "wiki-ellis",
         "wiki-salemcenter",
@@ -2641,20 +2657,22 @@
         "wiki-flint",
         "wiki-york"
       ],
-      "note": "None of these seven places was on the 1870 railroad. That mail carried out to farms closed them is likely, but no source here says so. Check the years against postal records.",
+      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. The timing fits mail carried out to farms, but no source says it was the reason. The Postal Bulletin order for each closing would. Oufa has not been placed on the map. Clear Lake, Nevada Mills and York had earlier breaks in service.",
       "source": "Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia"
     },
     "cedar_lake_change": {
       "label": "Cedar Lake, east of Fremont",
-      "value": "open lake with islands in 1880; marsh, labeled \"what was once called Cedar Lake,\" in 1899",
+      "value": "drawn as an open lake with islands in 1880; drained to a floating bog by the summer of 1889; marsh, labeled \"what was once called Cedar Lake,\" in 1899",
       "status": "documented",
-      "date": "between 1880 and 1899",
+      "date": "between 1880 and 1889",
       "refs": [
         "beers1880",
+        "dryer1889",
         "map1899",
-        "usgs1940"
+        "usgs1940",
+        "ferrier-news8"
       ],
-      "note": "The 1939 map also draws marsh from shore to shore. What lowered the water, and when, is not found. Ask the Surveyor.",
+      "note": "Dryer, p. 125: \"at the present time there is no lake there,\" and \"most of the water has been drawn off by artificial drainage.\" He says maps still showed it more than a mile across, so the 1880 atlas may have copied an older outline and the draining could have begun before 1880. Who dug the first ditch is not found.",
       "source": "J; Rakestraw, O; US Geological Survey"
     },
     "factory_peak": {
@@ -2746,9 +2764,10 @@
       "date": "2026",
       "refs": [
         "ferrier-1222",
-        "incontext2024"
+        "incontext2024",
+        "sims1912"
       ],
-      "note": "Spencer's reading, and the frame for the story. For it: the canal passed south, the Michigan railroad passed north, and the Toll Road and I-69 cross here. Against it: 65.2% of resident workers had jobs in the county in 2020, and Angola is a real center for the county itself.",
+      "note": "Spencer's reading, and the frame for the story. For it: the canal passed south, the Michigan railroad passed north, and the Toll Road and I-69 cross here. Against it: 65.2% of resident workers had jobs in the county in 2020, and Angola is a real center for the county itself. Sims asked the same question in 1912. A village changes, he wrote, when it is \"found on a route of travel where constant and extensive communication with the wider world goes on\" (p. 180).",
       "source": "Spencer Ferrier; InContext, Nov-Dec 2024"
     },
     "first_schools": {
@@ -2850,7 +2869,7 @@
       "source": "not found",
       "date": "",
       "refs": [],
-      "note": "Known so far: Jamestown Township Nos. 1, 3 and 4, in 1940, 1943 and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found."
+      "note": "Known so far: Jamestown Township Nos. 1, 3 and 4, in 1940, 1943 and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found. The state calls Collins, closed 1943, among the last rural schools open in the county. A local writer says the townships around Orland gave theirs up by the end of the 1930s. So the closings ran from about 1919 to 1946, township by township."
     },
     "scott_center_school": {
       "label": "Scott Center School",
@@ -2908,6 +2927,420 @@
       ],
       "note": "The 2017 figure counts all of its locations, not Angola alone.",
       "source": "Trine University; Wikipedia"
+    },
+    "aton_key": {
+      "label": "Aton is Angola",
+      "value": "Newell Sims grew up here, wrote the town up as his Columbia thesis, and hid its name",
+      "status": "documented",
+      "date": "1912",
+      "refs": [
+        "sims1912",
+        "ferrier-aton",
+        "beers1880"
+      ],
+      "note": "Sims puts Aton in the extreme northeastern corner of Indiana, as the seat of \"S____ County,\" platted 5 April 1838. That is the date the 1880 atlas gives for Angola, and the census counts match too. Cton is Orland, because he says it long bore the name of Vermont Settlement and had the college of 1848. Bton is probably Fremont, by size and distance. Dton is not identified, and since he calls it a tough place, the page should not guess. The fieldwork ran from about 1908 to 1911.",
+      "source": "Sims, Newell LeRoy; Ferrier, Spencer; J",
+      "how_to_use": "Use his counts and the newspaper he quotes. Treat his judgments of people as one man's view in 1912. He uses slurs, which the page does not repeat, and he calls religion, politics and \"type of mind\" causes in a way the field has since dropped."
+    },
+    "seat_line": {
+      "label": "The line that moved the center",
+      "value": "Angola's man in the legislature is said to have had the southern row of townships cut off the new county, which put its center near Angola",
+      "status": "reported",
+      "date": "1837",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 21-22, written about 75 years later and without a source. He gives Steubenville's offer as $16,000, against $16,200 in the 1885 history. The act of 1837 and the bills before it would settle it.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "rail_subsidy_1869": {
+      "label": "What Angola paid for its first railroad",
+      "value": "$75,000 raised in the village",
+      "status": "reported",
+      "date": "1869",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, p. 27. The town plat grew by twelve additions between 1869 and 1873. The slump came in 1874.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "freight_angola": {
+      "label": "Freight sent out from Angola",
+      "value": "more than 16,000,000 pounds in 1880; 13,000,000 pounds in 1908",
+      "status": "reported",
+      "date": "1880 and 1908",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 32-33. In the first years it was timber, wool, apples, wheat and live stock. By 1908 it was mostly manufactured goods, poultry products, live stock, hay and straw. He says the timber was used up, the orchards had failed and other railroads had opened new shipping points. He does not name his source for the weights.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "barrels_apples": {
+      "label": "Barrels and apples",
+      "value": "cooper shops and barrel factories were Angola's leading industry until the timber ran out",
+      "status": "reported",
+      "date": "about 1870 to 1885",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, p. 32. Orchards did well on the high, rough ground, then failed. Barrel making went on for other markets.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "tile_1910": {
+      "label": "Drain tile made in Angola",
+      "value": "the town's largest industry, about $20,000 a year",
+      "status": "reported",
+      "date": "about 1910",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 32 and 36. Tile and brick mills employed fewer than fifty men, in summer only. This carries the 1880 tile works forward thirty years.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "ditch_law_1910": {
+      "label": "The county ditch law",
+      "value": "any landowner could petition for a drain, and the neighbors had to join in; it was unpopular",
+      "status": "reported",
+      "date": "about 1910",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, p. 109. Useful for the question of who drained the county, and against whose wishes. No drain is named.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "wool_first": {
+      "label": "First in Indiana for wool",
+      "value": "the leading wool county in the state from 1880 to about 1910",
+      "status": "reported",
+      "date": "1880 to 1910",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 154-55, citing the US Department of Agriculture. He says more than 30 percent of farmers raised wool, mostly on the rougher ground, Pleasant Township included. Check against the census volumes.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "town_plat_growth": {
+      "label": "Additions to Angola's plat",
+      "value": "7 additions from 1845 to 1858, 12 from 1869 to 1873, and 7 from 1889 to 1904",
+      "status": "reported",
+      "date": "1838 to 1904",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, Table VI. None between 1873 and 1889. His text says eleven for 1869 to 1873, with some 600 lots, and his table adds up to twelve.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "college_economy": {
+      "label": "What the college was worth to Angola",
+      "value": "at least $75,000 a year; about 15 percent of people earned from boarding or rooming students",
+      "status": "reported",
+      "date": "about 1910",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, p. 34. He says it was the common view that Angola \"was a dead town before the college started.\"",
+      "source": "Sims, Newell LeRoy"
+    },
+    "college_students_1910": {
+      "label": "Students at Tri-State, 1885 to 1910",
+      "value": "190 in 1885; a high of 963 in 1898; 782 in 1910",
+      "status": "reported",
+      "date": "1885 to 1910",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, Table XX, in series.college_enrollment. Local means from Steuben County. By 1910 about two in three came from outside it.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "valley_bidding": {
+      "label": "What Angola paid in 1906 and after",
+      "value": "$50,000 to bring in the Valley Line; $40,000 to keep the college; $70,000 in stock for a refrigerator factory that never ran",
+      "status": "reported",
+      "date": "1906 to about 1908",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 34-35, 78-79 and 176-77. A rival village wanted the railway, probably Fremont. A neighboring city offered the college a bonus to move. The factory company was bankrupt when it came. About five hundred people had bought stock.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "cottages_1910": {
+      "label": "Cottages on the lakes near Angola",
+      "value": "23 in 1885; more than 300 by about 1910, worth over $250,000 with their boats",
+      "status": "reported",
+      "date": "1885 and about 1910",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, p. 111. He says Angola people owned 76 percent of that property. So the first cottage owners near Angola were mostly local, not from the cities. He counts only the lakes near Angola, not Clear Lake or Hamilton Lake by name.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "electric_idea": {
+      "label": "Where the electric line came from",
+      "value": "the idea came from men in a neighboring city",
+      "status": "reported",
+      "date": "before 1904",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, p. 174. He names neither the men nor the city.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "graduates_leave": {
+      "label": "Angola's high school graduates leave",
+      "value": "70 percent of 299 graduates had left town",
+      "status": "reported",
+      "date": "1877 to 1910",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 177-78. Sons left more often than daughters, by his count. He gives 76 percent of men and 60 percent of women, which works out to about 66 percent together, so the 70 does not quite match his own figures.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "angola_1910_people": {
+      "label": "Who lived in Angola in 1910",
+      "value": "2,610 people; about nine in ten came from within twenty miles",
+      "status": "reported",
+      "date": "1910",
+      "refs": [
+        "sims1912",
+        "census1910"
+      ],
+      "note": "Sims, pp. 24-26. The 1910 census counted 57 people born abroad and 14 Black residents. The twenty-mile figure is his own estimate from knowing the town.",
+      "source": "Sims, Newell LeRoy; US Bureau of the Census"
+    },
+    "settler_origins": {
+      "label": "Where Angola's first settlers came from",
+      "value": "about 70 percent of settlers before 1860 were from western New York",
+      "status": "reported",
+      "date": "before 1860",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 22-23 and 141, from the pioneer records. He says they liked the lakes, hills and woods because it looked like home, while the Vermonters at Orland took the open prairie.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "ugrr_angola": {
+      "label": "The Underground Railroad in Angola",
+      "value": "a station in the village, with leading citizens indicted for sheltering people",
+      "status": "reported",
+      "date": "before 1861",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, p. 88, citing court records. No names or addresses are given.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "regulators": {
+      "label": "The Regulators",
+      "value": "bands of citizens who punished horse thieves and others outside the courts",
+      "status": "reported",
+      "date": "to about 1860",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 43-44, drawing on a History of the Regulators of Northern Indiana. He reports whippings, and hangings from memory only. Use with care.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "town_works_1910": {
+      "label": "Water, light and sewers in Angola",
+      "value": "electric lights, waterworks and a sewer in part of town, about $70,000 in all; street paving still under discussion",
+      "status": "reported",
+      "date": "by about 1910",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, p. 57. A $10,000 Carnegie library offer had stalled over where to build.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "spiritualists": {
+      "label": "A town of Spiritualists",
+      "value": "Sims says most of early Angola followed Spiritualism, and that its founders meant to keep churches out",
+      "status": "reported",
+      "date": "1836 to about 1881",
+      "refs": [
+        "sims1912"
+      ],
+      "note": "Sims, pp. 21 and 63-64. A paper called The Truth Seeker began in 1855. His account is hostile, and Spiritualism as a movement began about 1848, so it cannot explain the choice of site in 1836 as he says. Needs a second source before it goes in the story.",
+      "source": "Sims, Newell LeRoy"
+    },
+    "pigeon_dredge": {
+      "label": "The Pigeon Creek ditch",
+      "value": "two steam dredges dug it from Cedar Lake toward Mongo, about 800,000 cubic yards on a contract of $47,430",
+      "status": "reported",
+      "date": "petition 1901; dug February or March 1903 to October 1904",
+      "refs": [
+        "kpc-dredge",
+        "ferrier-news8"
+      ],
+      "note": "Today it is the George Shrimplin Regulated Drain. It was planned to lower Long, Golden and Hogback Lakes about nine feet each and Bower Lake six. The day and night crews lived on a boat behind the dredge. Two wells went dry in Flint. Hippensteel found no newspaper story against it, while Sims says about 1910 that the ditch law was unpopular.",
+      "source": "Hippensteel, Pete; Ferrier, Spencer"
+    },
+    "hogback_shrinks": {
+      "label": "Hogback Lake",
+      "value": "307 acres before the dredging; 146 acres now",
+      "status": "reported",
+      "date": "1903 to 1904",
+      "refs": [
+        "kpc-dredge",
+        "ferrier-news8"
+      ],
+      "note": "Hippensteel's figures.",
+      "source": "Hippensteel, Pete; Ferrier, Spencer"
+    },
+    "pigeon_lake": {
+      "label": "Pigeon Lake, east of Angola",
+      "value": "lowered five feet, \"about ruining it as a summer resort\"",
+      "status": "reported",
+      "date": "1903 to 1904",
+      "refs": [
+        "kpc-dredge"
+      ],
+      "note": "Harvey Morley's 1955 history, quoted by Hippensteel.",
+      "source": "Hippensteel, Pete"
+    },
+    "lakes_1889": {
+      "label": "The lakes as Dryer sounded them",
+      "value": "Clear Lake 101 feet, the deepest sounding he made in the county; Lake James 87; Lake George 80; Hamilton Lake 68; Lake Gage nearly 70; Fox Lake 60",
+      "status": "documented",
+      "date": "summer 1889",
+      "refs": [
+        "dryer1889"
+      ],
+      "note": "Hamilton Lake was called Fish Lake, and he gives it 740 acres. These are depths before the 1903 dredging.",
+      "source": "Dryer, Charles R",
+      "lakes": [
+        {
+          "name": "Clear Lake",
+          "max_depth_ft": 101,
+          "dryer_name": null
+        },
+        {
+          "name": "Lake James",
+          "max_depth_ft": 87,
+          "dryer_name": "James Lake"
+        },
+        {
+          "name": "Lake George",
+          "max_depth_ft": 80,
+          "dryer_name": null
+        },
+        {
+          "name": "Hamilton Lake",
+          "max_depth_ft": 68,
+          "dryer_name": "Fish Lake"
+        },
+        {
+          "name": "Ball Lake",
+          "max_depth_ft": 65,
+          "dryer_name": "Ball's Lake"
+        },
+        {
+          "name": "Fox Lake",
+          "max_depth_ft": 60,
+          "dryer_name": null
+        },
+        {
+          "name": "Lake Gage",
+          "max_depth_ft": 70,
+          "dryer_name": "Gage Lake, \"nearly seventy\""
+        },
+        {
+          "name": "Gentian/Failing Lake",
+          "max_depth_ft": 55,
+          "dryer_name": "Failing's Lake"
+        },
+        {
+          "name": "Jimmerson Lake",
+          "max_depth_ft": 54,
+          "dryer_name": "Jimerson Lake"
+        },
+        {
+          "name": "Pleasant Lake",
+          "max_depth_ft": 50,
+          "dryer_name": null
+        },
+        {
+          "name": "Lake Pleasant",
+          "max_depth_ft": 42,
+          "dryer_name": null
+        },
+        {
+          "name": "Long Lake",
+          "max_depth_ft": 40,
+          "dryer_name": null
+        }
+      ]
+    },
+    "lakes_lowered_1889": {
+      "label": "Lakes already lowered by ditches in 1889",
+      "value": "Cedar, Center, Loon, Tamarack, Silver and the Failing chain, with Clear Lake slightly",
+      "status": "documented",
+      "date": "by summer 1889",
+      "refs": [
+        "dryer1889",
+        "ferrier-news8"
+      ],
+      "note": "Dryer, pp. 122-30. Silver Lake was down three feet. Center Lake was nearly all meadow and tamarack swamp. So a bank near Center Lake could be drainage work and not the electric railway.",
+      "source": "Dryer, Charles R; Ferrier, Spencer"
+    },
+    "hamilton_dam": {
+      "label": "The dam that raised Hamilton Lake",
+      "value": "raised \"about fifty years ago\" by a dam on its outlet",
+      "status": "reported",
+      "date": "about 1839",
+      "refs": [
+        "dryer1889"
+      ],
+      "note": "Dryer, p. 128, writing in 1889. It fits a town platted in 1836 with a mill. So the lake was smaller before the town.",
+      "source": "Dryer, Charles R"
+    },
+    "hamilton_reservoir": {
+      "label": "A Fort Wayne company owns two lakes",
+      "value": "the Fort Wayne Water Power Company owned Fish Lake, now Hamilton Lake, and Ball Lake, and planned to store water there for Fort Wayne, forty miles away",
+      "status": "documented",
+      "date": "1889",
+      "refs": [
+        "dryer1889"
+      ],
+      "note": "Dryer, p. 129. What came of the plan, and when the company sold, are not found. Ask the Recorder.",
+      "source": "Dryer, Charles R"
+    },
+    "first_rural_routes": {
+      "label": "First rural mail routes",
+      "value": "Pleasant Lake 2 October 1899; Angola 1 September 1900; Fremont and Hudson 15 October 1900; Hamilton 1 October 1901; Helmer 1 November 1902; Ashley and Ray 2 November 1903",
+      "status": "documented",
+      "date": "1899 to 1903",
+      "refs": [
+        "usps-rfd",
+        "ferrier-news8"
+      ],
+      "note": "The list stops at the end of 1904 and does not have Orland or Metz.",
+      "source": "US Postal Service, Historian; Ferrier, Spencer"
+    },
+    "clear_lake_lots": {
+      "label": "City money at Clear Lake",
+      "value": "about 1890, Eugene Hardendorf with Root and Thieme of Fort Wayne bought two oak groves on the west shore and laid out 40-foot lots as Oakwood",
+      "status": "reported",
+      "date": "about 1890",
+      "refs": [
+        "clearlakestory",
+        "ferrier-news8"
+      ],
+      "note": "First cottages about 1875, on the east shore. Buyers came from Fort Wayne, Toledo, Dayton, Pioneer and Hillsdale. One lot sold for $500 in 1912. Lakewood was laid out by J. H. Adams, and the booklet gives two dates for it.",
+      "source": "The Clear Lake Story; Ferrier, Spencer"
+    },
+    "pleasant_lake_ice": {
+      "label": "Ice from Pleasant Lake",
+      "value": "a Fort Wayne company built several large ice houses and shipped ice there for many years",
+      "status": "reported",
+      "date": "years not given",
+      "refs": [
+        "wagner-pl",
+        "ferrier-news8",
+        "beers1880"
+      ],
+      "note": "The 1880 atlas draws two ice houses by the track. Ransburg Brothers had another on Long Lake. It ended with artificial ice and electric refrigerators. Tons, dates and the company's name are not found.",
+      "source": "Wagner, Keith; Ferrier, Spencer; J"
     }
   },
   "series": {
@@ -3812,7 +4245,7 @@
               8612
             ]
           ],
-          "note": "1880 calculated."
+          "note": "1880 calculated. Sims (1912) also gives 166 for 1840 and 750 for 1860, which no census page read so far shows. He prints 266 for 1850 and 1,644 for 1890, against 226 and 1,840 here."
         },
         {
           "place": "Fremont",
@@ -5180,6 +5613,471 @@
         ]
       ],
       "note": "Private employers with paid staff only. Government, farms and the self-employed are left out, so the inn at Pokagon may not be counted. Industry groups were redrawn in 1998, which moved restaurants out of retail, so do not compare retail across that year. From 2007 the Census Bureau alters small counts slightly to protect employers. A blank job count was withheld. Clothing includes shoe and jewelry stores from 1998."
+    },
+    "college_enrollment": {
+      "unit": "students",
+      "status": "reported",
+      "refs": [
+        "sims1912"
+      ],
+      "columns": [
+        "year",
+        "from Steuben County",
+        "from elsewhere",
+        "total"
+      ],
+      "rows": [
+        [
+          1885,
+          149,
+          41,
+          190
+        ],
+        [
+          1886,
+          213,
+          165,
+          378
+        ],
+        [
+          1887,
+          253,
+          236,
+          489
+        ],
+        [
+          1888,
+          258,
+          299,
+          557
+        ],
+        [
+          1889,
+          222,
+          357,
+          579
+        ],
+        [
+          1890,
+          201,
+          419,
+          620
+        ],
+        [
+          1891,
+          208,
+          431,
+          639
+        ],
+        [
+          1892,
+          224,
+          520,
+          744
+        ],
+        [
+          1893,
+          184,
+          504,
+          688
+        ],
+        [
+          1894,
+          194,
+          529,
+          723
+        ],
+        [
+          1895,
+          190,
+          455,
+          645
+        ],
+        [
+          1896,
+          182,
+          613,
+          795
+        ],
+        [
+          1897,
+          121,
+          651,
+          772
+        ],
+        [
+          1898,
+          185,
+          778,
+          963
+        ],
+        [
+          1899,
+          141,
+          592,
+          733
+        ],
+        [
+          1900,
+          144,
+          558,
+          702
+        ],
+        [
+          1901,
+          158,
+          485,
+          643
+        ],
+        [
+          1902,
+          207,
+          608,
+          815
+        ],
+        [
+          1903,
+          196,
+          690,
+          886
+        ],
+        [
+          1904,
+          183,
+          531,
+          714
+        ],
+        [
+          1905,
+          239,
+          646,
+          885
+        ],
+        [
+          1906,
+          226,
+          667,
+          893
+        ],
+        [
+          1907,
+          217,
+          558,
+          805
+        ],
+        [
+          1908,
+          191,
+          554,
+          745
+        ],
+        [
+          1909,
+          199,
+          509,
+          708
+        ],
+        [
+          1910,
+          286,
+          496,
+          782
+        ]
+      ],
+      "note": "Sims, Table XX, p. 75. The page prints 339 local students for 1905, but his total and percentage need 239, which is used here. His 1907 row does not add up: 217 and 558 make 775, and he prints 805."
+    },
+    "angola_property": {
+      "unit": "dollars, assessed",
+      "status": "reported",
+      "refs": [
+        "sims1912"
+      ],
+      "points": [
+        [
+          1848,
+          21997
+        ],
+        [
+          1856,
+          145129
+        ],
+        [
+          1862,
+          91433
+        ],
+        [
+          1873,
+          727958
+        ],
+        [
+          1876,
+          481320
+        ],
+        [
+          1880,
+          393385
+        ],
+        [
+          1882,
+          370000
+        ],
+        [
+          1889,
+          433890
+        ],
+        [
+          1890,
+          445200
+        ],
+        [
+          1895,
+          832700
+        ],
+        [
+          1900,
+          1030680
+        ],
+        [
+          1905,
+          1156267
+        ],
+        [
+          1909,
+          1225050
+        ],
+        [
+          1910,
+          1263905
+        ]
+      ],
+      "note": "Sims, Table VII, p. 38. Not adjusted for prices. He puts the 1873 peak down to the railroad boom."
+    },
+    "angola_business": {
+      "unit": "businesses",
+      "status": "reported",
+      "refs": [
+        "sims1912"
+      ],
+      "years": [
+        1840,
+        1845,
+        1850,
+        1855,
+        1860,
+        1865,
+        1870,
+        1875,
+        1880,
+        1885,
+        1890,
+        1895,
+        1900,
+        1905,
+        1910
+      ],
+      "rows": [
+        {
+          "kind": "general stores",
+          "values": [
+            1,
+            3,
+            3,
+            3,
+            3,
+            4,
+            8,
+            10,
+            5,
+            5,
+            6,
+            6,
+            4,
+            4,
+            3
+          ]
+        },
+        {
+          "kind": "other stores",
+          "values": [
+            0,
+            2,
+            2,
+            6,
+            11,
+            11,
+            15,
+            24,
+            31,
+            35,
+            36,
+            41,
+            45,
+            40,
+            38
+          ]
+        },
+        {
+          "kind": "department stores",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            3
+          ]
+        },
+        {
+          "kind": "saw mills",
+          "values": [
+            0,
+            0,
+            0,
+            2,
+            2,
+            2,
+            3,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "barrel factories",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1
+          ]
+        },
+        {
+          "kind": "tile and brick",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "kind": "coal dealers",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            3,
+            3,
+            2
+          ]
+        },
+        {
+          "kind": "livery and feed",
+          "values": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            2,
+            2,
+            3,
+            4,
+            4,
+            5,
+            5,
+            4,
+            4
+          ]
+        },
+        {
+          "kind": "garages",
+          "values": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "kind": "hotels",
+          "values": [
+            0,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3
+          ]
+        }
+      ],
+      "note": "Sims, Table V, pp. 28-29, ten of its forty or so rows. A zero is a blank in his table."
     }
   },
   "references": {
@@ -5518,6 +6416,36 @@
     },
     "census-districts": {
       "text": "US Census Bureau. 2023. TIGER/Line Shapefiles, Unified School Districts and County Subdivisions, Indiana. https://www2.census.gov/geo/tiger/TIGER2023/"
+    },
+    "sims1912": {
+      "text": "Sims, Newell LeRoy. 1912. A Hoosier Village: A Sociological Study with Special Reference to Social Causation. Studies in History, Economics and Public Law, vol. 46, no. 4, whole no. 117. New York: Columbia University; Longmans, Green & Co. https://archive.org/details/cu31924073913141"
+    },
+    "ferrier-aton": {
+      "text": "Ferrier, Spencer. Personal communication, 23 December 2026. Aton is Angola."
+    },
+    "ferrier-news8": {
+      "text": "Ferrier, Spencer. \"Steuben County: Findings on the Eight Newspaper Questions.\" Research notes, 23 December 2026. research/steuben-newspaper-findings.md."
+    },
+    "dryer1889": {
+      "text": "Dryer, Charles R. \"Report upon the Geology of Steuben County.\" In the annual report of the State Geologist of Indiana, 114-34. Survey made in the summer of 1889. https://scholarworks.iu.edu/dspace/bitstreams/4899e36d-1e96-44fe-afec-ed63809bc84d/download. Volume and year of the report still to be checked."
+    },
+    "kpc-dredge": {
+      "text": "Hippensteel, Pete. \"Dredging at Turn of 20th Century Reshaped Steuben Landscape.\" KPC News. https://www.kpcnews.com/features/life/article_4ae3c03b-d611-52d9-ab49-2a2ee1fb8f3e.html. Quotes the Steuben Republican of 29 October 1902 and 7 January 1903."
+    },
+    "usps-rfd": {
+      "text": "US Postal Service, Historian. 2008. \"Indiana: Dates That First Rural Routes Were Established at Post Offices, through 1904.\" https://about.usps.com/who/profile/history/pdf/first-rfd-indiana.pdf"
+    },
+    "forte": {
+      "text": "Forte, Jim. \"Post Offices: Steuben County, Indiana.\" PostalHistory.com. https://www.postalhistory.com/postoffices.asp?task=display&state=IN&county=Steuben. Read 23 December 2026."
+    },
+    "clearlakestory": {
+      "text": "The Clear Lake Story. 1982. https://clearlakeindiana.org/history/clear-lake-story.pdf. Read by Spencer to about p. 28. The site would not open from here."
+    },
+    "collins-ibc": {
+      "text": "Indiana Bicentennial Commission. \"Collins Schoolhouse, Inc.\" https://www.in.gov/ibc/legacyprojects/3495.htm"
+    },
+    "wagner-pl": {
+      "text": "Wagner, Keith. \"Pleasant Lake.\" INGenWeb. http://ingenweb.org/insteuben/Township/pleasantlake.html. Cited by Spencer. Not opened from here."
     }
   },
   "communities": [
@@ -5570,8 +6498,16 @@
           "college renamed Tri-State College"
         ],
         [
+          1906,
+          "city charter"
+        ],
+        [
           1907,
           "St. Joseph Valley Railway"
+        ],
+        [
+          1912,
+          "studied as Aton"
         ],
         [
           1918,
@@ -5610,7 +6546,8 @@
         "metz2026",
         "gnis",
         "ferrier-hs",
-        "trine-history"
+        "trine-history",
+        "sims1912"
       ],
       "kind": "city",
       "group": "Towns",
@@ -5619,7 +6556,9 @@
         41.63477
       ],
       "gnis": 430179,
-      "township": "Pleasant"
+      "township": "Pleasant",
+      "earlier_names": [],
+      "note": "Called Aton in Newell Sims's study of 1912."
     },
     {
       "id": "orland",
@@ -5678,7 +6617,8 @@
         "interstate1885",
         "kpc-valley",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "sims1912"
       ],
       "kind": "town",
       "group": "Towns",
@@ -5745,7 +6685,7 @@
         "gnis",
         "ferrier-hs"
       ],
-      "note": "Renaming: 1851 in both old books, 11 November 1845 in the postmaster list, 1848 on Wikipedia.",
+      "note": "Renaming: 1851 in both old books, 11 November 1845 in the postmaster list, 1848 on Wikipedia. A second list also gives 1848.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -5787,6 +6727,10 @@
           "graded school, by this year"
         ],
         [
+          1889,
+          "lake owned by the Fort Wayne Water Power Company"
+        ],
+        [
           1892,
           "Wabash line"
         ],
@@ -5800,9 +6744,11 @@
         "interstate1885",
         "palimpsest2026",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "dryer1889",
+        "forte"
       ],
-      "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled.",
+      "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled. One post office list has Enterprise from 1837 and Hamilton from 1844.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -5861,7 +6807,8 @@
         "beers1880",
         "interstate1885",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "forte"
       ],
       "earlier_names": [
         "Steubenville"
@@ -5952,12 +6899,24 @@
           "two hotels, by this year"
         ],
         [
+          1889,
+          "sounded at 101 feet, the deepest in the county"
+        ],
+        [
+          1890,
+          "Oakwood lots laid out, about this year"
+        ],
+        [
           1899,
           "Oakwood, Lakewood and Oak Park named on the map"
         ],
         [
-          1933,
-          "incorporated"
+          1903,
+          "post office closed"
+        ],
+        [
+          1932,
+          "incorporated 1 February, by the town booklet"
         ]
       ],
       "refs": [
@@ -5965,7 +6924,10 @@
         "interstate1885",
         "wiki-clearlake",
         "map1899",
-        "gnis"
+        "gnis",
+        "dryer1889",
+        "clearlakestory",
+        "forte"
       ],
       "kind": "town",
       "group": "Towns",
@@ -5974,7 +6936,8 @@
         41.73755
       ],
       "gnis": 432626,
-      "township": "Clear Lake"
+      "township": "Clear Lake",
+      "note": "Incorporation is 1 February 1932 in the 1982 booklet and 1933 on Wikipedia."
     },
     {
       "id": "hudson",
@@ -6198,15 +7161,20 @@
         [
           1853,
           "platted 21 April as Eagleville"
+        ],
+        [
+          1903,
+          "post office closed, still named Crooked Creek"
         ]
       ],
       "refs": [
         "beers1880",
         "interstate1885",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "forte"
       ],
-      "note": "Post office closing not found. The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
+      "note": "The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -6365,7 +7333,7 @@
         "wiki-steubenville",
         "gnis"
       ],
-      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. Wikipedia gives a Steubenville post office from 1839 to 1932. The 1839 office was at the first Steubenville and was renamed Pleasant Lake in 1851, so 1932 needs checking.",
+      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. Wikipedia gives a Steubenville post office from 1839 to 1932. The 1839 office was at the first Steubenville and was renamed Pleasant Lake in 1851, so 1932 needs checking. A second list marks the 1839 to 1932 record as broken, which fits two different towns.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -6563,9 +7531,10 @@
         "wiki-york",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "forte"
       ],
-      "note": "Post office opening is 1839 on Wikipedia and 6 November 1855 in the 1885 history. Not settled.",
+      "note": "The two opening years are two offices. One list has York from 1839 to 1907 with breaks, and York Centre from 1855 to 1893.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -6710,7 +7679,7 @@
         "usgs1960",
         "gnis"
       ],
-      "note": "Made by the railway and faded with it. The 1911 date is a lead. One local historian says it lasted about three years. The 1939 map spells it Berlein. The state historical society holds a photograph of the depot.",
+      "note": "Made by the railway and faded with it. The 1911 date is a lead. One local historian says it lasted about three years. The 1939 map spells it Berlein. The state historical society holds a photograph of the depot. Spencer found a forum post, working from railroad plats, that puts Berlien Station on the south side of County Road 50, a little over half a mile west of County Road 600, with a grain elevator and stock pens. The railway bought 4.22 acres for it.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -6733,6 +7702,10 @@
           "the St. Joseph Valley Railway arrives"
         ],
         [
+          1914,
+          "Angola Sunday schools ride the Valley Line here, by a damaged newspaper text"
+        ],
+        [
           1918,
           "railway stops"
         ],
@@ -6747,7 +7720,8 @@
         "fwrailfan",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "ferrier-news8"
       ],
       "note": "Made by the railway and faded with it. A bad wreck here is a lead, with no date yet.",
       "kind": "unincorporated",
@@ -6860,6 +7834,10 @@
           "first cottage"
         ],
         [
+          1889,
+          "springs described by the state geologist"
+        ],
+        [
           1897,
           "hotel, about this year"
         ],
@@ -6881,7 +7859,8 @@
         "map1899",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "dryer1889"
       ],
       "note": "The county tourism bureau gives 1899 for the hotel.",
       "kind": "unincorporated",
@@ -7284,6 +8263,10 @@
       ],
       "events": [
         [
+          1903,
+          "several cottages here before the dredge lowers the lake"
+        ],
+        [
           1942,
           "a row of cottages on Long Lake"
         ],
@@ -7295,7 +8278,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "kpc-dredge"
       ],
       "kind": "unincorporated",
       "group": "Other lakes",
@@ -7418,7 +8402,7 @@
       "fact": "seat_contest",
       "lead": false,
       "chapter": "A",
-      "text": "Steubenville offers $16,200. Thomas Gale and Cornelius Gilmore offer a site and a building at Angola, near the center of the county, and win."
+      "text": "Steubenville offers $16,200. Thomas Gale and Cornelius Gilmore offer a site and a building at Angola, and win. A later study says Angola first had the south edge of the county cut off, so that the center moved north."
     },
     {
       "year": 1840,
@@ -7549,7 +8533,7 @@
       "fact": "rail_1870",
       "lead": false,
       "chapter": "C",
-      "text": "The Fort Wayne, Jackson & Saginaw cuts through the county from south to north. It runs through the fairground, and Angola puts up $96,475 of buildings in the year."
+      "text": "Angola raises $75,000 to bring in the Fort Wayne, Jackson & Saginaw. The track runs through the fairground, and the town puts up $96,475 of buildings in the year."
     },
     {
       "year": 1873,
@@ -7585,6 +8569,18 @@
       "text": "A tile and brick works fires its kiln beside the railroad in Angola. Tile laid under a wet field lets it be plowed."
     },
     {
+      "year": 1881,
+      "scale": "community",
+      "place": "Angola",
+      "title": "Wool and apples in the streets",
+      "status": "reported",
+      "fact": "freight_angola",
+      "lead": false,
+      "chapter": "C",
+      "text": "Wagons of wool and apples crowd the streets, and Angola ships more than 16 million pounds of freight in 1880. Barrel shops cut the timber until it runs out. By 1908 the town ships less, and other railroads have taken some of its trade.",
+      "when": "1880 to 1908"
+    },
+    {
       "year": 1883,
       "scale": "county",
       "place": "county",
@@ -7618,6 +8614,40 @@
       "text": "A county history predicts summer houses on the lakes and says buyers from Fort Wayne are already asking about lots at Crooked Lake."
     },
     {
+      "year": 1889,
+      "scale": "county",
+      "place": "Cedar Lake",
+      "title": "What was once called Cedar Lake",
+      "status": "documented",
+      "fact": "cedar_lake_change",
+      "lead": false,
+      "chapter": "C",
+      "text": "The 1880 atlas draws Cedar Lake near Fremont as open water with islands. By the summer of 1889 ditches have drawn it off and a bog floats where it was. Ten years later a map prints \"what was once called Cedar Lake.\"",
+      "when": "between 1880 and 1889"
+    },
+    {
+      "year": 1889,
+      "scale": "county",
+      "place": "the lakes",
+      "title": "A geologist sounds the lakes",
+      "status": "documented",
+      "fact": "lakes_1889",
+      "lead": false,
+      "chapter": "C",
+      "text": "Charles Dryer spends the summer measuring the county's lakes. He finds 101 feet of water in Clear Lake and calls the hills around Lake James \"the Alps of Indiana.\""
+    },
+    {
+      "year": 1889,
+      "scale": "region",
+      "place": "Hamilton",
+      "title": "Fort Wayne owns a lake",
+      "status": "documented",
+      "fact": "hamilton_reservoir",
+      "lead": false,
+      "chapter": "C",
+      "text": "Hamilton's lake belongs to the Fort Wayne Water Power Company. It wants to store water here for a city forty miles away. What came of the plan is not known."
+    },
+    {
       "year": 1892,
       "scale": "region",
       "place": "Hudson, Ashley, Hamilton",
@@ -7642,18 +8672,6 @@
     {
       "year": 1899,
       "scale": "county",
-      "place": "Cedar Lake",
-      "title": "What was once called Cedar Lake",
-      "status": "documented",
-      "fact": "cedar_lake_change",
-      "lead": false,
-      "chapter": "C",
-      "text": "The 1880 atlas draws Cedar Lake near Fremont as open water with islands. The 1899 map draws marsh and prints the words \"what was once called Cedar Lake.\"",
-      "when": "between 1880 and 1899"
-    },
-    {
-      "year": 1899,
-      "scale": "county",
       "place": "the lakes",
       "title": "The shores get names",
       "status": "documented",
@@ -7674,6 +8692,18 @@
       "text": "The county counts 15,219 people. Over the next twenty years eleven of the twelve townships lose people."
     },
     {
+      "year": 1903,
+      "scale": "county",
+      "place": "Cedar Lake to LaGrange County",
+      "title": "Two dredges remake Pigeon Creek",
+      "status": "reported",
+      "fact": "pigeon_dredge",
+      "lead": false,
+      "chapter": "D",
+      "text": "Steam dredges dig day and night for two years, from Cedar Lake to the west side of the county. Marsh becomes farmland. Hogback Lake loses more than half its surface, and two wells go dry in Flint.",
+      "when": "1903 to 1904"
+    },
+    {
       "year": 1904,
       "scale": "county",
       "place": "Lake James",
@@ -7685,6 +8715,18 @@
       "text": "Cars run from Angola down Maumee Street and out to Paltytown on Lake James. The company also sells electricity."
     },
     {
+      "year": 1906,
+      "scale": "community",
+      "place": "Angola",
+      "title": "Angola pays to stay on the map",
+      "status": "reported",
+      "fact": "valley_bidding",
+      "lead": false,
+      "chapter": "D",
+      "text": "The town raises $50,000 to bring in the Valley Line and $40,000 to keep its college. Then about five hundred people buy $70,000 of stock in a refrigerator factory. It never makes a refrigerator.",
+      "when": "1906 to about 1908"
+    },
+    {
       "year": 1907,
       "scale": "county",
       "place": "villages",
@@ -7693,7 +8735,7 @@
       "fact": "village_post_offices",
       "lead": false,
       "chapter": "D",
-      "text": "In seven years Turkey Creek, Ellis, Salem Center, Alvarado, Nevada Mills, Flint and York all lose their post offices. None was on the 1870 railroad.",
+      "text": "Twelve village post offices close in eight years, five of them in 1903. Mail carriers have begun to drive routes out to the farms.",
       "when": "1900 to 1907"
     },
     {
@@ -7728,8 +8770,32 @@
       "fact": "rural_delivery_1910",
       "lead": false,
       "chapter": "D",
-      "text": "A postal map shows 22 routes running out from nine post offices. Seven village offices had closed by 1907.",
+      "text": "The first route left Pleasant Lake in October 1899. Now a postal map shows 22 of them, running out from nine post offices.",
       "when": "about 1910"
+    },
+    {
+      "year": 1910,
+      "scale": "county",
+      "place": "the lakes near Angola",
+      "title": "Three hundred cottages",
+      "status": "reported",
+      "fact": "cottages_1910",
+      "lead": false,
+      "chapter": "D",
+      "text": "There were 23 cottages on the lakes near Angola in 1885. Now there are more than 300, and Angola people own about three-quarters of the property. The lakes are still a place the town goes.",
+      "when": "about 1910"
+    },
+    {
+      "year": 1912,
+      "scale": "community",
+      "place": "Angola",
+      "title": "The town called Aton",
+      "status": "documented",
+      "fact": "aton_key",
+      "lead": false,
+      "chapter": "D",
+      "text": "A son of Angola studies his hometown for a Columbia University degree and hides its name. He calls it Aton. He finds that seven in ten of its high school graduates have moved away.",
+      "when": "1912"
     },
     {
       "year": 1915,
@@ -8475,8 +9541,16 @@
           "drawn as an open lake with islands"
         ],
         [
+          1889,
+          "\"there is no lake there,\" drained to a floating bog"
+        ],
+        [
           1899,
           "drawn as marsh, \"what was once called Cedar Lake\""
+        ],
+        [
+          1903,
+          "steam dredge starts here on the Pigeon Creek ditch"
         ],
         [
           1939,
@@ -8485,6 +9559,10 @@
         [
           1960,
           "still marsh"
+        ],
+        [
+          1989,
+          "bought with help from Ducks Unlimited, by one account"
         ]
       ],
       "refs": [
@@ -8493,7 +9571,10 @@
         "usgs1940",
         "usgs1960",
         "dnr-pigeon",
-        "gnis"
+        "gnis",
+        "dryer1889",
+        "kpc-dredge",
+        "ferrier-news8"
       ],
       "lonlat": [
         -84.89302,
@@ -8844,6 +9925,261 @@
     "status": "reported",
     "note": "Seasons show when a school was on the state athletic list, not when it opened. Hamilton and Prairie Heights stand outside the county and teach students from it. Springfield Township is in LaGrange County and is here because it joined Prairie Heights. Jackson Township, 1928-29, is Flint listed by mistake under the township's name, so Flint runs unbroken from 1918 to 1959. One row is a reading: Bellefountain is taken to be Hamilton under another name."
   },
+  "post_offices": {
+    "status": "reported",
+    "refs": [
+      "forte"
+    ],
+    "rows": [
+      {
+        "name": "Alvarado",
+        "opened": 1855,
+        "closed": 1904,
+        "break_in_service": false
+      },
+      {
+        "name": "Angola",
+        "opened": 1838,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Ashley",
+        "opened": 1892,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Brockville",
+        "opened": 1837,
+        "closed": 1848,
+        "break_in_service": false
+      },
+      {
+        "name": "Clear Lake",
+        "opened": 1870,
+        "closed": 1903,
+        "break_in_service": true
+      },
+      {
+        "name": "Crooked Creek",
+        "opened": 1837,
+        "closed": 1903,
+        "break_in_service": false
+      },
+      {
+        "name": "Crooked Lake",
+        "opened": 1838,
+        "closed": 1843,
+        "break_in_service": false
+      },
+      {
+        "name": "Ellis",
+        "opened": 1888,
+        "closed": 1903,
+        "break_in_service": false
+      },
+      {
+        "name": "Enterprise",
+        "opened": 1837,
+        "closed": 1844,
+        "break_in_service": false
+      },
+      {
+        "name": "Fish Creek",
+        "opened": 1846,
+        "closed": 1875,
+        "break_in_service": false
+      },
+      {
+        "name": "Flint",
+        "opened": 1850,
+        "closed": 1907,
+        "break_in_service": false
+      },
+      {
+        "name": "Fremont",
+        "opened": 1848,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Gage",
+        "opened": 1895,
+        "closed": 1902,
+        "break_in_service": false
+      },
+      {
+        "name": "Hamilton",
+        "opened": 1844,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Helmer",
+        "opened": 1892,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Hudson",
+        "opened": 1875,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Jackson Prairie",
+        "opened": 1839,
+        "closed": 1850,
+        "break_in_service": false
+      },
+      {
+        "name": "Lake Gage",
+        "opened": 1884,
+        "closed": 1895,
+        "break_in_service": false
+      },
+      {
+        "name": "Lake James",
+        "opened": 1851,
+        "closed": 1851,
+        "break_in_service": false
+      },
+      {
+        "name": "Metz",
+        "opened": 1849,
+        "closed": 1934,
+        "break_in_service": false
+      },
+      {
+        "name": "Metz",
+        "opened": 1943,
+        "closed": 1944,
+        "break_in_service": false
+      },
+      {
+        "name": "Metz Rural Station",
+        "opened": 1957,
+        "closed": 1959,
+        "break_in_service": false
+      },
+      {
+        "name": "Nevada Mills",
+        "opened": 1867,
+        "closed": 1905,
+        "break_in_service": true
+      },
+      {
+        "name": "North Benton",
+        "opened": 1868,
+        "closed": 1869,
+        "break_in_service": false
+      },
+      {
+        "name": "North East",
+        "opened": 1858,
+        "closed": 1865,
+        "break_in_service": false
+      },
+      {
+        "name": "Orland",
+        "opened": 1837,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Oufa",
+        "opened": 1880,
+        "closed": 1895,
+        "break_in_service": false
+      },
+      {
+        "name": "Oufa",
+        "opened": 1896,
+        "closed": 1896,
+        "break_in_service": false
+      },
+      {
+        "name": "Oufa",
+        "opened": 1897,
+        "closed": 1900,
+        "break_in_service": false
+      },
+      {
+        "name": "Page",
+        "opened": 1897,
+        "closed": 1903,
+        "break_in_service": false
+      },
+      {
+        "name": "Pleasant Lake",
+        "opened": 1851,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Ray",
+        "opened": 1872,
+        "closed": 1960,
+        "break_in_service": false
+      },
+      {
+        "name": "Salem Centre",
+        "opened": 1852,
+        "closed": null,
+        "break_in_service": false
+      },
+      {
+        "name": "Salem Center",
+        "opened": null,
+        "closed": 1903,
+        "break_in_service": false
+      },
+      {
+        "name": "Sandy Ridge",
+        "opened": 1851,
+        "closed": 1863,
+        "break_in_service": false
+      },
+      {
+        "name": "Steubenville",
+        "opened": 1839,
+        "closed": 1932,
+        "break_in_service": true
+      },
+      {
+        "name": "Turkey Creek",
+        "opened": 1852,
+        "closed": 1895,
+        "break_in_service": false
+      },
+      {
+        "name": "Turkeycreek",
+        "opened": 1895,
+        "closed": 1900,
+        "break_in_service": false
+      },
+      {
+        "name": "York",
+        "opened": 1839,
+        "closed": 1907,
+        "break_in_service": true
+      },
+      {
+        "name": "York Centre",
+        "opened": 1855,
+        "closed": 1893,
+        "break_in_service": false
+      },
+      {
+        "name": "York Center",
+        "opened": 1893,
+        "closed": 1894,
+        "break_in_service": false
+      }
+    ],
+    "note": "As listed by Jim Forte. A blank closing means open, or not given. \"Break in service\" means the two years are the first and last, with at least one gap between them. Crooked Creek is Jamestown."
+  },
   "changes_session_0": [
     "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",
     "Farm counts grew from 3 points to 24, 1880 to 2022. Land in farms and town population are new series.",
@@ -8853,10 +10189,13 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 69. No moment is marked as a lead.",
+    "Moments went from 19 to 76. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
-    "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back."
+    "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back.",
+    "Added Newell Sims's 1912 study of Angola, under the name Aton: freight, students, cottages, the subsidies and the graduates who left.",
+    "Added Spencer's findings on the eight newspaper questions, with Dryer's 1889 lake survey, the 1903 dredging of Pigeon Creek, forty-one post office records and the first rural mail routes.",
+    "Correction: today's shorelines do not stand for the past on Pigeon Creek. The dredging of 1903 and 1904 lowered the lakes there."
   ],
   "eras": [
     {

@@ -11,13 +11,13 @@ The Indiana State Library has scanned these. The site turns away automated reade
 
 **Done, thank you:** 1899 county, about 1936 roads, 1923 Lake James.
 
-**Found, but too small to read.** These three came through at about 1,000 pixels wide, because their links end in `size/large`. These links ask for the full size.
+**Found, but too small to read.** These three came through at about 1,000 pixels wide, because their links end in `size/large`. These links end in `size/full`. If the app shrinks the picture when you add it, send it as a file or a zip instead of a photo.
 
 | Map | What the full size would give | Full-size link |
 |---|---|---|
 | About 1936, cultural. **First** | Every home, store, church, school, factory, sawmill and hotel, and the school bus routes | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/919/size/full |
 | 1902, with property owners | Owners, schools, and the torn title note about something electric | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/1066/size/full |
-| 1910, rural mail delivery | Houses, schools, churches, open and closed post offices, and any electric line | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/990/size/full |
+| 1910, rural mail delivery | The 22 routes, houses, schools, churches, open and closed post offices, and any electric line | https://indianamemory.contentdm.oclc.org/digital/download/collection/p15078coll8/id/990/size/full |
 
 **Still to find.** Three more 1923 lake surveys like the Lake James one, which draw each cottage.
 
@@ -32,16 +32,20 @@ The Indiana State Library has scanned these. The site turns away automated reade
 ### 1. The Angola newspapers
 **Where:** INSPIRE, the state's free library site for Indiana residents, then its Newspapers.com link. It carries the *Steuben Republican* (1860 to 1964) and the *Angola Herald* (to 1963).
 
+Your findings of 23 December answered most of the first list. They are saved in `steuben-newspaper-findings.md`. What is left:
+
 | Search for | Years | It would settle |
 |---|---|---|
-| Paltytown, "Lake James" electric cars, "right of way" | 1903 to 1905, 1918 | The stops, the last day, proof that the bank by Center Lake is the line, and the sale of the resort (1922, 1928 or 1929) |
-| "St. Joseph Valley" railway, Berlien, Inverness, Ellis | 1905 to 1918 | Where it stopped. The route is done |
-| "rural free delivery," "post office discontinued" | 1899 to 1908 | Whether mail routes closed seven village post offices |
-| "Cedar Lake" with ditch, drain or lowered | 1880 to 1899 | Why the lake became marsh |
+| "Cedar Lake" with ditch or drain | 1870 to 1889 | Who drained the lake |
+| "Fort Wayne Water Power Company" with Fish Lake or Hamilton | 1885 to 1900 | Whether the city's reservoir was ever used, and who owned the lake after |
+| "Shrimplin ditch" or "Pigeon Creek" with dredge | 1901 to 1905 | Whose land was drained, who paid, and any map |
+| "Lake James" electric cars | September to November 1918, and 1922 | The last car and the Paltytown sale |
+| "post office discontinued," with Page, Gage or Crooked Creek | 1902 and 1903 | Whether the mail routes closed the village offices |
+| "refrigerator factory" | 1906 to 1910 | The stock sale that failed in Angola |
+| Pleasant Lake, ice houses and cars | January and February, 1890 to 1915 | How much ice left, and for whom |
 | "Toll Road" with farm, right of way or appraisers | 1953 to 1956 | Whose ground it took, in general terms |
-| "lots for sale" with Hamilton Lake, Clear Lake or Crooked Lake | 1895 to 1940 | First plats and who the buyers were |
-| "consolidated school," "school closed" | 1910 to 1950 | When the one-room schools went. The high schools are done |
-| ice harvest, Pleasant Lake | 1880 to 1925 | How much ice left, and for where |
+
+**The 1915 Valley Line timetable** at the Indiana Historical Society, collection P 0676, should list every stop. That is the next best single find.
 
 ### 2. The 1912 county atlas
 **What:** Harvey Morley, *Atlas of Steuben County*. It was made while both small railways were running.
@@ -49,7 +53,7 @@ The Indiana State Library has scanned these. The site turns away automated reade
 **Look for:** both railway lines, named lake plats, schools and post offices. All twelve township pages if you can. If not, start with Pleasant, Jamestown, Scott, Millgrove and Otsego.
 
 ### 3. Your own boxes
-- The Angola community study used for Aton Revisited.
+- Done: Newell Sims, *A Hoosier Village* (1912), the Aton study. Anything you wrote for Aton Revisited would still help.
 - Craig Berndt's book on the Lake James railway, if the library has it. It may map the whole line and the Paltytown grounds. For it Berndt used deed records at the Recorder and air photos at the Surveyor. In 2021 the news story said a second book, on the Valley Line, was nearly done.
 - Photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, and any lake before 1970. A guess at the year helps.
 - Morley's 1954 history, or any county plat book from the 1960s to the 1990s.
@@ -91,7 +95,8 @@ Answer in a line or two, with a rough year. I'll record each one as reported, fr
 
 ### 8. County Surveyor
 - The list of regulated drains with the year each was ordered.
-- Anything on what lowered Cedar Lake, east of Fremont.
+- Who first ditched Cedar Lake, east of Fremont, before the summer of 1889.
+- The George Shrimplin Regulated Drain file, from 1901 on, and any map of Pigeon Creek's lakes before the dredging.
 - Any old plan showing the two small railways.
 
 ### 9. Air photos
