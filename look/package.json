@@ -1,0 +1,17 @@
+{
+  "name": "steuben-look-test",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "sh build.sh"
+  },
+  "dependencies": {
+    "@fontsource/alfa-slab-one": "5.3.1",
+    "@fontsource/ibm-plex-sans-condensed": "5.3.1",
+    "@fontsource/source-serif-4": "5.3.2",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}
