@@ -30,7 +30,7 @@ The Indiana State Library has scanned these. The site turns away automated reade
 | "Cedar Lake" with ditch, drain or lowered | 1880 to 1939 | Why the lake became marsh |
 | "Toll Road" with farm, right of way or appraisers | 1953 to 1956 | Whose ground it took, in general terms |
 | "lots for sale" with Hamilton Lake, Clear Lake or Crooked Lake | 1895 to 1940 | First plats and who the buyers were |
-| "consolidated school," "school closed" | 1910 to 1964 | When the township schools went |
+| "consolidated school," "school closed" | 1910 to 1950 | When the one-room schools went. The high schools are done |
 | ice harvest, Pleasant Lake | 1880 to 1925 | How much ice left, and for where |
 
 ### 2. The 1912 county atlas
@@ -49,12 +49,17 @@ Answer in a line or two, with a rough year. I'll record each one as reported, fr
 1. When did Fremont's outlet mall open, and what was there before?
 2. Which factories opened or closed in your lifetime, and where?
 3. When did the big stores come to the edges of Angola, and what happened to the square?
-4. Which schools do you remember closing?
+4. Which grade schools do you remember closing, and which buildings still stand? Was the 1928-29 Jackson Township team really Flint? Where exactly was Scott Center School?
 5. When did the lakes get sewers, and did building change after that?
 6. Which lakes changed from cottages to year-round houses first?
 7. Which places on the list of 42 do people still call by name, and which are only on maps?
 8. What do local people call places that the maps get wrong or miss?
 9. Which one place shows the change since 1970 best?
+
+### The best single source on schools
+**What:** Wilma Harmon, compiler, *The History of Steuben County Schools*, privately printed, 1976.
+**Where:** the Carnegie Public Library in Angola had the original in 2002.
+**Look for:** a list of the one-room schools by township, with opening and closing years. The closings matter most. Photographs of the pages would do.
 
 ### 5. The 1831 survey
 **Where:** glorecords.blm.gov, under Survey Plats and Field Notes. The site would not load for me.
@@ -84,7 +89,7 @@ Answer in a line or two, with a rough year. I'll record each one as reported, fr
 ### 10. The years after 1970
 This is now the thinnest part of the story.
 - The year the Steuben Lakes Regional Waste District formed, and when each lake was connected.
-- The year each school district formed and which high schools closed.
+- The year each school district formed. The high school closings are done.
 - Opening years for the industrial parks and larger factories.
 - What share of lake homes have an owner outside the county. The county's online property map or the Assessor may show mailing addresses. Send only a count or a share. No names or addresses.
 

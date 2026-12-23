@@ -23,7 +23,7 @@ The strong ones are 1870 to 1899, because of the 1880 atlas, and 1945 to 1969, b
 4. **Old phone books or city directories** at the library in Angola. Photograph the pages for manufacturers, resorts and department stores in about 1975, 1985, 1995 and 2005. Four sets would date most of the shops and plants.
 5. **A county plat book** from about 1970 to 1996, for lake lots and subdivisions.
 6. **Plant openings and closings.** The Herald-Republican on microfilm or in its archive for 1986 to 1999, when more than 3,000 factory jobs arrived, and for 2000 to 2010, when more than 4,000 left. Ask the economic development office for a list of its industrial parks with opening years.
-7. **Sewers and schools.** The year the lakes sewer district formed, and when the high schools merged.
+7. **Sewers and schools.** The year the lakes sewer district formed, and when the grade schools closed. The high school mergers are done, thanks to your data bank.
 
 ## 2. The years 1841 to 1869
 

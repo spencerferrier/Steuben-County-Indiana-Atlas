@@ -443,14 +443,6 @@
       "date": "",
       "refs": []
     },
-    "school_consol": {
-      "label": "Consolidation dates for all townships",
-      "value": null,
-      "status": "unknown",
-      "source": "not found",
-      "date": "",
-      "refs": []
-    },
     "plats": {
       "label": "Plat dates and lot counts for lake plats and Angola subdivisions",
       "value": null,
@@ -751,13 +743,13 @@
     },
     "schools_1880": {
       "label": "District schools drawn in 1880",
-      "value": "every township sheet marks numbered district schools, up to No. 12 in Salem and No. 10 in Otsego and Steuben",
+      "value": "every township sheet marks numbered district schools, up to No. 12 in Salem and No. 10 in Otsego and Steuben. The highest numbers add up to 94",
       "status": "documented",
       "date": "1880",
       "refs": [
         "beers1880"
       ],
-      "note": "A full count needs a slow pass at full size when the sheets are traced. Later closing dates are not found.",
+      "note": "Numbers were read at reduced size and get a slow count when the sheets are traced. The highest number in a township is not proof that every number was in use. The sum matches the 94 school-houses counted in 1894.",
       "source": "J"
     },
     "ditches_1880": {
@@ -806,13 +798,16 @@
     },
     "college": {
       "label": "College at Angola",
-      "value": "Tri-State Normal College 1884; Tri-State University 1975; Trine University 2008",
-      "status": "reported",
+      "value": "Tri-State Normal College 1884; Tri-State College 1906; Tri-State University 1975; Trine University 2008",
+      "status": "documented",
       "date": "1884",
       "refs": [
+        "trine-history",
+        "interstate1885",
         "wiki-trine"
       ],
-      "source": "Wikipedia"
+      "note": "Founded at a meeting on 23 July 1883 and opened in June 1884. The founders were local people who gave the money and, the 1885 history says, \"do not hope to profit by their investment.\" The land cost $4,200 for six acres. Names are from the university's own history.",
+      "source": "Trine University; History of Steuben County, Indiana; Wikipedia"
     },
     "fox_lake": {
       "label": "Fox Lake resort",
@@ -1097,6 +1092,150 @@
       ],
       "note": "Spencer's reading, and the frame for the story. For it: the canal passed south, the Michigan railroad passed north, and the Toll Road and I-69 cross here. Against it: 65.2% of resident workers had jobs in the county in 2020, and Angola is a real center for the county itself.",
       "source": "Spencer Ferrier; InContext, Nov-Dec 2024"
+    },
+    "first_schools": {
+      "label": "First schools by township",
+      "value": "Steubenville 1836; Orland and Salem 1837; York and Angola 1838; Jamestown 1839; Clear Lake 1843; Scott 1844",
+      "status": "reported",
+      "date": "1836 to 1844",
+      "refs": [
+        "interstate1885"
+      ],
+      "note": "Some dates are for a school kept in a house and some for the first school-house. Jackson's was built of tamarack poles for $50, year not given. Richland's was a log building at Richland Center, year not given. Fremont's first frame school-house was 1845. Otsego's first school was not found in this reading.",
+      "source": "History of Steuben County, Indiana"
+    },
+    "school_tax_1852": {
+      "label": "School tax",
+      "value": "16 cents on each $100 of property, after the state constitution of 1852",
+      "status": "reported",
+      "date": "1852",
+      "refs": [
+        "interstate1885",
+        "collins-nr"
+      ],
+      "note": "The 1885 history says the county began to have enough schools only after this.",
+      "source": "History of Steuben County, Indiana; National Park Service"
+    },
+    "schoolhouses_1894": {
+      "label": "School-houses in 1894",
+      "value": "94: 72 brick and 22 frame",
+      "status": "reported",
+      "date": "1894",
+      "refs": [
+        "collins-nr"
+      ],
+      "note": "From the Collins School nomination, which does not say where the count comes from.",
+      "source": "National Park Service"
+    },
+    "town_schools": {
+      "label": "Graded and high schools in the towns by 1885",
+      "value": "Angola High School; graded schools at Pleasant Lake, Hamilton and Alvarado; Fremont's brick school of 1877; Orland's academy, joined to the common schools in 1878",
+      "status": "reported",
+      "date": "by 1885",
+      "refs": [
+        "interstate1885"
+      ],
+      "note": "Pleasant Lake's graded school was new in the early 1870s. Hamilton's dates from 1878 to 1880. Opening years for Angola High School and Alvarado are not found. Fremont's school of 1856 burned 16 August 1877 and was replaced the same year.",
+      "source": "History of Steuben County, Indiana"
+    },
+    "collins_school": {
+      "label": "Collins School, Jamestown Township No. 3",
+      "value": "built 1877; closed spring 1943; restored and rededicated 18 June 1967; National Register 2002",
+      "status": "documented",
+      "date": "1877 to 1943",
+      "refs": [
+        "collins-nr"
+      ],
+      "note": "After eighth grade its pupils went on to three area high schools. Two other Jamestown school-houses still stood in 2002. No. 1 closed in 1940 and No. 4 in 1946.",
+      "source": "National Park Service"
+    },
+    "high_school_count": {
+      "label": "High schools in the county",
+      "value": "eight on the state athletic list from 1922 to 1955; two from 1964",
+      "status": "reported",
+      "date": "1922 to 1964",
+      "refs": [
+        "ferrier-hs"
+      ],
+      "note": "Counts schools standing in Steuben County. Hamilton's building is just over the line in DeKalb County and is left out. A listing shows a school had joined the state athletic association. It does not give the year a school opened.",
+      "source": "Ferrier, Spencer"
+    },
+    "jackson_flint": {
+      "label": "Jackson Township High School",
+      "value": "on the list for one season, 1928-29, the same season Flint is missing",
+      "status": "inferred",
+      "date": "1928-29",
+      "refs": [
+        "ferrier-hs"
+      ],
+      "note": "Flint is in Jackson Township, so this is probably Flint listed under the township's name. A yearbook or newspaper would settle it.",
+      "source": "Ferrier, Spencer"
+    },
+    "school_consol": {
+      "label": "High school consolidation",
+      "value": "Scott Center 1955, Metz 1957 and Pleasant Lake 1958 into Angola; Flint 1959 into Orland; Orland and Salem Center 1964 into Prairie Heights",
+      "status": "reported",
+      "date": "1955 to 1964",
+      "refs": [
+        "ferrier-hs",
+        "ferrier-ib33",
+        "metz2026"
+      ],
+      "note": "Each year is the end of the last season on the state athletic list. Four of the six closed by spring 1959, the year of the state reorganization law. The Metz file says Metz students went to Angola and to Hamilton. Hudson and Helmer leave the list in 1922 and 1921 with no successor on file.",
+      "source": "Ferrier, Spencer; Ferrier, Spencer; Ferrier, Spencer"
+    },
+    "district_school_closings": {
+      "label": "When the one-room schools closed",
+      "value": null,
+      "status": "unknown",
+      "source": "not found",
+      "date": "",
+      "refs": [],
+      "note": "Known so far: Jamestown Township Nos. 1, 3 and 4, in 1940, 1943 and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found."
+    },
+    "school_districts_2023": {
+      "label": "School districts today",
+      "value": "Pleasant, Scott, Steuben and York are in the Metropolitan School District of Steuben County; Clear Lake, Fremont and Jamestown in Fremont; Jackson, Millgrove and Salem in Prairie Heights; Otsego and Richland in Hamilton",
+      "status": "documented",
+      "date": "2023",
+      "refs": [
+        "census-districts",
+        "ferrier-hs"
+      ],
+      "note": "Measured by laying the district boundaries over the townships. About 1% of Steuben Township, at Ashley, is in the DeKalb Central district. Prairie Heights and Hamilton high schools stand outside the county, so five of twelve townships, with 24% of the people in 2020, send students to a high school over the county line.",
+      "source": "US Census Bureau; Ferrier, Spencer"
+    },
+    "college_engineering": {
+      "label": "School of Engineering",
+      "value": "established 1902",
+      "status": "reported",
+      "date": "1902",
+      "refs": [
+        "trine-history"
+      ],
+      "source": "Trine University"
+    },
+    "college_1946": {
+      "label": "Tri-State's enrollment after the war",
+      "value": "170 in 1945; more than 1,300 in 1946, mostly veterans",
+      "status": "reported",
+      "date": "1945 to 1946",
+      "refs": [
+        "trine-history"
+      ],
+      "source": "Trine University"
+    },
+    "college_growth": {
+      "label": "The campus grows",
+      "value": "seven residence halls and a library in the 1960s; accredited 1 June 1963; fall enrollment above 5,000 for the first time in 2017",
+      "status": "reported",
+      "date": "1960 to 2017",
+      "refs": [
+        "trine-history",
+        "wiki-trine"
+      ],
+      "note": "The 2017 figure counts all of its locations, not Angola alone.",
+      "source": "Trine University; Wikipedia"
     }
   },
   "series": {
@@ -1804,7 +1943,7 @@
           ]
         }
       ],
-      "note": "Pleasant includes Angola. The 1950 jump in Pleasant and Angola probably includes college students, whom the census began counting at school that year; check before saying so."
+      "note": "Pleasant includes Angola. The 1950 jump in Pleasant and Angola probably includes college students. The census began counting them at school that year, and Tri-State had more than 1,300 students in 1946, up from 170 in 1945."
     },
     "land_in_farms": {
       "unit": "acres",
@@ -3647,6 +3786,21 @@
     },
     "ferrier-1223": {
       "text": "Spencer Ferrier. Personal communication, 22 to 23 December 2026. Local knowledge of Steuben County."
+    },
+    "ferrier-hs": {
+      "text": "Ferrier, Spencer. 2026. \"Steuben County High School Data Bank.\" Compiled from the IHSAA Membership History, atlas files IB31 to IB33, and Wikipedia, \"Indiana County Athletic Conferences.\""
+    },
+    "ferrier-ib33": {
+      "text": "Ferrier, Spencer. 2026. \"Era 3: The Great Consolidation.\" Indiana High School Basketball, plate IB-3.3."
+    },
+    "trine-history": {
+      "text": "Trine University. \"History and Tradition.\" https://www.trine.edu/about/history-and-tradition.aspx. Read 23 December 2026."
+    },
+    "collins-nr": {
+      "text": "National Park Service. 2002. National Register of Historic Places, Collins School, Steuben County, Indiana, nomination. https://npgallery.nps.gov/GetAsset/06b417b9-bbda-4061-b637-2224931fe1c0"
+    },
+    "census-districts": {
+      "text": "US Census Bureau. 2023. TIGER/Line Shapefiles, Unified School Districts and County Subdivisions, Indiana. https://www2.census.gov/geo/tiger/TIGER2023/"
     }
   },
   "communities": [
@@ -3665,6 +3819,14 @@
         [
           1838,
           "surveyed 5 April; post office"
+        ],
+        [
+          1838,
+          "first school, in a house"
+        ],
+        [
+          1840,
+          "first school-house"
         ],
         [
           1841,
@@ -3687,6 +3849,10 @@
           "electric railway to Lake James"
         ],
         [
+          1906,
+          "college renamed Tri-State College"
+        ],
+        [
           1907,
           "St. Joseph Valley Railway"
         ],
@@ -3695,8 +3861,28 @@
           "both light lines stop"
         ],
         [
+          1955,
+          "takes in Scott Center High School"
+        ],
+        [
+          1957,
+          "takes in Metz High School"
+        ],
+        [
+          1958,
+          "takes in Pleasant Lake High School"
+        ],
+        [
           1967,
           "I-69"
+        ],
+        [
+          1975,
+          "Tri-State University"
+        ],
+        [
+          2008,
+          "Trine University"
         ]
       ],
       "refs": [
@@ -3705,7 +3891,9 @@
         "berndt-kpc",
         "kpc-valley",
         "metz2026",
-        "gnis"
+        "gnis",
+        "ferrier-hs",
+        "trine-history"
       ],
       "kind": "city",
       "group": "Towns",
@@ -3736,6 +3924,10 @@
           "post office"
         ],
         [
+          1837,
+          "first school-house"
+        ],
+        [
           1838,
           "plat recorded 19 March; mill"
         ],
@@ -3744,19 +3936,32 @@
           "Literary Institute"
         ],
         [
+          1878,
+          "academy joins the common schools"
+        ],
+        [
           1907,
           "St. Joseph Valley Railway"
         ],
         [
           1918,
           "railway stops"
+        ],
+        [
+          1959,
+          "takes in Flint High School"
+        ],
+        [
+          1964,
+          "high school joins Prairie Heights"
         ]
       ],
       "refs": [
         "beers1880",
         "interstate1885",
         "kpc-valley",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
       "kind": "town",
       "group": "Towns",
@@ -3774,7 +3979,10 @@
         1835,
         "reported"
       ],
-      "earlier_names": "Renaming: 1851 in both old books, 11 November 1845 in the postmaster list, 1848 on Wikipedia.",
+      "earlier_names": [
+        "Willow Prairie",
+        "Brockville"
+      ],
       "events": [
         [
           1835,
@@ -3783,6 +3991,10 @@
         [
           1837,
           "surveyed 8 January as Brockville"
+        ],
+        [
+          1845,
+          "first frame school-house"
         ],
         [
           1851,
@@ -3797,6 +4009,14 @@
           "railroad"
         ],
         [
+          1877,
+          "brick school, after a fire"
+        ],
+        [
+          1918,
+          "high school on the athletic list, by this year"
+        ],
+        [
           1956,
           "Toll Road"
         ]
@@ -3805,8 +4025,10 @@
         "beers1880",
         "interstate1885",
         "wiki-fremont",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
+      "note": "Renaming: 1851 in both old books, 11 November 1845 in the postmaster list, 1848 on Wikipedia.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -3823,7 +4045,9 @@
         1836,
         "reported"
       ],
-      "earlier_names": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled.",
+      "earlier_names": [
+        "Enterprise"
+      ],
       "events": [
         [
           1836,
@@ -3842,16 +4066,26 @@
           "railroad graded, then dropped"
         ],
         [
+          1880,
+          "graded school, by this year"
+        ],
+        [
           1892,
           "Wabash line"
+        ],
+        [
+          1909,
+          "high school on the athletic list, by this year"
         ]
       ],
       "refs": [
         "beers1880",
         "interstate1885",
         "palimpsest2026",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
+      "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -3874,6 +4108,10 @@
           "platted as Steubenville, close by"
         ],
         [
+          1836,
+          "first school-house, at Steubenville"
+        ],
+        [
           1837,
           "loses the county seat"
         ],
@@ -3888,12 +4126,28 @@
         [
           1870,
           "laid out on the railroad"
+        ],
+        [
+          1874,
+          "graded school, by this year"
+        ],
+        [
+          1914,
+          "high school on the athletic list, by this year"
+        ],
+        [
+          1958,
+          "high school joins Angola"
         ]
       ],
       "refs": [
         "beers1880",
         "interstate1885",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
+      ],
+      "earlier_names": [
+        "Steubenville"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -3940,7 +4194,8 @@
       "refs": [
         "metz2026",
         "beers1880",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -4022,15 +4277,28 @@
         [
           1892,
           "Wabash line; incorporated"
+        ],
+        [
+          1915,
+          "high school on the athletic list, by this year"
+        ],
+        [
+          1922,
+          "high school leaves the list"
         ]
       ],
       "refs": [
         "beers1880",
         "interstate1885",
         "wiki-hudson",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
-      "earlier_names": "First plat: 1867 in the 1885 history, August 1869 in the 1880 atlas.",
+      "earlier_names": [
+        "North Benton",
+        "Benton"
+      ],
+      "note": "First plat: 1867 in the 1885 history, August 1869 in the 1880 atlas.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -4198,7 +4466,8 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
       "note": "Post office closing not found. The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
       "kind": "unincorporated",
@@ -4236,13 +4505,22 @@
         [
           1907,
           "post office closed"
+        ],
+        [
+          1918,
+          "high school on the athletic list, by this year"
+        ],
+        [
+          1959,
+          "high school joins Orland"
         ]
       ],
       "refs": [
         "beers1880",
         "interstate1885",
         "wiki-flint",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
       "note": "Never platted. First mill owner is given as Griswold and as Gillette.",
       "kind": "unincorporated",
@@ -4384,6 +4662,10 @@
           "school and post office on the atlas"
         ],
         [
+          1885,
+          "graded school, by this year"
+        ],
+        [
           1904,
           "post office closed"
         ]
@@ -4415,6 +4697,10 @@
       ],
       "events": [
         [
+          1841,
+          "school-house, built in the autumn"
+        ],
+        [
           1849,
           "mail route from Auburn to Orland, winter of 1848 to 1849"
         ],
@@ -4429,6 +4715,14 @@
         [
           1903,
           "post office closed"
+        ],
+        [
+          1915,
+          "high school on the athletic list, by this year"
+        ],
+        [
+          1964,
+          "high school joins Prairie Heights"
         ]
       ],
       "refs": [
@@ -4437,7 +4731,8 @@
         "wiki-salemcenter",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
       "note": "The 1885 history has a post office here on the 1849 mail route. The postmaster list says 1852.",
       "kind": "unincorporated",
@@ -4740,6 +5035,14 @@
           "post office; Wabash line"
         ],
         [
+          1919,
+          "high school on the athletic list, by this year"
+        ],
+        [
+          1921,
+          "high school leaves the list"
+        ],
+        [
           1942,
           "street grid and spur to Stroh on the map"
         ],
@@ -4753,7 +5056,8 @@
         "roadside-helmer",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "ferrier-hs"
       ],
       "note": "The 1892 post office comes from a gazetteer read only through a search summary. Closing year not found.",
       "kind": "unincorporated",
@@ -5461,6 +5765,18 @@
       ]
     },
     {
+      "year": 1852,
+      "scale": "county",
+      "place": "townships",
+      "title": "A tax builds the schools",
+      "status": "reported",
+      "fact": "school_tax_1852",
+      "lead": false,
+      "chapter": "B",
+      "text": "A new state constitution lets the county tax property for schools. Log rooms that opened for two or three months a year give way to a school-house within walking distance of most farms.",
+      "when": "after 1852"
+    },
+    {
       "year": 1858,
       "scale": "community",
       "place": "Clear Lake",
@@ -5542,11 +5858,11 @@
       "scale": "community",
       "place": "Angola",
       "title": "A college on the hill",
-      "status": "reported",
+      "status": "documented",
       "fact": "college",
       "lead": false,
       "chapter": "C",
-      "text": "Tri-State Normal College opens in Angola."
+      "text": "People in Angola raise the money for a college and open it in June. They call it Tri-State Normal, for the three states that meet nearby."
     },
     {
       "year": 1885,
@@ -5569,6 +5885,17 @@
       "lead": false,
       "chapter": "C",
       "text": "Twenty years after the first try, a railroad does cross the south. Ashley is platted and incorporated the same summer."
+    },
+    {
+      "year": 1894,
+      "scale": "county",
+      "place": "townships",
+      "title": "Ninety-four school-houses",
+      "status": "reported",
+      "fact": "schoolhouses_1894",
+      "lead": false,
+      "chapter": "C",
+      "text": "The county counts 72 brick school-houses and 22 of wood. They stand close enough together that no child should have to walk more than about two and a half miles."
     },
     {
       "year": 1900,
@@ -5673,6 +6000,18 @@
       ]
     },
     {
+      "year": 1922,
+      "scale": "county",
+      "place": "county",
+      "title": "Eight high schools",
+      "status": "reported",
+      "fact": "high_school_count",
+      "lead": false,
+      "chapter": "D",
+      "text": "Angola, Fremont, Orland, Pleasant Lake, Metz, Flint, Salem Center and Scott Center each send a team to play under their own name. For more than thirty years the number hardly changes.",
+      "when": "1922 to 1955"
+    },
+    {
       "year": 1925,
       "scale": "community",
       "place": "Lake James",
@@ -5729,6 +6068,17 @@
       "when": "between 1880 and 1939"
     },
     {
+      "year": 1943,
+      "scale": "county",
+      "place": "Jamestown Township",
+      "title": "The last class at Collins School",
+      "status": "documented",
+      "fact": "collins_school",
+      "lead": false,
+      "chapter": "D",
+      "text": "A one-room brick school on the old Vistula Road closes after 66 years. A former pupil and teacher buys it at auction, and in 1967 it opens again as a museum."
+    },
+    {
       "year": 1945,
       "scale": "county",
       "place": "county",
@@ -5740,6 +6090,17 @@
       "text": "The county has 1,552 farms. By 1974 it will have half as many."
     },
     {
+      "year": 1946,
+      "scale": "community",
+      "place": "Angola",
+      "title": "Veterans fill the college",
+      "status": "reported",
+      "fact": "college_1946",
+      "lead": false,
+      "chapter": "E",
+      "text": "Tri-State College has 170 students in 1945. A year later it has more than 1,300, most of them back from the war."
+    },
+    {
       "year": 1956,
       "scale": "region",
       "place": "county north",
@@ -5749,6 +6110,22 @@
       "lead": false,
       "chapter": "E",
       "text": "The Toll Road opens across the north, partly over ground the 1939 map shows as marsh and farms."
+    },
+    {
+      "year": 1957,
+      "scale": "county",
+      "place": "Scott Center, Metz and Pleasant Lake",
+      "title": "Three high schools close in four years",
+      "status": "reported",
+      "fact": "school_consol",
+      "lead": false,
+      "chapter": "E",
+      "text": "Scott Center goes first, in 1955. Metz follows in 1957 and Pleasant Lake in 1958. Most of their students go on to Angola, and some of Metz's go to Hamilton.",
+      "refs": [
+        "ferrier-hs",
+        "metz2026"
+      ],
+      "when": "1955 to 1958"
     },
     {
       "year": 1959,
@@ -5771,6 +6148,21 @@
       "lead": false,
       "chapter": "E",
       "text": "Clear Lake's west bay was marsh on the 1939 map. On the 1961 map it is dug channels lined with cottages."
+    },
+    {
+      "year": 1964,
+      "scale": "region",
+      "place": "Orland and Salem Center",
+      "title": "High school moves over the county line",
+      "status": "reported",
+      "fact": "school_consol",
+      "lead": false,
+      "chapter": "E",
+      "text": "Orland and Salem Center close and join a new school, Prairie Heights, in LaGrange County. From now on the west side of the county goes to high school in another one.",
+      "refs": [
+        "ferrier-hs",
+        "census-districts"
+      ]
     },
     {
       "year": 1967,
@@ -5896,6 +6288,17 @@
       "text": "The count of farms rises again, from 500 in 1992 to 719 in 2007, while the average farm shrinks. Part of the rise is how small farms are counted."
     },
     {
+      "year": 2008,
+      "scale": "community",
+      "place": "Angola",
+      "title": "Tri-State becomes Trine",
+      "status": "documented",
+      "fact": "college",
+      "lead": false,
+      "chapter": "G",
+      "text": "The college on the hill takes a new name, for trustees Ralph and Sheri Trine. It has been Tri-State, for the three states that meet nearby, since 1884."
+    },
+    {
       "year": 2010,
       "scale": "county",
       "place": "county",
@@ -5967,13 +6370,15 @@
       ],
       "events": [],
       "refs": [
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -84.83294,
         41.73119
       ],
-      "gnis": 453223
+      "gnis": 453223,
+      "school_district_2023": "Fremont Community Schools"
     },
     {
       "id": "fremont_township",
@@ -5984,13 +6389,15 @@
       ],
       "events": [],
       "refs": [
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -84.91564,
         41.73066
       ],
-      "gnis": 453317
+      "gnis": 453317,
+      "school_district_2023": "Fremont Community Schools"
     },
     {
       "id": "jackson_township",
@@ -6001,13 +6408,15 @@
       ],
       "events": [],
       "refs": [
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -85.13901,
         41.65652
       ],
-      "gnis": 453469
+      "gnis": 453469,
+      "school_district_2023": "Prairie Heights Community School Corporation"
     },
     {
       "id": "jamestown_township",
@@ -6018,13 +6427,15 @@
       ],
       "events": [],
       "refs": [
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -85.02768,
         41.73017
       ],
-      "gnis": 453476
+      "gnis": 453476,
+      "school_district_2023": "Fremont Community Schools"
     },
     {
       "id": "millgrove_township",
@@ -6035,13 +6446,15 @@
       ],
       "events": [],
       "refs": [
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -85.14,
         41.72999
       ],
-      "gnis": 453629
+      "gnis": 453629,
+      "school_district_2023": "Prairie Heights Community School Corporation"
     },
     {
       "id": "otsego_township",
@@ -6058,13 +6471,15 @@
       ],
       "refs": [
         "beers1880",
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -84.9125,
         41.57136
       ],
-      "gnis": 453697
+      "gnis": 453697,
+      "school_district_2023": "Hamilton Community Schools"
     },
     {
       "id": "pleasant_township",
@@ -6075,13 +6490,15 @@
       ],
       "events": [],
       "refs": [
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -85.02665,
         41.65699
       ],
-      "gnis": 453749
+      "gnis": 453749,
+      "school_district_2023": "Metropolitan School District of Steuben County"
     },
     {
       "id": "richland_township",
@@ -6098,13 +6515,15 @@
       ],
       "refs": [
         "beers1880",
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -84.83055,
         41.57311
       ],
-      "gnis": 453800
+      "gnis": 453800,
+      "school_district_2023": "Hamilton Community Schools"
     },
     {
       "id": "salem_township",
@@ -6115,13 +6534,15 @@
       ],
       "events": [],
       "refs": [
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -85.13797,
         41.56968
       ],
-      "gnis": 453825
+      "gnis": 453825,
+      "school_district_2023": "Prairie Heights Community School Corporation"
     },
     {
       "id": "scott_township",
@@ -6139,13 +6560,15 @@
       "refs": [
         "beers1880",
         "interstate1885",
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -84.92401,
         41.6577
       ],
-      "gnis": 453838
+      "gnis": 453838,
+      "school_district_2023": "Metropolitan School District of Steuben County"
     },
     {
       "id": "steuben_township",
@@ -6156,13 +6579,15 @@
       ],
       "events": [],
       "refs": [
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -85.0255,
         41.57032
       ],
-      "gnis": 453874
+      "gnis": 453874,
+      "school_district_2023": "Metropolitan School District of Steuben County"
     },
     {
       "id": "york_township",
@@ -6179,13 +6604,15 @@
       ],
       "refs": [
         "beers1880",
-        "gnis"
+        "gnis",
+        "census-districts"
       ],
       "lonlat": [
         -84.84182,
         41.65909
       ],
-      "gnis": 454070
+      "gnis": 454070,
+      "school_district_2023": "Metropolitan School District of Steuben County"
     }
   ],
   "protected_areas": [
@@ -6352,8 +6779,248 @@
         41.72866
       ],
       "gnis": 451878
+    },
+    {
+      "name": "Scott Center",
+      "lonlat": null,
+      "gnis": null,
+      "note": "High school from 1921 to 1955 on the state athletic list. No point in the federal names file. Not placed on the map yet.",
+      "refs": [
+        "ferrier-hs"
+      ]
     }
   ],
+  "high_schools": {
+    "rows": [
+      {
+        "name": "Angola",
+        "status": "open",
+        "first_season": "1908-09",
+        "last_season": null,
+        "change": "absorbed Scott Center 1955; Metz 1957; Pleasant Lake 1958",
+        "town": "Angola",
+        "listed_county": "Steuben",
+        "mascot": "Hornets",
+        "ihsaa_years": "1909-13; 1915-present",
+        "bank_id": "IB-P-1122",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Fremont",
+        "status": "open",
+        "first_season": "1918-19",
+        "last_season": null,
+        "change": "no merger on file",
+        "town": "Fremont",
+        "listed_county": "Steuben",
+        "mascot": "Eagles",
+        "ihsaa_years": "1919-present",
+        "bank_id": null,
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Hamilton",
+        "status": "open",
+        "first_season": "1909-10",
+        "last_season": null,
+        "change": "listed as Bellefountain 1957-58 and 1958-59",
+        "town": "Hamilton",
+        "listed_county": "DeKalb",
+        "mascot": "Marines",
+        "ihsaa_years": "1910-12; 1915-16; 1917-18; 1919-57; 1959-present",
+        "bank_id": "IB-P-0220",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Prairie Heights",
+        "status": "open",
+        "first_season": "1964-65",
+        "last_season": null,
+        "change": "formed from Orland; Salem Center; Springfield Township",
+        "town": "Lagrange",
+        "listed_county": "LaGrange",
+        "mascot": null,
+        "ihsaa_years": "1964-present",
+        "bank_id": "IB-P-0629",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Helmer",
+        "status": "ended",
+        "first_season": "1919-20",
+        "last_season": "1920-21",
+        "change": "no successor on file",
+        "town": "Helmer",
+        "listed_county": "Steuben",
+        "mascot": null,
+        "ihsaa_years": "1920-22",
+        "bank_id": null,
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Hudson",
+        "status": "ended",
+        "first_season": "1915-16",
+        "last_season": "1921-22",
+        "change": "no successor on file",
+        "town": "Hudson",
+        "listed_county": "Steuben",
+        "mascot": null,
+        "ihsaa_years": "1916-23",
+        "bank_id": null,
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Jackson Township",
+        "status": "ended",
+        "first_season": "1928-29",
+        "last_season": "1928-29",
+        "change": "no successor on file",
+        "town": "Angola",
+        "listed_county": "Steuben",
+        "mascot": null,
+        "ihsaa_years": "1929-30",
+        "bank_id": "IB-P-1127",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Scott Center",
+        "status": "consolidated",
+        "first_season": "1921-22",
+        "last_season": "1954-55",
+        "change": "into Angola",
+        "town": "Scott Center",
+        "listed_county": "Steuben",
+        "mascot": "Bulldogs",
+        "ihsaa_years": "1922-55",
+        "bank_id": "IB-P-1132",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Metz",
+        "status": "consolidated",
+        "first_season": "1919-20",
+        "last_season": "1956-57",
+        "change": "into Angola",
+        "town": "Metz",
+        "listed_county": "Steuben",
+        "mascot": "Mohawks",
+        "ihsaa_years": "1920-57",
+        "bank_id": "IB-P-1128",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Pleasant Lake",
+        "status": "consolidated",
+        "first_season": "1914-15",
+        "last_season": "1957-58",
+        "change": "into Angola",
+        "town": "Pleasant Lake",
+        "listed_county": "Steuben",
+        "mascot": "Spartans",
+        "ihsaa_years": "1915-58",
+        "bank_id": "IB-P-1130",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Flint",
+        "status": "consolidated",
+        "first_season": "1918-19",
+        "last_season": "1958-59",
+        "change": "into Orland",
+        "town": "Angola",
+        "listed_county": "Steuben",
+        "mascot": "Arrows",
+        "ihsaa_years": "1919-29; 1930-59",
+        "bank_id": "IB-P-1123",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Bellefountain",
+        "status": "name change",
+        "first_season": "1957-58",
+        "last_season": "1958-59",
+        "change": "name Hamilton carried for two seasons (reading)",
+        "town": "Hamilton",
+        "listed_county": "DeKalb",
+        "mascot": null,
+        "ihsaa_years": "1957-59",
+        "bank_id": "IB-P-0213",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Orland",
+        "status": "consolidated",
+        "first_season": "1918-19",
+        "last_season": "1963-64",
+        "change": "into Prairie Heights",
+        "town": "Orland",
+        "listed_county": "Steuben",
+        "mascot": "Tigers",
+        "ihsaa_years": "1919-20; 1921-64",
+        "bank_id": "IB-P-1129",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Salem Center",
+        "status": "consolidated",
+        "first_season": "1915-16",
+        "last_season": "1963-64",
+        "change": "into Prairie Heights",
+        "town": "Salem Center",
+        "listed_county": "Steuben",
+        "mascot": "Cardinals",
+        "ihsaa_years": "1916-64",
+        "bank_id": "IB-P-1131",
+        "refs": [
+          "ferrier-hs"
+        ]
+      },
+      {
+        "name": "Springfield Township",
+        "status": "consolidated",
+        "first_season": "1923-24",
+        "last_season": "1963-64",
+        "change": "into Prairie Heights",
+        "town": "Mongo",
+        "listed_county": "LaGrange",
+        "mascot": null,
+        "ihsaa_years": "1924-64",
+        "bank_id": "IB-P-0634",
+        "refs": [
+          "ferrier-hs"
+        ]
+      }
+    ],
+    "status": "reported",
+    "note": "Seasons show when a school was on the state athletic list, not when it opened. Hamilton and Prairie Heights stand outside the county and teach students from it. Springfield Township is in LaGrange County and is here because it joined Prairie Heights. Two rows are readings: Bellefountain is taken to be Hamilton under another name, and Jackson Township is probably Flint."
+  },
   "changes_session_0": [
     "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",
     "Farm counts grew from 3 points to 24, 1880 to 2022. Land in farms and town population are new series.",
@@ -6363,9 +7030,10 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 56. No moment is marked as a lead.",
+    "Moments went from 19 to 64. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
-    "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame."
+    "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
+    "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back."
   ],
   "eras": [
     {

@@ -25,6 +25,8 @@ The two peoples overlap here. Joseph Tousley, who settled in Jamestown Township 
 
 The courthouse is finished in 1841 for about $2,000. Andrew Ferrier's mill on Fish Creek is so rough that neighbors say it cracks two grains of corn into three pieces. The Butler family has come from Vermont by the Erie Canal, a lake boat and ox teams. Farmers near Fremont haul wheat to Toledo at 50 cents a bushel and bring back dried apples and salt. A canal opens to the south in 1843 and a railroad to the north by 1852, and both miss the county.
 
+The first schools meet in houses and log rooms for two or three months a year. After the state constitution of 1852, a tax builds school-houses in every township. Orland opens an academy in 1850.
+
 Distance hides things too. Orland is a stop on the Underground Railroad, and Capt. Samuel Barry is arrested for it. On the Fourth of July, 1858, a picnic boat goes down in Clear Lake and eleven people drown. In 1861 the county is still almost a day's travel from a train.
 *Leads on: nine years later the train comes.*
 
@@ -33,7 +35,7 @@ Distance hides things too. Orland is a stop on the Underground Railroad, and Cap
 
 The railroad arrives in 1870, runs straight through the fairground, and Angola puts up $96,475 of buildings that year. In 1873 a second line is graded across the south, and Hudson, Hamilton and a new Steubenville lay out lots for it. Then the work stops. In the 1880 atlas Steubenville is a grid of numbered lots with no buildings drawn.
 
-Along the track that did get built, an 1880 artist draws Pleasant Lake with a flour mill smoking, a train passing and a steamboat carrying passengers, all in one view. Two ice houses stand by the rails. In Angola a tile and brick works fires its kiln beside the siding. In 1883 farmers report 25,912 rods of clay tile, about 81 miles, draining wet fields for wheat, corn and 43,539 sheep. The college opens in 1884. In 1885 a county history remarks that buyers from Fort Wayne are already asking about lots at Crooked Lake. In 1892 the Wabash finally crosses the south, and Ashley is laid out as it comes.
+Along the track that did get built, an 1880 artist draws Pleasant Lake with a flour mill smoking, a train passing and a steamboat carrying passengers, all in one view. Two ice houses stand by the rails. In Angola a tile and brick works fires its kiln beside the siding. In 1883 farmers report 25,912 rods of clay tile, about 81 miles, draining wet fields for wheat, corn and 43,539 sheep. The college opens in 1884, paid for by people in Angola. By 1894 the county has 94 school-houses, 72 of brick and 22 of wood. In 1885 a county history remarks that buyers from Fort Wayne are already asking about lots at Crooked Lake. In 1892 the Wabash finally crosses the south, and Ashley is laid out as it comes.
 *Leads on: the lakes, once in the way of farming, start to look like the best land in the county.*
 
 ### Chapter 4. Cars to the lake, 1900 to 1944
@@ -43,6 +45,8 @@ The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Ele
 
 It is the second railroad to fail here. The first was graded across the south in 1873 and never finished. Both were meant to cross the county on the way to somewhere bigger.
 
+Even crossroads places have a high school of their own. From 1922 to 1955 the state athletic list shows eight in the county: Angola, Fremont, Orland, Pleasant Lake, Metz, Flint, Salem Center and Scott Center. One-room schools are still open late in this era. Collins School in Jamestown Township closes in 1943.
+
 The lakes keep filling. In 1925 county people give the state a park on Lake James. On Sunday, June 20, 1926, a $5 excursion bus comes from Indianapolis for the opening of Fox Lake, a resort for Black families when most white resorts did not welcome them. The CCC camps at Pokagon from 1934 to 1942. In 1937, farmers the power companies would not serve form their own electric utility.
 *Leads on: the wires have started to reach the farms, and the next roads will be far wider.*
 
@@ -50,6 +54,8 @@ The lakes keep filling. In 1925 county people give the state a park on Lake Jame
 *Map: the 1940 and 1960 sheets, laid one over the other.*
 
 There are 1,552 farms in 1945 and 892 in 1969. The county gains people as the farms go. The Toll Road opens across the north in 1956, partly over ground drawn as marsh and fields in 1939. The Dewey School, near today's interchange, is on the older map and not on the newer one. At Clear Lake, the west bay goes from marsh to dug channels lined with cottages. I-69 arrives in 1967.
+
+The schools move the same way as the farms, to fewer and larger. Tri-State College goes from 170 students in 1945 to more than 1,300 a year later, most of them veterans. Six high schools close in ten years. Scott Center, Metz and Pleasant Lake go into Angola from 1955 to 1958, and Flint into Orland in 1959. In 1964 Orland and Salem Center join Prairie Heights, a new school over the line in LaGrange County.
 *Leads on: a lake that was a day's trip is now a place to keep a second house.*
 
 ### Chapter 6. Lake homes and factory work, 1970 to 1999
@@ -154,21 +160,51 @@ School numbers were read at reduced size. Count them again when tracing.
 
 **D.** From 1900 to 1920 the county lost 12.2% of its people. Outside Angola it lost 18.1%, 13,078 down to 10,710. Farms fell 8.6%, and the average farm only grew from 95 to 102 acres. *Gaps:* plat dates for the lakes, cottage counts, the exact route of the electric line.
 
-**E.** Farms fell 43% from 1945 to 1969, while the county gained people. *Gaps:* factory opening dates, school consolidation, house plats.
+**E.** Farms fell 43% from 1945 to 1969, while the county gained people. *Gaps:* factory opening dates, when the one-room and grade schools closed, house plats.
 
 **F.** Farms fell to 500 in 1992, and the average reached 243 acres. Factory jobs rose 76% from 1986 to 1999. Hotels never held more than about 254 paid jobs, so the lake economy looks like second homes far more than hotels. *Gaps:* this is now the thinnest era. Yearly counts are good from 1986, but there is no county map, and subdivisions, sewers, schools, factories and stores all lack dates.
 
 **G.** 5,071 of 18,837 homes, 26.9%, had no year-round household in 2020. Farms rose to 719 in 2007 while the average shrank to 148 acres, then fell to 461. *Gaps:* who owns the lake homes, tax by township, wetland acres.
 
+## 4a. Schools and the college
+
+**One-room schools.** The first ones were taught at Steubenville in 1836, Orland and Salem in 1837, York and Angola in 1838, Jamestown in 1839, Clear Lake in 1843 and Scott in 1844. A tax after 1852 paid for school-houses in every township. The highest school numbers on the twelve 1880 sheets add up to 94, and a later count for 1894 gives the same number, 72 of brick and 22 of wood. When they closed is known for only a few: Jamestown Nos. 1, 3 and 4 in 1940, 1943 and 1946, and the York and Richland schools joined at Metz in 1919.
+
+**Town schools.** Orland's academy ran from 1850 to 1878, then joined the common schools. Fremont built in 1845, 1856 and 1877, the last after a fire. Pleasant Lake, Hamilton and Alvarado had graded schools by 1885, and Angola had a high school.
+
+**High schools.** These come from Spencer's data bank.
+
+| School | On the state athletic list | What happened |
+|---|---|---|
+| Angola | 1908 to today | Took in Scott Center 1955, Metz 1957, Pleasant Lake 1958 |
+| Fremont | 1918 to today | No merger on file |
+| Hamilton | 1909 to today, with gaps | Building is on the DeKalb County side. Listed as Bellefountain 1957 to 1959, a reading |
+| Hudson | 1915 to 1922 | No successor on file |
+| Helmer | 1919 to 1921 | No successor on file |
+| Jackson Township | 1928-29 only | Probably Flint, which is missing that same season |
+| Scott Center | 1921 to 1955 | Into Angola |
+| Metz | 1919 to 1957 | Into Angola, with some students to Hamilton |
+| Pleasant Lake | 1914 to 1958 | Into Angola |
+| Flint | 1918 to 1959 | Into Orland |
+| Orland | 1918 to 1964 | Into Prairie Heights |
+| Salem Center | 1915 to 1964 | Into Prairie Heights |
+| Prairie Heights | 1964 to today | In LaGrange County. Also took in Springfield Township there |
+
+A listing shows that a school had joined the state athletic association. It does not give the year the school opened.
+
+**Today's districts follow township lines.** Pleasant, Scott, Steuben and York are in the Metropolitan School District of Steuben County. Clear Lake, Fremont and Jamestown are in Fremont. Jackson, Millgrove and Salem are in Prairie Heights. Otsego and Richland are in Hamilton. Prairie Heights and Hamilton both have their high schools outside the county, so five of twelve townships, with 24% of the people in 2020, send students over a county line. This fits the access corridor idea: the middle of the county looks to Angola, and the west and southeast edges look out. It also explains Metz, where the township line down Main Street divides two districts.
+
+**The college.** Founded at a meeting on 23 July 1883 and opened in June 1884 as Tri-State Normal College. The School of Engineering dates from 1902. It became Tri-State College in 1906, Tri-State University in 1975 and Trine University in 2008. Enrollment was 170 in 1945 and more than 1,300 in 1946. Seven residence halls went up in the 1960s.
+
 ## 5. Community dates
 
 | Place | Begins | Key dates | Open |
 |---|---|---|---|
-| Angola | 1836 first house | Surveyed 5 Apr 1838. Courthouse 1841. Incorporated 1866. Railroad 1870. College 1884 | |
-| Orland | 1834 | Post office 9 Mar 1837. Plat recorded 19 Mar 1838. Valley Line 1907 | |
+| Angola | 1836 first house | Surveyed 5 Apr 1838. Courthouse 1841. Incorporated 1866. Railroad 1870. College 1884. Took in three high schools 1955 to 1958 | |
+| Orland | 1834 | Post office 9 Mar 1837. Plat recorded 19 Mar 1838. Valley Line 1907. High school closed 1964 | |
 | Fremont | 1835 | Surveyed 8 Jan 1837 as Brockville. Incorporated 1867. Railroad 1870 | Year renamed |
 | Hamilton | 1836 as Enterprise | Post office 1839, renamed 1849. Failed railroad 1873. Wabash 1892 | Year incorporated |
-| Pleasant Lake | 1835 as Steubenville, close by | Post office renamed 1851. Laid out on the railroad 1870. Resort by 1880 | |
+| Pleasant Lake | 1835 as Steubenville, close by | Post office renamed 1851. Laid out on the railroad 1870. Resort by 1880. High school closed 1958 | |
 | Metz | 1854, surveyed 22 Aug | Post office 1849 to 1943 | Own interactive |
 | Clear Lake | 1836 | Two hotels by 1880. Incorporated 1933 | |
 | Hudson | 1868 as North Benton | Enlarged 1873. Post office Hudson 1875. Wabash and incorporated 1892 | First plat 1867 or 1869 |
@@ -183,9 +219,9 @@ School numbers were read at reduced size. Count them again when tracing.
 | Place | Township | Begins | Key dates | Open |
 |---|---|---|---|---|
 | Jamestown | Jamestown | 1835 | Post office 1837 as Crooked Creek. Platted 1853 as Eagleville | Post office closing |
-| Flint | Jackson | About 1834 | Post office 1839 as Jackson Prairie, closed 1907. Never platted | First mill owner |
+| Flint | Jackson | About 1834 | Post office 1839 as Jackson Prairie, closed 1907. High school closed 1959. Never platted | First mill owner |
 | York | York | 1839 or 1855 | Methodist meeting house 1853. Post office closed 1907 | Which post office year is right |
-| Salem Center | Salem | 1849 | Post office 1849 or 1852, closed 1903. Never platted | |
+| Salem Center | Salem | 1849 | Post office 1849 or 1852, closed 1903. High school closed 1964. Never platted | |
 | Turkey Creek | Salem | 1852 | Platted March 1857. Post office closed 1900 | |
 | Alvarado | Richland | 1855 | Also Richland Center. Post office closed 1904 | |
 | Otsego Center | Otsego | 1866, church | School and church by 1880 | First houses |
@@ -232,7 +268,7 @@ The lake parks have no founding dates, so their rows start open and dashed. The 
 - **St4, lakes drew city money. Likely, not proven.** New York merchants bought the town that became Hamilton, Fort Wayne buyers were at Crooked Lake by 1885, and Fox Lake's company was from Fort Wayne, Marion and Kokomo. But county people gave the land for Pokagon. Owner records would decide it.
 - **St5, people and farming parted after 1959. The date is wrong.** People were rising and farms falling by the 1940s. The later rise in farm numbers to 2007 also breaks the straight line.
 - **St6, the county carries costs for flows that serve elsewhere. Open.** Toll Road, plant pollution and the proposed line support it. No figure yet for what the county gets back.
-- **St7, local institutions can bend the pattern. Supported, not tested.** The electric cooperative, the courthouse bid, the park gift and the Fox Lake owners' association are good evidence. No comparison county yet.
+- **St7, local institutions can bend the pattern. Supported, not tested.** The electric cooperative, the courthouse bid, the college, the park gift and the Fox Lake owners' association are good evidence. The high schools cut the other way, because six local ones closed in ten years. No comparison county yet.
 
 ## 7. Open conflicts
 
@@ -255,6 +291,8 @@ The lake parks have no founding dates, so their rows start open and dashed. The 
 | Last electric car | 8 September or 15 October 1918 | 1918 |
 | I-69 finished | November 1967 (Metz file), January 1968 link to Michigan | 1967 |
 | White Rose Mills owner, 1880 | J. G. Croxton on the view, Jacob Van Orden in the text | Neither named |
+| Where Metz high school students went in 1957 | Angola (Spencer's data bank), Angola and Hamilton (Metz file) | Both shown |
+| Jackson Township High School, 1928-29 | A separate school, or Flint under the township's name | Probably Flint |
 | Size of the county farm | 315 acres (1885), about 400 (1880) | Left out |
 
 The atlas also says Baron Steuben died at Camden in 1780. That was another officer, so its older history needs care.
@@ -272,7 +310,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 3. **Drain dates.**
 4. **A county map or plat book between 1880 and 1939.** The best one is now known: Harvey Morley's *Atlas of Steuben County*, 1912, made while both small railways were running. The Indiana State Library has it, and also his 1954 county history, which reprints it. The library says the full 1912 images are on Ancestry. It also lists free scans of a 1902 map with owners, a 1910 rural mail map, 1923 lake maps and two county maps of about 1936. One of those marks homes, churches, schools and factories. The scans have to be downloaded by hand, because the site blocks automated readers.
 5. **Air photos.** The State Archives lists sets for 1938, 1957, 1964 and 1973.
-6. **School closings** by township.
+6. **One-room and grade school closings** by township. The high schools are done. Wilma Harmon's *The History of Steuben County Schools* (1976) is at the Carnegie Public Library in Angola and is the best place to look.
 7. **Freight and coal** at the stations, and ice shipped.
 8. **Owner addresses** for lake homes, and tax by township.
 9. The 1987 farm census, and Royce's map sheet from the Library of Congress, which also would not load.
