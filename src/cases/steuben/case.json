@@ -1476,30 +1476,570 @@
         "beers1880",
         "interstate1885"
       ],
-      "note": "The 1880 atlas draws it as \"proposed\" on the county map and five other sheets. It is the reason for the second Steubenville and for most of Hudson's lots.",
+      "note": "The 1880 atlas draws it as \"proposed\" on the county map and five other sheets. The 1885 history says it was graded through the south of Richland Township. It is the reason for the second Steubenville and for most of Hudson's lots. No separate grade shows in the elevation data. See canada_southern_reused.",
       "source": "J; History of Steuben County, Indiana"
     },
-    "rail_1973": {
-      "label": "Track taken out",
-      "value": "Waterloo to Pleasant Lake, 1973",
-      "status": "reported",
-      "date": "1973",
+    "canada_southern_reused": {
+      "label": "The Wabash follows the unfinished railroad",
+      "value": "the 1880 drawing of the unfinished line and the Wabash bed run within about 250 feet of each other at all 23 section lines checked, and about 80 feet apart at the middle value",
+      "status": "inferred",
+      "date": "1873 and 1892",
       "refs": [
-        "palimpsest2026"
+        "beers1880",
+        "usgs-3dep",
+        "mirail-ccs"
       ],
-      "note": "After the Penn Central bankruptcy. Only the southernmost piece is in the county. Needs a direct source.",
-      "source": "Ferrier, Spencer"
+      "note": "The gap is about the error in reading the 1880 sheets, so the two lines cannot be told apart. A railroad history site says the Wabash took over the partly graded right-of-way west of Montpelier, Ohio. How much of the 1873 earthwork lies under the track is not found.",
+      "source": "J; US Geological Survey; MichiganRailroads.com"
+    },
+    "wabash_route": {
+      "label": "Path of the Wabash through the county",
+      "value": "20.4 miles, from the LaGrange County line past Helmer, Hudson, Ashley, Steubenville and Hamilton to the Ohio line",
+      "status": "documented",
+      "date": "built 1892 to 1893; still there",
+      "refs": [
+        "usgs-3dep",
+        "usgs1940"
+      ],
+      "note": "Traced on its bank and cuts in the elevation data. The maps of 1939 to 1942 name it.",
+      "source": "US Geological Survey; US Geological Survey",
+      "runs": [
+        {
+          "status": "documented",
+          "basis": "bank and cut",
+          "miles": 20.44,
+          "line": [
+            [
+              -85.19399,
+              41.53004
+            ],
+            [
+              -85.19361,
+              41.53004
+            ],
+            [
+              -85.18461,
+              41.53031
+            ],
+            [
+              -85.17771,
+              41.53058
+            ],
+            [
+              -85.17561,
+              41.53062
+            ],
+            [
+              -85.17068,
+              41.53024
+            ],
+            [
+              -85.16694,
+              41.53003
+            ],
+            [
+              -85.16275,
+              41.52987
+            ],
+            [
+              -85.15855,
+              41.53005
+            ],
+            [
+              -85.153,
+              41.53012
+            ],
+            [
+              -85.13906,
+              41.53034
+            ],
+            [
+              -85.12468,
+              41.53029
+            ],
+            [
+              -85.11239,
+              41.53032
+            ],
+            [
+              -85.10145,
+              41.53045
+            ],
+            [
+              -85.09051,
+              41.53049
+            ],
+            [
+              -85.08092,
+              41.53051
+            ],
+            [
+              -85.07553,
+              41.53056
+            ],
+            [
+              -85.07073,
+              41.53057
+            ],
+            [
+              -85.06564,
+              41.53066
+            ],
+            [
+              -85.05635,
+              41.53069
+            ],
+            [
+              -85.0499,
+              41.53071
+            ],
+            [
+              -85.04196,
+              41.53083
+            ],
+            [
+              -85.03147,
+              41.53085
+            ],
+            [
+              -85.02667,
+              41.53104
+            ],
+            [
+              -85.02097,
+              41.5313
+            ],
+            [
+              -85.01676,
+              41.53159
+            ],
+            [
+              -85.00596,
+              41.53208
+            ],
+            [
+              -84.99831,
+              41.53248
+            ],
+            [
+              -84.99306,
+              41.53273
+            ],
+            [
+              -84.97839,
+              41.53225
+            ],
+            [
+              -84.9754,
+              41.53192
+            ],
+            [
+              -84.96794,
+              41.53082
+            ],
+            [
+              -84.96049,
+              41.52975
+            ],
+            [
+              -84.95601,
+              41.52926
+            ],
+            [
+              -84.95301,
+              41.52932
+            ],
+            [
+              -84.94683,
+              41.53047
+            ],
+            [
+              -84.94428,
+              41.53067
+            ],
+            [
+              -84.9374,
+              41.5303
+            ],
+            [
+              -84.92395,
+              41.52909
+            ],
+            [
+              -84.91558,
+              41.52854
+            ],
+            [
+              -84.91348,
+              41.52854
+            ],
+            [
+              -84.90987,
+              41.52895
+            ],
+            [
+              -84.90292,
+              41.53085
+            ],
+            [
+              -84.89521,
+              41.53289
+            ],
+            [
+              -84.88871,
+              41.53476
+            ],
+            [
+              -84.88177,
+              41.53616
+            ],
+            [
+              -84.87062,
+              41.53802
+            ],
+            [
+              -84.85857,
+              41.54001
+            ],
+            [
+              -84.85104,
+              41.54115
+            ],
+            [
+              -84.84335,
+              41.54243
+            ],
+            [
+              -84.83989,
+              41.54301
+            ],
+            [
+              -84.83537,
+              41.54367
+            ],
+            [
+              -84.82633,
+              41.54508
+            ],
+            [
+              -84.81638,
+              41.54673
+            ],
+            [
+              -84.80523,
+              41.54857
+            ],
+            [
+              -84.80406,
+              41.54875
+            ]
+          ]
+        }
+      ]
+    },
+    "electric_route": {
+      "label": "Path of the electric railway to Lake James",
+      "value": "west on Maumee Street from the circle, northwest over the marsh by Center Lake, north across County Road 100 North, then on to the south shore of Lake James",
+      "status": "inferred",
+      "date": "1904 to 1918",
+      "refs": [
+        "usgs-3dep",
+        "berndt-kpc",
+        "kpc-valley2"
+      ],
+      "note": "A narrow curved bank, 0.57 mile long, crosses the marsh west of Center Lake in the place and direction the news accounts describe. A low fence row runs on from there across County Road 100 North, where the news story places the old roadbed. The fence row also follows a survey line, so it could be only a property line. The rest is joined up by eye. No map found so far names the bank or draws the line. The path measures about 4 miles; the news accounts give 3.75 and 3.9. Its north end is a guess, because the exact site of Paltytown is not found.",
+      "source": "US Geological Survey; KPC News; KPC News",
+      "runs": [
+        {
+          "status": "reported",
+          "basis": "street",
+          "miles": 0.74,
+          "line": [
+            [
+              -84.99941,
+              41.63494
+            ],
+            [
+              -85.00639,
+              41.63512
+            ],
+            [
+              -85.01365,
+              41.63529
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "joined by eye",
+          "miles": 0.46,
+          "line": [
+            [
+              -85.01365,
+              41.63529
+            ],
+            [
+              -85.0135,
+              41.63898
+            ],
+            [
+              -85.01364,
+              41.64123
+            ],
+            [
+              -85.0138,
+              41.64191
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "bank",
+          "miles": 0.57,
+          "line": [
+            [
+              -85.0138,
+              41.64191
+            ],
+            [
+              -85.01479,
+              41.6424
+            ],
+            [
+              -85.01549,
+              41.64282
+            ],
+            [
+              -85.01592,
+              41.64336
+            ],
+            [
+              -85.0161,
+              41.64387
+            ],
+            [
+              -85.01607,
+              41.64488
+            ],
+            [
+              -85.01602,
+              41.64589
+            ],
+            [
+              -85.01617,
+              41.64651
+            ],
+            [
+              -85.01652,
+              41.6472
+            ],
+            [
+              -85.0171,
+              41.64782
+            ],
+            [
+              -85.01761,
+              41.64845
+            ],
+            [
+              -85.01807,
+              41.64908
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "joined by eye",
+          "miles": 0.1,
+          "line": [
+            [
+              -85.01807,
+              41.64908
+            ],
+            [
+              -85.01849,
+              41.64969
+            ],
+            [
+              -85.01871,
+              41.65042
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "fence row",
+          "miles": 0.7,
+          "line": [
+            [
+              -85.01871,
+              41.65042
+            ],
+            [
+              -85.01872,
+              41.65258
+            ],
+            [
+              -85.01874,
+              41.65447
+            ],
+            [
+              -85.01876,
+              41.65537
+            ],
+            [
+              -85.01878,
+              41.65708
+            ],
+            [
+              -85.01878,
+              41.65889
+            ],
+            [
+              -85.01879,
+              41.66051
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "joined by eye",
+          "miles": 0.58,
+          "line": [
+            [
+              -85.01879,
+              41.66051
+            ],
+            [
+              -85.01882,
+              41.66249
+            ],
+            [
+              -85.01888,
+              41.6642
+            ],
+            [
+              -85.02043,
+              41.66657
+            ],
+            [
+              -85.02255,
+              41.66796
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "joined by eye",
+          "miles": 0.21,
+          "line": [
+            [
+              -85.02281,
+              41.6685
+            ],
+            [
+              -85.0228,
+              41.6694
+            ],
+            [
+              -85.02285,
+              41.66994
+            ],
+            [
+              -85.02307,
+              41.67058
+            ],
+            [
+              -85.02336,
+              41.67108
+            ],
+            [
+              -85.02359,
+              41.67147
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "basis": "joined by eye",
+          "miles": 0.65,
+          "line": [
+            [
+              -85.02359,
+              41.67147
+            ],
+            [
+              -85.02377,
+              41.67338
+            ],
+            [
+              -85.02376,
+              41.67563
+            ],
+            [
+              -85.02381,
+              41.67789
+            ],
+            [
+              -85.02379,
+              41.68095
+            ]
+          ]
+        }
+      ]
+    },
+    "rail_1973": {
+      "label": "Track south of Steubenville taken out",
+      "value": "the 1870 line from Steubenville south toward Waterloo; 0.27 mile of it in this county",
+      "status": "reported",
+      "date": "between about 1960 and 1973",
+      "refs": [
+        "palimpsest2026",
+        "abrails",
+        "wiki-inrr",
+        "usgs1960"
+      ],
+      "note": "Sources disagree. One gives 1973, after the Penn Central bankruptcy. A railroad history site says this stretch was the first to go and that the New York Central took out the crossing at Waterloo in the mid-1960s. The map of about 1960 still draws the line south. The track from Pleasant Lake to Steubenville was kept. The bank still shows, and photographs of 2012 show the old crossing piece and a whistle post beside it. Needs a direct source.",
+      "source": "Ferrier, Spencer; Abandoned Rails; Wikipedia; US Geological Survey",
+      "runs": [
+        {
+          "status": "documented",
+          "basis": "bank",
+          "miles": 0.27,
+          "line": [
+            [
+              -85.02112,
+              41.53135
+            ],
+            [
+              -85.02109,
+              41.52737
+            ]
+          ]
+        }
+      ]
     },
     "ashley_1985": {
-      "label": "Wabash line west of Ashley",
+      "label": "Norfolk & Western gives up the old Wabash",
       "value": "Ashley-Hudson to Wakarusa, 47.71 miles, abandoned 1985",
       "status": "documented",
       "date": "1985",
       "refs": [
         "indot-ab"
       ],
-      "note": "A short line kept Wolcottville to Ashley.",
+      "note": "Abandoned by the big railroad, not all taken up. See wabash_kept.",
       "source": "Indiana Department of Transportation"
+    },
+    "wabash_kept": {
+      "label": "The old Wabash kept by local railroads",
+      "value": "a South Milford grain company bought the track from Wolcottville to Ashley and ran it from November 1985; the Hillsdale County Railway bought Ashley to Montpelier, Ohio, in April 1986; the Indiana Northeastern runs both today",
+      "status": "reported",
+      "date": "1985 to today",
+      "refs": [
+        "wiki-inrr"
+      ],
+      "note": "So the track across the south of the county is still in place. The federal map record used for this project draws it west of Hudson too.",
+      "source": "Wikipedia"
     },
     "toledo_wheat": {
       "label": "Wheat hauled to Toledo",
@@ -4577,6 +5117,15 @@
     "usgs-3dep": {
       "text": "US Geological Survey. 3D Elevation Program, bare-earth elevation service. https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer. Read 23 December 2026 at 2 meters. Spencer Ferrier found the bank first, in the same data."
     },
+    "mirail-ccs": {
+      "text": "MichiganRailroads.com. \"Chicago and Canada Southern Railway Company.\" https://www.michiganrailroads.com/railroads-in-history/458-c/3347-chicago-and-canada-southern-railway-company. Read through a search summary."
+    },
+    "wiki-inrr": {
+      "text": "Wikipedia. \"Indiana Northeastern Railroad.\" Used as a finding aid. https://en.wikipedia.org/wiki/Indiana_Northeastern_Railroad"
+    },
+    "abrails": {
+      "text": "Abandoned Rails. \"Steubenville to Fort Wayne.\" https://www.abandonedrails.com/steubenville-to-fort-wayne. Read 23 December 2026. Photographs by Richard Roberts, 3 May 2012."
+    },
     "gnis": {
       "text": "US Geological Survey. Geographic Names Information System, Domestic Names, Indiana. https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip. Gives the official name and point for each place. It does not say when a place began."
     },
@@ -5175,12 +5724,13 @@
         ],
         [
           1985,
-          "track west of town abandoned"
+          "big railroad gives up the line west; a local one keeps it"
         ]
       ],
       "refs": [
         "wiki-ashley",
         "indot-ab",
+        "wiki-inrr",
         "gnis"
       ],
       "kind": "town",
@@ -6737,7 +7287,7 @@
       "fact": "wabash",
       "lead": false,
       "chapter": "C",
-      "text": "Twenty years after the first try, a railroad does cross the south. Ashley is platted and incorporated the same summer."
+      "text": "Twenty years after the first try, a railroad does cross the south, on nearly the same path as the one that stopped. Ashley is platted and incorporated the same summer."
     },
     {
       "year": 1894,
@@ -7031,13 +7581,13 @@
     {
       "year": 1973,
       "scale": "region",
-      "place": "Pleasant Lake to Waterloo",
-      "title": "The track south is taken up",
+      "place": "Steubenville to Waterloo",
+      "title": "The track south is gone",
       "status": "reported",
       "fact": "rail_1973",
       "lead": false,
       "chapter": "F",
-      "text": "The 1870 line loses its connection south of Pleasant Lake."
+      "text": "By this year, and maybe years earlier, the 1870 line has lost its connection south of Steubenville. The track through Angola and Pleasant Lake stays."
     },
     {
       "year": 1980,
@@ -7053,13 +7603,17 @@
     {
       "year": 1985,
       "scale": "region",
-      "place": "Ashley-Hudson to Wakarusa",
-      "title": "The Wabash track west is given up",
-      "status": "documented",
-      "fact": "ashley_1985",
+      "place": "Helmer, Hudson and Ashley",
+      "title": "A grain elevator keeps a railroad",
+      "status": "reported",
+      "fact": "wabash_kept",
       "lead": false,
       "chapter": "F",
-      "text": "The railroad that made Ashley abandons 47.71 miles of track west from Ashley and Hudson."
+      "text": "The big railroad gives up the line that made Ashley. A grain company in South Milford buys part of it, so its cars can still reach a main line.",
+      "refs": [
+        "wiki-inrr",
+        "indot-ab"
+      ]
     },
     {
       "year": 1992,

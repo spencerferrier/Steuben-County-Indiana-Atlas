@@ -24,7 +24,7 @@ The Indiana State Library has scanned these. The site turns away automated reade
 
 | Search for | Years | It would settle |
 |---|---|---|
-| Paltytown, "Lake James" electric cars | 1903 to 1905, 1918 | The route, stops and last day |
+| Paltytown, "Lake James" electric cars, "right of way" | 1903 to 1905, 1918 | The stops, the last day, and proof that the bank by Center Lake is the line |
 | "St. Joseph Valley" railway, Berlien, Inverness, Ellis | 1905 to 1918 | Where it stopped. The route is done |
 | "rural free delivery," "post office discontinued" | 1899 to 1908 | Whether mail routes closed seven village post offices |
 | "Cedar Lake" with ditch, drain or lowered | 1880 to 1939 | Why the lake became marsh |
@@ -76,6 +76,7 @@ Answer in a line or two, with a rough year. I'll record each one as reported, fr
 - The first plat on each lake, with its recording date: James, Crooked, Clear, Hamilton, Gage, George, Jimmerson, Long, Big Turkey and Fox.
 - Then the named parks: Penn Park, Island Park, Forest Park, Russels Point, Oakwood, Circle Park, Fountain Park, Clarks Landing, Ravinia Oaks, Cold Springs, Wildwood, Westview, Meadow Shores Park, Moonlight, Panama and Glen Eden.
 - Subdivisions around Angola since 1945. A printed index of plats with dates would answer all three.
+- Railroad right-of-way deeds: 1872 to 1874 and 1891 to 1893 across the south, and 1903 to 1904 between Angola and Lake James. The last set would prove the electric line's route.
 
 ### 8. County Surveyor
 - The list of regulated drains with the year each was ordered.

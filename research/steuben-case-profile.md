@@ -35,7 +35,7 @@ Distance hides things too. Orland is a stop on the Underground Railroad, and Cap
 
 The railroad arrives in 1870, runs straight through the fairground, and Angola puts up $96,475 of buildings that year. In 1873 a second line is graded across the south, and Hudson, Hamilton and a new Steubenville lay out lots for it. Then the work stops. In the 1880 atlas Steubenville is a grid of numbered lots with no buildings drawn.
 
-Along the track that did get built, an 1880 artist draws Pleasant Lake with a flour mill smoking, a train passing and a steamboat carrying passengers, all in one view. Two ice houses stand by the rails. In Angola a tile and brick works fires its kiln beside the siding. In 1883 farmers report 25,912 rods of clay tile, about 81 miles, draining wet fields for wheat, corn and 43,539 sheep. The college opens in 1884, paid for by people in Angola. By 1894 the county has 94 school-houses, 72 of brick and 22 of wood. In 1885 a county history remarks that buyers from Fort Wayne are already asking about lots at Crooked Lake. In 1892 the Wabash finally crosses the south, and Ashley is laid out as it comes.
+Along the track that did get built, an 1880 artist draws Pleasant Lake with a flour mill smoking, a train passing and a steamboat carrying passengers, all in one view. Two ice houses stand by the rails. In Angola a tile and brick works fires its kiln beside the siding. In 1883 farmers report 25,912 rods of clay tile, about 81 miles, draining wet fields for wheat, corn and 43,539 sheep. The college opens in 1884, paid for by people in Angola. By 1894 the county has 94 school-houses, 72 of brick and 22 of wood. In 1885 a county history remarks that buyers from Fort Wayne are already asking about lots at Crooked Lake. In 1892 the Wabash finally crosses the south, on nearly the same path as the line that stopped, and Ashley is laid out as it comes.
 *Leads on: the lakes, once in the way of farming, start to look like the best land in the county.*
 
 ### Chapter 4. Cars to the lake, 1900 to 1944
@@ -65,7 +65,7 @@ The schools move the same way as the farms, to fewer and larger. Tri-State Colle
 
 Two economies grow side by side. One belongs to the lakes and the people known here as lakers. Every township gains people between 1970 and 2000, and Jamestown Township nearly doubles in the 1970s. The other belongs to the highways. Factory jobs climb from 4,482 in 1986 to 7,890 in 1999, the highest year from 1986 to 2023. Near Fremont, where the Toll Road meets I-69, outlet stores go from four to 55.
 
-The older lines are pulled up at the same time. The track south of Pleasant Lake goes in 1973 and the Wabash west of Ashley in 1985. Farms fall from 782 in 1974 to 500 in 1992.
+The big railroads leave at the same time. By 1973 the track south of Steubenville is gone. In 1985 the Norfolk & Western gives up the old Wabash, and a grain company in South Milford buys part of it to keep its cars moving. Local railroads still run it. Farms fall from 782 in 1974 to 500 in 1992.
 *Leads on: a county that lives by access learns what happens when the traffic changes.*
 
 ### Chapter 7. What crosses now, 2000 to today
@@ -95,7 +95,7 @@ In 2026 another line is proposed. It is a 765 kV power line from near Fort Wayne
 | 4c Fox Lake, 1926 and 1940 | Plat, cottages, hotel | National Register form, 1940 map | A shore for families other resorts turned away |
 | 5a County, 1940 against 1960 | Toll Road, houses, schools, channels | Both county maps | A strip of 1939 farms and marsh turned into road |
 | 5b Clear Lake, 1939 and 1961 | West bay | Both sheets | Marsh becomes channels |
-| 6a County, about 1985 | Lake townships filling, both abandoned tracks, I-69 | Census, 1981 printings, 1982 plat book if found | Every township grows while the old tracks come up |
+| 6a County, about 1985 | Lake townships filling, the track lost south of Steubenville, the lines kept by local railroads, I-69 | Census, 1981 printings, 1982 plat book if found | Every township grows while the big railroads leave |
 | 7a County, today | Homes, woods, farms, drains, every older line as a ghost | Today's layers, census | People and homes sit at the lakes, corn sits between |
 | 7b Region, 2026 | I-69, Toll Road, the two ends of the proposed power line, no route | News reports | The county as a place things cross |
 
@@ -108,7 +108,7 @@ Charts under the slider: factory jobs and clothing stores (1986 to 2023), people
 | 1. 1821 to 1840 | Survey grid layer, terrain, lakes, treaty text | Ground, water, grid, first entries by section where the books give one | The surveyors' own 1831 plats, with trails, prairie edges and marsh |
 | 2. 1841 to 1869 | None. No county map between 1831 and 1880 is in hand | Settlements, mills, post offices as points | Roads, fields, buildings. Draw them pale or not at all |
 | 3. 1870 to 1899 | **1880 atlas, now in hand.** County map, 12 township maps at 2 inches to the mile, 13 town and village plans | Roads, owners, houses, schools, churches, mills, lakes, ditches, both railroads | The Wabash and Ashley, which came later |
-| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. The exact electric line route. The Valley Line route is now set from its own bed, seen on about 14 of 22 miles. The far north strip is blank |
+| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. A map that names the electric line. Its likely route is now traced from a bank by Center Lake. The Valley Line route is now set from its own bed, seen on about 14 of 22 miles. The far north strip is blank |
 | 5. 1945 to 1969 | Eight sheets dated 1959 to 1961 | The same, twenty years on | A strip north of Angola East |
 | 6. 1970 to 1999 | 1981 printings for the I-69 corridor only | The corridor, abandoned track, township counts | A county map or air photos. House and plat dates |
 | 7. 2000 to today | Today's layers and terrain | Today's woods, water, drains, structures | House and plat dates, warehouse and store opening dates |
@@ -160,7 +160,7 @@ School numbers were read at reduced size. Count them again when tracing.
 
 **C.** The strongest era before 1940. In 1880 there were 1,887 farms at about 96 acres, with 126,875 acres improved and 49,034 in woodland. *Gaps:* coal, freight and ice shipped from the stations.
 
-**D.** From 1900 to 1920 the county lost 12.2% of its people. Outside Angola it lost 18.1%, 13,078 down to 10,710. Farms fell 8.6%, and the average farm only grew from 95 to 102 acres. *Gaps:* plat dates for the lakes, cottage counts, the exact route of the electric line.
+**D.** From 1900 to 1920 the county lost 12.2% of its people. Outside Angola it lost 18.1%, 13,078 down to 10,710. Farms fell 8.6%, and the average farm only grew from 95 to 102 acres. *Gaps:* plat dates for the lakes, cottage counts, and proof of the electric line's route.
 
 **E.** Farms fell 43% from 1945 to 1969, while the county gained people. *Gaps:* factory opening dates, when the one-room and grade schools closed, house plats.
 
@@ -331,7 +331,10 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 - Any map of drains before 1940.
 - What lowered Cedar Lake, east of Fremont, between 1880 and 1939.
 - Copies of the 1831 survey plats, if the office holds them.
-- The exact route of the electric line, if drawn on any old road plan. The Valley Line is settled. Spencer found its bank at Fish Creek, and the federal elevation data shows the rest. The same data may show the electric line, the railroad graded in 1873 and the tracks lifted in 1973 and 1985.
+- Proof of the electric line's route: any old map, road plan or deed that draws it. A curved bank 0.57 mile long in the marsh west of Center Lake, and a fence row across County Road 100 North, fit the news accounts. That match is inferred. The site of Paltytown is still not found.
+- The Valley Line is settled. Spencer found its bank at Fish Creek, and the federal elevation data shows the rest.
+- How much of the 1873 grading lies under the Wabash. The line drawn in 1880 and the Wabash bed run within about 250 feet of each other at all 23 points checked, and no second grade shows. Railroad right-of-way deeds of 1872 to 1874 and 1891 to 1893 at the Recorder could settle it.
+- When the track south of Steubenville came up. One source says 1973. Another suggests the 1960s, before the Penn Central merger. The map of about 1960 still draws it. Only 0.27 mile of it is in the county.
 
 ### From Spencer
 - The older Angola community study, photographs and postcards, especially Paltytown, Fox Lake, Pleasant Lake and the 1950s lakes.
