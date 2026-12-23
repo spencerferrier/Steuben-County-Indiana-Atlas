@@ -39,7 +39,9 @@ Along the track that did get built, an 1880 artist draws Pleasant Lake with a fl
 ### Chapter 4. Cars to the lake, 1900 to 1944
 *Map: Angola to Lake James, with the electric line between them.*
 
-The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Eleven of the twelve townships lose people. Only Pleasant, which holds Angola, grows. In the same years electric cars run down Maumee Street and out to Lake James, 45,492 riders in 1913. The Valley Line reaches Orland and Angola in 1907. Both lines stop in 1918.
+The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Eleven of the twelve townships lose people. Only Pleasant, which holds Angola, grows. In the same years electric cars run down Maumee Street and out to Lake James, 45,492 riders in 1913. Herbert Bucklen, who made his fortune selling a salve, spends it on a railway meant to join Chicago and Toledo. His Valley Line reaches Orland and Angola in 1907 and Columbia, just over the Ohio line, in 1915. It gets no farther. In early 1918 it owes $1,286,318 and owns $1,994. Both small lines stop that year.
+
+It is the second railroad to fail here. The first was graded across the south in 1873 and never finished. Both were meant to cross the county on the way to somewhere bigger.
 
 The lakes keep filling. In 1925 county people give the state a park on Lake James. On Sunday, June 20, 1926, a $5 excursion bus comes from Indianapolis for the opening of Fox Lake, a resort for Black families when most white resorts did not welcome them. The CCC camps at Pokagon from 1934 to 1942. In 1937, farmers the power companies would not serve form their own electric utility.
 *Leads on: the wires have started to reach the farms, and the next roads will be far wider.*
@@ -192,8 +194,8 @@ School numbers were read at reduced size. Count them again when tracing.
 | Steubenville, the second | Steuben | 1873 | Laid out for a railroad that never came | Post office closing, given as 1932 |
 | Ellis | Scott | 1888 | Post office closed 1903 | |
 | Helmer | Salem | 1892 | Came with the Wabash. Spur to Stroh gone by 1959 | Post office closing |
-| Berlien | Scott | 1907 | Valley Line stop | |
-| Inverness | Jackson | 1907 | Valley Line stop | |
+| Berlien | Scott | 1911 | Made by the Valley Line, and faded with it | The 1911 date is a lead |
+| Inverness | Jackson | 1907 | Made by the Valley Line, and faded with it | A bad wreck here, no date |
 | Courtney Corner | York | Not found | Named on the 1939 map | Start |
 
 **Lake places**
@@ -247,6 +249,8 @@ The lake parks have no founding dates, so their rows start open and dashed. The 
 | Salem Center post office opens | Winter of 1848 to 1849, or 26 April 1852 | Both shown |
 | Order of the big stores in Angola | Spencer recalls Walmart's 2001 Supercenter first, then Meijer, then Menards. The yearly counts show one supercenter already open by March 2000 | Walmart 2001, no order given |
 | Steubenville post office closes | 1932 (Wikipedia). That record may mix the two Steubenvilles | Marked for checking |
+| Valley Line reaches Columbia, Ohio | 1915 (state historical society). An AI summary Spencer sent says about 1908 | 1915 |
+| Herbert Bucklen's death | 1916 (state historical society), 1917 (Craig Berndt) | Both shown |
 | Last electric car | 8 September or 15 October 1918 | 1918 |
 | I-69 finished | November 1967 (Metz file), January 1968 link to Michigan | 1967 |
 | White Rose Mills owner, 1880 | J. G. Croxton on the view, Jacob Van Orden in the text | Neither named |

@@ -497,15 +497,28 @@
     },
     "valley_line": {
       "label": "St. Joseph Valley Railway",
-      "value": "reached Orland in 1907 and Angola by August 1907; stopped in 1918",
+      "value": "building began at LaGrange in 1903; trains ran from 1905; reached Orland and Angola in 1907, Berlien in 1911 and Columbia, Ohio, in 1915; abandoned in 1918",
       "status": "reported",
-      "date": "1907 to 1918",
+      "date": "1903 to 1918",
       "refs": [
+        "ihs-p0676",
         "kpc-valley",
+        "kpc-valley2",
+        "fwrailfan"
+      ],
+      "note": "Paid for by Herbert E. Bucklen of Elkhart, who made his money from a patent salve and wanted to join the Chicago and Toledo electric lines. Only about nine miles, Elkhart to Bristol, were electric. In this county it ran steam and gas trains, with freight and passengers. The historical society gives his death as 1916, Berndt as 1917. The 1911 date is a lead. No grade stands out on the maps of 1939 to 1942, so the route is not traced.",
+      "source": "Indiana Historical Society; Berndt, Craig, quoted in KPC News; KPC News; The Fort Wayne Railfan forum"
+    },
+    "valley_debt": {
+      "label": "The Valley Line at its end",
+      "value": "debts of $1,286,318 and assets of $1,994",
+      "status": "reported",
+      "date": "February 1918",
+      "refs": [
         "kpc-valley2"
       ],
-      "note": "Built by Herbert E. Bucklen, who died in 1917. 21 stops in the county, among them Inverness, near Lake Gage, and Berlien, east of Angola. The route is not yet traced.",
-      "source": "Berndt, Craig, quoted in KPC News; KPC News"
+      "note": "Goshen Weekly News-Times, 8 February 1918, as quoted by KPC News. It called the railway \"an immensely costly plaything for the late Mr. Bucklen.\"",
+      "source": "KPC News"
     },
     "canada_southern": {
       "label": "Chicago & Canada Southern Railway",
@@ -3444,6 +3457,12 @@
     "wiki-nevada": {
       "text": "Wikipedia. \"Nevada Mills, Indiana.\" Used as a finding aid. https://en.wikipedia.org/wiki/Nevada_Mills,_Indiana"
     },
+    "ihs-p0676": {
+      "text": "Indiana Historical Society. 2018. \"St. Joseph Valley Railway Photographs, ca. 1908-1915.\" Collection P 0676. Finding aid by Jessica Fischer. https://indianahistory.org/files/legacy-uploads/st-joseph-valley-railway-photographs.pdf. Its history draws on Simons and Parker, Railroads of Indiana, 1997."
+    },
+    "fwrailfan": {
+      "text": "The Fort Wayne Railfan forum. \"Saint Joseph Valley Railway.\" http://fwarailfan.net/community/viewtopic.php?f=8&t=91. A lead, read only through a search summary."
+    },
     "gnis": {
       "text": "US Geological Survey. Geographic Names Information System, Domestic Names, Indiana. https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip. Gives the official name and point for each place. It does not say when a place began."
     },
@@ -4512,13 +4531,13 @@
       "id": "berlien",
       "name": "Berlien",
       "first": [
-        1907,
+        1911,
         "reported"
       ],
       "events": [
         [
-          1907,
-          "stop on the St. Joseph Valley Railway"
+          1911,
+          "the St. Joseph Valley Railway arrives, with a depot"
         ],
         [
           1918,
@@ -4530,13 +4549,14 @@
         ]
       ],
       "refs": [
+        "ihs-p0676",
         "kpc-valley",
-        "kpc-valley2",
+        "fwrailfan",
         "usgs1940",
         "usgs1960",
         "gnis"
       ],
-      "note": "The 1939 map spells it Berlein. One local history says the stop lasted only about three years.",
+      "note": "Made by the railway and faded with it. The 1911 date is a lead. One local historian says it lasted about three years. The 1939 map spells it Berlein. The state historical society holds a photograph of the depot.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -4556,7 +4576,7 @@
       "events": [
         [
           1907,
-          "stop on the St. Joseph Valley Railway"
+          "the St. Joseph Valley Railway arrives"
         ],
         [
           1918,
@@ -4570,10 +4590,12 @@
       "refs": [
         "kpc-valley",
         "kpc-valley2",
+        "fwrailfan",
         "usgs1940",
         "usgs1960",
         "gnis"
       ],
+      "note": "Made by the railway and faded with it. A bad wreck here is a lead, with no date yet.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -5469,21 +5491,47 @@
       "fact": "valley_line",
       "lead": false,
       "chapter": "D",
-      "text": "Herbert Bucklen's railway reaches Orland and Angola. Small stops such as Berlien and Inverness appear beside it."
+      "text": "Herbert Bucklen made a fortune selling salve. He spends it on a railway meant to join Chicago and Toledo, and it reaches Orland and Angola this year."
     },
     {
-      "year": 1918,
-      "scale": "county",
-      "place": "Lake James and Orland",
-      "title": "Both small lines stop",
+      "year": 1915,
+      "scale": "region",
+      "place": "Columbia, Ohio",
+      "title": "A few miles over the line, and no farther",
       "status": "reported",
       "fact": "valley_line",
       "lead": false,
       "chapter": "D",
-      "text": "The electric cars and the Valley Line both quit in the same year.",
+      "text": "The Valley Line reaches Columbia, just across the Ohio line. It never makes the link to Toledo."
+    },
+    {
+      "year": 1918,
+      "scale": "county",
+      "place": "Orland, Angola and Berlien",
+      "title": "A costly plaything",
+      "status": "reported",
+      "fact": "valley_debt",
+      "lead": false,
+      "chapter": "D",
+      "text": "The Valley Line owes $1,286,318 and owns $1,994. Its trains stop this year. Twenty years later the county maps no longer draw it.",
+      "refs": [
+        "kpc-valley2",
+        "usgs1940"
+      ]
+    },
+    {
+      "year": 1918,
+      "scale": "county",
+      "place": "Lake James",
+      "title": "The last electric car",
+      "status": "reported",
+      "fact": "electric_railway",
+      "lead": false,
+      "chapter": "D",
+      "text": "The cars to Lake James stop in the fall. The company is sold at auction the next February and taken apart.",
       "refs": [
         "berndt-kpc",
-        "kpc-valley"
+        "kpc-valley2"
       ]
     },
     {
@@ -6177,7 +6225,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 53. No moment is marked as a lead.",
+    "Moments went from 19 to 55. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame."
   ],
