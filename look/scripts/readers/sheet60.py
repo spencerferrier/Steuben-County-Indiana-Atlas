@@ -10,7 +10,7 @@ k={q[1:]:str(v) for q,v in L['/Projection'].items()}
 crs=f"+proj=poly +lat_0={float(k.get('OriginLatitude',0))} +lon_0={float(k['CentralMeridian'])} +x_0={float(k.get('FalseEasting',0))} +y_0={float(k.get('FalseNorthing',0))} +ellps=clrk66 +towgs84=-8,160,176 +units=m"
 UTM=pyproj.CRS.from_proj4('+proj=utm +zone=16 +ellps=GRS80 +towgs84=0,0,0 +units=m'); PC=pyproj.CRS.from_proj4(crs)
 fwd=pyproj.Transformer.from_crs(UTM,PC,always_xy=True).transform; back=pyproj.Transformer.from_crs(PC,UTM,always_xy=True).transform
-nd=next((v for k_,v in json.load(open('../topo/map-1960.json'))['sheets'].items() if n in k_.lower()),dict(nudge_east_m=0,nudge_north_m=0)); dx,dy=nd['nudge_east_m'],nd['nudge_north_m']
+nd=next((v for k_,v in json.load(open('../topo/map-1960.json'))['sheets'].items() if n.replace('_81','') in k_.lower()),dict(nudge_east_m=0,nudge_north_m=0)); dx,dy=nd['nudge_east_m'],nd['nudge_north_m']
 A=np.array([[a,c,e],[b,d,g],[0,0,1]]); inv=np.linalg.inv(A)
 def to_px(x,y):
     mx,my=fwd(np.asarray(x)-dx,np.asarray(y)-dy); px=inv[0,0]*mx+inv[0,1]*my+inv[0,2]; py=inv[1,0]*mx+inv[1,1]*my+inv[1,2]

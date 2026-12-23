@@ -1,10 +1,24 @@
-# County map: handoff to the atlas build
+# County map: how it is built
 
-Spencer approved this look on 23 December 2026 and asked for the county map to be built on from here. The branch is `look-test`. It adds only the `look/` folder. Nothing in `research/` or `src/` changed.
+Spencer approved this look on 23 December 2026 and asked for the county map to be built on from here. It is now one page with one year slider, 1821 to 2026.
 
 ## Run it
 
-`cd look && npm install && npm run build`, then serve `look/dist`. `?y=1883` or `?y=1940` picks the moment, `&v=county`, `lakes`, `angola` or `south` picks the view. All wording is in `look/text.json`. The page uses its own small renderer (`look/look.js`), not the Metz engine, and the Metz repository was not touched.
+`cd look && npm install && npm run build`, then serve `look/dist`. `?m=opening-day-at-fox-lake` opens one moment, `?y=1960` a year, `&v=lakes` a view (`county`, `lakes`, `angola`, `south`), `&gone` the lines that are gone. The page uses its own small renderer (`look/look.js`), not the Metz engine, and the Metz repository was not touched.
+
+`PUBLIC=1 sh build.sh` leaves out the first chapter, on Potawatomi country, which waits until Spencer has spoken with the bands. The plain build is the working version.
+
+## Change the story without touching code
+
+- Moments live in `src/cases/steuben/case.json`. Edit them there, then run `scripts/story.py` to rebuild `geo/story.json`.
+- `story-views.json` says where the map goes for each place.
+- `text.json` holds every other word on the page, and the note under the slider for each run of years.
+
+## How years are drawn
+
+- An old map is solid in the years it records and pale on either side: 1880 to 1899, 1936 to 1944, 1957 to 1965, 1978 to 1985. No county map means no houses.
+- Lines turn on and off by their dates. Solid is documented, see-through is reported, pale is inferred. They glow red for ten years after they are built.
+- From 2000 the roads, woods and lakes are today's. Buildings of today are not on the map yet.
 
 ## What is here
 
@@ -22,6 +36,11 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 
 **Road scores** run from 0 to about 0.9 for each 200 m of today's road. Above about 0.3 the old map clearly draws a double line there. A row holds score, offset, points, name and class in 1880, and road number, piece, score, points and name in 1940.
 
+| `geo/story.json` | Moments, dated lines, towns, population and farms, made by `scripts/story.py` from the case file |
+| `geo/map1960.json` | About 8,100 houses and other buildings and the roads of 1959 to 1961, and about 2,000 buildings added by about 1981, made by `scripts/year1960.py` |
+| `geo/ground-1821.jpg`, `ground-1910.jpg`, `ground-1960.jpg`, `ground-2026.jpg`, `trees-1960.json`, `roads-2024.json` | More grounds, made by `scripts/grounds_more.py` and `scripts/year1960.py`; today's roads from the Census |
+| `evidence/1960/` | For each sheet, the marks kept as houses, the marks added by 1981, and road scores. `cover-8m.png` uses the 1940 key |
+
 ## Limits to keep on the page or in the notes
 
 - Positions were read by computer and checked by eye in samples only. Expect some false and some missing marks. The 1880 maps fit the survey grid within 9 to 39 m, by township.
@@ -31,15 +50,16 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 - On the 1940 sheets, dashes within 16 m of a township line and isolated groups of heavy lettering were removed by rule (151 and 215 marks). A few real buildings may have gone with them.
 - Town houses in 1880 are drawn as blocks, not as single houses.
 
-## Started, not finished: 1960 and about 1981
+## About 1960 and about 1981
 
-The later Angola East and Angola West sheets hold two dates. Black is what stood about 1960. **Purple is what was added by about 1981.** So both can be mapped from the same sheets by color. Check the other sheets for purple too. The purple marks must never count as 1960 evidence.
-
-`scripts/readers/sheet60.py` is retuned for the smaller marks and splits the two colors. Its first run on those two sheets found 1,607 and 1,806 purple marks. **Those counts have not been checked by eye**, so do not use them yet. No 1960 or 1981 data is in this branch.
+- The 1960 houses come from the first printings of 1959 to 1961, eight Indiana sheets and three Michigan ones, which carry no purple. Barns are open squares on these maps and were left out. A strip of 11 square kilometres along Michigan is on no sheet read so far.
+- Strokes of place names and dashes of boundary lines were removed by rule. In the samples checked by eye, nearly every kept mark was a building. A few letters remain, and a few houses and large buildings are missing.
+- The 1981 marks come only from the revised Angola East, Angola West and Ashley sheets. The first count, 1,607 and 1,806, was too high: it took in the edges of new ponds, roads and shaded areas. The checked count is 2,052 in the county. It misses some, so read it as "about 2,000", and never as a county total.
+- The woods read 109 square kilometres on the 1960 sheets and 91 on the 1940 ones. The 1940 sheets leave out more ground, so do not state this as growth.
 
 ## Suggested next steps
 
-1. Run one year slider over the 78 moments already in `src/cases/steuben/case.json`, with the camera moving to each place.
-2. Turn the dated lines on and off by year, using the routes already in the case file: treaty line, survey grid, 1870 railroad, the unfinished 1873 line, Wabash, electric line, Valley Line and its old bed, Toll Road, I-69.
-3. Draw years without a county map honestly. Before 1880, no farmhouses. From 1900 to 1935, the 1880 farmhouses pale.
-4. Finish 1960 and 1981, then add today's roads and woods.
+1. Buildings of today, from an open building map.
+2. Compare two years, and one row per community under the map.
+3. Region and state levels on the same slider.
+4. Print pictures and a recorded time lapse.

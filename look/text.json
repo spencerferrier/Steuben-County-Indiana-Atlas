@@ -71,12 +71,17 @@
   {
    "from": 1945,
    "ground": "1940",
-   "key": "The pale buildings, the woods and the marsh are from about 1940. The maps of about 1960 are not on here yet."
+   "key": "The pale buildings, roads, woods and marsh are from about 1940. The next county map is from about 1960."
   },
   {
-   "from": 1970,
-   "ground": "1910",
-   "key": "No map with every house has been read for these years. The pale buildings and roads are from about 1940."
+   "from": 1955,
+   "ground": "1960",
+   "key": "About 8,100 houses and other buildings, as government maps of 1959 to 1961 mark them, with the roads and woods. Barns are left out. They are pale before and after the years of the maps. The hatched ground is not on these maps."
+  },
+  {
+   "from": 1966,
+   "ground": "1960",
+   "key": "Pale buildings are from about 1960. Red roofs are about 2,000 more, added by about 1981. Only three maps show them, for the middle of the county, so the edges look emptier than they were."
   },
   {
    "from": 2000,
