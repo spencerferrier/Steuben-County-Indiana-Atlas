@@ -3837,6 +3837,17 @@
       ],
       "note": "Checked by Spencer on the page scan. Compare with the census volumes.",
       "source": "Sims, Newell LeRoy; Ferrier, Spencer"
+    },
+    "inverness_wreck": {
+      "label": "The wreck at Inverness",
+      "value": "a steam train ran into a motor car unloading passengers at Inverness station; three people died, and 27 to more than 30 were hurt",
+      "status": "reported",
+      "date": "1916 or 1917",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "The same book gives two dates, New Year's Eve 1916 in the Jackson Township chapter and 2 January 1917 in the Millgrove chapter. One chapter says the damage suits helped end the railway, and others blame the war and Bucklen's death. A newspaper of the first week of January 1917 would settle the date.",
+      "source": "Morley, Harvey W., ed"
     }
   },
   "series": {
@@ -8285,6 +8296,10 @@
           "the St. Joseph Valley Railway arrives, with a depot"
         ],
         [
+          1912,
+          "the railway owner builds a town here, by the 1955 history"
+        ],
+        [
           1918,
           "railway stops"
         ],
@@ -8299,9 +8314,10 @@
         "fwrailfan",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "morley1955"
       ],
-      "note": "Made by the railway and faded with it. The 1911 date is a lead. One local historian says it lasted about three years. The 1939 map spells it Berlein. The state historical society holds a photograph of the depot. Spencer found a forum post, working from railroad plats, that puts Berlien Station on the south side of County Road 50, a little over half a mile west of County Road 600, with a grain elevator and stock pens. The railway bought 4.22 acres for it.",
+      "note": "Made by the railway and faded with it. The 1911 date is a lead. One local historian says it lasted about three years. The 1939 map spells it Berlein. The state historical society holds a photograph of the depot. Spencer found a forum post, working from railroad plats, that puts Berlien Station on the south side of County Road 50, a little over half a mile west of County Road 600, with a grain elevator and stock pens. The railway bought 4.22 acres for it. The 1955 history lists a grain elevator, stock yard, lumber yard, depot, freight house, blacksmith shop and grist mill, and says Bucklen built it in 1912.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -8328,6 +8344,10 @@
           "Angola Sunday schools ride the Valley Line here, by a damaged newspaper text"
         ],
         [
+          1916,
+          "a wreck at the station kills three, at the turn of 1917"
+        ],
+        [
           1918,
           "railway stops"
         ],
@@ -8343,9 +8363,10 @@
         "usgs1940",
         "usgs1960",
         "gnis",
-        "ferrier-news8"
+        "ferrier-news8",
+        "morley1955"
       ],
-      "note": "Made by the railway and faded with it. A bad wreck here is a lead, with no date yet.",
+      "note": "Made by the railway and faded with it. The wreck is dated 31 December 1916 and 2 January 1917 in the same book.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -8655,6 +8676,14 @@
       ],
       "events": [
         [
+          1912,
+          "strip along the lake sold to a DeKalb County loan company"
+        ],
+        [
+          1922,
+          "unsold lots change hands, and more cottages follow"
+        ],
+        [
           1939,
           "cottages here, but only Circle Park is named"
         ],
@@ -8666,7 +8695,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Hamilton Lake",
@@ -8675,7 +8705,8 @@
         41.54977
       ],
       "gnis": 440485,
-      "township": "Otsego"
+      "township": "Otsego",
+      "note": "The plat of Oakwood Place falls between 1912 and 1922. Its recording date is not found. Circle Park next to it began as a picnic ground about 1912, then called Enfields Landing."
     },
     {
       "id": "fountain_park",
@@ -8690,6 +8721,10 @@
           "no cottages on the map"
         ],
         [
+          1945,
+          "lake lots laid out"
+        ],
+        [
           1959,
           "named, with a row of cottages"
         ]
@@ -8697,7 +8732,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Hamilton Lake",
@@ -8946,6 +8982,10 @@
       ],
       "events": [
         [
+          1908,
+          "cottage streets laid out, about this year"
+        ],
+        [
           1941,
           "cottage streets on Lake Gage"
         ],
@@ -8957,7 +8997,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Other lakes",

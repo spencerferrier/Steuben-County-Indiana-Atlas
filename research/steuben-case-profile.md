@@ -243,8 +243,8 @@ A listing shows that a school had joined the state athletic association. It does
 | Steubenville, the second | Steuben | 1873 | Laid out for a railroad that never came | Post office closing, given as 1932 |
 | Ellis | Scott | 1888 | Post office closed 1903 | |
 | Helmer | Salem | 1892 | Came with the Wabash. Spur to Stroh gone by 1959 | Post office closing |
-| Berlien | Scott | 1911 | Made by the Valley Line, and faded with it | The 1911 date is a lead |
-| Inverness | Jackson | 1907 | Made by the Valley Line, and faded with it | A bad wreck here, no date |
+| Berlien | Scott | 1911 | Made by the Valley Line, which built a town here in 1912 by the 1955 history. Faded with it | Track in 1911 is a lead |
+| Inverness | Jackson | 1907 | Made by the Valley Line, and faded with it. A wreck here killed three at the turn of 1917 | 31 Dec 1916 or 2 Jan 1917 |
 | Courtney Corner | York | Not found | Named on the 1939 map | Start |
 
 **Lake places**
@@ -255,7 +255,7 @@ A listing shows that a school had joined the state athletic association. It does
 | Big Turkey Lake | Wildwood, Westview, Meadow Shores Park, Lakeside Park | Wildwood has cottages in 1942. Westview has none then and a row in 1959. Meadow Shores has streets in 1959 and almost no houses |
 | Other lakes | Crooked Lake, Lake James, Moonlight on Long Lake, Panama on Lake Gage, Fox Lake | Cottages on all of these shores by the 1941 and 1942 maps |
 
-The lake parks have no founding dates, so their rows start open and dashed. The maps give the latest each could have begun, not when it did.
+Most lake parks have no founding date, so their rows start open and dashed. The 1955 history dates five, Cold Springs 1895, Panama about 1908, Island Park 1913, Penn Park 1916 and Fountain Park 1945. The maps give the latest each could have begun, not when it did.
 
 **Lakeside Park is just over the line in LaGrange County**, by the federal names file. It is kept because it shares Big Turkey Lake with Wildwood, and it is marked as outside the county.
 
@@ -354,7 +354,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 - Recording date, name and page of every plat on Lake James, Crooked Lake, Clear Lake, Hamilton Lake, Lake Gage, Lake George, Jimmerson and Fox Lake. The first plat on each lake matters most.
 - Fox Lake Land Company plat, 1926 or 1927.
 - First plats of North Benton (Hudson), Brockville (Fremont), Enterprise (Hamilton) and both Steubenvilles.
-- The lake parks one by one: Penn Park, Island Park, Forest Park, Russels Point, Oakwood, Circle Park, Fountain Park, Clarks Landing, Ravinia Oaks, Cold Springs, Wildwood, Westview, Meadow Shores Park, Moonlight, Panama and Glen Eden.
+- The lake parks still without a date: Forest Park, Russels Point, Oakwood Place, Clarks Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight and Glen Eden.
 - Paltytown on Lake James, and the electric railway's right-of-way deeds.
 - Angola additions and subdivisions since 1945, with dates.
 

@@ -1,110 +1,100 @@
 # Steuben County: research list
 
-For Spencer, December 22, 2026. For the gaps ranked by era, see `steuben-weakest-eras.md`. Most useful first. You don't need to finish it. Any one of the first five would change the map.
+For Spencer. Updated December 23, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`.
 
-**For everything you find, send:** a photo or screenshot, the title and year, the page, and where it came from. For a newspaper, the paper's name and the date. A partial answer is fine, and so is "I looked and it isn't there."
+**For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
-## Tonight, from home
+## The five that would help most
 
-### Start here. Free maps to download
-The Indiana State Library has scanned these. The site turns away automated readers, so I can't fetch them, but a normal browser should open them. Use the download button and pick the largest size. A screenshot is too small to read.
+1. **Your own memory of 1970 to 1999.** The questions are in part 1. This is the thinnest era, and you can fill some of it tonight.
+2. **Old phone books or city directories** at the Angola library, for about 1975, 1985, 1995 and 2005. They would date most plants, shops and resorts.
+3. **The history of the county's schools** by Wilma Harmon, 1976, at the same library. It is the best lead on when the one-room schools closed.
+4. **The 1912 county atlas** by Harvey Morley. It was made while both small railways were running.
+5. **Lake James plat dates** from the County Recorder. It is the big lake with the most dates missing.
 
-**Done, thank you:** 1899 county, about 1936 roads, about 1936 cultural, 1923 Lake James.
+## 1. What you already know
 
-**The 1902 and 1910 maps** only come small, and that is all right. They are read as far as they can be. If you ever visit the Indiana State Library, ask to see two things: the 1902 map's torn corner, which mentions something electric, and any electric line drawn north of Angola.
-
-**Still to find.** Three more 1923 lake surveys like the Lake James one, which draw each cottage.
-
-| Map | Link |
-|---|---|
-| Lake George | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/6015 |
-| Lake Gage | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/5991 |
-| Crooked Lake | https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271 |
-
-**Lake depths:** the site you sent covers 19 lakes but not Lake James or Clear Lake. A state depth map of Clear Lake would fill the gap.
-
-### 1. The Angola newspapers
-**Where:** INSPIRE, the state's free library site for Indiana residents, then its Newspapers.com link. It carries the *Steuben Republican* (1860 to 1964) and the *Angola Herald* (to 1963).
-
-Your updated findings of 23 December answered nearly all of it. They are saved in `steuben-newspaper-findings.md`. What is left:
-
-| Look for | Where | It would settle |
-|---|---|---|
-| Who asked for the first Cedar Lake drain, 1880 to 1889 | Commissioners' ditch records | Who drained the lake |
-| The Shrimplin assessment list and map | County Drainage Board | Whose land was drained, and who paid |
-| Hamilton Lake deeds, 1889 to 1916 | County Recorder | Who bought the lake from the failed company |
-| The refrigerator company's name, 1907 to 1909 | *Steuben Republican*, or the Angola fire insurance maps | The stock sale that failed |
-| Post offices at Page, Gage and Crooked Creek, 1902 and 1903 | *Postal Bulletin* | Whether the mail routes closed them |
-
-**The 1915 Valley Line timetable** at the Indiana Historical Society, collection P 0676, should list every stop. That is the next best single find.
-
-### 2. The 1912 county atlas
-**What:** Harvey Morley, *Atlas of Steuben County*. It was made while both small railways were running.
-**Where:** Ancestry, in "U.S., Indexed County Land Ownership Maps, 1860-1918." Your library may offer Ancestry in the building.
-**Look for:** both railway lines, named lake plats, schools and post offices. All twelve township pages if you can. If not, start with Pleasant, Jamestown, Scott, Millgrove and Otsego.
-
-### 3. Your own boxes
-- Done: Newell Sims, *A Hoosier Village* (1912), the Aton study. Anything you wrote for Aton Revisited would still help.
-- Craig Berndt's book on the Lake James railway, if the library has it. It may map the whole line and the Paltytown grounds. For it Berndt used deed records at the Recorder and air photos at the Surveyor. In 2021 the news story said a second book, on the Valley Line, was nearly done.
-- Photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, and any lake before 1970. A guess at the year helps.
-- Any county plat book from the 1960s to the 1990s. Morley's 1955 history is done. It is free on the Internet Archive.
-
-### 4. What you already know
-Answer in a line or two, with a rough year. I'll record each one as reported, from you, until a document backs it up.
+A line or two and a rough year is enough. I'll record each answer as reported, from you.
 
 1. When did Fremont's outlet mall open, and what was there before?
 2. Which factories opened or closed in your lifetime, and where?
-3. When did the big stores come to the edges of Angola, and what happened to the square?
-4. Which grade schools do you remember closing, and which buildings still stand? Did Scott Center keep its lower grades after the high school closed in 1955?
+3. What happened to the shops on the Angola square after the big stores came? Was there a Kmart or another big store before Meijer?
+4. Which grade schools do you remember closing, and which buildings still stand? Did Scott Center keep its lower grades after 1955?
 5. When did the lakes get sewers, and did building change after that?
-6. Which lakes changed from cottages to year-round houses first?
-7. Which places on the list of 42 do people still call by name, and which are only on maps?
-8. What do local people call places that the maps get wrong or miss?
-9. Which one place shows the change since 1970 best?
+6. Which lakes turned from cottages to year-round houses first?
+7. Do you remember any of these on US 20 or US 27: Wards Cut Rate, the Pines, Morgans, Fifth Wheel Sinclair, Arnolds Shell, or the two stations called Midway? Which side of Angola was each one on?
+8. Which of the 42 places do people still call by name? What do local people call places that the maps miss?
+9. Did people ever call the bank west of Center Lake the old electric or Paltytown line?
+10. Which one place shows the change since 1970 best?
 
-### The best single source on schools
-**What:** Wilma Harmon, compiler, *The History of Steuben County Schools*, privately printed, 1976.
-**Where:** the Carnegie Public Library in Angola had the original in 2002.
-**Look for:** a list of the one-room schools by township, with opening and closing years. The closings matter most. Photographs of the pages would do.
+## 2. Online
 
-### 5. The 1831 survey
-**Where:** glorecords.blm.gov, under Survey Plats and Field Notes. The site would not load for me.
-**Search:** Indiana, 2nd Principal Meridian, Townships 36, 37 and 38 North, Ranges 12, 13, 14 and 15 East.
-**Look for:** the plat image for each one, with its marsh, prairie, trails and lake outlines. Twelve sheets in all. Start with 37 North, 13 East, which is Angola.
+| Look for | Where | It would settle |
+|---|---|---|
+| The first week of January 1917, the Valley Line wreck at Inverness | *Steuben Republican*, through INSPIRE and Newspapers.com | The date. The 1955 history gives both 31 December and 2 January |
+| The refrigerator company's name, 1907 to 1909 | Same paper, or the Angola fire insurance maps | The factory that never ran |
+| The Paltytown sale, 1922 | Same paper | Who bought it |
+| Page, Gage and Crooked Creek post offices, 1902 and 1903 | *Postal Bulletin* | Whether the mail routes closed them |
+| The 1912 atlas, all twelve townships if you can | Ancestry, "U.S., Indexed County Land Ownership Maps, 1860-1918" | Both small railways, lake plats, schools |
+| The 1831 survey plats | glorecords.blm.gov, Indiana, 2nd Principal Meridian, Townships 36 to 38 North, Ranges 12 to 15 East. Start with 37 North, 13 East | Marsh, prairie, trails and lakes before the farms |
+| The first land entry, 1831 or 1832 | Same site, under land patents and tract books | Two old books disagree by a year |
 
-### 6. Post office dates
-Done, thank you.
+**Three more 1923 lake surveys**, if they open for you. They draw each cottage.
+[Lake George](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/6015), [Lake Gage](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/5991) and [Crooked Lake](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271).
 
-## When the offices are open
+## 3. Libraries and your own boxes
 
-### 7. County Recorder
-- Lake James first: the recording date of every plat. Then the first plats on Jimmerson, Long, Big Turkey and Fox. The first ones on Crooked, Clear, Hamilton, Gage and George are found.
-- Then the named parks: Penn Park, Island Park, Forest Park, Russels Point, Oakwood, Circle Park, Fountain Park, Clarks Landing, Ravinia Oaks, Cold Springs, Wildwood, Westview, Meadow Shores Park, Moonlight, Panama and Glen Eden.
-- Subdivisions around Angola since 1945. A printed index of plats with dates would answer all three.
-- Railroad right-of-way deeds: 1872 to 1874 and 1891 to 1893 across the south, and 1903 to 1904 between Angola and Lake James. The last set would prove the electric line's route.
+- **Angola library:** the phone books, Harmon's school history, and Craig Berndt's book on the Lake James railway. Berndt used deeds and air photos, so it may prove the electric line's route. A second book, on the Valley Line, was nearly done in 2021.
+- **Indiana Historical Society, collection P 0676:** the 1908 and 1915 Valley Line timetables. The 1915 one should list every stop.
+- **Your Valley Line map:** the title page of the book it came from, so we can cite it.
+- **Your boxes:** photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, or any lake before 1970. Also any county plat book from the 1960s to the 1990s, and anything you wrote for Aton Revisited.
 
-### 8. County Surveyor
-- The list of regulated drains with the year each was ordered.
-- Who first ditched Cedar Lake, east of Fremont, before the summer of 1889.
-- The George Shrimplin Regulated Drain file, from 1901 on, and any map of Pigeon Creek's lakes before the dredging.
-- Any old plan showing the two small railways.
+## 4. County offices
 
-### 9. Air photos
-**Where:** the Indiana State Archives lists Steuben sets for 1938, 1957, 1964 and 1973. The state geological survey runs an online index with a county menu.
-**Look for:** Clear Lake's west bay, Lake James, Hamilton Lake, the Toll Road and I-69 interchange, and Angola.
+**Recorder**
+- The recording date of each Lake James plat: Spring Point, Lake James Park and its additions, Red Sand Beach and its additions, Pleasant Point, Hickory Point, Eli's Point and Paltytown. Snow Lake Park, too.
+- Crooked Lake after 1888: Cedar Side, Crown Point and Old Point Comfort.
+- Parks with no date yet: Forest Park, Russels Point, Oakwood Place, Clarks Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight and Glen Eden.
+- Subdivisions around Angola since 1945. A printed index of plats with dates would answer all of these at once.
+- Hamilton Lake deeds, 1889 to 1916. They would show who bought the lake from the failed Fort Wayne company.
+- Railroad deeds from 1903 and 1904, between Angola and Lake James.
+- Toll Road deeds, 1954 to 1956. The number of deeds and acres is enough. No names.
 
-### 10. The years after 1970
-This is now the thinnest part of the story.
-- The year the Steuben Lakes Regional Waste District formed, and when each lake was connected.
-- The year each school district formed. The high school closings are done.
-- Opening years for the industrial parks and larger factories.
-- What share of lake homes have an owner outside the county. The county's online property map or the Assessor may show mailing addresses. Send only a count or a share. No names or addresses.
+**Drainage Board and Surveyor**
+- The George Shrimplin Regulated Drain file, from 1901: who was assessed, how much, and any map from before the dredging. A total is enough. No names of current owners.
+- The list of regulated drains, with the year each was ordered.
+
+**Commissioners' records, at the Auditor or Clerk**
+- Who asked for the first Cedar Lake drain. Look from about 1870 to the summer of 1889.
+- Road openings, 1841 to 1869.
+
+**Others**
+- Steuben Lakes Regional Waste District: the year it formed, and when each lake was connected.
+- School districts: the year each one formed.
+- Economic development office: the industrial parks and larger plants, with opening years.
+- Assessor: the share of lake homes with an owner outside the county. Send only a count or a share.
+- Indiana State Archives: air photos for 1938, 1957, 1964 and 1973. Start with Lake James and the Toll Road interchange with I-69.
+
+## 5. Done, thank you
+
+- **Maps:** 1876, 1899, 1902, 1910, both from about 1936, and the 1923 Lake James survey
+- **Books:** *A Hoosier Village* and the 1955 county history
+- **Railways:** the Valley Line's path, and the end of the Lake James cars
+- **Water:** the Pigeon Creek dredging, and the Fort Wayne plan for Hamilton Lake
+- **Lakes:** the first plat on Crooked, Clear, Hamilton, Gage and George, and dates for Cold Springs, Penn Park, Island Park, Panama, Fountain Park and Circle Park
+- **Post offices:** the closing years, and the first rural mail routes
+- **Schools:** the high schools, and when most townships joined their schools
+- **Stores:** Meijer in 1999 and the Walmart Supercenter in 2001. Menards still needs its year
+
+## 6. My jobs, not yours
+
+- Reading the rest of the 1955 history, for 1900 to 1955
+- Checking on the 1960 maps whether the five local roads were cut by the Toll Road
+- Census and farm census figures
+- Placing anything you send on the map
 
 ## Please leave out
+
 - Burial places and mounds. If a source gives a location, tell me only that it exists.
 - Anything about family property and the power line.
 - Names of current private owners.
-
-## What I'm looking for, so you don't have to
-- Census and farm census figures.
-- Reading and placing anything you send on the map.
