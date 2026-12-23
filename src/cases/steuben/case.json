@@ -498,7 +498,7 @@
         "kpc-valley2",
         "fwrailfan"
       ],
-      "note": "Paid for by Herbert E. Bucklen of Elkhart, who made his money from a patent salve and wanted to join the Chicago and Toledo electric lines. Only about nine miles, Elkhart to Bristol, were electric. In this county it ran steam and gas trains, with freight and passengers. The historical society gives his death as 1916, Berndt as 1917. The 1911 date is a lead. No grade stands out on the maps of 1939 to 1942. See valley_route for the path.",
+      "note": "Paid for by Herbert E. Bucklen of Elkhart, who made his money from a patent salve and wanted to join the Chicago and Toledo electric lines. Only about nine miles, Elkhart to Bristol, were electric. In this county it ran steam and gas trains, with freight and passengers. The historical society gives his death as 1916, Berndt as 1917. The 1911 date is a lead. The maps of 1939 to 1942 draw no track, but they do draw its banks. See valley_route for the path.",
       "source": "Indiana Historical Society; Berndt, Craig, quoted in KPC News; KPC News; The Fort Wayne Railfan forum"
     },
     "valley_debt": {
@@ -514,88 +514,924 @@
     },
     "valley_route": {
       "label": "Path of the Valley Line through the county",
-      "value": "through Orland, past Lake Gage to Inverness, along the north side of Crooked Lake, over the north edge of Angola, then straight east through Berlien and North Metz to Ohio",
-      "status": "reported",
-      "date": "as drawn on a later map",
+      "value": "through the south side of Orland, past Lake Gage to Inverness, along the north side of Crooked Lake, over the north edge of Angola, south of Pigeon Lake, then east through Berlien to the Ohio line",
+      "status": "documented",
+      "date": "built by 1915; bed still visible",
       "refs": [
-        "bristol-baier"
+        "usgs-3dep",
+        "usgs1940",
+        "bristol-baier",
+        "ferrier-1223"
       ],
-      "note": "Traced from a small printed map and moved to fit Orland, Inverness and Berlien, so it is approximate. Lengths agree with the fare table, 4.7 miles traced against 5 for Orland to Inverness. The map sets Berlien nearly three miles too far west; the county map of 1939 is used for its place. Draw it see-through.",
-      "source": "Bristol, S",
-      "line": [
-        [
-          -85.18842,
-          41.72048
-        ],
-        [
-          -85.17164,
-          41.73061
-        ],
-        [
-          -85.14889,
-          41.72814
-        ],
-        [
-          -85.1373,
-          41.7265
-        ],
-        [
-          -85.12671,
-          41.72161
-        ],
-        [
-          -85.10656,
-          41.71081
-        ],
-        [
-          -85.09358,
-          41.70061
-        ],
-        [
-          -85.08074,
-          41.69247
-        ],
-        [
-          -85.06635,
-          41.68394
-        ],
-        [
-          -85.04561,
-          41.67908
-        ],
-        [
-          -85.03526,
-          41.67711
-        ],
-        [
-          -85.02462,
-          41.66395
-        ],
-        [
-          -85.00759,
-          41.65222
-        ],
-        [
-          -84.99712,
-          41.64541
-        ],
-        [
-          -84.98286,
-          41.64153
-        ],
-        [
-          -84.96991,
-          41.63841
-        ],
-        [
-          -84.84065,
-          41.63605
-        ],
-        [
-          -84.80741,
-          41.63542
-        ]
+      "note": "About 14 of its 22 miles in the county still show as a bank, a cut, a field mark or a road on the old line. Those stretches are documented. The stretches between them are joined up by eye and are inferred. The railway map of its day names the line and its stops; the ground shows where it ran. This replaces an earlier trace from that small map, which was off by about 600 feet in the middle and by as much as about half a mile. The bed crosses private land.",
+      "source": "US Geological Survey; US Geological Survey; Bristol, S; ferrier-1223",
+      "runs": [
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.19688,
+              41.71406
+            ],
+            [
+              -85.19561,
+              41.71492
+            ],
+            [
+              -85.19281,
+              41.71702
+            ],
+            [
+              -85.18927,
+              41.71892
+            ],
+            [
+              -85.18624,
+              41.72046
+            ],
+            [
+              -85.18447,
+              41.72146
+            ],
+            [
+              -85.18245,
+              41.72254
+            ],
+            [
+              -85.18106,
+              41.72332
+            ],
+            [
+              -85.17992,
+              41.72399
+            ],
+            [
+              -85.17815,
+              41.72499
+            ],
+            [
+              -85.17701,
+              41.72566
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.17701,
+              41.72566
+            ],
+            [
+              -85.17411,
+              41.72698
+            ],
+            [
+              -85.17035,
+              41.72785
+            ],
+            [
+              -85.16537,
+              41.72814
+            ],
+            [
+              -85.16164,
+              41.72781
+            ],
+            [
+              -85.1588,
+              41.72711
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.1588,
+              41.72711
+            ],
+            [
+              -85.15549,
+              41.72547
+            ],
+            [
+              -85.15279,
+              41.72406
+            ],
+            [
+              -85.15107,
+              41.72322
+            ],
+            [
+              -85.14857,
+              41.72191
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.14857,
+              41.72195
+            ],
+            [
+              -85.14587,
+              41.72054
+            ],
+            [
+              -85.14243,
+              41.71886
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.14243,
+              41.71886
+            ],
+            [
+              -85.14144,
+              41.71872
+            ],
+            [
+              -85.13821,
+              41.71865
+            ],
+            [
+              -85.13471,
+              41.719
+            ],
+            [
+              -85.13074,
+              41.71886
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.13074,
+              41.71886
+            ],
+            [
+              -85.12926,
+              41.71828
+            ],
+            [
+              -85.1273,
+              41.71735
+            ],
+            [
+              -85.12484,
+              41.71613
+            ],
+            [
+              -85.12263,
+              41.71513
+            ],
+            [
+              -85.12141,
+              41.71446
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.12141,
+              41.71446
+            ],
+            [
+              -85.11944,
+              41.71371
+            ],
+            [
+              -85.11759,
+              41.71294
+            ],
+            [
+              -85.11649,
+              41.71247
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.11649,
+              41.71247
+            ],
+            [
+              -85.11464,
+              41.71177
+            ],
+            [
+              -85.1128,
+              41.71111
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.1128,
+              41.71111
+            ],
+            [
+              -85.1101,
+              41.70979
+            ],
+            [
+              -85.10767,
+              41.7078
+            ],
+            [
+              -85.10609,
+              41.70637
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.10622,
+              41.70656
+            ],
+            [
+              -85.10433,
+              41.70554
+            ],
+            [
+              -85.10183,
+              41.70456
+            ],
+            [
+              -85.09981,
+              41.70376
+            ],
+            [
+              -85.09625,
+              41.70226
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.09625,
+              41.70226
+            ],
+            [
+              -85.09388,
+              41.70123
+            ],
+            [
+              -85.09198,
+              41.70044
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.09198,
+              41.70044
+            ],
+            [
+              -85.08985,
+              41.69945
+            ],
+            [
+              -85.08796,
+              41.69834
+            ],
+            [
+              -85.08559,
+              41.69695
+            ],
+            [
+              -85.08324,
+              41.69529
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.08325,
+              41.69533
+            ],
+            [
+              -85.08189,
+              41.69433
+            ],
+            [
+              -85.07895,
+              41.69274
+            ],
+            [
+              -85.07504,
+              41.69021
+            ],
+            [
+              -85.07163,
+              41.6881
+            ],
+            [
+              -85.06967,
+              41.68695
+            ],
+            [
+              -85.06746,
+              41.68598
+            ],
+            [
+              -85.06227,
+              41.68492
+            ],
+            [
+              -85.0593,
+              41.68433
+            ],
+            [
+              -85.05782,
+              41.68408
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.05782,
+              41.68408
+            ],
+            [
+              -85.05485,
+              41.68349
+            ],
+            [
+              -85.05285,
+              41.68298
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.05285,
+              41.68298
+            ],
+            [
+              -85.05046,
+              41.68245
+            ],
+            [
+              -85.04795,
+              41.68199
+            ],
+            [
+              -85.04521,
+              41.68131
+            ],
+            [
+              -85.04282,
+              41.68082
+            ],
+            [
+              -85.04091,
+              41.68049
+            ],
+            [
+              -85.039,
+              41.68013
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.039,
+              41.68013
+            ],
+            [
+              -85.03661,
+              41.67958
+            ],
+            [
+              -85.03424,
+              41.67852
+            ],
+            [
+              -85.03237,
+              41.67686
+            ],
+            [
+              -85.02958,
+              41.67384
+            ],
+            [
+              -85.02655,
+              41.67082
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.02679,
+              41.67067
+            ],
+            [
+              -85.02385,
+              41.66738
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.02385,
+              41.66738
+            ],
+            [
+              -85.02162,
+              41.66446
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.02162,
+              41.66446
+            ],
+            [
+              -85.02068,
+              41.66366
+            ],
+            [
+              -85.01982,
+              41.66289
+            ],
+            [
+              -85.01928,
+              41.6625
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.01928,
+              41.6625
+            ],
+            [
+              -85.01623,
+              41.6601
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -85.01623,
+              41.6601
+            ],
+            [
+              -85.01491,
+              41.65882
+            ],
+            [
+              -85.01287,
+              41.65716
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.01287,
+              41.65716
+            ],
+            [
+              -85.00766,
+              41.65226
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -85.00766,
+              41.65226
+            ],
+            [
+              -85.00461,
+              41.64999
+            ],
+            [
+              -84.99918,
+              41.64684
+            ],
+            [
+              -84.99584,
+              41.64624
+            ],
+            [
+              -84.99105,
+              41.64589
+            ],
+            [
+              -84.98675,
+              41.64522
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.98675,
+              41.64522
+            ],
+            [
+              -84.9827,
+              41.64417
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.9827,
+              41.64417
+            ],
+            [
+              -84.9815,
+              41.64386
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.9815,
+              41.64386
+            ],
+            [
+              -84.97762,
+              41.64289
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.97762,
+              41.64289
+            ],
+            [
+              -84.97252,
+              41.64167
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.97252,
+              41.64167
+            ],
+            [
+              -84.97015,
+              41.64114
+            ],
+            [
+              -84.96482,
+              41.63986
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.96482,
+              41.63986
+            ],
+            [
+              -84.95891,
+              41.63826
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.95891,
+              41.63826
+            ],
+            [
+              -84.95496,
+              41.63731
+            ],
+            [
+              -84.95151,
+              41.63641
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.95151,
+              41.63641
+            ],
+            [
+              -84.94904,
+              41.6359
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.94904,
+              41.6359
+            ],
+            [
+              -84.93934,
+              41.63586
+            ],
+            [
+              -84.93561,
+              41.63594
+            ],
+            [
+              -84.92815,
+              41.63605
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.92815,
+              41.63605
+            ],
+            [
+              -84.92268,
+              41.63606
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.92268,
+              41.63606
+            ],
+            [
+              -84.91692,
+              41.63605
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.91692,
+              41.63601
+            ],
+            [
+              -84.90598,
+              41.63619
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.90598,
+              41.63619
+            ],
+            [
+              -84.90001,
+              41.63625
+            ],
+            [
+              -84.89479,
+              41.63632
+            ],
+            [
+              -84.88708,
+              41.63649
+            ],
+            [
+              -84.87763,
+              41.63658
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.87763,
+              41.63658
+            ],
+            [
+              -84.87415,
+              41.63663
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.87415,
+              41.63663
+            ],
+            [
+              -84.86887,
+              41.6367
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.86887,
+              41.6367
+            ],
+            [
+              -84.86266,
+              41.63679
+            ],
+            [
+              -84.85793,
+              41.63694
+            ],
+            [
+              -84.85445,
+              41.63705
+            ],
+            [
+              -84.85146,
+              41.63723
+            ],
+            [
+              -84.84771,
+              41.63785
+            ],
+            [
+              -84.84397,
+              41.63821
+            ],
+            [
+              -84.84148,
+              41.63811
+            ],
+            [
+              -84.83876,
+              41.63783
+            ],
+            [
+              -84.83406,
+              41.63719
+            ],
+            [
+              -84.8301,
+              41.63674
+            ],
+            [
+              -84.826,
+              41.63651
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.826,
+              41.63651
+            ],
+            [
+              -84.8209,
+              41.63748
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.8209,
+              41.63748
+            ],
+            [
+              -84.8194,
+              41.63771
+            ],
+            [
+              -84.81791,
+              41.63781
+            ],
+            [
+              -84.81542,
+              41.63786
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.81542,
+              41.63786
+            ],
+            [
+              -84.81094,
+              41.63803
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "line": [
+            [
+              -84.81094,
+              41.63803
+            ],
+            [
+              -84.8087,
+              41.63807
+            ]
+          ]
+        },
+        {
+          "status": "inferred",
+          "line": [
+            [
+              -84.8087,
+              41.63807
+            ],
+            [
+              -84.80567,
+              41.63814
+            ]
+          ]
+        }
       ]
+    },
+    "valley_bank": {
+      "label": "The Valley Line's bank at Fish Creek",
+      "value": "a straight raised bank crossing the creek and its marshes in the southeast corner of York Township",
+      "status": "documented",
+      "date": "drawn by 1942; still there",
+      "refs": [
+        "usgs1940",
+        "usgs-3dep",
+        "ferrier-1223"
+      ],
+      "note": "Found by Spencer Ferrier on the topographic map and in the elevation data. The Toll Road of 1956 cuts across it. I-69 cuts the same railway northwest of Angola.",
+      "source": "US Geological Survey; US Geological Survey; ferrier-1223"
     },
     "valley_fares": {
       "label": "One-way fares from Elkhart",
@@ -628,7 +1464,7 @@
       "refs": [
         "bristol-baier"
       ],
-      "note": "About a mile and a half to two miles north of Metz, measured from the map, so approximate. The dates are inferred from the line reaching Columbia, Ohio, in 1915. Not on the maps of 1939 to 1942. Whether it had a depot is not found.",
+      "note": "The old bed crosses the Metz road, now State Road 1, a mile and a half north of Metz, so the stop was probably there. The dates are inferred from the line reaching Columbia, Ohio, in 1915. Not on the maps of 1939 to 1942. Whether it had a depot is not found.",
       "source": "Bristol, S"
     },
     "canada_southern": {
@@ -3738,6 +4574,9 @@
     "bristol-baier": {
       "text": "Bristol, S. F., and Wm. H. Baier. n.d. Map of the St. Joseph Valley Railway, with a fare table and a 1909 annual pass owned by Joe Galloway. Printed sheet, publication not yet known. Scan sent by Spencer Ferrier, 23 December 2026."
     },
+    "usgs-3dep": {
+      "text": "US Geological Survey. 3D Elevation Program, bare-earth elevation service. https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer. Read 23 December 2026 at 2 meters. Spencer Ferrier found the bank first, in the same data."
+    },
     "gnis": {
       "text": "US Geological Survey. Geographic Names Information System, Domestic Names, Indiana. https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_IN_Text.zip. Gives the official name and point for each place. It does not say when a place began."
     },
@@ -5992,7 +6831,7 @@
       "fact": "valley_debt",
       "lead": false,
       "chapter": "D",
-      "text": "The Valley Line owes $1,286,318 and owns $1,994. Its trains stop this year. Twenty years later the county maps no longer draw it.",
+      "text": "The Valley Line owes $1,286,318 and owns $1,994. Its trains stop this year. Twenty years later the county maps draw no track, only the banks it left.",
       "refs": [
         "kpc-valley2",
         "usgs1940"
@@ -6366,6 +7205,22 @@
       "lead": false,
       "chapter": "G",
       "text": "A 765 kV power line is planned from near Fort Wayne to the Michigan line. No route is chosen, and the county commissioners ask for a pause."
+    },
+    {
+      "year": 2026,
+      "scale": "county",
+      "place": "Orland to Ohio",
+      "title": "The railway still in the ground",
+      "status": "documented",
+      "fact": "valley_route",
+      "lead": false,
+      "chapter": "G",
+      "text": "A century after the last train, the Valley Line still shows in the shape of the ground, as low banks and cuts from Orland to Ohio. The Toll Road and I-69 slice across it. The newer lines run over the one that failed.",
+      "refs": [
+        "usgs-3dep",
+        "usgs1940",
+        "ferrier-1223"
+      ]
     }
   ],
   "moments_note": "Each moment is a scene. chapter is the era key. text is draft wording for Spencer. when is given if the year is not exact and must show on the page. The three unsourced leads of the first list are settled: the Wabash and Erie Canal and the Michigan railroad are kept as sourced region scenes, and the Erie Canal is folded into the Butler family's 1838 journey in the profile.",
@@ -7051,7 +7906,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 64. No moment is marked as a lead.",
+    "Moments went from 19 to 65. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back."

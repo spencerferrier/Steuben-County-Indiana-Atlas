@@ -43,6 +43,8 @@ Along the track that did get built, an 1880 artist draws Pleasant Lake with a fl
 
 The county peaks at 15,219 people in 1900 and then shrinks for twenty years. Eleven of the twelve townships lose people. Only Pleasant, which holds Angola, grows. In the same years electric cars run down Maumee Street and out to Lake James, 45,492 riders in 1913. Herbert Bucklen, who made his fortune selling a salve, spends it on a railway meant to join Chicago and Toledo. His Valley Line reaches Orland and Angola in 1907 and Columbia, just over the Ohio line, in 1915. It gets no farther. In early 1918 it owes $1,286,318 and owns $1,994. Both small lines stop that year. For a few years before that, downtown Angola has two railways at its circle, the Valley Line on Wayne Street and the electric cars on Maumee, and a stop called North Metz stands a mile and a half or more north of Metz.
 
+Its bed is still in the ground. The county maps of 1939 to 1942 draw its banks without a track, and today's elevation data shows about 14 of its 22 miles in the county.
+
 It is the second railroad to fail here. The first was graded across the south in 1873 and never finished. Both were meant to cross the county on the way to somewhere bigger.
 
 Even crossroads places have a high school of their own. From 1922 to 1955 the state athletic list shows eight in the county: Angola, Fremont, Orland, Pleasant Lake, Metz, Flint, Salem Center and Scott Center. One-room schools are still open late in this era. Collins School in Jamestown Township closes in 1943.
@@ -106,7 +108,7 @@ Charts under the slider: factory jobs and clothing stores (1986 to 2023), people
 | 1. 1821 to 1840 | Survey grid layer, terrain, lakes, treaty text | Ground, water, grid, first entries by section where the books give one | The surveyors' own 1831 plats, with trails, prairie edges and marsh |
 | 2. 1841 to 1869 | None. No county map between 1831 and 1880 is in hand | Settlements, mills, post offices as points | Roads, fields, buildings. Draw them pale or not at all |
 | 3. 1870 to 1899 | **1880 atlas, now in hand.** County map, 12 township maps at 2 inches to the mile, 13 town and village plans | Roads, owners, houses, schools, churches, mills, lakes, ditches, both railroads | The Wabash and Ashley, which came later |
-| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. The exact electric line route. The Valley Line route is approximate. The far north strip is blank |
+| 4. 1900 to 1944 | Eight sheets published 1939 to 1942 | Every road, building symbol, school, cottage row, rail line and marsh | 1900 to 1938. The exact electric line route. The Valley Line route is now set from its own bed, seen on about 14 of 22 miles. The far north strip is blank |
 | 5. 1945 to 1969 | Eight sheets dated 1959 to 1961 | The same, twenty years on | A strip north of Angola East |
 | 6. 1970 to 1999 | 1981 printings for the I-69 corridor only | The corridor, abandoned track, township counts | A county map or air photos. House and plat dates |
 | 7. 2000 to today | Today's layers and terrain | Today's woods, water, drains, structures | House and plat dates, warehouse and store opening dates |
@@ -329,7 +331,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 - Any map of drains before 1940.
 - What lowered Cedar Lake, east of Fremont, between 1880 and 1939.
 - Copies of the 1831 survey plats, if the office holds them.
-- The exact route of the electric line, if drawn on any old road plan, and any plan that improves the Valley Line route.
+- The exact route of the electric line, if drawn on any old road plan. The Valley Line is settled. Spencer found its bank at Fish Creek, and the federal elevation data shows the rest. The same data may show the electric line, the railroad graded in 1873 and the tracks lifted in 1973 and 1985.
 
 ### From Spencer
 - The older Angola community study, photographs and postcards, especially Paltytown, Fox Lake, Pleasant Lake and the 1950s lakes.

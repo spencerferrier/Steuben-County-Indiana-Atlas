@@ -25,7 +25,7 @@ The Indiana State Library has scanned these. The site turns away automated reade
 | Search for | Years | It would settle |
 |---|---|---|
 | Paltytown, "Lake James" electric cars | 1903 to 1905, 1918 | The route, stops and last day |
-| "St. Joseph Valley" railway, Berlien, Inverness, Ellis | 1905 to 1918 | The route through the county and where it stopped |
+| "St. Joseph Valley" railway, Berlien, Inverness, Ellis | 1905 to 1918 | Where it stopped. The route is done |
 | "rural free delivery," "post office discontinued" | 1899 to 1908 | Whether mail routes closed seven village post offices |
 | "Cedar Lake" with ditch, drain or lowered | 1880 to 1939 | Why the lake became marsh |
 | "Toll Road" with farm, right of way or appraisers | 1953 to 1956 | Whose ground it took, in general terms |
