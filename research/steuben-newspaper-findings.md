@@ -1,6 +1,6 @@
 # Steuben County: findings on the newspaper questions
 
-Updated 23 December 2026, with sections 12 and 13 and the school and post office answers received 24 December. Replaces the earlier version of this note. Labels match the case file: documented, reported, inferred, not found.
+Updated 23 December 2026, with the timetable, postal guide and school directory answers received 24 December. Replaces the earlier version of this note. Labels match the case file: documented, reported, inferred, not found.
 
 ## Limits
 
@@ -20,9 +20,11 @@ Updated 23 December 2026, with sections 12 and 13 and the school and post office
 | Refrigerator factory | Scale and outcome found. Company name not found |
 | Pleasant Lake ice | Buyer found: Moran of Fort Wayne. Quantity not found |
 | Toll Road land | Route found on a 1955 surveyor's map: five townships |
-| Hudson and Ashley schools | Ashley opened 1892, high school to about 1967. Hudson's town school 1870s to the 1960s. Exact last years not found |
+| Hudson and Ashley schools | Ashley 1892 to 1997, high school to about 1967. Hudson's town school 1870s to between 1955-56 and 1969, exact year not found |
+| Clear Lake post office closing | 1903. The 1906 in the 1955 history is an error |
+| Metz post office | Open until 1957, then a rural station to 1959. The 1943 date is wrong |
 | Clear Lake and second Steubenville post offices | Reopened April 1890; opened September 1893 |
-| Last passenger trains | Jackson line 17 July 1943. Wabash: regular trains 1933, mixed train to 1960 |
+| Last passenger trains | Jackson line 17 July 1943, confirmed in print that week. Wabash: mixed train proven for 1944 and 1951, gone by May 1961 |
 | Lakeside Park | Land sold by the state about 1853. Nine summer homes by 1955. Plat date not found |
 
 ## 1. Cedar Lake
@@ -84,10 +86,13 @@ Closed. Reported (Jim Forte list): Oufa and Turkeycreek 1900; Gage 1902; Clear L
 - Crooked Creek and Salem Center closed two days before the first Ashley and Ray rural routes began on 2 November 1903. Strong sign that rural delivery replaced them. Inferred.
 - Not found: a closing date for Page.
 - Clear Lake: first office 23 May 1870 (Abraham Bloomer), which became Ray in 1872. Second office: Jay Bisbee appointed 12 April 1890. Then Tompkins 1891, Waltz 1893, Springer 1896, Nichols August 1902, Clark November 1902. Reported (p. 336, checked on the page scan).
-- Clear Lake conflict: that page prints the closing as 31 October 1906, mail to Ray. Forte says 1903. Two other county offices closed on 31 October 1903, so 1906 may be a misprint. Not settled.
-- Second Steubenville: Sumner Kemp appointed 19 September 1893. Later postmasters run to S. U. Eugene Baird, 8 October 1924, then mail to Ashley. Forte gives the close as 1932. The town was platted in 1873, so it went twenty years without its own office. First Steubenville: from Seth W. Murray, 15 May 1839; last postmaster appointed 11 May 1849. Reported (p. 336, checked on the page scan).
+- Clear Lake closing, settled as 1903. The 1955 history prints 31 October 1906, mail to Ray. But the Official Register of the United States lists Clearlake, Steuben, on 1 July 1903 (B. V. Springer) and no longer lists it on 1 July 1905. Both pages checked. With Forte's 1903 and two other county offices closing on 31 October 1903, the date is almost certainly 31 October 1903. Year documented, day inferred.
+- The 1905 register also lacks Crooked Creek and Ellis, which the 1903 closings predict.
+- Second Steubenville: Sumner Kemp appointed 19 September 1893. Later postmasters run to S. U. Eugene Baird, 8 October 1924, then mail to Ashley. Forte gives the close as 1932. The July 1939 postal guide no longer lists it (page checked), so it closed between October 1924 and July 1939, and nothing contradicts 1932. The town was platted in 1873, so it went twenty years without its own office. First Steubenville: from Seth W. Murray, 15 May 1839; last postmaster appointed 11 May 1849. Reported (p. 336, checked on the page scan).
 - These are appointment dates of first postmasters. The doors may have opened a little later.
-- Conflicts to check: Metz (Forte: closed 1934, reopened 1943-44; case file: closed 1943). Ray (Forte: 1960; Duguid: contract office closing 1 September 1987).
+- Conflict to check: Ray (Forte: 1960; Duguid: contract office closing 1 September 1987).
+- Metz, settled: the post office was open well after 1943. It is in the July 1939 and July 1953 US postal guides, new postmasters were appointed 3 February 1944 and 16 January 1948, and the 1955 history calls it a fourth class office under Weir Williams. Documented. Forte then lists a Metz rural station, 1957 to 1959, and Wikipedia gives 1959 as the end. So: full office to about 1957, rural station to 1959. Reported.
+- Forte's own Metz lines (1849 to 1934; 1943 to 1944) cannot be right as closings, since the 1939 and 1953 guides list the office. They may be the source of the 1943 date in the Metz file.
 
 ## 6. The refrigerator factory
 
@@ -155,8 +160,8 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 - 1883: brick building, northeast part.
 - 12 July 1894: town agreed to buy eight lots in Brugh's addition for $600. The six-room, two-story brick school followed in the west part. First commencement 12 June 1896.
 - High school: three-year in 1912-13, later four-year. Ended about 1920 for lack of tax money (1955 history; Reflector) or about 1922 (a family memoir: a Hudson pupil spent his senior year at Ashley and graduated in 1923). The case file has 1915 to 1922. The 1912-13 account shows high school work earlier than that.
-- 1954: still open, grades 1 to 6, two teachers (Salem Township history).
-- Closed between 1954 and July 1969, when the Reflector said it had been a grade school "until recent years." Children were then bused to Prairie Heights or Angola. Most likely about 1964 to 1966, when Prairie Heights was organized and its new high school building dedicated (13 February 1966). Inferred. Exact year not found.
+- 1953-54 and 1955-56: still open, grades 1 to 6, two teachers. 53 pupils in 1955-56 (Indiana School Directory). Documented. Last teachers named: Cleota Pfingstag, grades 4 to 6, and Dolores Christoffel, grades 1 to 3.
+- Closed between 1956 and July 1969, when the Reflector said it had been a grade school "until recent years." Children were then bused to Prairie Heights or Angola. Most likely about 1964 to 1966, when Prairie Heights was organized and its new high school building dedicated (13 February 1966). Inferred. Exact year not found.
 
 ### Ashley town school
 
@@ -165,8 +170,9 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 - Useful for the page: this ties the loss of the railroad shops directly to the loss of the town's school.
 - Commencement program survives for 25 April 1918. Fall 1963: Ashley High School won the state cross-country title. 1964: basketball sectional.
 - 1962: voters approved a northwest DeKalb district that took in the Steuben side of Ashley. 1 July 1964: merged into DeKalb Central.
-- High school ended when DeKalb High School was built, 1967. A graduate of 1965 is on record. Last class 1966 or 1967. Inferred.
-- Elementary: used after that by DeKalb Central, still open in October 1989 and named in the news in November 1990. Country Meadow Elementary, south of town, serves Ashley now. The year of the change was not found. DeKalb Central's office at Waterloo would know.
+- High school: DeKalb High School was dedicated 5 November 1967, and the district named a principal for "the Ashley schools" for 1965-66. A graduate of 1965 is on record. Last class most likely spring 1967. Inferred.
+- Elementary, settled: last school year 1996-97, with 178 pupils. The federal school list marks Ashley Elementary closed in 1997-98 and Country Meadow Elementary new that same year, with 348 pupils and the same phone number. Documented (NCES Common Core of Data).
+- So Ashley had a school in town for 105 years, 1892 to 1997.
 
 ## 11. What A Hoosier Village adds (Sims, 1912)
 
@@ -184,18 +190,25 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 | Stop | Line | Last passenger service |
 |---|---|---|
 | Fremont, Angola, Pleasant Lake (also Ray, Steubenville) | Fort Wayne to Jackson | 17 July 1943 |
-| Hamilton, Ashley-Hudson, Helmer | Wabash, Montpelier to Gary | Regular trains 1 April 1933; mixed train to 1960 |
+| Hamilton, Ashley-Hudson, Helmer | Wabash, Montpelier to Gary | Regular trains 1 April 1933; mixed train to about 1960 |
 
-- 17 July 1943 is from the Fremont chapter of the 1955 history, p. 87, checked on the page scan. It says the last passenger train to travel the road, so it is applied here to the other stops on the line. Reported for Fremont, inferred for the rest. A railfan timeline agrees with "early 1940's."
+- 17 July 1943, now documented for the whole line. The St. Joe News (DeKalb County), 15 July 1943, says trains 48 and 49, the last New York Central passenger trains between Fort Wayne and Hillsdale, would make their last trips Saturday, 17 July, with freight continuing. Angola, Pleasant Lake, Fremont, Ray and Steubenville are all between those two cities. Checked on the page scan. The 1955 history, p. 87, gives the same date.
+- The 1945 Official Guide of the Railways names all five stations in its Jackson to Fort Wayne table, marked passenger service discontinued. The 1951 guide says freight service only.
+- The paper had reported in late 1942 that the commission had agreed to end the trains, and it objected, because wartime passengers needed them. Good quote-free detail for the page.
 - Before that: six trains a day as late as 1927. On 25 September 1932 two were cut, leaving one each way (Duguid).
-- Wabash: the 1 April 1933 date is from a Fort Wayne Railfan forum post seen only as a search excerpt. A mixed train, the Gary Local, carried passengers with freight afterward. The 1960 end is from chicagorailfan.com. Both reported, by hobby sources. Check a Wabash timetable or the state Public Service Commission before printing.
-- Helmer conflict: the 1955 history, p. 74, says service there ended about 1928. Trains may have stopped calling there before the rest.
+- Wabash: the 1 April 1933 date is from a Fort Wayne Railfan forum post seen only as a search excerpt. A mixed train, the Gary Local, carried passengers with freight afterward. The 1960 end is from chicagorailfan.com. Both reported, by hobby sources.
+- Mixed train proven by timetables. Official Guide of the Railways, table dated 29 October 1944: trains 51 and 52, mixed, daily except Sunday, Gary to Montpelier. Eastbound at Helmer 10:43 a.m., Ashley-Hudson 10:56, Hamilton 11:16. Table dated 30 September 1951: the same train, cut to three days a week each way. Documented, both pages checked.
+- The Wabash public timetable of 21 May 1961 has no Gary to Montpelier train, though it lists other mixed trains. So service ended between September 1951 and May 1961, which fits 1960. Year still reported.
+- 1933 is consistent with the 1944 table, which shows no regular passenger train, but has no direct proof.
+- Helmer conflict, settled: the 1955 history, p. 74, says service ended about 1928. The 1944 and 1951 tables both show a train stopping there. It may mean the regular trains.
 - Hudson and Ashley shared one station, Ashley-Hudson.
 - Later excursion trains are not regular service.
 
 ## 13. Lakeside Park
 
-- On Big Turkey Lake, Salem Township, at the county's west edge: 41°35'30"N 85°11'21"W (GNIS 451893).
+- On Big Turkey Lake, at the county line: 41°35'30"N 85°11'21"W (GNIS 451893). Spencer places the point just inside LaGrange County. Other signs agree: real estate listings put a "Lakeside Add, Big Turkey Lake" in the LaGrange ZIP code 46761, and the 1955 Salem Township map (p. 451) marks Wildwood and Dennison's addition but no Lakeside Park. The 1955 history still counts the land among Steuben's swamp tracts.
+- **Second candidate:** Steuben County's 2025 land order names a Lakeside Park on Lake James in Pleasant Township. The parts of that order that were read list no Lakeside Park in Salem Township; the full file is long and was not read to the end.
+- Best next step: ask the LaGrange County Recorder for the Lakeside Park or Lakeside Addition plat, Milford Township.
 - The land was state swamp land. Indiana sold it, 3.15 acres, to George W. McConnell for $3.94. The state got its swamp patent 1 November 1852 and issued most of the county's onward patents in October 1853. So about 1853. Reported (1955 history, p. 312, checked on the page scan); the year for this tract is inferred.
 - By 1955: nine summer homes, assessed at $5,080 for the land alone. Reported (same page).
 - The first cottage on Big Turkey Lake was about 1898, at Weber's Landing (1955 history, pp. 69 to 70). So the cottages at Lakeside Park most likely came between 1898 and 1955. Inferred.
@@ -209,9 +222,9 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 2. County Recorder: Hamilton Lake deeds 1889 to 1916, and Toll Road deeds 1954 to 1956.
 3. Commissioners' ditch records, 1880 to 1889, for Cedar Lake.
 4. Steuben Republican, 1907 to 1909, for the refrigerator company, and 1922 for Paltytown.
-5. Postal Bulletin, 1903, for Page, and for whether Clear Lake closed in 1903 or 1906.
-6. DeKalb Central and Prairie Heights school offices: last year of Ashley Elementary and of Hudson's grade school.
-7. County Recorder: the Lakeside Park plat.
+5. Postal Bulletin (uspostalbulletins.com, searchable, did not load on 23 December 2026): Page, 1903; Steubenville, 1932; Metz, 1957 and 1959.
+6. Prairie Heights school office: last year of Hudson's grade school. Indiana school directories after 1955-56 would also show it.
+7. LaGrange County Recorder first, then Steuben: the Lakeside Park plat.
 8. Public Service Commission of Indiana, 1933 and 1960, for the Wabash trains.
 
 ## Sources
@@ -228,6 +241,19 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 - Ashley commencement program, 1918: https://archive.org/details/willennar-2013.07.14.B7.093
 - Hudson town history, The Reflector, 1969: http://ingenweb.org/insteuben/Township/hudsonreflector.html
 - Passenger service end dates: chicagorailfan.com
+- St. Joe News, 1942 to 1944 (15 July 1943): https://archive.org/details/stjoenews194201000unse
+- Official Guide of the Railways, 1945: https://archive.org/details/the-official-guide-of-the-railways-1945-images
+- Official Guide of the Railways, 1951-52: https://archive.org/details/the-official-guide-of-the-railways-images
+- Wabash timetable, 21 May 1961: https://archive.org/details/willennar-2013.07.14.B4.226
+- Official Register of the United States, 1903, vol. 2: https://archive.org/details/officialregister02unit
+- Official Register of the United States, 1905, vol. 2: https://archive.org/details/officialregister52unit
+- US Official Postal Guide, July 1939: https://archive.org/details/unitedstatesoffi1939unse
+- US Official Postal Guide, July 1953: https://archive.org/details/in.ernet.dli.2015.226080
+- Indiana School Directory, 1955-56: https://archive.org/details/indianaschdir195556
+- NCES school records, through the Urban Institute: https://educationdata.urban.org/api/v1/schools/ccd/directory/1997/?ncessch=180159000219
+- DeKalb High School dedication, 1967: https://archive.org/details/willennar-2013.07.14.B7.133
+- Steuben County 2025 Land Order: https://www.in.gov/dlgf/files/2026-reports/Steuben-County-2025-Land-Order.pdf
+- Metz: https://en.wikipedia.org/wiki/Metz,_Indiana
 - Electric Railways of Indiana, vol. 3: https://archive.org/details/electricrailways00cent_2
 - Fort Wayne Sentinel, 18 July 1889: https://archive.org/details/fort-wayne-sentinel-1889-07-18
 - Fort Wayne Sentinel, 17 April 1890: https://archive.org/details/fort-wayne-sentinel-1890-04-17

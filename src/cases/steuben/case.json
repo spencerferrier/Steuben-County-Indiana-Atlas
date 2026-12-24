@@ -2676,7 +2676,7 @@
         "morley1955",
         "ferrier-news10"
       ],
-      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. Oufa has not been placed on the map. Clear Lake, Nevada Mills and York had earlier breaks in service. The 1920 history says rural delivery replaced \"scores of small offices,\" which supports the cause. The postmaster list in the 1955 history gives the day for eight of them. See post_office_dates. Page has no closing date there, and Clear Lake is printed as 31 October 1906, against 1903 in the postal list.",
+      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. Oufa has not been placed on the map. Clear Lake, Nevada Mills and York had earlier breaks in service. The 1920 history says rural delivery replaced \"scores of small offices,\" which supports the cause. The postmaster list in the 1955 history gives the day for eight of them. See post_office_dates. Page has no closing date there, and Clear Lake is printed there as 31 October 1906, which is a mistake for 1903.",
       "source": "Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia"
     },
     "cedar_lake_change": {
@@ -3855,26 +3855,32 @@
     "last_trains_jackson": {
       "label": "The last passenger train, Fort Wayne to Jackson",
       "value": "17 July 1943",
-      "status": "reported",
+      "status": "documented",
       "date": "1943",
       "refs": [
+        "stjoe1943",
         "morley1955",
         "ferrier-news10",
-        "duguid"
+        "duguid",
+        "orguide1945",
+        "orguide1951"
       ],
-      "note": "The Fremont chapter of the 1955 history, 87, says the last passenger train to travel this road ran that day. Reported for Fremont, and inferred for Angola, Pleasant Lake and Ray on the same line. The town once had six passenger trains a day. Later excursion trains are not counted.",
+      "note": "The St. Joe News of 15 July 1943 says trains 48 and 49 were the last New York Central passenger trains between Fort Wayne and Hillsdale, that their last trips would be on Saturday, 17 July, and that freight would go on. Angola, Pleasant Lake, Fremont and Ray stand between those two cities. The Fremont chapter of the 1955 history, 87, gives the same day. The 1945 railway guide marks passenger service on the line as ended. The town once had six passenger trains a day. Later excursion trains are not counted.",
       "source": "Morley, Harvey W., ed; Ferrier, Spencer; Duguid, Lee"
     },
     "last_trains_wabash": {
       "label": "Passenger trains end on the Wabash",
-      "value": "regular trains to 1 April 1933, then a mixed freight and passenger train to 1960",
-      "status": "reported",
-      "date": "1933 to 1960",
+      "value": "a mixed freight and passenger train still ran in 1951; none by May 1961",
+      "status": "documented",
+      "date": "1951 to 1961",
       "refs": [
+        "orguide1945",
+        "orguide1951",
+        "wabash1961",
         "ferrier-news10",
         "morley1955"
       ],
-      "note": "Both dates come from railroad hobby sources, one of them seen only as a search excerpt, so check a timetable before printing. The 1955 history, 74, says service at Helmer ended about 1928. Hudson and Ashley shared one station.",
+      "note": "The railway guides list one mixed train between Gary and Montpelier, daily except Sunday in 1944 and three days a week each way in September 1951. It stopped at Helmer, Ashley-Hudson and Hamilton. The Wabash timetable of 21 May 1961 no longer has it. Hobby sources give 1 April 1933 for the last regular passenger train and 1960 for the last mixed train. Those two years are reported. Hudson and Ashley shared one station.",
       "source": "Ferrier, Spencer; Morley, Harvey W., ed"
     },
     "ashley_school_sold": {
@@ -3897,9 +3903,10 @@
       "refs": [
         "morley1955",
         "ashleyhudson",
-        "ferrier-news10"
+        "ferrier-news10",
+        "schooldir1955"
       ],
-      "note": "The high school was a three-year school in 1912-13. It ended about 1920 for want of tax money by the 1955 history, 93, and about 1922 by a family memoir, which fits the athletic list. The grade school had grades 1 to 6 and two teachers in 1954. A 1969 town history says it closed in recent years. The likely years are 1964 to 1966, which is inferred.",
+      "note": "The high school was a three-year school in 1912-13. It ended about 1920 for want of tax money by the 1955 history, 93, and about 1922 by a family memoir, which fits the athletic list. The grade school had grades 1 to 6 and two teachers in 1954, and 53 pupils in 1955-56 by the state school directory. A 1969 town history says it closed in recent years. The likely years are 1964 to 1966, which is inferred.",
       "source": "Morley, Harvey W., ed; Life in Ashley-Hudson; Ferrier, Spencer"
     },
     "orland_incorporated": {
@@ -3986,6 +3993,34 @@
       ],
       "note": "The 1920 history calls it the only hospital in the county. When it closed is not found.",
       "source": "History of Northeast Indiana; Wikipedia"
+    },
+    "ashley_elementary": {
+      "label": "Ashley loses its town school",
+      "value": "last school year 1996-97, with 178 pupils",
+      "status": "documented",
+      "date": "1997",
+      "refs": [
+        "nces-ccd",
+        "ferrier-news10",
+        "dekalb1987"
+      ],
+      "note": "Spencer read this in the federal school list. It marks Ashley Elementary closed in 1997-98 and Country Meadow Elementary new that year, with 348 pupils and the same phone number. Ashley had a school in town for 105 years, from 1892. The high school ended with the new DeKalb High School, which was dedicated on 5 November 1967.",
+      "source": "National Center for Education Statistics; Ferrier, Spencer; DeKalb County, 1837-1987: Topical History"
+    },
+    "metz_post_office": {
+      "label": "Post office at Metz",
+      "value": "post office from 1849 to about 1957, then a rural station to 1959",
+      "status": "reported",
+      "date": "1849 to 1959",
+      "refs": [
+        "forte",
+        "postal1939",
+        "postal1953",
+        "morley1955",
+        "ferrier-news10"
+      ],
+      "note": "Metz is listed in the postal guides of July 1939 and July 1953, and postmasters were named in 1944 and 1948, so the office was open through the years the postal history list leaves blank.",
+      "source": "Forte, Jim; US Post Office Department; US Post Office Department; Morley, Harvey W., ed; Ferrier, Spencer"
     }
   },
   "series": {
@@ -7293,6 +7328,42 @@
     },
     "census2010-table9": {
       "text": "US Bureau of the Census. 2012. 2010 Census of Population and Housing, CPH-2-16, Indiana, table 9, population and housing units, 1990 to 2010."
+    },
+    "stjoe1943": {
+      "text": "St. Joe News (St. Joe, IN). 1943. News item on the last New York Central passenger trains between Fort Wayne and Hillsdale, 15 July. https://archive.org/details/stjoenews194201000unse"
+    },
+    "orguide1945": {
+      "text": "Official Guide of the Railways. 1945. New York: National Railway Publication Co. https://archive.org/details/the-official-guide-of-the-railways-1945-images"
+    },
+    "orguide1951": {
+      "text": "Official Guide of the Railways. 1951-52. New York: National Railway Publication Co. https://archive.org/details/the-official-guide-of-the-railways-images"
+    },
+    "wabash1961": {
+      "text": "Wabash Railroad. 1961. Time Table, 21 May. https://archive.org/details/willennar-2013.07.14.B4.226"
+    },
+    "register1903": {
+      "text": "US Department of Commerce and Labor. 1903. Official Register of the United States, vol. 2. https://archive.org/details/officialregister02unit"
+    },
+    "register1905": {
+      "text": "US Department of Commerce and Labor. 1905. Official Register of the United States, vol. 2. https://archive.org/details/officialregister52unit"
+    },
+    "postal1939": {
+      "text": "US Post Office Department. 1939. United States Official Postal Guide, July. https://archive.org/details/unitedstatesoffi1939unse"
+    },
+    "postal1953": {
+      "text": "US Post Office Department. 1953. United States Official Postal Guide, July. https://archive.org/details/in.ernet.dli.2015.226080"
+    },
+    "schooldir1955": {
+      "text": "Indiana Department of Public Instruction. 1955-56. Indiana School Directory. https://archive.org/details/indianaschdir195556"
+    },
+    "dekalbhs1967": {
+      "text": "DeKalb Central United School District. 1967. DeKalb High School dedicatory program, 5 November. https://archive.org/details/willennar-2013.07.14.B7.133"
+    },
+    "nces-ccd": {
+      "text": "National Center for Education Statistics. Common Core of Data, school directory, 1996-97 and 1997-98. https://nces.ed.gov/ccd/"
+    },
+    "landorder2025": {
+      "text": "Steuben County, Indiana. 2025. Land Order. https://www.in.gov/dlgf/files/2026-reports/Steuben-County-2025-Land-Order.pdf"
     }
   },
   "communities": [
@@ -7664,8 +7735,12 @@
           "rows of cottages along the lake, about this year"
         ],
         [
+          1951,
+          "a mixed train still takes passengers, three days a week"
+        ],
+        [
           1960,
-          "last mixed train that took passengers"
+          "last mixed train that took passengers, about this year"
         ]
       ],
       "refs": [
@@ -7680,7 +7755,8 @@
         "morley1955",
         "sentinel1900",
         "ferrier-news10",
-        "wiki-hamilton"
+        "wiki-hamilton",
+        "orguide1951"
       ],
       "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled. One post office list has Enterprise from 1837 and Hamilton from 1844.",
       "kind": "town",
@@ -7800,6 +7876,10 @@
           "high school closed"
         ],
         [
+          1957,
+          "post office becomes a rural station, about this year"
+        ],
+        [
           1959,
           "elementary school closed"
         ],
@@ -7816,7 +7896,8 @@
         "morley1955",
         "ferrier-news10",
         "forte",
-        "interstate1885"
+        "interstate1885",
+        "postal1953"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -7826,7 +7907,7 @@
       ],
       "gnis": 439053,
       "township": "York",
-      "note": "The 1955 history dates the joined school to 1915, not 1919. The post office ran from 1849 to 1959. Spencer confirmed the closing on 24 December 2026 from Jim Forte's postal history list, which gives it in three parts: 1849 to 1934, 1943 to 1944, and a rural station from 1957 to 1959. The 1955 history names postmasters in 1920, 1944 and 1948, so it was open for at least some of the years between those parts. The Metz Interactive still says 1943."
+      "note": "The 1955 history dates the joined school to 1915, not 1919. The post office ran from 1849 to 1959. Spencer confirmed the closing on 24 December 2026 from Jim Forte's postal history list, which gives it in three parts: 1849 to 1934, 1943 to 1944, and a rural station from 1957 to 1959. The 1955 history names postmasters in 1920, 1944 and 1948, so it was open for at least some of the years between those parts. The Metz Interactive still says 1943. The postal guides of 1939 and 1953 both list Metz, so the office did not close in 1934 or 1943."
     },
     {
       "id": "clear_lake",
@@ -7882,7 +7963,7 @@
         ],
         [
           1903,
-          "post office closed, or in 1906 by another list"
+          "post office closed, probably 31 October"
         ],
         [
           1932,
@@ -7905,7 +7986,9 @@
         "cult1936",
         "nei1920",
         "morley1955",
-        "ferrier-news10"
+        "ferrier-news10",
+        "register1903",
+        "register1905"
       ],
       "kind": "town",
       "group": "Towns",
@@ -7915,7 +7998,7 @@
       ],
       "gnis": 432626,
       "township": "Clear Lake",
-      "note": "Incorporation is 1 February 1932 in the 1982 booklet and 1933 on Wikipedia. The first post office became Ray in 1872. The second opened 12 April 1890. Its closing is 1903 in the postal list and 31 October 1906 in the 1955 history, which may be a misprint."
+      "note": "Incorporation is 1 February 1932 in the 1982 booklet and 1933 on Wikipedia. The first post office became Ray in 1872. The second opened 12 April 1890. It closed in 1903. The federal register lists it on 1 July 1903 and no longer on 1 July 1905, so the 31 October 1906 printed in the 1955 history is almost certainly a mistake for 1903."
     },
     {
       "id": "hudson",
@@ -7982,12 +8065,20 @@
           "regular passenger trains end"
         ],
         [
+          1951,
+          "a mixed train still takes passengers, three days a week"
+        ],
+        [
           1954,
-          "grade school still open, with two teachers"
+          "grade school has two teachers"
+        ],
+        [
+          1955,
+          "grade school still open, with 53 pupils"
         ],
         [
           1960,
-          "last mixed train that took passengers"
+          "last mixed train that took passengers, about this year"
         ],
         [
           1969,
@@ -8003,7 +8094,9 @@
         "atlas1876",
         "ferrier-news10",
         "morley1955",
-        "ashleyhudson"
+        "ashleyhudson",
+        "orguide1951",
+        "schooldir1955"
       ],
       "earlier_names": [
         "North Benton",
@@ -8044,8 +8137,12 @@
           "regular passenger trains end"
         ],
         [
+          1951,
+          "a mixed train still takes passengers, three days a week"
+        ],
+        [
           1960,
-          "last mixed train that took passengers"
+          "last mixed train that took passengers, about this year"
         ],
         [
           1964,
@@ -8061,7 +8158,11 @@
         ],
         [
           1989,
-          "elementary school still open"
+          "elementary school open"
+        ],
+        [
+          1997,
+          "elementary school closes, the last school in town"
         ]
       ],
       "refs": [
@@ -8070,7 +8171,10 @@
         "wiki-inrr",
         "gnis",
         "ferrier-news10",
-        "dekalb1987"
+        "dekalb1987",
+        "orguide1951",
+        "nces-ccd",
+        "dekalbhs1967"
       ],
       "kind": "town",
       "group": "Towns",
@@ -8442,7 +8546,7 @@
         "morley1955",
         "ferrier-news10"
       ],
-      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. It went twenty years without its own post office, until 19 September 1893. The last postmaster was named 8 October 1924, and one list closes the office in 1932. The first Steubenville's office ran from 15 May 1839 and became Pleasant Lake in 1851. Wikipedia joins the two Steubenvilles into one, so its dates of 1839 to 1932 cover both.",
+      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. It went twenty years without its own post office, until 19 September 1893. The last postmaster was named 8 October 1924, and one list closes the office in 1932. The postal guide of July 1939 no longer has it. The first Steubenville's office ran from 15 May 1839 and became Pleasant Lake in 1851. Wikipedia joins the two Steubenvilles into one, so its dates of 1839 to 1932 cover both.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -8887,7 +8991,11 @@
         ],
         [
           1928,
-          "passenger trains stop, about this year"
+          "passenger trains stop, by one account"
+        ],
+        [
+          1933,
+          "regular passenger trains end"
         ],
         [
           1934,
@@ -8898,8 +9006,16 @@
           "street grid and spur to Stroh on the map"
         ],
         [
+          1951,
+          "a mixed train still takes passengers, three days a week"
+        ],
+        [
           1959,
           "the spur is marked as an old grade"
+        ],
+        [
+          1960,
+          "last mixed train that took passengers, about this year"
         ]
       ],
       "refs": [
@@ -8911,9 +9027,11 @@
         "ferrier-hs",
         "nei1920",
         "morley1955",
-        "ferrier-news10"
+        "ferrier-news10",
+        "orguide1945",
+        "orguide1951"
       ],
-      "note": "The 1892 post office comes from a gazetteer read only through a search summary. Closing year not found.",
+      "note": "The 1892 post office comes from a gazetteer read only through a search summary. Closing year not found. The 1955 history ends its passenger service about 1928, but the railway guides of 1944 and 1951 still show a train stopping here.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -9432,9 +9550,10 @@
         "gnis",
         "wiki-county",
         "morley1955",
-        "ferrier-news10"
+        "ferrier-news10",
+        "landorder2025"
       ],
-      "note": "On Big Turkey Lake at the county line. The federal names file puts its point about 100 metres inside LaGrange County. The 1955 history counts the land among Steuben County's swamp tracts and taxes, so the park may lie on both sides. The plat is not found. A different Lakeside Park, by Little Turkey Lake in LaGrange County, held veterans' picnics from 1892.",
+      "note": "On Big Turkey Lake at the county line. The federal names file puts its point about 100 metres inside LaGrange County. The 1955 history counts the land among Steuben County's swamp tracts and taxes, so the park may lie on both sides. The plat is not found. A different Lakeside Park, by Little Turkey Lake in LaGrange County, held veterans' picnics from 1892. The 1955 map of Salem Township does not name it. The county land order of 2025 names a Lakeside Park on Lake James in Pleasant Township, which looks like a second place with the same name.",
       "kind": "unincorporated",
       "group": "Big Turkey Lake",
       "lonlat": [
@@ -10213,11 +10332,11 @@
       "scale": "community",
       "place": "Fremont",
       "title": "The last passenger train",
-      "status": "reported",
+      "status": "documented",
       "fact": "last_trains_jackson",
       "lead": false,
       "chapter": "D",
-      "text": "Six passenger trains a day once stopped at Fremont. The last one runs on 17 July. The rails stay for freight, and by the 1950s one train a day uses them."
+      "text": "Six passenger trains a day once stopped at Fremont. The last one runs on Saturday, 17 July. The rails stay for freight, and by the 1950s one train a day uses them."
     },
     {
       "year": 1943,
@@ -10399,6 +10518,17 @@
       "refs": [
         "ag1997"
       ]
+    },
+    {
+      "year": 1997,
+      "scale": "community",
+      "place": "Ashley",
+      "title": "A school in town for 105 years",
+      "status": "documented",
+      "fact": "ashley_elementary",
+      "lead": false,
+      "chapter": "F",
+      "text": "Ashley Elementary closes with 178 pupils. A larger school, Country Meadow, opens outside town that fall. Ashley had kept a school since the railroad brought the town in 1892."
     },
     {
       "year": 1998,
@@ -11952,7 +12082,7 @@
         "mail_to": null
       }
     ],
-    "note": "From the postmaster list in the 1955 history, 333-37, which was copied from a Washington record and read here on the page scans. The first date is when a postmaster was appointed, so the doors may have opened later. A blank means the list gives none."
+    "note": "From the postmaster list in the 1955 history, 333-37, which was copied from a Washington record and read here on the page scans. The first date is when a postmaster was appointed, so the doors may have opened later. A blank means the list gives none. The 1906 printed for Clear Lake is wrong. See communities.clear_lake."
   },
   "changes_session_0": [
     "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",
@@ -11963,7 +12093,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 88. No moment is marked as a lead.",
+    "Moments went from 19 to 89. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back.",
@@ -11974,7 +12104,8 @@
     "Added the 1876 state atlas: the earliest county map in hand, an outline of Jackson Prairie, four town plans and a county history.",
     "Added Spencer's updated findings, checked against the 1955 and 1920 histories and the Fort Wayne Sentinel: eight vanished towns, the first lake plats, 10,055 lake lots, the end of the Hamilton Lake plan and the Toll Road's route.",
     "Added Spencer's answers of 24 December 2026: schools at Hudson and Ashley, post offices at Clear Lake and the second Steubenville, the last passenger trains, and Lakeside Park. Added dated openings and closings for the county's post offices. Orland's incorporation is found, 1915. Fremont's new name moves from 1851 to about 1848.",
-    "Read Wikipedia's pages on 22 towns and places and all 12 townships, sent by Spencer on 24 December 2026. Added first settlers and first land entries for every township from the 1885 and 1955 histories, homes by township from 1990 to 2020, Fremont's hospital and the 2020 town counts. Alvarado's population figures and the joined history of Steubenville were not used."
+    "Read Wikipedia's pages on 22 towns and places and all 12 townships, sent by Spencer on 24 December 2026. Added first settlers and first land entries for every township from the 1885 and 1955 histories, homes by township from 1990 to 2020, Fremont's hospital and the 2020 town counts. Alvarado's population figures and the joined history of Steubenville were not used.",
+    "Added Spencer's fourth set of findings, received 24 December 2026. The last passenger train on the Jackson line is now documented in a newspaper of that week. Railway guides prove a mixed train on the Wabash in 1944 and 1951, Helmer included. Clear Lake's post office closed in 1903, not 1906. Ashley's last town school closed in 1997."
   ],
   "eras": [
     {

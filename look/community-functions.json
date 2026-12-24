@@ -2,12 +2,12 @@
  "angola": [["mail", 1838, null], ["school", 1838, null], ["rail", 1870, 1943], ["gov", 1841, null]],
  "orland": [["mail", 1837, null], ["school", 1837, null], ["rail", 1907, 1918], ["gov", 1915, null]],
  "fremont": [["mail", 1837, null], ["school", 1845, null], ["rail", 1870, 1943], ["gov", 1867, null]],
- "hamilton": [["mail", 1839, null], ["school", 1880, null], ["rail", 1892, 1960, 1933]],
+ "hamilton": [["mail", 1839, null], ["school", 1880, null], ["rail", 1892, 1960, 1951]],
  "pleasant_lake": [["mail", 1839, null], ["school", 1836, null], ["rail", 1870, 1943]],
  "metz": [["mail", 1849, 1959], ["school", 1919, 1959]],
  "clear_lake": [["mail", 1870, 1872], ["mail", 1890, 1903], ["gov", 1932, null]],
- "hudson": [["mail", 1868, 1869], ["mail", 1875, null], ["school", 1876, 1969, 1954], ["rail", 1892, 1960, 1933], ["gov", 1892, null]],
- "ashley": [["mail", 1892, null], ["school", 1892, null], ["rail", 1892, 1960, 1933], ["gov", 1892, null]],
+ "hudson": [["mail", 1868, 1869], ["mail", 1875, null], ["school", 1876, 1969, 1955], ["rail", 1892, 1960, 1951], ["gov", 1892, null]],
+ "ashley": [["mail", 1892, null], ["school", 1892, 1997], ["rail", 1892, 1960, 1951], ["gov", 1892, null]],
  "lake_james": [["rail", 1904, 1918]],
  "jamestown": [["mail", 1837, 1903]],
  "flint": [["mail", 1839, 1907], ["school", 1909, 1959]],
@@ -22,6 +22,6 @@
  "ellis": [["mail", 1888, 1903]],
  "berlien": [["rail", 1911, 1918]],
  "inverness": [["rail", 1907, 1918]],
- "helmer": [["mail", 1892, null], ["school", 1906, 1934], ["rail", 1892, 1928]],
+ "helmer": [["mail", 1892, null], ["school", 1906, 1934], ["rail", 1892, 1960, 1951]],
  "crooked_lake": [["mail", 1839, 1842]]
 }

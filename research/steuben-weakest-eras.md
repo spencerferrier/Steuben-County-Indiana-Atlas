@@ -19,7 +19,7 @@ For Spencer. Updated December 24, 2026. Weakest first. Where to look for each it
 3. **Sewers.** When each lake was connected, and whether houses followed.
 4. **Lake lots and subdivisions.** A county plat book from any year between 1970 and 1996. The 1981 maps cover only the middle of the county, so Orland, Clear Lake, Hamilton and Metz matter most.
 5. **The Angola square.** Which shops left, and when.
-6. **Grade schools.** When they closed. Orland, Pleasant Lake, Flint, Salem Center and Scott Center have no year on file. Hudson's closed by 1969, and Ashley's was still open in 1989.
+6. **Grade schools.** When they closed. Orland, Pleasant Lake, Flint, Salem Center and Scott Center have no year on file. Hudson's closed between 1956 and 1969.
 
 ## 2. The years 1841 to 1869
 
@@ -50,7 +50,7 @@ For Spencer. Updated December 24, 2026. Weakest first. Where to look for each it
 3. Harmon's school history, for the one-room schools.
 4. The 1915 Valley Line timetable, for every stop.
 5. The date of the Inverness wreck, 31 December 1916 or 2 January 1917.
-6. A newspaper or timetable to back up the last passenger trains, 1943 on the Jackson line and 1933 and 1960 on the Wabash.
+6. The year the last mixed train ran on the Wabash. It was still running in September 1951 and gone by May 1961.
 7. Any map showing houses or roads between 1900 and 1935. The county map still shows the 1880 houses for those years, drawn pale.
 
 ## A question to carry with you

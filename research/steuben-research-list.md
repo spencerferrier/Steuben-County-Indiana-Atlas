@@ -10,13 +10,11 @@ You answered nearly all of it on December 24. These are the ends still loose, an
 
 | Still needed | Where |
 |---|---|
-| The year Hudson's grade school closed. It was between 1954 and 1969, most likely 1964 to 1966 | Prairie Heights school office |
-| The last year of Ashley Elementary, after 1989 | DeKalb Central office, Waterloo |
-| Whether Clear Lake's post office closed in 1903 or 1906 | *Postal Bulletin* for November 1903, or the postmaster records on Ancestry |
-| Whether Steubenville's post office closed in 1932 | Same records |
-| A timetable for the Wabash trains, to back up 1933 and 1960 | A Wabash timetable, or the Public Service Commission |
+| The year Hudson's grade school closed. It was between 1956 and 1969, most likely 1964 to 1966 | Prairie Heights school office, or a state school directory from after 1955-56 |
+| Whether Steubenville's post office closed in 1932. It was gone by July 1939 | *Postal Bulletin* for 1932, or the postmaster records on Ancestry |
+| The last day of the Wabash mixed train, between September 1951 and May 1961. Also whether regular trains ended on 1 April 1933 | Public Service Commission, 1933 and 1960 |
 | The *Republican* for July 1943, to confirm that Angola and Pleasant Lake lost their trains with Fremont | Newspapers.com |
-| The Lakeside Park plat | Steuben County Recorder first, then LaGrange. The federal point is just inside LaGrange County, but the 1955 history counts the land in Steuben |
+| The Lakeside Park plat | LaGrange County Recorder first, for Lakeside Park or Lakeside Addition in Milford Township, then Steuben |
 
 ## Gaps by community
 
@@ -54,7 +52,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 1. When did Fremont's outlet mall open, and what was there before?
 2. Which factories opened or closed in your lifetime, and where?
 3. What happened to the shops on the Angola square after the big stores came? Was there a Kmart or another big store before Meijer?
-4. Which grade schools do you remember closing, and which buildings still stand? Hudson, Ashley, Orland, Pleasant Lake, Flint, Salem Center and Scott Center are the ones with no exact closing year.
+4. Which grade schools do you remember closing, and which buildings still stand? Hudson, Orland, Pleasant Lake, Flint, Salem Center and Scott Center are the ones with no exact closing year.
 5. When did the lakes get sewers, and did building change after that?
 6. Which lakes turned from cottages to year-round houses first?
 7. Do you remember any of these on US 20 or US 27: Wards Cut Rate, the Pines, Morgans, Fifth Wheel Sinclair, Arnolds Shell, or the two stations called Midway? Which side of Angola was each one on?
@@ -118,12 +116,14 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - **Water:** the Pigeon Creek dredging, and the Fort Wayne plan for Hamilton Lake
 - **Lakes:** the first plat on Crooked, Clear, Hamilton, Gage and George, and dates for Cold Springs, Penn Park, Island Park, Panama, Fountain Park and Circle Park
 - **Metz post office:** 1849 to 1959
+- **Clear Lake post office:** closed 1903. The 1906 in the 1955 history is a mistake
+- **Ashley Elementary:** closed 1997
 - **Townships:** first land entries, first settlers, and homes from 1990 to 2020
 - **Wikipedia:** the pages on 22 places and all 12 townships are read
 - **Post offices:** opening and closing dates for most of them, from the 1955 history's own list, and the first rural mail routes
 - **Schools:** the high schools, when most townships joined their schools, and Helmer's school, built in 1906 and closed in 1934
 - **School towns:** Hudson and Ashley, from the first building to the last high school class
-- **Trains:** the last passenger train on the Fort Wayne to Jackson line, 17 July 1943, and the Wabash trains, 1933 and 1960
+- **Trains:** the last passenger train on the Fort Wayne to Jackson line, 17 July 1943, found in a newspaper of that week. A mixed train on the Wabash is proven for 1944 and 1951, and gone by May 1961
 - **Towns:** Orland was incorporated 16 April 1915
 - **Swamp land:** 8,135.84 acres given to the state in 1852
 - **Stores:** Meijer in 1999 and the Walmart Supercenter in 2001. Menards still needs its year

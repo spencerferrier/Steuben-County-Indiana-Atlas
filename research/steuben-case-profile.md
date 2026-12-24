@@ -220,8 +220,8 @@ A listing shows that a school had joined the state athletic association. It does
 | Pleasant Lake | 1835 as Steubenville, close by | Post office renamed 1851. Laid out on the railroad 1870. Resort by 1880. High school closed 1958 | |
 | Metz | 1854, surveyed 22 Aug | Post office 1849 to 1959 | Own interactive |
 | Clear Lake | 1836 | Two hotels by 1880. Oakwood lots 9 Sep 1890, Lakewood 1891, Oak Park 1897. Incorporated 1932 | 1932 or 1933 |
-| Hudson | 1868 as North Benton | Enlarged 1873. Post office Hudson 1875. Wabash and incorporated 1892. High school to about 1922, grade school closed by 1969 | First plat 1867 or 1869 |
-| Ashley | 1892, 18 Jul | Platted and incorporated as the Wabash came. School 1892, sold to a DeKalb County township 1929. High school ended about 1967 | Last year of the elementary school |
+| Hudson | 1868 as North Benton | Enlarged 1873. Post office Hudson 1875. Wabash and incorporated 1892. High school to about 1922, grade school closed between 1956 and 1969 | First plat 1867 or 1869 |
+| Ashley | 1892, 18 Jul | Platted and incorporated as the Wabash came. School 1892, sold to a DeKalb County township 1929. High school ended about 1967, elementary school 1997 | |
 | Lake James | 1895, part of Spring Point platted | Electric line 1904 to 1918. Park 1925 | First cottage |
 | Fox Lake | 1924, land bought | Opened 20 Jun 1926. National Register 2001 and 2026 | |
 
@@ -242,7 +242,7 @@ A listing shows that a school had joined the state athletic association. It does
 | Ray | Fremont | 1872 | Laid out 26 May 1873. Post office closed 1960 | |
 | Steubenville, the second | Steuben | 1873 | Laid out for a railroad that never came. Post office from 19 September 1893 | Post office closing, given as 1932 |
 | Ellis | Scott | 1888 | Post office closed 1903 | |
-| Helmer | Salem | 1892 | Came with the Wabash. School 1906 to 1934. Passenger trains to about 1928. Spur to Stroh gone by 1959 | Post office closing |
+| Helmer | Salem | 1892 | Came with the Wabash. School 1906 to 1934. A mixed passenger train still stopped in 1951. Spur to Stroh gone by 1959 | Post office closing |
 | Berlien | Scott | 1911 | Made by the Valley Line, which built a town here in 1912 by the 1955 history. Faded with it | Track in 1911 is a lead |
 | Inverness | Jackson | 1907 | Made by the Valley Line, and faded with it. A wreck here killed three at the turn of 1917 | 31 Dec 1916 or 2 Jan 1917 |
 | Courtney Corner | York | Not found | Named on the 1939 map | Start |
@@ -324,11 +324,11 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Hamilton incorporated | 1914 or 1844 | Left open |
 | York post office opens | Settled. Two offices. York from 1839 with breaks, York Centre from 1855 | Both |
 | Clear Lake incorporated | 1 February 1932 (*The Clear Lake Story*), 1933 (Wikipedia) | 1932 |
-| Metz post office closes | Settled. 1959, confirmed by Spencer from the postal list. The list shows gaps between 1934 and 1957, but the 1955 history names postmasters in 1944 and 1948. The Metz Interactive says 1943 | 1849 to 1959. Metz itself is not touched |
-| Clear Lake post office closes | 1903 (postal list), 31 October 1906 (1955 history, perhaps a misprint) | 1903 |
+| Metz post office closes | Settled. 1959, confirmed by Spencer from the postal list, the last two years as a rural station. The list shows gaps between 1934 and 1957, but the postal guides of 1939 and 1953 have Metz, and postmasters are named in 1944 and 1948. The Metz Interactive says 1943 | 1849 to 1959. Metz itself is not touched |
+| Clear Lake post office closes | Settled. The federal register has it in July 1903 and not in July 1905, so the 1906 in the 1955 history is a mistake | 1903 |
 | Turkey Creek post office closes | Settled. 31 May 1900 in the postmaster list. A township chapter of the same book says it moved in 1893 | 1900 |
 | Hudson high school ends | About 1920 (1955 history), about 1922 (family memoir and the athletic list) | 1922 |
-| Passenger trains end at Helmer | About 1928 (1955 history), 1933 for the line (hobby source) | 1928 |
+| Passenger trains end at Helmer | Settled. About 1928 in the 1955 history, but the railway guides of 1944 and 1951 show a mixed train stopping there | About 1960, with the line |
 | Which county Lakeside Park is in | LaGrange (federal names file), Steuben (1955 history) | Kept, on the line |
 | Hamilton post office renamed | 26 February 1849 (postmaster list), 1844 (postal list) | 1849 |
 | Salem Center post office opens | Winter of 1848 to 1849, or 26 April 1852 | Both shown |
