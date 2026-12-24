@@ -2,7 +2,7 @@
  "county": "Steuben County, Indiana",
  "credit": "Created by Spencer Ferrier",
  "play": "Play",
- "pause": "Pause",
+ "more": "More", "less": "Less", "pause": "Pause",
  "prev": "Earlier",
  "next": "Later",
  "speeds": [
@@ -21,7 +21,8 @@
   "Houses and roads were read from the old maps by computer and checked by eye in samples. Some are missing, and a few are mistakes.",
   "County, Region, and State and lakes show the same year at three scales. The small map in the corner shows the next scale up, with the line that mattered most to the county that year. Which line that was is a reading.",
   "Lines glow red for ten years after they are built.",
-  "Solid lines come from records, maps, and counts made at the time. Fainter lines come from later accounts, or are worked out from other evidence."
+  "Solid lines come from records, maps, and counts made at the time. Fainter lines come from later accounts, or are worked out from other evidence.",
+  "Compare counts only events with a year on file. It leaves out houses, because each old map draws them by its own rules. It also leaves out the trails and villages of 1831, because no source says when each was first used or when people left."
  ],
  "people": "people",
  "farms": "farms",
@@ -341,7 +342,7 @@
   "count": "{a} {w} in {ya} became {b} in {yb}.",
   "one": "{b} {w} were counted in {yb}.",
   "none": "Nothing on file changed between these years.",
-  "key": "Red is new, dashed is gone, and faint lines were there in both years. Houses are left out, because each old map draws them by its own rules. Only events with a year on file are counted. The trails and villages of 1831 are left out, because when each was first used, and when it was left, is not found."
+  "key": "Red is new, dashed is gone, and faint lines were there in both years."
  },
  "rows": {
   "button": "Communities",
