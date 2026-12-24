@@ -267,7 +267,7 @@
  "kinds": {
   "mail": "Post office",
   "school": "School",
-  "rail": "Railroad",
+  "rail": "Passenger trains",
   "gov": "Town or county government",
   "road": "Main highway"
  },
@@ -281,8 +281,8 @@
    "Schools on file at {p}"
   ],
   "rail": [
-   "Rail service at {p}",
-   "Rail service at {p}"
+   "Passenger trains at {p}",
+   "Passenger trains at {p}"
   ],
   "gov": [
    "Town or county government at {p}",
@@ -310,7 +310,7 @@
  "rows": {
   "button": "Communities",
   "title": "Communities through time",
-  "note": "A thicker bar means a place held more of these at once. Pale means no end date has been found, or no starting date. Tap a place for its story.",
+  "note": "A thicker bar means a place held more of these at once. Pale means the end or the start is uncertain, or not found. Tap a place for its story.",
   "groups": [
    "Towns, villages and crossroads",
    "Lake places"

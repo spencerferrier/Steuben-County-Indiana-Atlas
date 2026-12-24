@@ -214,14 +214,14 @@ A listing shows that a school had joined the state athletic association. It does
 | Place | Begins | Key dates | Open |
 |---|---|---|---|
 | Angola | 1836 first house | Surveyed 5 Apr 1838. Courthouse 1841. Incorporated 1866. Railroad 1870. College 1884. City 1906. Took in three high schools 1955 to 1958 | |
-| Orland | 1834 | Post office 9 Mar 1837. Plat recorded 19 Mar 1838. Valley Line 1907. High school closed 1964 | |
-| Fremont | 1835 | Surveyed 8 Jan 1837 as Brockville. Incorporated 1867. Railroad 1870 | Year renamed |
+| Orland | 1834 | Post office 9 Mar 1837. Plat recorded 19 Mar 1838. Valley Line 1907. Incorporated 16 Apr 1915. High school closed 1964 | |
+| Fremont | 1835 | Surveyed 8 Jan 1837 as Brockville. Incorporated 1867. Railroad 1870. Last passenger train 17 Jul 1943 | Year renamed |
 | Hamilton | 1836 as Enterprise | Post office 1839, renamed 1849. Failed railroad 1873. Wabash 1892 | Year incorporated |
 | Pleasant Lake | 1835 as Steubenville, close by | Post office renamed 1851. Laid out on the railroad 1870. Resort by 1880. High school closed 1958 | |
 | Metz | 1854, surveyed 22 Aug | Post office 1849 to 1943 | Own interactive |
 | Clear Lake | 1836 | Two hotels by 1880. Oakwood lots 9 Sep 1890, Lakewood 1891, Oak Park 1897. Incorporated 1932 | 1932 or 1933 |
-| Hudson | 1868 as North Benton | Enlarged 1873. Post office Hudson 1875. Wabash and incorporated 1892 | First plat 1867 or 1869 |
-| Ashley | 1892, 18 Jul | Platted and incorporated as the Wabash came | |
+| Hudson | 1868 as North Benton | Enlarged 1873. Post office Hudson 1875. Wabash and incorporated 1892. High school to about 1922, grade school closed by 1969 | First plat 1867 or 1869 |
+| Ashley | 1892, 18 Jul | Platted and incorporated as the Wabash came. School 1892, sold to a DeKalb County township 1929. High school ended about 1967 | Last year of the elementary school |
 | Lake James | 1895, part of Spring Point platted | Electric line 1904 to 1918. Park 1925 | First cottage |
 | Fox Lake | 1924, land bought | Opened 20 Jun 1926. National Register 2001 and 2026 | |
 
@@ -240,9 +240,9 @@ A listing shows that a school had joined the state athletic association. It does
 | Otsego Center | Otsego | 1866, church | School and church by 1880 | First houses |
 | Nevada Mills | Jamestown | 1867 | Post office closed 1905 | |
 | Ray | Fremont | 1872 | Laid out 26 May 1873. Post office closed 1960 | |
-| Steubenville, the second | Steuben | 1873 | Laid out for a railroad that never came | Post office closing, given as 1932 |
+| Steubenville, the second | Steuben | 1873 | Laid out for a railroad that never came. Post office from 19 September 1893 | Post office closing, given as 1932 |
 | Ellis | Scott | 1888 | Post office closed 1903 | |
-| Helmer | Salem | 1892 | Came with the Wabash. Spur to Stroh gone by 1959 | Post office closing |
+| Helmer | Salem | 1892 | Came with the Wabash. School 1906 to 1934. Passenger trains to about 1928. Spur to Stroh gone by 1959 | Post office closing |
 | Berlien | Scott | 1911 | Made by the Valley Line, which built a town here in 1912 by the 1955 history. Faded with it | Track in 1911 is a lead |
 | Inverness | Jackson | 1907 | Made by the Valley Line, and faded with it. A wreck here killed three at the turn of 1917 | 31 Dec 1916 or 2 Jan 1917 |
 | Courtney Corner | York | Not found | Named on the 1939 map | Start |
@@ -257,7 +257,7 @@ A listing shows that a school had joined the state athletic association. It does
 
 Most lake parks have no founding date, so their rows start open and dashed. The 1955 history dates five, Cold Springs 1895, Panama about 1908, Island Park 1913, Penn Park 1916 and Fountain Park 1945. The maps give the latest each could have begun, not when it did.
 
-**Lakeside Park is just over the line in LaGrange County**, by the federal names file. It is kept because it shares Big Turkey Lake with Wildwood, and it is marked as outside the county.
+**Lakeside Park sits on the county line.** The federal names file puts its point about 100 metres inside LaGrange County, and the 1955 history counts its land in Steuben. It had nine summer homes by 1955.
 
 **Townships.** Otsego dates to June 1837, York to November 1837, Richland to May 1839 and Scott to March 1849. The other eight have no formation date yet.
 
@@ -295,7 +295,7 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Question | Versions | Used now |
 |---|---|---|
 | Year of the removal | 1840 in the 1880 atlas, the 1885 history and the Nottawaseppi Huron Band. 1838 and 1839 elsewhere in the 1885 history | 1840 |
-| Fremont renamed | 1851 in both old books, 1845 in the postmaster list, 1848 on Wikipedia and in a second postal list | 1851 |
+| Fremont renamed | 1851 in both old books, 1845 in the postmaster list, 1848 on Wikipedia and in a second postal list. A Fremont postmaster was named in January 1850, so 1851 is too late | About 1848 |
 | First land entry | 17 September 1831 (1880 and 1885 books), 17 September 1832 (1876 atlas) | 1831. The federal land records would settle it |
 | York and Richland schools join at Metz | 1919 (Metz file), 1915 (1955 history) | Both shown, and Metz is not touched |
 | Angola platted | 5 April 1838 (1880 atlas), 28 June 1838 (1920 and 1955 histories) | Both shown |
@@ -309,8 +309,13 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Hamilton incorporated | 1914 or 1844 | Left open |
 | York post office opens | Settled. Two offices. York from 1839 with breaks, York Centre from 1855 | Both |
 | Clear Lake incorporated | 1 February 1932 (*The Clear Lake Story*), 1933 (Wikipedia) | 1932 |
-| Metz post office closes | 1943 (Metz file). A postal list has it closed in 1934, open again 1943 to 1944, then a rural station 1957 to 1959 | 1943, and Metz is not touched |
-| Hamilton post office renamed | 1849 (this file), 1844 (postal list) | Both shown |
+| Metz post office closes | 1943 (Metz file). The 1955 history names postmasters in February 1944 and January 1948. A postal list has it closed in 1934, open again 1943 to 1944, then a rural station 1957 to 1959 | All shown, with the row pale from 1948 to 1959. Metz itself is not touched |
+| Clear Lake post office closes | 1903 (postal list), 31 October 1906 (1955 history, perhaps a misprint) | 1903 |
+| Turkey Creek post office closes | Settled. 31 May 1900 in the postmaster list. A township chapter of the same book says it moved in 1893 | 1900 |
+| Hudson high school ends | About 1920 (1955 history), about 1922 (family memoir and the athletic list) | 1922 |
+| Passenger trains end at Helmer | About 1928 (1955 history), 1933 for the line (hobby source) | 1928 |
+| Which county Lakeside Park is in | LaGrange (federal names file), Steuben (1955 history) | Kept, on the line |
+| Hamilton post office renamed | 26 February 1849 (postmaster list), 1844 (postal list) | 1849 |
 | Salem Center post office opens | Winter of 1848 to 1849, or 26 April 1852 | Both shown |
 | Order of the big stores in Angola | Settled. Spencer confirms Meijer came first, in 1999, and the yearly counts agree | Meijer 1999, Walmart Supercenter 2001, then Menards |
 | Where Berlien stood | The Valley Line map puts it nearly three miles farther west than the 1939 county map | The 1939 map |

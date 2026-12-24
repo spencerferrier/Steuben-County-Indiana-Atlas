@@ -2671,9 +2671,11 @@
         "wiki-flint",
         "wiki-york",
         "nei1920",
-        "ferrier-news9"
+        "ferrier-news9",
+        "morley1955",
+        "ferrier-news10"
       ],
-      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. Oufa has not been placed on the map. Clear Lake, Nevada Mills and York had earlier breaks in service. The 1920 history says rural delivery replaced \"scores of small offices,\" which supports the cause. The exact order for each closing is not found.",
+      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. Oufa has not been placed on the map. Clear Lake, Nevada Mills and York had earlier breaks in service. The 1920 history says rural delivery replaced \"scores of small offices,\" which supports the cause. The postmaster list in the 1955 history gives the day for eight of them. See post_office_dates. Page has no closing date there, and Clear Lake is printed as 31 October 1906, against 1903 in the postal list.",
       "source": "Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia; Wikipedia"
     },
     "cedar_lake_change": {
@@ -3848,6 +3850,105 @@
       ],
       "note": "The same book gives two dates, New Year's Eve 1916 in the Jackson Township chapter and 2 January 1917 in the Millgrove chapter. One chapter says the damage suits helped end the railway, and others blame the war and Bucklen's death. A newspaper of the first week of January 1917 would settle the date.",
       "source": "Morley, Harvey W., ed"
+    },
+    "last_trains_jackson": {
+      "label": "The last passenger train, Fort Wayne to Jackson",
+      "value": "17 July 1943",
+      "status": "reported",
+      "date": "1943",
+      "refs": [
+        "morley1955",
+        "ferrier-news10",
+        "duguid"
+      ],
+      "note": "The Fremont chapter of the 1955 history, 87, says the last passenger train to travel this road ran that day. Reported for Fremont, and inferred for Angola, Pleasant Lake and Ray on the same line. The town once had six passenger trains a day. Later excursion trains are not counted.",
+      "source": "Morley, Harvey W., ed; Ferrier, Spencer; Duguid, Lee"
+    },
+    "last_trains_wabash": {
+      "label": "Passenger trains end on the Wabash",
+      "value": "regular trains to 1 April 1933, then a mixed freight and passenger train to 1960",
+      "status": "reported",
+      "date": "1933 to 1960",
+      "refs": [
+        "ferrier-news10",
+        "morley1955"
+      ],
+      "note": "Both dates come from railroad hobby sources, one of them seen only as a search excerpt, so check a timetable before printing. The 1955 history, 74, says service at Helmer ended about 1928. Hudson and Ashley shared one station.",
+      "source": "Ferrier, Spencer; Morley, Harvey W., ed"
+    },
+    "ashley_school_sold": {
+      "label": "Ashley sells its school",
+      "value": "sold to Smithfield Township, DeKalb County, in 1929",
+      "status": "reported",
+      "date": "1929",
+      "refs": [
+        "dekalb1987",
+        "ferrier-news10"
+      ],
+      "note": "The county history says the town was in economic difficulty because the Wabash shops were in decline. It was the first school consolidation in DeKalb County. The school was built in 1892 with six rooms and enlarged in 1919. The township then built a separate high school.",
+      "source": "DeKalb County, 1837-1987: Topical History; Ferrier, Spencer"
+    },
+    "hudson_schools": {
+      "label": "Schools at Hudson",
+      "value": "burned 1873 or 1874; frame school 1876 or 1877; brick school 1883; larger brick school after 1894",
+      "status": "reported",
+      "date": "1873 to 1969",
+      "refs": [
+        "morley1955",
+        "ashleyhudson",
+        "ferrier-news10"
+      ],
+      "note": "The high school was a three-year school in 1912-13. It ended about 1920 for want of tax money by the 1955 history, 93, and about 1922 by a family memoir, which fits the athletic list. The grade school had grades 1 to 6 and two teachers in 1954. A 1969 town history says it closed in recent years. The likely years are 1964 to 1966, which is inferred.",
+      "source": "Morley, Harvey W., ed; Life in Ashley-Hudson; Ferrier, Spencer"
+    },
+    "orland_incorporated": {
+      "label": "Orland becomes a town",
+      "value": "incorporated 16 April 1915",
+      "status": "reported",
+      "date": "1915",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "The 1955 history gives the date twice, once in the officials chapter and once in the Orland chapter.",
+      "source": "Morley, Harvey W., ed"
+    },
+    "offices_and_routes": {
+      "label": "Two post offices close as rural mail spreads",
+      "value": "Crooked Creek (Jamestown) and Salem Center closed 31 October 1903; the first rural routes from Ashley and Ray began 2 November 1903",
+      "status": "reported",
+      "date": "1903",
+      "refs": [
+        "morley1955",
+        "usps-rfd",
+        "ferrier-news10"
+      ],
+      "note": "The dates sit two days apart, which suggests that rural delivery replaced the offices. That link is inferred. Their mail went to Fremont and to Helmer.",
+      "source": "Morley, Harvey W., ed; US Postal Service, Historian; Ferrier, Spencer"
+    },
+    "swamp_lands": {
+      "label": "Swamp land given to the state",
+      "value": "8,135.84 acres in 197 tracts, 1 November 1852",
+      "status": "reported",
+      "date": "1852",
+      "refs": [
+        "morley1955",
+        "ferrier-news10"
+      ],
+      "note": "The state sold the tracts on. George W. McConnell bought 130 of them. The 1955 history, 311-12.",
+      "unit": "acres",
+      "source": "Morley, Harvey W., ed; Ferrier, Spencer"
+    },
+    "turkey_lake_cottage": {
+      "label": "First cottage on Big Turkey Lake",
+      "value": "about 1898, at Weber's Landing",
+      "status": "reported",
+      "date": "about 1898",
+      "refs": [
+        "morley1955",
+        "ferrier-news10"
+      ],
+      "note": "The 1955 history, 69-70.",
+      "source": "Morley, Harvey W., ed; Ferrier, Spencer"
     }
   },
   "series": {
@@ -6958,7 +7059,7 @@
       "text": "Illustrated Historical Atlas of the State of Indiana. 1876. Chicago: Baskin, Forster & Co. Steuben County map, 23; plans of Fremont, Pleasant Lake, Angola and Orland, 24; history, 289-90; patrons, 421. https://archive.org/details/historicalatlasindi00unse. A smaller scan was sent by Spencer."
     },
     "ferrier-news9": {
-      "text": "Ferrier, Spencer. \"Steuben County: Findings on the Newspaper Questions.\" Research notes, updated 23 December 2026. research/steuben-newspaper-findings.md."
+      "text": "Ferrier, Spencer. \"Steuben County: Findings on the Newspaper Questions.\" Research notes, 23 December 2026, second version. Replaced by the notes of 24 December, and kept in the history of research/steuben-newspaper-findings.md."
     },
     "morley1955": {
       "text": "Morley, Harvey W., ed. 1956. The 1955 History, Complete County Atlas, Pictorial and Biographical Album of Steuben County, Indiana. https://archive.org/details/1955historyofste00morl. Local memory, much of it written decades after the events. Do not reprint its maps or pictures until the copyright is checked."
@@ -6980,6 +7081,18 @@
     },
     "sentinel1911": {
       "text": "Fort Wayne Sentinel, 12 August 1911. https://archive.org/details/fort-wayne-sentinel-1911-08-12"
+    },
+    "ferrier-news10": {
+      "text": "Ferrier, Spencer. \"Steuben County: Findings on the Newspaper Questions.\" Research notes, received 24 December 2026. research/steuben-newspaper-findings.md."
+    },
+    "dekalb1987": {
+      "text": "DeKalb County, 1837-1987: Topical History. School chapter, 688-703. https://archive.org/details/dekalbcounty183700john_4"
+    },
+    "ashleyhudson": {
+      "text": "Life in Ashley-Hudson. Clippings and memoirs. https://archive.org/details/lifeinashleyhuds00unse"
+    },
+    "duguid": {
+      "text": "Duguid, Lee. Historical Sketches of Northeast Fremont Township. https://archive.org/details/historicalsketch02dugu"
     }
   },
   "communities": [
@@ -7052,6 +7165,10 @@
           "both light lines stop"
         ],
         [
+          1943,
+          "last passenger train, 17 July, by its line"
+        ],
+        [
           1955,
           "takes in Scott Center High School"
         ],
@@ -7086,7 +7203,9 @@
         "ferrier-hs",
         "trine-history",
         "sims1912",
-        "atlas1876"
+        "atlas1876",
+        "morley1955",
+        "ferrier-news10"
       ],
       "kind": "city",
       "group": "Towns",
@@ -7147,6 +7266,10 @@
           "new school building"
         ],
         [
+          1915,
+          "incorporated 16 April"
+        ],
+        [
           1918,
           "railway stops"
         ],
@@ -7199,12 +7322,16 @@
           "surveyed 8 January as Brockville"
         ],
         [
+          1837,
+          "post office as Brockville, 24 April"
+        ],
+        [
           1845,
           "first frame school-house"
         ],
         [
-          1851,
-          "post office renamed Fremont"
+          1848,
+          "post office renamed Fremont, about this year"
         ],
         [
           1867,
@@ -7231,6 +7358,10 @@
           "high school on the athletic list, by this year"
         ],
         [
+          1943,
+          "last passenger train, 17 July"
+        ],
+        [
           1956,
           "Toll Road"
         ]
@@ -7242,9 +7373,10 @@
         "gnis",
         "ferrier-hs",
         "atlas1876",
-        "morley1955"
+        "morley1955",
+        "ferrier-news10"
       ],
-      "note": "Renaming: 1851 in both old books, 11 November 1845 in the postmaster list, 1848 on Wikipedia. A second list also gives 1848.",
+      "note": "When Brockville became Fremont is dated three ways: a first Fremont postmaster on 11 November 1845 (1955 history), 1848 (postal list and Wikipedia), and 1851 (both old books). A second Fremont postmaster was named on 7 January 1850, so 1851 is too late.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -7310,8 +7442,16 @@
           "a court sets the lake level"
         ],
         [
+          1933,
+          "regular passenger trains end"
+        ],
+        [
           1936,
           "rows of cottages along the lake, about this year"
+        ],
+        [
+          1960,
+          "last mixed train that took passengers"
         ]
       ],
       "refs": [
@@ -7324,7 +7464,8 @@
         "forte",
         "cult1936",
         "morley1955",
-        "sentinel1900"
+        "sentinel1900",
+        "ferrier-news10"
       ],
       "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled. One post office list has Enterprise from 1837 and Hamilton from 1844.",
       "kind": "town",
@@ -7381,6 +7522,10 @@
           "high school on the athletic list, by this year"
         ],
         [
+          1943,
+          "last passenger train, 17 July, by its line"
+        ],
+        [
           1958,
           "high school joins Angola"
         ]
@@ -7391,7 +7536,9 @@
         "gnis",
         "ferrier-hs",
         "forte",
-        "atlas1876"
+        "atlas1876",
+        "morley1955",
+        "ferrier-news10"
       ],
       "earlier_names": [
         "Steubenville"
@@ -7427,7 +7574,11 @@
         ],
         [
           1943,
-          "post office closed"
+          "post office closed, by the Metz file"
+        ],
+        [
+          1948,
+          "a postmaster is named, 16 January"
         ],
         [
           1957,
@@ -7436,13 +7587,20 @@
         [
           1959,
           "elementary school closed"
+        ],
+        [
+          1959,
+          "rural post office station closed, by one list"
         ]
       ],
       "refs": [
         "metz2026",
         "beers1880",
         "gnis",
-        "ferrier-hs"
+        "ferrier-hs",
+        "morley1955",
+        "ferrier-news10",
+        "forte"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -7452,7 +7610,7 @@
       ],
       "gnis": 439053,
       "township": "York",
-      "note": "The 1955 history dates the joined school to 1915, not 1919."
+      "note": "The 1955 history dates the joined school to 1915, not 1919. Post office closing: 1943 in the Metz file. The 1955 history names postmasters on 3 February 1944 and 16 January 1948, and a postal list has a rural station from 1957 to 1959."
     },
     {
       "id": "clear_lake",
@@ -7491,6 +7649,10 @@
           "Oakwood lots laid out 9 September"
         ],
         [
+          1890,
+          "post office again, 12 April"
+        ],
+        [
           1891,
           "Lakewood lots laid out 1 June"
         ],
@@ -7504,7 +7666,7 @@
         ],
         [
           1903,
-          "post office closed"
+          "post office closed, or in 1906 by another list"
         ],
         [
           1932,
@@ -7525,7 +7687,9 @@
         "clearlakestory",
         "forte",
         "cult1936",
-        "nei1920"
+        "nei1920",
+        "morley1955",
+        "ferrier-news10"
       ],
       "kind": "town",
       "group": "Towns",
@@ -7535,7 +7699,7 @@
       ],
       "gnis": 432626,
       "township": "Clear Lake",
-      "note": "Incorporation is 1 February 1932 in the 1982 booklet and 1933 on Wikipedia."
+      "note": "Incorporation is 1 February 1932 in the 1982 booklet and 1933 on Wikipedia. The first post office became Ray in 1872. The second opened 12 April 1890. Its closing is 1903 in the postal list and 31 October 1906 in the 1955 history, which may be a misprint."
     },
     {
       "id": "hudson",
@@ -7550,8 +7714,16 @@
           "post office as North Benton"
         ],
         [
+          1869,
+          "post office closed 22 November"
+        ],
+        [
           1873,
           "enlarged for a railroad that stops"
+        ],
+        [
+          1873,
+          "first school burns, this year or next"
         ],
         [
           1875,
@@ -7562,8 +7734,24 @@
           "mapped as Benton, with Hudson as the post office"
         ],
         [
+          1876,
+          "frame school, this year or next"
+        ],
+        [
+          1883,
+          "brick school"
+        ],
+        [
           1892,
           "Wabash line; incorporated"
+        ],
+        [
+          1894,
+          "town buys lots for a larger school"
+        ],
+        [
+          1912,
+          "three-year high school, by this year"
         ],
         [
           1915,
@@ -7572,6 +7760,22 @@
         [
           1922,
           "high school leaves the list"
+        ],
+        [
+          1933,
+          "regular passenger trains end"
+        ],
+        [
+          1954,
+          "grade school still open, with two teachers"
+        ],
+        [
+          1960,
+          "last mixed train that took passengers"
+        ],
+        [
+          1969,
+          "grade school closed, by this year"
         ]
       ],
       "refs": [
@@ -7580,13 +7784,16 @@
         "wiki-hudson",
         "gnis",
         "ferrier-hs",
-        "atlas1876"
+        "atlas1876",
+        "ferrier-news10",
+        "morley1955",
+        "ashleyhudson"
       ],
       "earlier_names": [
         "North Benton",
         "Benton"
       ],
-      "note": "First plat: 1867 in the 1885 history, August 1869 in the 1880 atlas.",
+      "note": "First plat: 1867 in the 1885 history, August 1869 in the 1880 atlas. The school years are in facts.hudson_schools.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -7609,15 +7816,45 @@
           "platted and incorporated 18 July; Wabash line; post office"
         ],
         [
+          1892,
+          "school built with six rooms"
+        ],
+        [
+          1929,
+          "town sells its school to the township"
+        ],
+        [
+          1933,
+          "regular passenger trains end"
+        ],
+        [
+          1960,
+          "last mixed train that took passengers"
+        ],
+        [
+          1964,
+          "joins the DeKalb Central schools"
+        ],
+        [
+          1967,
+          "high school ends with the new DeKalb High School, about this year"
+        ],
+        [
           1985,
           "big railroad gives up the line west; a local one keeps it"
+        ],
+        [
+          1989,
+          "elementary school still open"
         ]
       ],
       "refs": [
         "wiki-ashley",
         "indot-ab",
         "wiki-inrr",
-        "gnis"
+        "gnis",
+        "ferrier-news10",
+        "dekalb1987"
       ],
       "kind": "town",
       "group": "Towns",
@@ -7627,7 +7864,7 @@
       ],
       "gnis": 430312,
       "township": "Steuben",
-      "note": "The town crosses the county line, and the federal names file lists it under DeKalb County."
+      "note": "The town crosses the county line, and the federal names file lists it under DeKalb County. Its school belonged to a DeKalb County township after 1929."
     },
     {
       "id": "fox_lake",
@@ -7785,7 +8022,9 @@
         "gnis",
         "ferrier-hs",
         "forte",
-        "atlas1876"
+        "atlas1876",
+        "morley1955",
+        "ferrier-news10"
       ],
       "note": "The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
       "kind": "unincorporated",
@@ -7876,6 +8115,14 @@
           "post office"
         ],
         [
+          1871,
+          "post office closed 15 March"
+        ],
+        [
+          1873,
+          "post office again, 15 May"
+        ],
+        [
           1905,
           "post office closed"
         ]
@@ -7884,7 +8131,9 @@
         "beers1880",
         "interstate1885",
         "wiki-nevada",
-        "gnis"
+        "gnis",
+        "morley1955",
+        "ferrier-news10"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -7916,6 +8165,10 @@
           "State Line Station on the county map"
         ],
         [
+          1943,
+          "last passenger train, 17 July, by its line"
+        ],
+        [
           1960,
           "post office closed"
         ]
@@ -7924,7 +8177,9 @@
         "beers1880",
         "interstate1885",
         "wiki-ray",
-        "atlas1876"
+        "atlas1876",
+        "morley1955",
+        "ferrier-news10"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -7951,6 +8206,14 @@
           "in decline"
         ],
         [
+          1893,
+          "post office, 19 September"
+        ],
+        [
+          1924,
+          "last postmaster named, 8 October"
+        ],
+        [
           1932,
           "post office closed, by one list"
         ]
@@ -7959,9 +8222,11 @@
         "beers1880",
         "interstate1885",
         "wiki-steubenville",
-        "gnis"
+        "gnis",
+        "morley1955",
+        "ferrier-news10"
       ],
-      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. Wikipedia gives a Steubenville post office from 1839 to 1932. The 1839 office was at the first Steubenville and was renamed Pleasant Lake in 1851, so 1932 needs checking. A second list marks the 1839 to 1932 record as broken, which fits two different towns.",
+      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. It went twenty years without its own post office, until 19 September 1893. The last postmaster was named 8 October 1924, and one list closes the office in 1932. The first Steubenville's office ran from 15 May 1839 and became Pleasant Lake in 1851.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -8393,12 +8658,24 @@
           "platted 4 May"
         ],
         [
+          1906,
+          "brick school"
+        ],
+        [
           1919,
           "high school on the athletic list, by this year"
         ],
         [
           1921,
           "high school leaves the list"
+        ],
+        [
+          1928,
+          "passenger trains stop, about this year"
+        ],
+        [
+          1934,
+          "school closed"
         ],
         [
           1942,
@@ -8416,7 +8693,9 @@
         "usgs1960",
         "gnis",
         "ferrier-hs",
-        "nei1920"
+        "nei1920",
+        "morley1955",
+        "ferrier-news10"
       ],
       "note": "The 1892 post office comes from a gazetteer read only through a search summary. Closing year not found.",
       "kind": "unincorporated",
@@ -8918,15 +9197,26 @@
       "id": "lakeside_park",
       "name": "Lakeside Park",
       "first": [
-        null,
-        "unknown"
+        1955,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1853,
+          "swamp land sold by the state, about this year"
+        ],
+        [
+          1955,
+          "nine summer homes, by this year"
+        ]
+      ],
       "refs": [
         "gnis",
-        "wiki-county"
+        "wiki-county",
+        "morley1955",
+        "ferrier-news10"
       ],
-      "note": "On Wikipedia's county list, but the federal names file puts it just over the line in LaGrange County. It shares Big Turkey Lake with Wildwood.",
+      "note": "On Big Turkey Lake at the county line. The federal names file puts its point about 100 metres inside LaGrange County. The 1955 history counts the land among Steuben County's swamp tracts and taxes, so the park may lie on both sides. The plat is not found. A different Lakeside Park, by Little Turkey Lake in LaGrange County, held veterans' picnics from 1892.",
       "kind": "unincorporated",
       "group": "Big Turkey Lake",
       "lonlat": [
@@ -9634,6 +9924,17 @@
       ]
     },
     {
+      "year": 1929,
+      "scale": "community",
+      "place": "Ashley",
+      "title": "A town sells its school",
+      "status": "reported",
+      "fact": "ashley_school_sold",
+      "lead": false,
+      "chapter": "D",
+      "text": "The Wabash railroad shops are in decline, and Ashley runs short of money. The town sells its school to the township across the county line."
+    },
+    {
       "year": 1934,
       "scale": "community",
       "place": "Lake James",
@@ -9688,6 +9989,17 @@
       "lead": false,
       "chapter": "D",
       "text": "Private power companies would not run wires to farms, so farmers incorporate a cooperative on 29 March."
+    },
+    {
+      "year": 1943,
+      "scale": "community",
+      "place": "Fremont",
+      "title": "The last passenger train",
+      "status": "reported",
+      "fact": "last_trains_jackson",
+      "lead": false,
+      "chapter": "D",
+      "text": "Six passenger trains a day once stopped at Fremont. The last one runs on 17 July. The rails stay for freight, and by the 1950s one train a day uses them."
     },
     {
       "year": 1943,
@@ -11075,6 +11387,189 @@
     ],
     "note": "Eight towns laid out from 1835 to 1838 and gone. Each point is set from the section named in the article and is good to about a quarter mile. The sites are on private land."
   },
+  "post_office_dates": {
+    "status": "reported",
+    "refs": [
+      "morley1955"
+    ],
+    "rows": [
+      {
+        "name": "Crooked Creek",
+        "first_postmaster": "1837-05-05",
+        "closed": "1903-10-31",
+        "mail_to": "Fremont"
+      },
+      {
+        "name": "Jackson Prairie, then Flint",
+        "first_postmaster": "1839-05-15",
+        "closed": "1907-07-31",
+        "mail_to": "Angola"
+      },
+      {
+        "name": "Fish Creek",
+        "first_postmaster": "1846-04-15",
+        "closed": "1875-06-25",
+        "mail_to": null
+      },
+      {
+        "name": "Brockville, then Fremont",
+        "first_postmaster": "1837-04-24",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Enterprise, then Hamilton",
+        "first_postmaster": "1839-05-15",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "North Benton",
+        "first_postmaster": "1868-12-10",
+        "closed": "1869-11-22",
+        "mail_to": null
+      },
+      {
+        "name": "Hudson",
+        "first_postmaster": "1875-01-15",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Lake Gage",
+        "first_postmaster": "1884-01-31",
+        "closed": "1902-04",
+        "mail_to": "Angola"
+      },
+      {
+        "name": "Metz",
+        "first_postmaster": "1849-05-10",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Nevada Mills",
+        "first_postmaster": "1867-07-23",
+        "closed": "1871-03-15",
+        "mail_to": null
+      },
+      {
+        "name": "Nevada Mills",
+        "first_postmaster": "1873-05-15",
+        "closed": "1905-08-15",
+        "mail_to": "Fremont"
+      },
+      {
+        "name": "Orland",
+        "first_postmaster": "1837-03-09",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Oufa",
+        "first_postmaster": "1880-05-06",
+        "closed": "1895-12-16",
+        "mail_to": "Alvarado"
+      },
+      {
+        "name": "Oufa",
+        "first_postmaster": "1896-01-18",
+        "closed": "1896-08-05",
+        "mail_to": "Alvarado"
+      },
+      {
+        "name": "Oufa",
+        "first_postmaster": "1897-11-01",
+        "closed": "1900-04-05",
+        "mail_to": "Hamilton"
+      },
+      {
+        "name": "Steubenville, the first",
+        "first_postmaster": "1839-05-15",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Steubenville, the second",
+        "first_postmaster": "1893-09-19",
+        "closed": null,
+        "mail_to": "Ashley"
+      },
+      {
+        "name": "Pleasant Lake",
+        "first_postmaster": "1851-06-02",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Salem Center",
+        "first_postmaster": "1852-04-26",
+        "closed": "1903-10-31",
+        "mail_to": "Helmer"
+      },
+      {
+        "name": "Clear Lake",
+        "first_postmaster": "1870-05-23",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Clear Lake",
+        "first_postmaster": "1890-04-12",
+        "closed": "1906-10-31",
+        "mail_to": "Ray"
+      },
+      {
+        "name": "Ray",
+        "first_postmaster": "1872-07-12",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Turkey Creek",
+        "first_postmaster": "1852-05-18",
+        "closed": "1900-05-31",
+        "mail_to": "Helmer"
+      },
+      {
+        "name": "York Center, then York",
+        "first_postmaster": "1855-11-06",
+        "closed": null,
+        "mail_to": null
+      },
+      {
+        "name": "Crooked Lake",
+        "first_postmaster": "1839-05-05",
+        "closed": "1842-09-19",
+        "mail_to": null
+      },
+      {
+        "name": "Lake James",
+        "first_postmaster": "1851-09-19",
+        "closed": "1851-10-06",
+        "mail_to": null
+      },
+      {
+        "name": "North East",
+        "first_postmaster": "1851-01-08",
+        "closed": "1865-01-15",
+        "mail_to": null
+      },
+      {
+        "name": "Alvarado",
+        "first_postmaster": null,
+        "closed": "1904-10-15",
+        "mail_to": "Pleasant Lake"
+      },
+      {
+        "name": "Angola",
+        "first_postmaster": "1838-01-03",
+        "closed": null,
+        "mail_to": null
+      }
+    ],
+    "note": "From the postmaster list in the 1955 history, 333-37, which was copied from a Washington record and read here on the page scans. The first date is when a postmaster was appointed, so the doors may have opened later. A blank means the list gives none."
+  },
   "changes_session_0": [
     "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",
     "Farm counts grew from 3 points to 24, 1880 to 2022. Land in farms and town population are new series.",
@@ -11084,7 +11579,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 85. No moment is marked as a lead.",
+    "Moments went from 19 to 87. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back.",
@@ -11093,7 +11588,8 @@
     "Correction: today's shorelines do not stand for the past on Pigeon Creek. The dredging of 1903 and 1904 lowered the lakes there.",
     "Read the full-size cultural map of about 1936: cottage rows on a dozen lakes, school bus routes, roadside stores. Checked the drain on the 1902 map against the elevation data.",
     "Added the 1876 state atlas: the earliest county map in hand, an outline of Jackson Prairie, four town plans and a county history.",
-    "Added Spencer's updated findings, checked against the 1955 and 1920 histories and the Fort Wayne Sentinel: eight vanished towns, the first lake plats, 10,055 lake lots, the end of the Hamilton Lake plan and the Toll Road's route."
+    "Added Spencer's updated findings, checked against the 1955 and 1920 histories and the Fort Wayne Sentinel: eight vanished towns, the first lake plats, 10,055 lake lots, the end of the Hamilton Lake plan and the Toll Road's route.",
+    "Added Spencer's answers of 24 December 2026: schools at Hudson and Ashley, post offices at Clear Lake and the second Steubenville, the last passenger trains, and Lakeside Park. Added dated openings and closings for the county's post offices. Orland's incorporation is found, 1915. Fremont's new name moves from 1851 to about 1848."
   ],
   "eras": [
     {

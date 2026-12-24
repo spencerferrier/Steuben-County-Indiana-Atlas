@@ -8,7 +8,7 @@ For Spencer. Updated December 24, 2026. Weakest first. Where to look for each it
 | 2 | 1841 to 1869 | Town, mill and post office dates. The 1876 map as a near guide | Which roads were open before 1870. Sawmills, and what was shipped |
 | 3 | 2000 to today | People, homes, farms and jobs. Meijer and Walmart | Opening and closing dates for plants, warehouses and outlets |
 | 4 | 1821 to 1840 | Treaties, first settlers, the eight towns that vanished | The 1831 survey plats. The Potawatomi account waits for your talks with the bands |
-| 5 | 1900 to 1944 | People, farms, both small railways, the dredging, the first plat on most big lakes | Proof of the electric line's route, Lake James plats, one-room school closings, the last passenger trains at five towns |
+| 5 | 1900 to 1944 | People, farms, both small railways, the dredging, the first plat on most big lakes | Proof of the electric line's route, Lake James plats, one-room school closings |
 
 **What moved.** The years 1900 to 1944 were third and are now fifth, thanks to your newspaper findings, the maps and the 1955 history. The two strongest eras are 1870 to 1899 and 1945 to 1969.
 
@@ -19,7 +19,7 @@ For Spencer. Updated December 24, 2026. Weakest first. Where to look for each it
 3. **Sewers.** When each lake was connected, and whether houses followed.
 4. **Lake lots and subdivisions.** A county plat book from any year between 1970 and 1996. The 1981 maps cover only the middle of the county, so Orland, Clear Lake, Hamilton and Metz matter most.
 5. **The Angola square.** Which shops left, and when.
-6. **Grade schools.** When they closed. Hudson, Ashley, Orland, Pleasant Lake, Flint, Salem Center and Scott Center have no year on file. Some may have closed before 1970.
+6. **Grade schools.** When they closed. Orland, Pleasant Lake, Flint, Salem Center and Scott Center have no year on file. Hudson's closed by 1969, and Ashley's was still open in 1989.
 
 ## 2. The years 1841 to 1869
 
@@ -50,7 +50,7 @@ For Spencer. Updated December 24, 2026. Weakest first. Where to look for each it
 3. Harmon's school history, for the one-room schools.
 4. The 1915 Valley Line timetable, for every stop.
 5. The date of the Inverness wreck, 31 December 1916 or 2 January 1917.
-6. The last passenger trains. Fremont's ran 17 July 1943 and Helmer's stopped about 1928, by the 1955 history. Angola, Pleasant Lake, Hamilton, Hudson and Ashley are still open.
+6. A newspaper or timetable to back up the last passenger trains, 1943 on the Jackson line and 1933 and 1960 on the Wabash.
 7. Any map showing houses or roads between 1900 and 1935. The county map still shows the 1880 houses for those years, drawn pale.
 
 ## A question to carry with you

@@ -1,6 +1,6 @@
 # Steuben County: findings on the newspaper questions
 
-Updated 23 December 2026. Replaces the earlier version of this note. Labels match the case file: documented, reported, inferred, not found.
+Updated 23 December 2026, with sections 12 and 13 and the school and post office answers received 24 December. Replaces the earlier version of this note. Labels match the case file: documented, reported, inferred, not found.
 
 ## Limits
 
@@ -16,10 +16,14 @@ Updated 23 December 2026. Replaces the earlier version of this note. Labels matc
 | Hamilton Lake reservoir | Bought by 1889, no evidence it was ever used. In foreclosure 1900. Next owners partly traced |
 | Shrimplin ditch | Contractor, engineer, route and method found. Assessment roll and map not found |
 | Lake James cars | Abandonment granted for 15 October 1918. 1922 sale has no new detail |
-| Post offices | Rural delivery named as the cause by a 1920 history. No order found for Page, Gage or Crooked Creek |
+| Post offices | Rural delivery named as the cause by a 1920 history. Closing dates found for Crooked Creek and Gage, not Page |
 | Refrigerator factory | Scale and outcome found. Company name not found |
 | Pleasant Lake ice | Buyer found: Moran of Fort Wayne. Quantity not found |
 | Toll Road land | Route found on a 1955 surveyor's map: five townships |
+| Hudson and Ashley schools | Ashley opened 1892, high school to about 1967. Hudson's town school 1870s to the 1960s. Exact last years not found |
+| Clear Lake and second Steubenville post offices | Reopened April 1890; opened September 1893 |
+| Last passenger trains | Jackson line 17 July 1943. Wabash: regular trains 1933, mixed train to 1960 |
+| Lakeside Park | Land sold by the state about 1853. Nine summer homes by 1955. Plat date not found |
 
 ## 1. Cedar Lake
 
@@ -76,7 +80,13 @@ Closed. Reported (Jim Forte list): Oufa and Turkeycreek 1900; Gage 1902; Clear L
 
 - Cause: the 1920 History of Northeast Indiana (p. 255) says rural delivery replaced "scores of small offices" in Steuben County. Reported.
 - Salem fits: the office closed in 1903, and the 1955 history says the rural route from Helmer began in 1904.
-- Not found: the order for Page, Gage or Crooked Creek. The Postal Bulletin has them.
+- Closing dates, from the postmaster list in the 1955 history (pp. 333 to 336), copied from a Washington record: Turkey Creek 31 May 1900, mail to Helmer; Oufa 5 April 1900, to Hamilton; Gage April 1902, to Angola; Crooked Creek 31 October 1903, to Fremont; Salem Center 31 October 1903, to Helmer; Alvarado 15 October 1904, to Pleasant Lake; Nevada Mills 15 August 1905, to Fremont; Flint 31 July 1907, to Angola. Reported.
+- Crooked Creek and Salem Center closed two days before the first Ashley and Ray rural routes began on 2 November 1903. Strong sign that rural delivery replaced them. Inferred.
+- Not found: a closing date for Page.
+- Clear Lake: first office 23 May 1870 (Abraham Bloomer), which became Ray in 1872. Second office: Jay Bisbee appointed 12 April 1890. Then Tompkins 1891, Waltz 1893, Springer 1896, Nichols August 1902, Clark November 1902. Reported (p. 336, checked on the page scan).
+- Clear Lake conflict: that page prints the closing as 31 October 1906, mail to Ray. Forte says 1903. Two other county offices closed on 31 October 1903, so 1906 may be a misprint. Not settled.
+- Second Steubenville: Sumner Kemp appointed 19 September 1893. Later postmasters run to S. U. Eugene Baird, 8 October 1924, then mail to Ashley. Forte gives the close as 1932. The town was platted in 1873, so it went twenty years without its own office. First Steubenville: from Seth W. Murray, 15 May 1839; last postmaster appointed 11 May 1849. Reported (p. 336, checked on the page scan).
+- These are appointment dates of first postmasters. The doors may have opened a little later.
 - Conflicts to check: Metz (Forte: closed 1934, reopened 1943-44; case file: closed 1943). Ray (Forte: 1960; Duguid: contract office closing 1 September 1987).
 
 ## 6. The refrigerator factory
@@ -96,6 +106,7 @@ Closed. Reported (Jim Forte list): Oufa and Turkeycreek 1900; Gage 1902; Clear L
 - Moran and Company of Fort Wayne then built four very large ice houses and shipped to Fort Wayne for many years, until artificial ice ended it.
 - August 1911: the Moran Artificial Ice Company still drew on its Pleasant Lake houses when its plant was overtaxed. Documented (Sentinel, 12 August 1911).
 - Ice up to 22 inches thick on Long Lake.
+- Moran Brothers still shipped large quantities of Pleasant Lake ice about 1919 to 1920. Reported (History of Northeast Indiana, 1920).
 - Quantity: not found. Freight records of the Lake Shore road would show it.
 
 ## 8. Toll Road
@@ -137,6 +148,26 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 - Reported (1955 history). Collins School, Jamestown, lasted to 1943.
 - Conflict: the case file dates Metz consolidation to 1919. The 1955 history says 1915.
 
+### Hudson town school
+
+- First school, south of the village: burned 1873 or 1874. A dance hall served for about two years.
+- 1876 or 1877: frame "white schoolhouse," center of the village.
+- 1883: brick building, northeast part.
+- 12 July 1894: town agreed to buy eight lots in Brugh's addition for $600. The six-room, two-story brick school followed in the west part. First commencement 12 June 1896.
+- High school: three-year in 1912-13, later four-year. Ended about 1920 for lack of tax money (1955 history; Reflector) or about 1922 (a family memoir: a Hudson pupil spent his senior year at Ashley and graduated in 1923). The case file has 1915 to 1922. The 1912-13 account shows high school work earlier than that.
+- 1954: still open, grades 1 to 6, two teachers (Salem Township history).
+- Closed between 1954 and July 1969, when the Reflector said it had been a grade school "until recent years." Children were then bused to Prairie Heights or Angola. Most likely about 1964 to 1966, when Prairie Heights was organized and its new high school building dedicated (13 February 1966). Inferred. Exact year not found.
+
+### Ashley town school
+
+- Built 1892, six rooms, the year the town was platted. Two rooms added soon after. Major expansion 1919. Reported (DeKalb County 1837-1987, p. 689, checked on the page scan).
+- 1929: the town was short of money as the Wabash shops declined, and sold the school to Smithfield Township, DeKalb County. That was the first school consolidation in DeKalb County. The township then built a separate high school. Addition 1957 (p. 689; the district's own list says the building dates to 1956).
+- Useful for the page: this ties the loss of the railroad shops directly to the loss of the town's school.
+- Commencement program survives for 25 April 1918. Fall 1963: Ashley High School won the state cross-country title. 1964: basketball sectional.
+- 1962: voters approved a northwest DeKalb district that took in the Steuben side of Ashley. 1 July 1964: merged into DeKalb Central.
+- High school ended when DeKalb High School was built, 1967. A graduate of 1965 is on record. Last class 1966 or 1967. Inferred.
+- Elementary: used after that by DeKalb Central, still open in October 1989 and named in the news in November 1990. Country Meadow Elementary, south of town, serves Ashley now. The year of the change was not found. DeKalb Central's office at Waterloo would know.
+
 ## 11. What A Hoosier Village adds (Sims, 1912)
 
 "Aton" is Angola, per Spencer. Figures checked on page scans are marked with a star.
@@ -148,13 +179,40 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 - Freight out of Angola: over 16 million pounds in 1880, 13 million in 1908. Useful for the coal and freight gap.
 - College income to the town: at least $75,000 a year.
 
+## 12. Last passenger trains
+
+| Stop | Line | Last passenger service |
+|---|---|---|
+| Fremont, Angola, Pleasant Lake (also Ray, Steubenville) | Fort Wayne to Jackson | 17 July 1943 |
+| Hamilton, Ashley-Hudson, Helmer | Wabash, Montpelier to Gary | Regular trains 1 April 1933; mixed train to 1960 |
+
+- 17 July 1943 is from the Fremont chapter of the 1955 history, p. 87, checked on the page scan. It says the last passenger train to travel the road, so it is applied here to the other stops on the line. Reported for Fremont, inferred for the rest. A railfan timeline agrees with "early 1940's."
+- Before that: six trains a day as late as 1927. On 25 September 1932 two were cut, leaving one each way (Duguid).
+- Wabash: the 1 April 1933 date is from a Fort Wayne Railfan forum post seen only as a search excerpt. A mixed train, the Gary Local, carried passengers with freight afterward. The 1960 end is from chicagorailfan.com. Both reported, by hobby sources. Check a Wabash timetable or the state Public Service Commission before printing.
+- Helmer conflict: the 1955 history, p. 74, says service there ended about 1928. Trains may have stopped calling there before the rest.
+- Hudson and Ashley shared one station, Ashley-Hudson.
+- Later excursion trains are not regular service.
+
+## 13. Lakeside Park
+
+- On Big Turkey Lake, Salem Township, at the county's west edge: 41°35'30"N 85°11'21"W (GNIS 451893).
+- The land was state swamp land. Indiana sold it, 3.15 acres, to George W. McConnell for $3.94. The state got its swamp patent 1 November 1852 and issued most of the county's onward patents in October 1853. So about 1853. Reported (1955 history, p. 312, checked on the page scan); the year for this tract is inferred.
+- By 1955: nine summer homes, assessed at $5,080 for the land alone. Reported (same page).
+- The first cottage on Big Turkey Lake was about 1898, at Weber's Landing (1955 history, pp. 69 to 70). So the cottages at Lakeside Park most likely came between 1898 and 1955. Inferred.
+- Plat date: not found. The county recorder has it.
+- **Do not confuse it with another Lakeside Park.** Civil War veterans held picnics from 1892 at a Lakeside Park in LaGrange County, half a mile east of the Mount Pisgah store by Little Turkey Lake (*7 Score and 10*, 1982). By map position that grove was about 2.4 miles west of this one.
+- Swamp land, county-wide: 197 tracts, 8,135.84 acres, patented to the state 1 November 1852. McConnell bought 130 of the parcels. Useful for the wetland gap and for St4. Reported (1955 history, pp. 311 to 312).
+
 ## Where to look next
 
 1. Steuben County Drainage Board: Shrimplin assessment roll and map.
 2. County Recorder: Hamilton Lake deeds 1889 to 1916, and Toll Road deeds 1954 to 1956.
 3. Commissioners' ditch records, 1880 to 1889, for Cedar Lake.
 4. Steuben Republican, 1907 to 1909, for the refrigerator company, and 1922 for Paltytown.
-5. Postal Bulletin, 1902 and 1903, for Page, Gage and Crooked Creek.
+5. Postal Bulletin, 1903, for Page, and for whether Clear Lake closed in 1903 or 1906.
+6. DeKalb Central and Prairie Heights school offices: last year of Ashley Elementary and of Hudson's grade school.
+7. County Recorder: the Lakeside Park plat.
+8. Public Service Commission of Indiana, 1933 and 1960, for the Wabash trains.
 
 ## Sources
 
@@ -163,6 +221,13 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 - A Hoosier Village (Sims, 1912): https://archive.org/details/cu31924073913141
 - Historical sketches of N.E. Fremont Twp. (Duguid): https://archive.org/details/historicalsketch02dugu
 - Hamilton Retrospections: https://archive.org/details/hamiltonretrospe00unse
+- DeKalb County 1837-1987, topical history: https://archive.org/details/dekalbcounty183700john_4
+- History of Salem Township, 1954: https://archive.org/details/historyofsalemto00pars
+- Life in Ashley-Hudson, clippings: https://archive.org/details/lifeinashleyhuds00unse
+- 7 Score and 10, LaGrange County, 1982: https://archive.org/details/7score10lagrange00unse
+- Ashley commencement program, 1918: https://archive.org/details/willennar-2013.07.14.B7.093
+- Hudson town history, The Reflector, 1969: http://ingenweb.org/insteuben/Township/hudsonreflector.html
+- Passenger service end dates: chicagorailfan.com
 - Electric Railways of Indiana, vol. 3: https://archive.org/details/electricrailways00cent_2
 - Fort Wayne Sentinel, 18 July 1889: https://archive.org/details/fort-wayne-sentinel-1889-07-18
 - Fort Wayne Sentinel, 17 April 1890: https://archive.org/details/fort-wayne-sentinel-1890-04-17

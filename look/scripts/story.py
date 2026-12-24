@@ -96,7 +96,7 @@ for i,c in C.items():
 FN=json.load(open(HERE+'community-functions.json')); assert set(FN)<={t['id'] for t in TW}
 for t in TW:
     ys={e[0] for e in t['ev']}; t['fn']=FN.get(t['id'],[])
-    for k,p,q in t['fn']: assert (p is None or p in ys) and (q is None or q in ys),(t['id'],k,p,q)      # a year with no event behind it stops the build
+    for k,p,q,*u in t['fn']: assert all(v is None or v in ys for v in (p,q,*u)),(t['id'],k,p,q,u)      # a year with no event behind it stops the build
     if t['group'] in('Towns','Villages and crossroads'):                                              # a state highway or US route through the place
         near=[l['y0'] for l in L if l['kind']=='highway' and min(LineString(q).distance(Point(t['at'])) for q in l['lines'])<450]
         if near: t['fn']=t['fn']+[['road',max(min(near),t['y0'] or 0),None]]
