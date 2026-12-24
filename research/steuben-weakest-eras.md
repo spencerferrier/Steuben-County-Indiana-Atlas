@@ -8,9 +8,9 @@ Updated December 24, 2026, after your findings on the weakest eras and on the ga
 | 2 | 1970 to 1999 | People, farms, jobs, and seasonal homes. The outlets, the lakes in 1976, plat books from 1972. Who owned six of the plants | When most plants opened. The Angola square after 1975 |
 | 3 | 2000 to today | People, homes, farms, and jobs. The big stores, the outlets by five counts, and a dozen firms with job losses | What became of five of those firms. The vote on Bledsoe's Beach |
 | 4 | 1821 to 1840 | Treaties, the survey of 1831, first settlers, and a Potawatomi leader's own words at Angola in 1894 | What the bands themselves know of this county. When people left each village |
-| 5 | 1900 to 1944 | People, farms, both small railways with their whole routes, the dredging, the last trains, the last small schools, two full maps, 1912 and 1933 | Lake James plat dates. The 1933 houses, which I still have to trace |
+| 5 | 1900 to 1944 | People, farms, both small railways with their whole routes, the dredging, the last trains, the last small schools, and two full maps, 1912 and 1933, now traced | Lake James plat dates. Houses between 1883 and 1933 |
 
-**What moved.** The years 1900 to 1944 go from second weakest to strongest of the five, because of the 1912 atlas and the 1933 soil map. The years 1821 to 1840 gain a Potawatomi voice. The years since 1970 move up the list only because the others improved. The two strongest eras are still 1870 to 1899 and 1945 to 1969.
+**What moved.** The years 1900 to 1944 go from second weakest to strongest of the five, because of the 1912 atlas and the 1933 soil map. Both are now traced and on the page. The years 1821 to 1840 gain a Potawatomi voice. The years since 1970 move up the list only because the others improved. The two strongest eras are still 1870 to 1899 and 1945 to 1969.
 
 ## 1. The years 1841 to 1869
 
@@ -42,14 +42,15 @@ Updated December 24, 2026, after your findings on the weakest eras and on the ga
 1. **The bands themselves.** Simon Pokagon spoke at Angola on August 16, 1894. He declined to describe the removal. His words are a place to begin, and he spoke for the Pokagon band, not for every village here.
 2. **The 1894 newspaper.** The *Steuben Republican*, August 1894, would show the speech as first printed. We have a reprint.
 3. **The first land entry.** September 17, 1831, for the county, and November 28, 1832, for Millgrove Township. The land office index would prove both.
-4. **Wet ground.** The 1933 soil map marks 19,776 acres of muck and peat, one tenth of the county. I can draw it as wet ground from soils.
+4. **Wet ground.** The 1933 soil map marks 19,776 acres of muck and peat, one-tenth of the county. It is now drawn on the page from 1925 to 1935. It could also be laid faintly under the map of 1831, as wet ground read from soils.
 
 ## 5. The years 1900 to 1944
 
 1. **Lake James plats.** Twelve were on the map by 1912. The recorder has the dates.
 2. **One-room schools before 1934.** The last ones closed about 1935 and in the war years. Harmon's school history should date the earlier ones.
 3. **Fremont's hospital.** It closed, or changed hands, about 1921 to 1923.
-4. **My part.** Trace the electric line, the 1933 houses, and the wet ground from the two maps.
+4. **The tracks in the streets.** The 1912 atlas draws the tracks around the square. When each piece was laid is not found.
+5. **The orchards.** The county went from 112,488 apple trees in 1890 to 12,376 in 1930. Why? The *Steuben Republican* or an old farmer's memory may say.
 
 ## A question to carry with you
 

@@ -1493,15 +1493,111 @@
     },
     "valley_angola": {
       "label": "Two small railways in downtown Angola",
-      "value": "the Valley Line came down Wayne Street to the circle and looped by Gilmore, Martha, and Maumee; the electric cars left the circle west on Maumee",
-      "status": "reported",
+      "value": "tracks in Wayne Street, a curve into Maumee, and a loop around the block northeast of the square, by Gilmore, Martha, and Maumee; the electric cars left the circle west on Maumee",
+      "status": "documented",
       "date": "between 1907 and 1918",
       "refs": [
+        "atlas1912",
         "bristol-baier",
         "kpc-valley2"
       ],
-      "note": "The map also draws a track across the north edge of town that skips downtown. When each piece was built is not found.",
-      "source": "Bristol, S; KPC News"
+      "note": "The Angola plates of the 1912 atlas draw the tracks. The map also draws a track across the north edge of town that skips downtown. When each piece was built is not found.",
+      "source": "Bristol, S; KPC News",
+      "runs": [
+        {
+          "status": "documented",
+          "basis": "drawn on the Angola plates of the 1912 atlas: Maumee to Wayne Street, and the loop northeast of the square",
+          "miles": 0.19,
+          "line": [
+            [
+              -84.9993,
+              41.63572
+            ],
+            [
+              -84.99813,
+              41.63572
+            ],
+            [
+              -84.99811,
+              41.63513
+            ],
+            [
+              -84.99829,
+              41.63489
+            ],
+            [
+              -84.99866,
+              41.63485
+            ],
+            [
+              -84.99917,
+              41.63506
+            ],
+            [
+              -84.9993,
+              41.63527
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "basis": "drawn on the Angola plates of the 1912 atlas: from Maumee into Wayne Street",
+          "miles": 0.16,
+          "line": [
+            [
+              -84.99978,
+              41.63486
+            ],
+            [
+              -84.99949,
+              41.63503
+            ],
+            [
+              -84.99931,
+              41.63527
+            ],
+            [
+              -84.9993,
+              41.63572
+            ],
+            [
+              -84.99933,
+              41.63701
+            ]
+          ]
+        },
+        {
+          "status": "documented",
+          "basis": "drawn on the Angola plates of the 1912 atlas: up Wayne Street to the railroad",
+          "miles": 0.65,
+          "line": [
+            [
+              -84.99924,
+              41.63601
+            ],
+            [
+              -84.99932,
+              41.63911
+            ],
+            [
+              -84.9994,
+              41.64266
+            ],
+            [
+              -84.99946,
+              41.64501
+            ],
+            [
+              -84.99949,
+              41.64519
+            ],
+            [
+              -84.99961,
+              41.64546
+            ]
+          ]
+        }
+      ]
     },
     "north_metz": {
       "label": "North Metz",
@@ -1787,10 +1883,11 @@
     },
     "electric_route": {
       "label": "Path of the electric railway to Lake James",
-      "value": "from the circle west along Maumee Street, over the railroad, then north beside the city water and light plant, northwest over the marsh by Center Lake, north across County Road 100 North, and on to Paltytown",
-      "status": "reported",
+      "value": "from the circle west along Maumee Street, over the railroad, north beside the light plant, northwest past the west side of Center Lake, over County Road 100 North, and on to Paltytown",
+      "status": "documented",
       "date": "1904 to 1918",
       "refs": [
+        "atlas1912",
         "berndt-map",
         "berndt-kpc",
         "kpc-valley2",
@@ -1801,77 +1898,92 @@
         "notes-news8",
         "sjv-system",
         "notes-gaps",
-        "atlas1912",
         "notes-weak"
       ],
-      "note": "The first half mile is reported: a published map draws it, leaving Maumee just west of the railroad. After that a narrow shelf along a hillside lines up with a curved bank 0.57 mile long in the marsh west of Center Lake, and a low fence row runs on across County Road 100 North, where the news story places the old roadbed. Those pieces show in the elevation data, but that they are the electric line is inferred. The fence row also follows a survey line. About 1.9 miles are joined up by eye. The path measures 3.87 miles; the news accounts give 3.75 and 3.9. Dryer found Center Lake already ditched in 1889, so the bank there could be drainage work. No source yet names Center Lake on the route. A book on the Valley Line, as given in the research notes, puts the crossing of the two railways 0.35 mile north of County Road 100 North and 20 feet west of County Road 150 West. The path drawn here passes within about 10 meters of that point. The county atlas of 1912 draws the line whole, on pages 15, 29, and 31, past Little Center, and Middle Center Lakes and along the west side of Center Lake. So the lake route is now on a map of the time, as read in the research notes. The page still draws it from the elevation data until the atlas is traced. The atlas puts the crossing of the two railways about two-thirds of a mile north of County Road 100 North, and the railway history 0.35 mile.",
+      "note": "The 1912 county atlas draws the whole line and names it, on the Angola plates and the Pleasant Township plate. In town the path follows the Angola plates, which fit today's streets within about 17 meters. The township plate fits the section corners within about 15 meters, but its lakes and curves are off by 50 to 120 meters. So beside Center Lake the path is placed on the curved bank that still shows in the elevation data, which has the same shape as the line on the atlas. North of there it keeps the path worked out earlier from the ground. The crossing with the Valley Line stays where a railway history puts it, 0.35 mile north of County Road 100 North. The atlas draws the crossing about 0.4 mile farther north.",
       "source": "Berndt, Craig; KPC News; US Geological Survey; Lake James Christian Assembly; US Census Bureau",
       "runs": [
         {
-          "status": "reported",
-          "basis": "drawn on a published map",
-          "miles": 0.52,
+          "status": "documented",
+          "basis": "drawn on the Angola plate of the 1912 atlas",
+          "miles": 0.64,
           "line": [
             [
-              -84.99938,
-              41.63479
+              -84.99927,
+              41.63485
             ],
             [
-              -85.00424,
+              -84.99978,
               41.63486
             ],
             [
-              -85.00651,
-              41.63508
+              -85.00409,
+              41.63485
             ],
             [
-              -85.00683,
-              41.63515
+              -85.00638,
+              41.63507
             ],
             [
-              -85.00693,
-              41.63535
+              -85.00658,
+              41.63513
             ],
             [
-              -85.007,
-              41.63608
+              -85.00677,
+              41.63527
             ],
             [
-              -85.00709,
-              41.63701
+              -85.00688,
+              41.63568
+            ],
+            [
+              -85.00699,
+              41.63662
+            ],
+            [
+              -85.00701,
+              41.63729
+            ],
+            [
+              -85.00713,
+              41.63794
+            ],
+            [
+              -85.00745,
+              41.63816
+            ],
+            [
+              -85.00817,
+              41.6382
             ]
           ]
         },
         {
-          "status": "inferred",
-          "basis": "joined by eye",
-          "miles": 0.26,
+          "status": "documented",
+          "basis": "drawn on the 1912 atlas, joined to the bank by eye",
+          "miles": 0.16,
           "line": [
             [
-              -85.00709,
-              41.63701
+              -85.00817,
+              41.6382
             ],
             [
-              -85.00739,
-              41.6377
+              -85.00899,
+              41.63845
             ],
             [
-              -85.00832,
-              41.63853
-            ],
-            [
-              -85.01057,
+              -85.01058,
               41.63954
             ]
           ]
         },
         {
-          "status": "inferred",
-          "basis": "shelf on the hillside",
-          "miles": 0.13,
+          "status": "documented",
+          "basis": "drawn on the 1912 atlas, placed on the bank, and shelf in the ground",
+          "miles": 0.24,
           "line": [
             [
-              -85.01057,
+              -85.01058,
               41.63954
             ],
             [
@@ -1882,17 +1994,6 @@
               -85.01165,
               41.64051
             ],
-            [
-              -85.01214,
-              41.64093
-            ]
-          ]
-        },
-        {
-          "status": "inferred",
-          "basis": "joined by eye",
-          "miles": 0.11,
-          "line": [
             [
               -85.01214,
               41.64093
@@ -1908,9 +2009,9 @@
           ]
         },
         {
-          "status": "inferred",
-          "basis": "bank",
-          "miles": 0.57,
+          "status": "documented",
+          "basis": "drawn on the Pleasant Township plate of the 1912 atlas, placed by the ground, and the crossing",
+          "miles": 2.86,
           "line": [
             [
               -85.0138,
@@ -1959,33 +2060,11 @@
             [
               -85.01807,
               41.64908
-            ]
-          ]
-        },
-        {
-          "status": "inferred",
-          "basis": "joined by eye",
-          "miles": 0.1,
-          "line": [
-            [
-              -85.01807,
-              41.64908
             ],
             [
               -85.01849,
               41.64969
             ],
-            [
-              -85.01871,
-              41.65042
-            ]
-          ]
-        },
-        {
-          "status": "inferred",
-          "basis": "fence row",
-          "miles": 0.7,
-          "line": [
             [
               -85.01871,
               41.65042
@@ -2013,17 +2092,6 @@
             [
               -85.01879,
               41.66051
-            ]
-          ]
-        },
-        {
-          "status": "inferred",
-          "basis": "joined by eye",
-          "miles": 0.58,
-          "line": [
-            [
-              -85.01879,
-              41.66051
             ],
             [
               -85.01882,
@@ -2037,17 +2105,6 @@
               -85.02043,
               41.66657
             ],
-            [
-              -85.02255,
-              41.66796
-            ]
-          ]
-        },
-        {
-          "status": "inferred",
-          "basis": "joined by eye",
-          "miles": 0.25,
-          "line": [
             [
               -85.02255,
               41.66796
@@ -2072,17 +2129,6 @@
               -85.02336,
               41.67108
             ],
-            [
-              -85.02359,
-              41.67147
-            ]
-          ]
-        },
-        {
-          "status": "inferred",
-          "basis": "joined by eye",
-          "miles": 0.65,
-          "line": [
             [
               -85.02359,
               41.67147
@@ -4538,16 +4584,16 @@
       "note": "Of six plants with a known first owner, three answered to Toledo, and all six to Ohio. Dana bought Weatherhead in 1977. The three Toledo firms were all part of the glass, auto parts, and paint trades. The sample is small, and plants owned from Indiana or by local people are left out of it."
     },
     "muck_1933": {
-      "label": "Wet ground, from soils mapped in 1933",
-      "value": "19,776 acres of muck and peat, a tenth of the county",
+      "label": "Muck and peat",
+      "value": "19,776 acres, one-tenth of the 195,200 acres mapped",
       "status": "documented",
       "source": "US Department of Agriculture",
       "date": "1933",
       "refs": [
-        "soil1940",
-        "notes-weak"
+        "soil1940"
       ],
-      "note": "Muck and peat form only where land stays wet for a very long time, so they show old marsh. That reading is inferred. The Center Lake basin northwest of Angola is one wide belt of muck, which fits the single lake on the 1831 plat. The same map marks farmhouses and cottages one by one. It has not been traced yet."
+      "note": "Carlisle muck 4,736 acres, Houghton muck 10,432, Edwards muck 1,600, Kerston muck 384, and Rifle peat 2,624, from table 3, page 11. The page draws 18,098 acres, read by color, or 92 percent of the printed figure. The thinnest strips are the ones missing. These soils form where ground stays wet for a very long time, so they show the beds of old marshes and shallow lakes. That is a reading of the soil. It is not a marsh edge seen by a surveyor.",
+      "unit": "acres"
     },
     "hamilton_lake_1974": {
       "label": "Homes on Hamilton Lake",
@@ -4560,6 +4606,138 @@
         "notes-weak"
       ],
       "note": "An estimate in a federal study."
+    },
+    "soil_map_1933": {
+      "label": "The county on the soil map of 1933",
+      "value": "about 2,250 building marks and 760 miles of road read from the map",
+      "status": "documented",
+      "date": "1933",
+      "refs": [
+        "soil1940"
+      ],
+      "note": "The map is one inch to the mile. It was placed on the ground by its section corners, then by the roads and lakes of the 1940 sheets, and fits them within about 10 meters over most of the county. Of the marks read, 85 percent stand within 60 meters of a building on the sheets of 1939 to 1942. The count is not a count of houses. The business blocks print as solid black, and marks were missed where they touch lettering, lines, or dark color.",
+      "source": "US Department of Agriculture, Bureau of Plant Industry"
+    },
+    "crops_1879_1934": {
+      "label": "Acres of the main crops",
+      "value": "corn 22,288 in 1879 and 17,399 in 1929; wheat 28,251 and 10,293; hay 16,612 and 25,923; wheat peaked in 1899 at 32,675",
+      "status": "documented",
+      "date": "1879 to 1934",
+      "refs": [
+        "soil1940"
+      ],
+      "note": "Table 2, page 6, copied from the federal census. Checked on the page image.",
+      "unit": "acres",
+      "source": "US Department of Agriculture, Bureau of Plant Industry",
+      "series": {
+        "years": [
+          1879,
+          1889,
+          1899,
+          1909,
+          1919,
+          1929,
+          1934
+        ],
+        "corn": [
+          22288,
+          22105,
+          26531,
+          29461,
+          24251,
+          17399,
+          21130
+        ],
+        "wheat": [
+          28251,
+          25225,
+          32675,
+          16896,
+          14345,
+          10293,
+          15993
+        ],
+        "oats": [
+          6021,
+          9637,
+          6581,
+          15286,
+          11237,
+          13151,
+          10702
+        ],
+        "rye": [
+          89,
+          985,
+          492,
+          4759,
+          16458,
+          462,
+          1323
+        ],
+        "potatoes": [
+          null,
+          1213,
+          1185,
+          1360,
+          870,
+          1370,
+          2082
+        ],
+        "all hay": [
+          16612,
+          23832,
+          25415,
+          23149,
+          23543,
+          25923,
+          26863
+        ],
+        "alfalfa": [
+          null,
+          null,
+          16,
+          194,
+          1589,
+          8733,
+          13817
+        ]
+      }
+    },
+    "apple_trees": {
+      "label": "Apple trees",
+      "value": "112,488 in 1890, 90,565 in 1900, 53,789 in 1909, 18,783 in 1919, 12,376 in 1930, 15,118 in 1935",
+      "status": "documented",
+      "date": "1890 to 1935",
+      "refs": [
+        "soil1940"
+      ],
+      "note": "Table 2, page 6, with its third note, which dates the 1890, 1900, 1930, and 1935 counts.",
+      "unit": "trees",
+      "source": "US Department of Agriculture, Bureau of Plant Industry"
+    },
+    "onions_1929": {
+      "label": "Onions for sale",
+      "value": "1,180 acres in 1929, of 1,504 acres of vegetables and melons grown for sale",
+      "status": "documented",
+      "date": "1929",
+      "refs": [
+        "soil1940"
+      ],
+      "note": "Page 6. Page 7 says most hired farm labor was summer work in the onion fields.",
+      "unit": "acres",
+      "source": "US Department of Agriculture, Bureau of Plant Industry"
+    },
+    "farm_1929": {
+      "label": "What the farms sold and raised",
+      "value": "1,180 acres of onions; $705,482 of butter, cream, and milk; 141,835 pounds of wool; tenants on 32.6 percent of farms in 1935, up from 24.5 percent in 1900",
+      "status": "documented",
+      "date": "1900 to 1935",
+      "refs": [
+        "soil1940"
+      ],
+      "note": "Pages 6 and 7.",
+      "source": "US Department of Agriculture, Bureau of Plant Industry"
     }
   },
   "series": {
@@ -10822,18 +11000,6 @@
       "text": "Herbert Bucklen made a fortune selling salve. He spends it on a railway meant to join Chicago and Toledo, and it reaches Orland and Angola this year."
     },
     {
-      "year": 1908,
-      "scale": "community",
-      "place": "Angola",
-      "title": "Two railways at the circle",
-      "status": "reported",
-      "fact": "valley_angola",
-      "lead": false,
-      "chapter": "D",
-      "text": "The Valley Line runs down Wayne Street to the circle, and the electric cars leave it by Maumee. In these years downtown Angola has both.",
-      "when": "1907 to 1918"
-    },
-    {
       "year": 1910,
       "scale": "county",
       "place": "county",
@@ -10856,6 +11022,20 @@
       "chapter": "D",
       "text": "There were twenty-three cottages on the lakes near Angola in 1885. Now there are more than three hundred, and Angola people own about three-quarters of the property. The lakes are still a place the town goes.",
       "when": "about 1910"
+    },
+    {
+      "year": 1912,
+      "scale": "community",
+      "place": "Angola",
+      "title": "Two railways at the circle",
+      "status": "documented",
+      "fact": "valley_angola",
+      "lead": false,
+      "chapter": "D",
+      "text": "A new county atlas draws tracks in the streets. The Valley Line comes down Wayne Street and loops the block northeast of the square. The electric cars leave the circle west by Maumee, pass Center Lake, and run on to Lake James.",
+      "refs": [
+        "atlas1912"
+      ]
     },
     {
       "year": 1912,
@@ -10972,6 +11152,34 @@
       "lead": false,
       "chapter": "D",
       "text": "The Wabash railroad shops are in decline, and Ashley runs short of money. The town sells its school to the township across the county line."
+    },
+    {
+      "year": 1930,
+      "scale": "county",
+      "place": "county",
+      "title": "Most of the orchards are gone",
+      "status": "documented",
+      "fact": "apple_trees",
+      "lead": false,
+      "chapter": "D",
+      "text": "The county had 112,488 apple trees in 1890. Now it has 12,376. Wheat is down to a third of what it was at the turn of the century, and the farms live by corn, hay, hogs, and milk.",
+      "refs": [
+        "soil1940"
+      ]
+    },
+    {
+      "year": 1933,
+      "scale": "county",
+      "place": "Pigeon Creek",
+      "title": "Onions where the marsh was",
+      "status": "documented",
+      "fact": "muck_1933",
+      "lead": false,
+      "chapter": "D",
+      "text": "Soil surveyors map the county field by field. One acre in ten is muck or peat, the black bed of an old marsh or shallow lake. Where the ditches have dried it, farmers grow onions for distant markets.",
+      "refs": [
+        "soil1940"
+      ]
     },
     {
       "year": 1934,
@@ -14341,7 +14549,7 @@
     "Every place on the county list the author sent on December 22, 2026, is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 117. No moment is marked as a lead.",
+    "Moments went from 19 to 119. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 schoolhouses in 1894, fifteen high school rows from the high school data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake, and Hudson, which a script error had dropped, are back.",
@@ -14363,7 +14571,11 @@
     "Meijer is now dated April 4, 2000, from the store list.",
     "Entered the findings on the weakest eras and on the gaps by community. Helmer's school closed between 1937 and 1939, not in 1934. Fremont's hospital was not the county's first. The Inverness wreck was on December 30, 1916.",
     "Added the Ransburg module: who owned the plant on North Wayne Street and how far away each head office was. Its opening date is in conflict and both dates are shown.",
-    "Added the region plate and the state and Great Lakes plate. See plates."
+    "Added the region plate and the state and Great Lakes plate. See plates.",
+    "Traced the 1912 county atlas: the whole electric line to Lake James, now solid, and the tracks in the Angola streets.",
+    "Traced the 1933 soil map: about 2,250 building marks, the roads, and 18,098 acres of muck and peat. The years 1925 to 1935 now have their own map.",
+    "Added crops, apple trees, onions, and tenancy from the soil survey.",
+    "The page no longer prints the words documented or reported. The case file keeps them."
   ],
   "eras": [
     {
@@ -15039,7 +15251,7 @@
       "text": "Morley, H. W. 1912. *Atlas of Steuben County, Indiana*. Angola, IN. https://archive.org/details/historicalatlassteu00morl."
     },
     "soil1940": {
-      "text": "US Department of Agriculture. 1940. Soil Survey of Steuben County, Indiana. Field work 1933. https://archive.org/details/usda-soil-survey-of-steuben-county-indiana-1940."
+      "text": "US Department of Agriculture, Bureau of Plant Industry. 1940. *Soil Survey of Steuben County, Indiana*. Field work 1933. Washington, DC: Government Printing Office. https://archive.org/details/usda-soil-survey-of-steuben-county-indiana-1940."
     },
     "gazetteer1849": {
       "text": "Indiana Gazetteer. 1849. Indianapolis. https://archive.org/details/indianagazetteer1849indi."

@@ -83,7 +83,8 @@ for st in ('documented','inferred'):
             g=LineString(r['line']).intersection(shapely.box(lo if lo>-1e8 else -4e4,-4e4,hi if hi<1e8 else 4e4,4e4))
             ls+=[list(q.coords) for q in getattr(g,'geoms',[g]) if q.geom_type=='LineString' and q.length>20]
         if ls: add(nm+('' if st=='documented' else '-gap'),'The Valley Line',ls,y0,1918,st,'light','Its bed is still in the ground')
-for st in ('reported','inferred'): add('electric-'+st,'Electric cars to Lake James',[r['line'] for r in G['electric'] if r['st']==st],1904,1918,st,'light')
+add('electric','Electric cars to Lake James',[r['line'] for r in G['electric']],1904,1918,'documented','light')
+add('angola-streets','Railway tracks in the Angola streets',[r['line'] for r in G['streetcar']],1912,1918,'documented','light','On the atlas of 1912. The first year is not known')
 import collections; hw=collections.defaultdict(list)
 for l in metz['lines']:
     for k,y in(('827',1934),('327',1935),('State Rd 4',1950),('727',1968)):                              # state roads dated from Wikipedia and the 1955 history

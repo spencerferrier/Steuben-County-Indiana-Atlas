@@ -15,24 +15,13 @@
  "close": "Close",
  "sources": "Where this comes from",
  "on": "On the map in",
- "status": {
-  "documented": "Documented",
-  "reported": "Reported",
-  "inferred": "Inferred",
-  "unknown": "Not found"
- },
- "statusNote": {
-  "documented": "Seen in a record, map, or count made at the time.",
-  "reported": "Told by a later writer, or by someone who knows the place.",
-  "inferred": "Worked out from other evidence. It could be wrong.",
-  "unknown": "Looked for, and not found yet."
- },
  "how": [
   "Drag to turn the map. Pinch or scroll to move in. Slide through the years, or step from moment to moment.",
   "Hills are raised eight times. They are measured from today's ground, so highway cuts show in every year.",
   "Houses and roads were read from the old maps by computer and checked by eye in samples. Some are missing, and a few are mistakes.",
   "County, Region, and State and lakes show the same year at three scales. The small map in the corner shows the next scale up, with the line that mattered most to the county that year. Which line that was is a reading.",
-  "Lines glow red for ten years after they are built."
+  "Lines glow red for ten years after they are built.",
+  "Solid lines come from records, maps, and counts made at the time. Fainter lines come from later accounts, or are worked out from other evidence."
  ],
  "people": "people",
  "farms": "farms",
@@ -67,7 +56,17 @@
   {
    "from": 1900,
    "ground": "1910",
-   "key": "The pale houses and roads are from 1880. No map with every house has been read for these years. The lakes follow today's shore."
+   "key": "The pale houses and roads are from 1880. The railways are from the county atlas of 1912. The lakes follow today's shore."
+  },
+  {
+   "from": 1925,
+   "ground": "1933",
+   "key": "The pale buildings and roads are from the soil survey map of 1933. The gold ground is muck and peat, the beds of old marshes and shallow lakes. The lakes follow today's shore."
+  },
+  {
+   "from": 1930,
+   "ground": "1933",
+   "key": "About 2,250 buildings, and the roads, read from the soil survey map of 1933. Business blocks in the towns are missing. The gold ground is muck and peat, the beds of old marshes and shallow lakes. The lakes follow today's shore."
   },
   {
    "from": 1936,
@@ -382,7 +381,7 @@
   "rule": "Law and government"
  },
  "plateKey": {
-  "region": "Arcs join the county to places it traded with, worked for, or drew people from. Circles grow with each city's last census. Pale lines are joined from town to town, or are inferred.",
+  "region": "Arcs join the county to places it traded with, worked for, or drew people from. Circles grow with each city's last census. Pale lines are joined from town to town, or are worked out from other evidence.",
   "state": "The county is the small red outline. Arcs show who bought, owned, settled, or decided things here. Circles grow with each city's last census. Pale lines are joined from town to town."
  }
 }

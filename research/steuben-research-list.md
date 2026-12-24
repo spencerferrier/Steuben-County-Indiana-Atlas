@@ -123,9 +123,10 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 ## 5. Done, thank you
 
 - **Maps:** 1876, 1899, 1902, 1910, both from about 1936, and the 1923 Lake James survey
-- **More maps:** the 1912 county atlas and the 1933 soil map, both on the Internet Archive
+- **More maps:** the 1912 county atlas and the 1933 soil map, both traced and on the page
+- **Crops:** acres of corn, wheat, oats, rye, and hay, and the count of apple trees, 1879 to 1934
 - **Books:** *A Hoosier Village* and the 1955 county history
-- **Railways:** the Valley Line's path, stops, and wreck, December 30, 1916. The electric line's whole route, and the end of its cars
+- **Railways:** the Valley Line's path, stops, and wreck, December 30, 1916. The electric line's whole route, traced from the 1912 atlas and solid on the map, the tracks in the Angola streets, and the end of its cars
 - **Water:** the Pigeon Creek dredging, and the Fort Wayne plan for Hamilton Lake
 - **Lakes:** the first plat on Crooked, Clear, Hamilton, Gage, and George, and dates for Cold Springs, Penn Park, Island Park, Panama, Fountain Park, and Circle Park
 - **Metz post office:** 1849 to 1959
@@ -169,7 +170,6 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 
 ## 6. My jobs, not yours
 
-- Tracing the electric line from the 1912 atlas, and the houses and wet ground from the 1933 soil map
 - Comparing the schools on those two maps, to see which closed between them
 - Counting the 1966 Lake James directory by hand from the page images
 - Checking the early factory counts, 1947 to 1977, against the page images

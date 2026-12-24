@@ -34,8 +34,8 @@ The author approved this look on December 23, 2026, and asked for the county map
 
 ## How years are drawn
 
-- An old map is solid in the years it records and pale on either side: 1880 to 1899, 1936 to 1944, 1957 to 1965, 1978 to 1985. No county map means no houses.
-- Lines turn on and off by their dates. Solid is documented, see-through is reported, pale is inferred. They glow red for ten years after they are built.
+- An old map is solid in the years it records and pale on either side: 1880 to 1899, 1930 to 1935, 1936 to 1944, 1957 to 1965, 1978 to 1985. No county map means no houses.
+- Lines turn on and off by their dates. Solid is documented, see-through is reported, pale is inferred. The page never prints those words. The author asked for a clean page, so the status of each fact stays in the case file. They glow red for ten years after they are built.
 - From 2000 the roads, woods, and lakes are today's. So are the buildings, traced from air photographs, most of October 2019; they are pale before 2011.
 
 ## What is here
@@ -44,6 +44,7 @@ The author approved this look on December 23, 2026, and asked for the county map
 |---|---|
 | `geo/county.json` | Outline, terrain grid, 1880 and 1940 roads, about 2,500 farmhouses (1880), about 6,200 buildings (about 1940), 1880 town blocks, railroads, highways, creeks, places |
 | `geo/ground-1883.jpg`, `ground-1940.jpg` | The painted ground for each moment |
+| `geo/map1933.json`, `ground-1933.jpg` | About 2,250 building marks and 760 miles of road read from the soil map of 1933, and a ground with its muck and peat |
 | `geo/trees-1940.json` | Points for the drawn trees |
 | `geo/story.json` | Moments, dated lines, towns, population, and farms, made by `scripts/story.py` from the case file |
 | `geo/map1960.json` | About 8,100 houses and other buildings and the roads of 1959 to 1961, and about 2,000 buildings added by about 1981, made by `scripts/year1960.py` |
@@ -51,6 +52,7 @@ The author approved this look on December 23, 2026, and asked for the county map
 | `geo/ground-1831.jpg`, `ground-1910.jpg`, `ground-1960.jpg`, `ground-2026.jpg`, `trees-1960.json`, `roads-2024.json` | More grounds, made by `scripts/grounds_more.py` and `scripts/year1960.py`; today's roads from the Census |
 | `geo/plates.json`, `ground-region.jpg`, `ground-state.jpg` | The region and state maps: relief, lines, cities, ties, and cards, made by the scripts in `scripts/plates/` from the case file, Census shapefiles, Natural Earth, and public elevation tiles |
 | `evidence/1831/` | From the twelve survey plats: `trails-and-prairie.json` (trails, Jackson Prairie, and the four Native places the surveyors marked, in the map's own frame), `plat-fits.json` (how each sheet was placed), `lakes-8m.png` |
+| `evidence/1933/` | `muck-8m.png`, the muck and peat on the 8 m grid, and `marks.json`, the building marks |
 | `evidence/1960/` | For each sheet, the marks kept as houses, the marks added by 1981, and road scores. `cover-8m.png` uses the 1940 key |
 | `evidence/1880/` | For each atlas township map: `houses` and `roads` in `NAME.json`, traced dark areas (lakes, plats, and many false ones) in `NAME-areas.json`. `lakes-and-plats-8m.png` has 1 for lake, 2 for plat, 3 for both |
 | `evidence/1940/` | For each sheet, every mark before filtering, `[east, north, length m, width m, angle]`, and road scores. `cover-8m.png` has 0 open, 1 woods, 2 marsh, 3 lake (today's shape), 4 not on these sheets |
@@ -72,6 +74,11 @@ The author approved this look on December 23, 2026, and asked for the county map
 - The 1831 marshes are not drawn. The plats scatter their marks too loosely to outline.
 - The roads of 1841 are straight lines between towns, drawn pale, because the source is a small state map.
 - The 1870 railroad and all creeks follow today's lines. A siding or two near Fremont may be later than 1883.
+- The electric line follows the 1912 atlas. In Angola it is set by the street plates, within about 17 m. Beside Center Lake the atlas is 50 to 120 m off, so the line sits on the bank that still shows in the ground. The crossing with the Valley Line stays where a railway history puts it, about 0.4 mile south of where the atlas draws it.
+- The street tracks in Angola start in 1912 because that is the map's date. They do not glow, because they may be older.
+- The 1933 marks miss buildings that touch lettering, lines, or dark colors, and nearly all of the business blocks. Of the marks kept, 85 percent stand within 60 m of a 1940 building. Never print the 2,250 as a count of houses.
+- The 1933 muck reads as 18,098 acres, against 19,776 in the survey's own table. Print the survey's figure.
+- The 1933 roads are the 1940 roads that the soil map also draws, about 77 percent by length. A gap may be a road the reader missed.
 - The strip along Michigan is blank on the 1940 sheets.
 - On the 1940 sheets, dashes within 16 m of a township line and isolated groups of heavy lettering were removed by rule (151 and 215 marks). A few real buildings may have gone with them.
 - Town houses in 1880 are drawn as blocks, not as single houses.
@@ -85,6 +92,6 @@ The author approved this look on December 23, 2026, and asked for the county map
 
 ## Suggested next steps
 
-1. Trace the electric line from the 1912 atlas, and the houses and wet ground from the 1933 soil map.
+1. Compare the schools on the 1912 atlas and the 1933 soil map, to see which closed between them.
 2. The ledger and its charts.
 3. Print pictures and a recorded time lapse.
