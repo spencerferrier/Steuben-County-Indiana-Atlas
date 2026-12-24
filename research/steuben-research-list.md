@@ -1,6 +1,6 @@
 # Steuben County: research list
 
-For Spencer. Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`.
+For Spencer. Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. What I found while checking this list is in `steuben-findings-1970-to-today.md`.
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
@@ -13,7 +13,6 @@ You answered nearly all of it on December 24. These are the ends still loose, an
 | The year Hudson's grade school closed. It was between 1956 and 1969, most likely 1964 to 1966 | Prairie Heights school office, or a state school directory from after 1955-56 |
 | Whether Steubenville's post office closed in 1932. It was gone by July 1939 | *Postal Bulletin* for 1932, or the postmaster records on Ancestry |
 | The last day of the Wabash mixed train, between September 1951 and May 1961. Also whether regular trains ended on 1 April 1933 | Public Service Commission, 1933 and 1960 |
-| The *Republican* for July 1943, to confirm that Angola and Pleasant Lake lost their trains with Fremont | Newspapers.com |
 | The Lakeside Park plat | LaGrange County Recorder first, for Lakeside Park or Lakeside Addition in Milford Township, then Steuben |
 
 ## Gaps by community
@@ -28,15 +27,14 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 | Salem Center | The year its grade school closed. It was between 1964 and 1986 |
 | Scott Center | The year its grade school closed. It was between 1956 and 1986 |
 | Otsego Center | When its school opened and closed. It was gone by 1955 |
-| Courtney Corner | Where the name came from, and when. The first map to show it is from 1939 |
-| Lake parks | The first lots at Forest Park, Russels Point, Clarks Landing, Ravinia Oaks, Wildwood, Westview and Meadow Shores Park |
+| Lake parks | The year of the first lots at Russell's Point, now Forest Park, and at Clark's Landing, Ravinia Oaks, Westview, Meadow Shores Park and Moonlight. Also Wildwood, which was under way by 1946 |
 | Townships | The year Clear Lake, Millgrove, Pleasant and Steuben were formed. Fremont was probably formed as Brockville on 26 June 1837. The first Commissioners' record book, 1837 to 1850, should settle all five |
 | Fremont's hospital | The year it closed. Dr. Wade opened it in 1914, and it was the only one in the county |
 
 ## The five that would help most after that
 
-1. **Your own memory of 1970 to 1999.** The questions are in part 1. This is the thinnest era.
-2. **Old phone books or city directories** at the Angola library, for about 1975, 1985, 1995 and 2005. They would date most plants, shops and resorts.
+1. **Any county map from before 1870 that shows houses.** The years 1841 to 1869 are now the thinnest era.
+2. **Old phone books or city directories** at the Angola library, for about 1975, 1985, 1995 and 2005. They would date most plants, shops and resorts. Your own memory helps here too. The questions are in part 1.
 3. **The history of the county's schools** by Wilma Harmon, 1976, at the same library. It is the best lead on when the one-room schools closed.
 4. **The 1912 county atlas** by Harvey Morley. It was made while both small railways were running.
 5. **Lake James plat dates** from the County Recorder. It is the big lake with the most dates missing.
@@ -45,11 +43,11 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 
 A line or two and a rough year is enough. I'll record each answer as reported, from you.
 
-1. When did Fremont's outlet mall open, and what was there before?
-2. Which factories opened or closed in your lifetime, and where?
+1. What stood at State Roads 120 and 127 before the outlets came in 1985?
+2. Which factories opened or closed in your lifetime, and where? We have Aro and Ingersoll-Rand, Owens Corning, Carlisle, Dana and Vestil.
 3. What happened to the shops on the Angola square after the big stores came? Was there a Kmart or another big store before Meijer?
 4. Which grade schools do you remember closing, and which buildings still stand? Hudson, Orland, Flint, Salem Center and Scott Center are the ones with no exact closing year.
-5. When did the lakes get sewers, and did building change after that?
+5. Did building on the lakes change after the central sewers were finished in 2005?
 6. Which lakes turned from cottages to year-round houses first?
 7. Do you remember any of these on US 20 or US 27: Wards Cut Rate, the Pines, Morgans, Fifth Wheel Sinclair, Arnolds Shell, or the two stations called Midway? Which side of Angola was each one on?
 8. Which of the 42 places do people still call by name? What do local people call places that the maps miss?
@@ -63,7 +61,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 | The first week of January 1917, the Valley Line wreck at Inverness | *Steuben Republican*, through INSPIRE and Newspapers.com | The date. The 1955 history gives both 31 December and 2 January |
 | The refrigerator company's name, 1907 to 1909 | Same paper, or the Angola fire insurance maps | The factory that never ran |
 | The Paltytown sale, 1922 | Same paper | Who bought it |
-| Page and Clear Lake post offices, 1903 | *Postal Bulletin* | When they closed, and whether the mail routes closed them |
+| Page post office, 1903 | *Postal Bulletin* | When it closed, and whether a mail route closed it |
 | The 1912 atlas, all twelve townships if you can | Ancestry, "U.S., Indexed County Land Ownership Maps, 1860-1918" | Both small railways, lake plats, schools |
 | The 1831 survey plats | glorecords.blm.gov, Indiana, 2nd Principal Meridian, Townships 36 to 38 North, Ranges 12 to 15 East. Start with 37 North, 13 East | Marsh, prairie, trails and lakes before the farms |
 | The first land entry, 1831 or 1832 | Same site, under land patents and tract books | Two old books disagree by a year |
@@ -83,7 +81,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 **Recorder**
 - The recording date of each Lake James plat: Spring Point, Lake James Park and its additions, Red Sand Beach and its additions, Pleasant Point, Hickory Point, Eli's Point and Paltytown. Snow Lake Park, too.
 - Crooked Lake after 1888: Cedar Side, Crown Point and Old Point Comfort.
-- Parks with no plat date yet: Forest Park, Russels Point, Oakwood Place, Clarks Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight and Glen Eden.
+- Parks with no plat date yet: Russell's Point (now Forest Park), Oakwood Place, Clark's Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight and Glen Eden.
 - Subdivisions around Angola since 1945. A printed index of plats with dates would answer all of these at once.
 - Hamilton Lake deeds, 1889 to 1916. They would show who bought the lake from the failed Fort Wayne company.
 - Railroad deeds from 1903 and 1904, between Angola and Lake James.
@@ -98,7 +96,8 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - Road openings, 1841 to 1869.
 
 **Others**
-- Steuben Lakes Regional Waste District: the year it formed, and when each lake was connected.
+- Steuben Lakes Regional Waste District: the year each lake was connected, from 1975 on.
+- Hamilton Lake Conservancy District, and whoever runs the Clear Lake sewers: the year each one began.
 - School districts: the year each one formed.
 - Economic development office: the industrial parks and larger plants, with opening years.
 - Assessor: the share of lake homes with an owner outside the county. Send only a count or a share.
@@ -126,10 +125,18 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - **Trains:** the last passenger train on the Fort Wayne to Jackson line, 17 July 1943, found in a newspaper of that week. A mixed train on the Wabash is proven for 1944 and 1951, and gone by May 1961
 - **Towns:** Orland was incorporated 16 April 1915
 - **Swamp land:** 8,135.84 acres given to the state in 1852
+- **Outlets:** opened 1985 with four stores, 55 by 1998
+- **Lake sewers:** the district formed 18 February 1975, and the central plant was finished in 2005
+- **Homes on the lakes:** counted in 1976 for Lake James, Crooked Lake and the lakes around them
+- **Courtney Corner:** once Courtney's Corners, and Nine Mile Corners by 1955
+- **Excursion trains:** the first ran in July 2022
 - **Stores:** Meijer in 1999 and the Walmart Supercenter in 2001. Menards still needs its year
 
 ## 6. My jobs, not yours
 
+- Putting the new 1970 to today findings on the map
+- Checking the 1979 lake study's tables against the page images
+- Looking at the lake plat drawings in the 1955 history, pp. 465 to 470, for dates
 - Reading the rest of the 1955 history, for 1900 to 1955
 - Checking on the 1960 maps whether the five local roads were cut by the Toll Road
 - Census and farm census figures
