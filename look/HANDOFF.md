@@ -83,6 +83,12 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 
 **Style.** The Chicago Manual of Style: month before day, the serial comma, and author-date references. `look.js` turns plain quotation marks into curly ones on the page.
 
+## Data that needs permission
+
+- **County property maps (Beacon and the county GIS).** The county claims copyright and asks for written authorization before any part is reproduced. Do not download, trace, or publish anything from them until the county has said yes in writing. Then keep the answer with the research files, and follow its limits and its credit line. The request is in `research/county-data-request.md`.
+- **State files are separate.** The 2025 shore totals use the state's assessment file and its statewide parcel layer. Read a layer's terms before using it, and credit it. Keep totals only: no owner names, addresses, or parcel outlines on the page.
+- **Any new source.** Check its terms first, and write down the license with the source.
+
 ## Limits to keep on the page or in the notes
 
 - Positions were read by computer and checked by eye in samples only. Expect some false and some missing marks. The 1880 maps fit the survey grid within 9 to 39 m, by township.

@@ -117,7 +117,7 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - Clear Lake sewers: the first year of service. The town signed with Fremont on October 24, 2001. Hamilton Lake's district dates from January 15, 1976.
 - Fremont and Hamilton school offices: the day each district began.
 - Economic development office: the industrial parks and larger plants, with opening years.
-- Assessor: the year each house was built, for the whole county, as one file with no names. The state's public file leaves it out. It would show when each lakeshore and subdivision filled in.
+- Assessor: the year each house was built, for the whole county, as one file with no names. The state's public file leaves it out. It would show when each lakeshore and subdivision filled in. Ask in writing with `county-data-request.md`.
 - Indiana State Archives: air photos for 1938, 1957, 1964, and 1973. Start with Lake James and the Toll Road interchange with I-69.
 
 ## 5. Done, thank you
@@ -187,6 +187,12 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - Checking on the 1960 maps whether the five local roads were cut by the Toll Road
 - Census and farm census figures
 - Placing anything you send on the map
+
+## Using the county's property maps
+
+- The county's Beacon site does not allow its maps or databases to be copied without written permission. Nothing in this project came from it. You can look things up there, but please do not send copied tables, map images, or exports from it.
+- A request for permission is ready to send in `county-data-request.md`. It asks for the year each house was built and the plat dates, without owner names. Send the answer with the data.
+- The totals on the card "Who owns the shore" come from the state's public files, not from Beacon.
 
 ## Please leave out
 
