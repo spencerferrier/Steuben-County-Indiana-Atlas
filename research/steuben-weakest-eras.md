@@ -1,12 +1,12 @@
 # Steuben County: the weakest eras
 
-Updated December 24, 2026, after your findings on the weakest eras and on the gaps by community. Weakest first. Where to look for each item is in `steuben-research-list.md`.
+Updated December 24, 2026, after your findings on the courthouse list. Weakest first. Where to look for each item is in `steuben-research-list.md`.
 
 | Rank | Era | What is solid | What is missing |
 |---|---|---|---|
 | 1 | 1841 to 1869 | Town, mill, and post office dates. The county in 1849, trades in 1858, and 16 mills with dates. The main roads of 1841 | Any map with houses, and probably none was made. Local roads, year by year |
 | 2 | 1970 to 1999 | People, farms, jobs, and seasonal homes. The outlets, the lakes in 1976, plat books from 1972. Who owned six of the plants | When most plants opened. The Angola square after 1975 |
-| 3 | 2000 to today | People, homes, farms, and jobs. The big stores, the outlets by five counts, and a dozen firms with job losses | What became of five of those firms. The vote on Bledsoe's Beach |
+| 3 | 2000 to today | People, homes, farms, and jobs. The big stores, the outlets by five counts, and a dozen firms with job losses | What became of five of those firms |
 | 4 | 1821 to 1840 | Treaties, the survey of 1831, first settlers, and a Potawatomi leader's own words at Angola in 1894 | What the bands themselves know of this county. When people left each village |
 | 5 | 1900 to 1944 | People, farms, both small railways with their whole routes, the dredging, the last trains, the country schools counted in 1912 and 1934, and two full maps, 1912 and 1933, now traced. The lake surveys of 1923, with about 525 buildings on three lakes | Lake James plat dates. Houses away from the lakes between 1883 and 1933 |
 
@@ -32,7 +32,7 @@ Updated December 24, 2026, after your findings on the weakest eras and on the ga
 ## 3. The years 2000 to today
 
 1. **Five firms with trade certificates.** EMF, Brammall, Cequent, Trans-Guard, and Air-Way lost jobs to imports or to work moved abroad. Did each plant close, shrink, or stay?
-2. **Bledsoe's Beach.** The final county vote, from June 2026 on.
+2. **Bledsoe's Beach.** Nearly settled. The plat was signed by November 17, 2026. The minutes of November 4 would show the vote.
 3. **The outlets.** Seven stores are left in December 2026. How are the other buildings used?
 4. **Family Dollar at Ashley.** The building was finished by April 2012. The opening day is not found.
 5. **Your own dated photographs,** taken from the road, of the outlets, the big stores, the industrial parks, and the interchange.
@@ -46,7 +46,7 @@ Updated December 24, 2026, after your findings on the weakest eras and on the ga
 
 ## 5. The years 1900 to 1944
 
-1. **Lake James plats.** Twelve were on the map by 1912. The recorder has the dates.
+1. **Lake James plats.** Twelve were on the map by 1912, with 423 lots. The recorder has the dates. A printed index would answer most of them at once.
 2. **Crooked Lake in 1923.** The survey draws its cottages, but the copy is too small to count. A larger copy would give the last of the four big lakes the state measured that year.
 3. **One-room schools before 1934.** The 1912 atlas draws 78 country schoolhouses, and about 60 had closed by fall 1934. Which year each one closed is still missing. Harmon's school history should give it, above all for Salem, Steuben, Otsego, and Scott Townships.
 4. **Fremont's hospital.** It closed, or changed hands, between 1921 and 1923. A search summary says 1922, and I could not confirm it.

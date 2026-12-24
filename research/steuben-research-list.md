@@ -1,6 +1,6 @@
 # Steuben County: research list
 
-Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, your two newest sets are in `steuben-findings-weakest-eras.md` and `steuben-findings-gaps-by-community.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
+Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your newest notes are in `steuben-findings-courthouse-list.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, two more sets are in `steuben-findings-weakest-eras.md` and `steuben-findings-gaps-by-community.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
@@ -10,7 +10,7 @@ You answered nearly all of the earlier questions on December 24. These are the e
 
 | Still needed | Where |
 |---|---|
-| The year Hudson's grade school closed. It was between 1956 and 1968. Scott Center's falls in the same years | The Indiana School Directory for 1956–57 to 1968–69, at the State Library. Or the Angola library's newspaper film, May to August, 1962 to 1966 |
+| The year Hudson's grade school closed. It was between 1956 and 1968. Scott Center's falls between 1964 and 1968 | The Indiana School Directory for 1956–57 to 1968–69, at the State Library. Or the Angola library's newspaper film, May to August, 1962 to 1966 |
 | Whether Steubenville's post office closed in 1932. It was gone by July 1939 | *Postal Bulletin* for 1932, on HathiTrust, or the postmaster records on National Archives film M841, roll 37 |
 | The last day of the Wabash mixed train. It ran in September 1951, and leads now point to 1960, September 1961, or fall 1962. Also whether regular trains ended on April 1, 1933 | "The Gary Local: The Last Mixed Train in Indiana," by Baird and Fuller, which I have not seen. The Wabash Railroad Historical Society. Public Service Commission dockets for 1933 and 1960 to 1962 |
 | The Lakeside Park plat | LaGrange County Recorder first, 114 West Michigan Street, LaGrange, 260-499-6320. Ask for Lakeside Park or Lakeside Addition in Milford Township. Then Steuben |
@@ -21,7 +21,7 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 
 | Place | Now known | Still missing |
 |---|---|---|
-| Hudson, Scott Center | Grade schools gone by fall 1968 | The year each closed, 1956 to 1968 |
+| Hudson, Scott Center | Grade schools gone by fall 1968. Scott Center was still open in 1964 | The year each closed, 1956 to 1968 for Hudson and 1964 to 1968 for Scott Center |
 | Orland, Flint, Salem Center | Grade schools open in fall 1970 | The year each closed, 1971 to 1986 |
 | Otsego Center | School gone by fall 1934. A search summary says it was built in 1890, but I could not confirm it | The year it opened |
 | Hamilton | Brick school of 1878. The first school in Otsego Township stood on section 16, outside Hamilton, with Amos Stancliff as teacher | The year of either first school |
@@ -91,15 +91,19 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - **Your Valley Line map:** the title page of the book it came from, so we can cite it.
 - **Your boxes:** photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, or any lake before 1970. Also any county plat book from the 1960s, and anything you wrote for Aton Revisited.
 
+**Your postcards.** Your notes describe 31 postcard images and three data files, `plats.json`, `case-patch.json`, and the list of dated cards. None of them came through with the text. The cards postmarked 1914 and 1921 would help most, for the Lake James postal station. Please send the pictures a few at a time, without the backs that show private names.
+
 ## 4. County offices
 
 **Recorder**
-- The recording date of each Lake James plat: Spring Point, Lake James Park and its additions, Red Sand Beach and its additions, Pleasant Point, Hickory Point, Eli's Point, Weldon's Landing (now Bledsoe's Beach), Lake James Beach, Windemere Beach, Grand View, Fountain Park, Gleneyre Beach, Lone Tree Point, and Paltytown. Snow Lake Park, too. Twelve of them were on the map by 1912.
+- **First, ask for a printed index of plats with recording dates.** That one page would close most of this list. If there is none, start with Lone Tree Point, Red Sand Beach, Lake James Park, Paltytown, and Pleasant Hill on Crooked Lake.
+- Then the other Lake James plats: Spring Point, Pleasant Point, Hickory Point, Eli's Point, Weldon's Landing (now Bledsoe's Beach), Lake James Beach, Windemere Beach, Grand View, Gleneyre Beach, Glen Eden, Oakdale, Lagoona Park, and Snow Lake Park. Twelve were on the map by 1912, and Glen Eyre and Glen Eden by 1923.
+- Is there a Fountain Park on Lake James, or only the one on Hamilton Lake?
 - Crooked Lake after 1888: Cedar Side, Crown Point, Old Point Comfort, Shady Side, Rose Lawn, and Pebble Beach, all by 1912.
-- Parks with no plat date yet: Russell's Point (now Forest Park), Oakwood Place, Clark's Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight, and Glen Eden.
-- Fox Lake: the first plat, 1926 or 1927, Tri-State Beach by 1951, and the north shore in 1966.
+- Parks with no plat date yet: Russell's Point (now Forest Park), Oakwood Place (1912 to 1922), Clark's Landing, Ravinia Oaks, Wildwood, Meadow Shores Park, and Moonlight. Westview was never recorded.
+- Fox Lake: the first plat, 1926 or 1927, Tri-State Beach by 1951, and the north shore in 1966. Is the Southview Addition recorded? The county's 2025 land order lists one that is not.
 - Subdivisions around Angola since 1945. Start with Redding Heights, Timbercreek, Ridgeview, Sunnyfield, Easton Place, Herrington Heights, and the Country Fair Addition. The plat books show the first year each one appears, not the year it was recorded. A printed index of plats with dates would answer all of these at once.
-- Hamilton Lake deeds, 1889 to 1916. They would show who bought the lake from the failed Fort Wayne company.
+- Hamilton Lake: the deed out of the Fort Wayne Water Power Company, about 1900 to 1912. It would show who bought the lake.
 - Toll Road deeds, 1954 to 1956. The number of deeds and acres is enough. No names.
 
 **Drainage Board and Surveyor**
@@ -107,20 +111,24 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - The list of regulated drains, with the year each was ordered.
 
 **Commissioners' records, at the Auditor or Clerk**
-- The 2026 vote on the plan for the Bledsoe's Beach site.
+- The plan commission's minutes of November 4, 2026, for the second approval at the old Bledsoe's Beach. The plat was noted as signed on November 17.
 - Who asked for the first Cedar Lake drain. Look from about 1870 to the summer of 1889.
 - Road openings, 1841 to 1869.
 
 **Others**
 - Steuben Lakes Regional Waste District: the year each lake was connected, from 1975 on.
-- Hamilton Lake Conservancy District, and whoever runs the Clear Lake sewers: the year each one began.
-- School districts: the year each one formed.
+- Clear Lake sewers: the first year of service. The town signed with Fremont on October 24, 2001. Hamilton Lake's district dates from January 15, 1976.
+- Fremont and Hamilton school offices: the day each district began.
 - Economic development office: the industrial parks and larger plants, with opening years.
 - Assessor: the year each house was built, for the whole county, as one file with no names. The state's public file leaves it out. It would show when each lakeshore and subdivision filled in.
 - Indiana State Archives: air photos for 1938, 1957, 1964, and 1973. Start with Lake James and the Toll Road interchange with I-69.
 
 ## 5. Done, thank you
 
+- **Lake lots:** about 1,200 on the 1912 atlas, against 10,055 in 1953
+- **The old Bledsoe's Beach:** first approval on April 1, 2026, and the plat signed by November 17
+- **School districts:** dates for four, and a window for Hamilton
+- **Hickory Bluff:** on Lake Gage, as the 1923 survey also shows
 - **Maps:** 1876, 1899, 1902, 1910, both from about 1936, and the 1923 surveys of Lake James, Lake George, Lake Gage, and Crooked Lake
 - **More maps:** the 1912 county atlas and the 1933 soil map, both traced and on the page
 - **Crops:** acres of corn, wheat, oats, rye, and hay, and the count of apple trees, 1879 to 1934

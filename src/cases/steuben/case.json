@@ -488,9 +488,10 @@
         "wiki-lakejames",
         "notes-news9",
         "atlas1912",
-        "notes-weak"
+        "notes-weak",
+        "notes-court"
       ],
-      "note": "Four of the dates come from the plat list in the 1920 history. The 1955 history calls Lakewood of 1891 the first lake plat, but the 1920 list has two before it. On Hamilton Lake, the Island followed in 1913 and Penn Park in 1916. The 1955 history draws 30 or so of the lake plats lot by lot. Lake James needs more dates from the Recorder. Names to ask the Recorder for on Lake James are Eh's Point, Hickory Point, Lake James Park, Weldon's Landing, Lake James Beach, Windemere Beach, Grand View, Red Sand Beach, Fountain Park, Glen Eden, Gleneyre Beach, and Lone Tree Point. The 1912 atlas shows the lots of twelve Lake James places, among them Lake James Park, Red Sand Beach, Hickory Point, Lone Tree Point, Eli's Point, Spring Point, Grand View, and Paltytown, so those were laid out by 1912. On Crooked Lake it has Crown Point, Old Point Comfort, Shady Side, Rose Lawn, Pebble Beach, and Cedar Side. It lacks Weldon's Landing, Lake James Beach, Windemere Beach, Fountain Park, Glen Eden, and Gleneyre Beach, which probably came later.",
+      "note": "Four of the dates come from the plat list in the 1920 history. The 1955 history calls Lakewood of 1891 the first lake plat, but the 1920 list has two before it. On Hamilton Lake, the Island followed in 1913 and Penn Park in 1916. The 1955 history draws 30 or so of the lake plats lot by lot. Lake James needs more dates from the Recorder. Names to ask the Recorder for on Lake James are Eh's Point, Hickory Point, Lake James Park, Weldon's Landing, Lake James Beach, Windemere Beach, Grand View, Red Sand Beach, Fountain Park, Glen Eden, Gleneyre Beach, and Lone Tree Point. The 1912 atlas shows the lots of twelve Lake James places, among them Lake James Park, Red Sand Beach, Hickory Point, Lone Tree Point, Eli's Point, Spring Point, Grand View, and Paltytown, so those were laid out by 1912. On Crooked Lake it has Crown Point, Old Point Comfort, Shady Side, Rose Lawn, Pebble Beach, and Cedar Side. It lacks Weldon's Landing, Lake James Beach, Windemere Beach, Fountain Park, Glen Eden, and Gleneyre Beach, which probably came later. Hickory Bluff is on Lake Gage. The 1912 caption says Lake George, but the water on the plate is labeled Lake Gage, and the state survey of 1923 puts it there too. The 1923 survey also names Glen Eyre Beach and Glen Eden Springs on Lake James, so both names came into use between 1912 and 1923. Oakdale on the second basin was in use by July 1921 and Lagoona Park began between 1951 and 1953. Oakwood Place on Hamilton Lake was laid out between June 1912 and June 1922. Whether Lake James had a Fountain Park is not settled. Hamilton Lake had one, platted in 1945.",
       "source": "History of Northeast Indiana; Morley, Harvey W., ed; Wikipedia; Research notes"
     },
     "potawatomi_today": {
@@ -2165,9 +2166,11 @@
         "berndt-kpc",
         "wiki-lakejames",
         "census-addr",
-        "notes-palty"
+        "notes-palty",
+        "sgs2003",
+        "notes-court"
       ],
-      "note": "A map copyrighted 1899 names it, five years before the electric cars. So the electric company did not start it. A state survey of 1923 calls it Lake James Beach (Paltytown) and draws the hotel, the dance hall, and the grocery. The survey fits the section corners well, but it draws this end of the shore about 215 feet too far south. So the buildings were placed by the shoreline beside them. Their spots are inferred, good to about 100 feet. By 1914 it also had cottages, a photo gallery, and a dance pavilion. Waller's House is reported to be the only original building left. Sources disagree on the sale: 1922 and 1928 by one account, 1929 by the camp's own. The camp says its first youth weeks came in the summer of 1931.",
+      "note": "A map copyrighted 1899 names it, five years before the electric cars. So the electric company did not start it. A state survey of 1923 calls it Lake James Beach (Paltytown) and draws the hotel, the dance hall, and the grocery. The survey fits the section corners well, but it draws this end of the shore about 215 feet too far south. So the buildings were placed by the shoreline beside them. Their spots are inferred, good to about 100 feet. By 1914 it also had cottages, a photo gallery, and a dance pavilion. Waller's House is reported to be the only original building left. Sources disagree on the sale: 1922 and 1928 by one account, 1929 by the camp's own. The camp says its first youth weeks came in the summer of 1931. A lot here sold for $50 in the transfers printed April 17, 1901, three years before the electric cars.",
       "source": "Rakestraw, O; Tucker, W; Lake James Christian Assembly; KPC News; Wikipedia; US Census Bureau; Research notes",
       "buildings_1923": {
         "status": "inferred",
@@ -3800,9 +3803,10 @@
       "date": "1835 to 1838",
       "refs": [
         "stevens1942",
+        "morley1955",
         "morley1955"
       ],
-      "note": "Steubenville, Old Jamestown, East Steuben, Julius, Bowensburg, Winchester, Jackson, and Concord. Stevens worked from the deed books. Four of them stood on the Defiance and White Pigeon Road. Angola, Orland, and Fremont, laid out in the same years, are the ones that lasted.",
+      "note": "Steubenville, Old Jamestown, East Steuben, Julius, Bowensburg, Winchester, Jackson, and Concord. Stevens worked from the deed books. Four of them stood on the Defiance and White Pigeon Road. Angola, Orland, and Fremont, laid out in the same years, are the ones that lasted. That makes eleven towns laid out in under three years, from November 12, 1835, to June 1838, three of them living.",
       "source": "Stevens, Orville; Morley, Harvey W., ed"
     },
     "white_pigeon_road": {
@@ -3837,7 +3841,7 @@
       "refs": [
         "morley1955"
       ],
-      "note": "From county records, by Alvin Williams, read on the page scan, p. 160. Lake property was valued at $4,040,200 of $17,620,110 for all land and buildings, and paid 20.2 percent of the real estate tax. Pleasant Township had 2,680 lots, Otsego 2,242, Jamestown 1,812, Clear Lake 1,343, Millgrove 812, Salem 612, Jackson 309, and Steuben 245.",
+      "note": "From county records, by Alvin Williams, read on the page scan, p. 160. Lake property was valued at $4,040,200 of $17,620,110 for all land and buildings, and paid 20.2 percent of the real estate tax. Pleasant Township had 2,680 lots, Otsego 2,242, Jamestown 1,812, Clear Lake 1,343, Millgrove 812, Salem 612, Jackson 309, and Steuben 245. The 1912 atlas shows about 1,200. See lake_lots_1912.",
       "unit": "lots",
       "source": "Morley, Harvey W., ed",
       "by_township": {
@@ -4203,7 +4207,10 @@
         "slrwd"
       ],
       "note": "Before 2005 the district treated waste in filter beds. In 1979 nearly every lake home still had its own septic system. Orland, Wall Lake, and Brown Lake were approved to join in 2007, and Lake Pleasant was reached in 2016. When each lake joined is not found.",
-      "source": "US Environmental Protection Agency, Region V, and WAPORA; Steuben Lakes Regional Waste District"
+      "source": "US Environmental Protection Agency, Region V, and WAPORA; Steuben Lakes Regional Waste District",
+      "related": [
+        "lake_sewers_1976_2020"
+      ]
     },
     "buck_lake_ranch": {
       "label": "Buck Lake Ranch",
@@ -4310,7 +4317,7 @@
         "hamiltonlake",
         "wiki-pokagonpark"
       ],
-      "note": "Bledsoe's Beach was Weldon's Landing before. A basketball camp ran there from 1963. It went to auction in 2011, and in April 2026 the plan commission approved, with conditions, a plan to replace about 30 mobile homes. The county's later vote is not found.",
+      "note": "Bledsoe's Beach was Weldon's Landing before. A basketball camp ran there from 1963. It went to auction in 2011, and in April 2026 the plan commission approved, with conditions, a plan to replace about 30 mobile homes. The plat was noted as signed on November 17, 2026. See jimmerson_point.",
       "source": "Research notes; Morley, Harvey W., ed; Hamilton Lake Association; Wikipedia"
     },
     "native_places_1831": {
@@ -5006,6 +5013,98 @@
       ],
       "note": "Three county histories agree on the place and the teacher. The 1885 history, 807, spells the name Stantcliff. The 1955 history says Stancliff boarded with the families, and that the pupils sat on slabs of log and wrote with goose quills. None gives a year. Section 16 is out in the township, so this is not a school in Hamilton itself.",
       "source": "History of Steuben County, Indiana; History of Northeast Indiana; Morley, Harvey W., ed"
+    },
+    "lake_lots_1912": {
+      "label": "Lake lots on the 1912 atlas",
+      "value": "about 1,200: Lake James 423, Clear Lake 265, Crooked Lake 197, Hamilton Lake 183, Lake George 71, Lake Gage 18, Snow Lake 14, and 29 on a lake that is not certain",
+      "status": "reported",
+      "date": "1912",
+      "refs": [
+        "atlas1912",
+        "notes-court"
+      ],
+      "note": "Counted by eye for the research notes, from the highest lot number on each plate, so the total is close and not exact. Lots 1 to 28 of Lake James Park are numbered past but not drawn. The county counted 10,055 in March 1953, more than eight times as many. A lot is not a cottage, and the atlas does not say who bought them.",
+      "unit": "lots",
+      "source": "Morley, H; Research notes",
+      "related": [
+        "lake_lots_1953",
+        "lake_cottages_1923"
+      ]
+    },
+    "lake_james_mail": {
+      "label": "Mail at Lake James",
+      "value": "a rural postal station, by August 1914",
+      "status": "reported",
+      "date": "1914 to 1921",
+      "refs": [
+        "notes-court"
+      ],
+      "note": "A postcard mailed August 23, 1914, is stamped \"Lake James Rural Sta.,\" and one from July 1921 has a Lake James station mark. This is years after most of the village post offices closed. When the station opened and closed is not found.",
+      "source": "Research notes"
+    },
+    "jimmerson_point": {
+      "label": "Plan for the old Bledsoe's Beach",
+      "value": "20 town house buildings of 6 to 8 units, two apartment buildings, and about 12,000 square feet of shops and restaurant on 27 acres, with 3,170 feet of shore",
+      "status": "documented",
+      "date": "2026",
+      "refs": [
+        "pc2026apr",
+        "pc2026nov",
+        "bocc2026nov",
+        "notes-court"
+      ],
+      "note": "The plan commission passed the first approval on April 1, 2026, with nine conditions. The research notes give the vote as 6 to 0. The second approval was on its agenda for November 4. On November 17 the county commissioners noted that the plat \"had been signed.\" So the second approval most likely passed in between, which is inferred. The minutes for November 4 are not posted. A survey of 2004 found 148 trailer pads and 148 docks, and about 30 pads are in use now.",
+      "source": "Steuben County Plan Commission; Steuben County Commissioners; Research notes"
+    },
+    "lake_sewers_1976_2020": {
+      "label": "Other sewers, by year",
+      "value": "Hamilton Lake Conservancy District, January 15, 1976; Fremont plant 1979; Lagoona Park pilot, 14 homes, January 1983; Clear Lake agreement with Fremont, October 24, 2001; northeast corner of Lake James, 298 homes, 2018 to 2020",
+      "status": "reported",
+      "date": "1976 to 2020",
+      "refs": [
+        "dnr-conservancy",
+        "notes-court"
+      ],
+      "note": "The Hamilton Lake date is checked against the state's own list, which gives sewage as its purpose. The others are from the research notes. In 1983 most homes in the pilot had 300-gallon tanks that drained toward the lake channel. Most of the big lakes seem to have joined the central system about 2005, because the pump stations date from 2005 to 2008. That is inferred.",
+      "source": "Indiana Department of Natural Resources; Research notes"
+    },
+    "angola_sewers": {
+      "label": "Sewers in Angola",
+      "value": "first sewers 1898; first treatment plant 1909, second 1933",
+      "status": "reported",
+      "date": "1898 to 1933",
+      "refs": [
+        "notes-court"
+      ],
+      "note": "From the research notes.",
+      "source": "Research notes"
+    },
+    "school_districts_formed": {
+      "label": "When the school districts formed",
+      "value": "Metropolitan School District of Steuben County, by the 1961–62 school year; Prairie Heights January 1, 1963; Hamilton between 1962 and fall 1968; Fremont Consolidated by 1967; DeKalb Central, which took Ashley, July 1, 1964",
+      "status": "reported",
+      "date": "1958 to 1968",
+      "refs": [
+        "notes-court"
+      ],
+      "note": "All of it followed a state law of 1959 that set up a reorganization committee in each county. Pleasant Lake joined Angola in 1958–59, and its lower grades stayed in the village. The 1964 Angola yearbook still calls Scott Center part of the district, so its grade school closed between 1964 and fall 1968.",
+      "source": "Research notes",
+      "related": [
+        "school_consol",
+        "school_districts_2023"
+      ]
+    },
+    "county_drains": {
+      "label": "Drains the county looks after today",
+      "value": "more than 660 miles",
+      "status": "reported",
+      "date": "2026",
+      "refs": [
+        "notes-court"
+      ],
+      "note": "Pigeon Creek is still legally the George Shrimplin drain. A list of every drain with the year it was ordered is not online.",
+      "unit": "miles",
+      "source": "Research notes"
     }
   },
   "series": {
@@ -8040,6 +8139,10 @@
           "college"
         ],
         [
+          1898,
+          "first sewers"
+        ],
+        [
           1900,
           "Wood Hospital, with 12 beds"
         ],
@@ -8522,6 +8625,10 @@
         [
           1960,
           "last mixed train that took passengers, about this year"
+        ],
+        [
+          1976,
+          "lake sewer district formed, January 15"
         ]
       ],
       "refs": [
@@ -8776,6 +8883,10 @@
         [
           1936,
           "rows of cottages on the highway survey map, about this year"
+        ],
+        [
+          2001,
+          "agreement to send its sewage to Fremont"
         ]
       ],
       "refs": [
@@ -9093,8 +9204,16 @@
           "Paltytown and Spring Point named on the map"
         ],
         [
+          1901,
+          "a lot at Paltytown sells for $50"
+        ],
+        [
           1904,
           "electric railway"
+        ],
+        [
+          1914,
+          "its own rural postal station, by this year"
         ],
         [
           1918,
@@ -9147,6 +9266,10 @@
         [
           2005,
           "central sewers finished"
+        ],
+        [
+          2026,
+          "plan for town houses at the old Bledsoe's Beach"
         ]
       ],
       "refs": [
@@ -10832,7 +10955,7 @@
       "fact": "vanished_towns",
       "lead": false,
       "chapter": "A",
-      "text": "Investors lay out one town after another along a road from Defiance, Ohio, to White Pigeon, Michigan. Julius has more lots than Angola will. Eight of them do not last."
+      "text": "In less than three years, from November 1835 to June 1838, investors lay out eleven towns. Several stand on the road from Defiance, Ohio, to White Pigeon, Michigan. Julius has more lots than Angola will. Only Angola, Orland, and Fremont last."
     },
     {
       "year": 1837,
@@ -11682,7 +11805,7 @@
       "fact": "lake_lots_1953",
       "lead": false,
       "chapter": "E",
-      "text": "The tax books list 10,055 lots on the lakes. They pay a fifth of the county's real estate tax."
+      "text": "The tax books list 10,055 lots on the lakes. The county atlas of 1912 had shown about 1,200. Lake property now pays a fifth of the county's real estate tax."
     },
     {
       "year": 1954,
@@ -12225,6 +12348,22 @@
       "refs": [
         "outlet-directory",
         "kpc-outlets2007"
+      ]
+    },
+    {
+      "year": 2026,
+      "scale": "community",
+      "place": "Bledsoe's Beach, Lake James",
+      "title": "From dance hall to town houses",
+      "status": "documented",
+      "fact": "jimmerson_point",
+      "lead": false,
+      "chapter": "G",
+      "text": "Bledsoe's Beach began in 1919 with a dance hall and grew into a trailer park with 148 pads. About 30 are still in use. A plan to replace them with town houses, apartments, and shops passes its first vote in April. In November the county notes that the plat is signed.",
+      "refs": [
+        "pc2026apr",
+        "bocc2026nov",
+        "morley1955"
       ]
     }
   ],
@@ -14897,7 +15036,7 @@
     "Every place on the county list the author sent on December 22, 2026, is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 123. No moment is marked as a lead.",
+    "Moments went from 19 to 124. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 schoolhouses in 1894, fifteen high school rows from the high school data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake, and Hudson, which a script error had dropped, are back.",
@@ -14926,7 +15065,8 @@
     "The page no longer prints the words documented or reported. The case file keeps them.",
     "Counted where the tax bills for lakeshore homes go, lake by lake, from the 2025 assessment file. Totals only, with no names or addresses.",
     "Compared the schools on the 1912 atlas and the 1933 soil map: 78 country schoolhouses, then 13 school signs. Both are drawn on the county map.",
-    "Traced the lake surveys of 1923: about 525 buildings on Lake James, Lake George, and Lake Gage. Added the lake chapters of the 1955 history, and the first school in Otsego Township."
+    "Traced the lake surveys of 1923: about 525 buildings on Lake James, Lake George, and Lake Gage. Added the lake chapters of the 1955 history, and the first school in Otsego Township.",
+    "Entered the findings on the courthouse list: lake lots in 1912, the plan for the old Bledsoe's Beach, school districts, and sewers. The county minutes, the 1901 lot sale, and the Hamilton Lake sewer district were checked at the source."
   ],
   "eras": [
     {
@@ -15747,6 +15887,24 @@
     },
     "cr1923": {
       "text": "Tucker, W. M., and S. R. Ashby. 1923. Map of Crooked Lake Showing Depth Contours and Adjacent Topography. Indiana Department of Conservation, Division of Fish and Game. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271."
+    },
+    "notes-court": {
+      "text": "2026. Steuben County: Findings on the Courthouse List. Research notes, December 24. In research/steuben-findings-courthouse-list.md."
+    },
+    "pc2026apr": {
+      "text": "Steuben County Plan Commission. 2026. Minutes, April 1. https://cms2.revize.com/revize/steubencountyin/4-1-2026%20PC%20Minutes.pdf."
+    },
+    "pc2026nov": {
+      "text": "Steuben County Plan Commission. 2026. Agenda, November 4. https://cms2.revize.com/revize/steubencountyin/PC%2011-04-26.pdf."
+    },
+    "bocc2026nov": {
+      "text": "Steuben County Commissioners. 2026. Minutes, November 17. https://cms2.revize.com/revize/steubencountyin/11-17-2026.pdf."
+    },
+    "sgs2003": {
+      "text": "Steuben County Genealogical Society. 2003 to 2007. Quarterly. https://archive.org/details/steubencountygen00unse."
+    },
+    "dnr-conservancy": {
+      "text": "Indiana Department of Natural Resources. 2025. Conservancy Districts of Indiana. https://gisdata.in.gov/server/rest/services/Hosted/Conservancy_Districts_of_Indiana_20250528/FeatureServer/54."
     }
   },
   "reference_notes": {
