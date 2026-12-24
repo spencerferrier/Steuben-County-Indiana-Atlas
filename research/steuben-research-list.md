@@ -117,7 +117,7 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - Hamilton Lake Conservancy District, and whoever runs the Clear Lake sewers: the year each one began.
 - School districts: the year each one formed.
 - Economic development office: the industrial parks and larger plants, with opening years.
-- Assessor: the share of lake homes with an owner outside the county. Send only a count or a share.
+- Assessor: the year each house was built, for the whole county, as one file with no names. The state's public file leaves it out. It would show when each lakeshore and subdivision filled in.
 - Indiana State Archives: air photos for 1938, 1957, 1964, and 1973. Start with Lake James and the Toll Road interchange with I-69.
 
 ## 5. Done, thank you
@@ -147,6 +147,7 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - **Outlets:** opened 1985 with four stores, 55 by 1998
 - **Lake sewers:** the district formed February 18, 1975, and the central plant was finished in 2005
 - **Homes on the lakes:** counted in 1976 for Lake James, Crooked Lake, and the lakes around them
+- **Who owns the shore:** where the tax bills for 5,222 lakeshore homes go, lake by lake, in 2025
 - **Seasonal homes:** 1950, 1960, and 1980 to today
 - **Fox Lake:** from the land company in 1924 to the last lot in 1982
 - **Fun Spot:** opened 1967 as Holly's Follies, not 1956, and closed after 2008

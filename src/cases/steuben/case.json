@@ -4738,6 +4738,106 @@
       ],
       "note": "Pages 6 and 7.",
       "source": "US Department of Agriculture, Bureau of Plant Industry"
+    },
+    "shore_owners_2025": {
+      "label": "Where the owners of lakeshore homes get their tax bills",
+      "value": "53 percent outside the county: Fort Wayne 14, Ohio 13, the rest of Indiana 16, and other states 9. Away from the shore, 13 percent",
+      "status": "documented",
+      "date": "2025",
+      "refs": [
+        "gateway2025",
+        "parcels_in"
+      ],
+      "note": "Worked out from the assessment file, 5,222 homes on the shore and 10,189 elsewhere. A home is a plot in a dwelling class with buildings assessed at $10,000 or more. It is on the shore if its plot comes within 30 meters of a lake of 20 acres or more. At 5 meters the share is 53 percent and at 100 meters it is 50. The count is of mailing addresses with the seven post offices of the county, and the Ashley, Hudson, and Hamilton offices also serve ground outside it. An owner who has the bill sent to the lake counts as local, so the true share of outside owners may be higher. Totals only. No names or addresses were kept.",
+      "unit": "percent",
+      "source": "Indiana Department of Local Government Finance; Indiana Geographic Information Office",
+      "by_lake": {
+        "Lake James chain": [
+          1379,
+          53
+        ],
+        "Hamilton Lake": [
+          648,
+          50
+        ],
+        "Crooked Lake": [
+          582,
+          56
+        ],
+        "Clear Lake": [
+          443,
+          68
+        ],
+        "Lake George": [
+          248,
+          59
+        ],
+        "Big Turkey Lake": [
+          238,
+          68
+        ],
+        "Lake Gage": [
+          218,
+          69
+        ],
+        "Golden Lake": [
+          160,
+          59
+        ],
+        "Lake Pleasant": [
+          155,
+          59
+        ],
+        "Otter Lake": [
+          140,
+          45
+        ],
+        "Ball Lake": [
+          95,
+          35
+        ],
+        "Long Lake, by Clear Lake": [
+          77,
+          64
+        ],
+        "Long Lake, by Pleasant Lake": [
+          59,
+          32
+        ],
+        "Silver Lake": [
+          52,
+          44
+        ]
+      },
+      "by_lake_columns": [
+        "homes on the shore, Steuben County side",
+        "percent with a mailing address outside the county"
+      ]
+    },
+    "shore_value_2025": {
+      "label": "Home value on the shore",
+      "value": "$2.81 billion of $5.01 billion, or 56 percent, in 34 percent of the homes",
+      "status": "documented",
+      "date": "2025",
+      "refs": [
+        "gateway2025",
+        "parcels_in"
+      ],
+      "note": "Assessed value of land and buildings, by the same rule for homes and shore. The median home on the shore is assessed at $482,250, and elsewhere at $188,700.",
+      "unit": "dollars",
+      "source": "Indiana Department of Local Government Finance; Indiana Geographic Information Office"
+    },
+    "farmland_owners_2025": {
+      "label": "Farmland with a mailing address outside the county",
+      "value": "23 percent, about 34,000 of 149,300 acres",
+      "status": "documented",
+      "date": "2025",
+      "refs": [
+        "gateway2025"
+      ],
+      "note": "Plots in the farm classes, by deeded acreage. Half of the outside acreage goes to other parts of Indiana beyond Allen County, some of it surely next door.",
+      "unit": "percent",
+      "source": "Indiana Department of Local Government Finance"
     }
   },
   "series": {
@@ -11827,6 +11927,21 @@
       "when": "2020 to 2025"
     },
     {
+      "year": 2025,
+      "scale": "county",
+      "place": "lakes",
+      "title": "Who owns the shore",
+      "status": "documented",
+      "fact": "shore_owners_2025",
+      "lead": false,
+      "chapter": "G",
+      "text": "One home in three stands on a lakeshore, and those homes hold more than half of the county's home value. The tax bills for about half of them go out of the county, to Fort Wayne, Ohio, and beyond. Away from the shore, it is about one in eight.",
+      "refs": [
+        "gateway2025",
+        "parcels_in"
+      ]
+    },
+    {
       "year": 2026,
       "scale": "region",
       "place": "county",
@@ -14549,7 +14664,7 @@
     "Every place on the county list the author sent on December 22, 2026, is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 119. No moment is marked as a lead.",
+    "Moments went from 19 to 120. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 schoolhouses in 1894, fifteen high school rows from the high school data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake, and Hudson, which a script error had dropped, are back.",
@@ -14575,7 +14690,8 @@
     "Traced the 1912 county atlas: the whole electric line to Lake James, now solid, and the tracks in the Angola streets.",
     "Traced the 1933 soil map: about 2,250 building marks, the roads, and 18,098 acres of muck and peat. The years 1925 to 1935 now have their own map.",
     "Added crops, apple trees, onions, and tenancy from the soil survey.",
-    "The page no longer prints the words documented or reported. The case file keeps them."
+    "The page no longer prints the words documented or reported. The case file keeps them.",
+    "Counted where the tax bills for lakeshore homes go, lake by lake, from the 2025 assessment file. Totals only, with no names or addresses."
   ],
   "eras": [
     {
@@ -15381,6 +15497,12 @@
     },
     "citypop": {
       "text": "US Census Bureau. 1840 to 2020. Decennial census counts of cities, as given on *Wikipedia*'s page for each city. https://en.wikipedia.org/."
+    },
+    "gateway2025": {
+      "text": "Indiana Department of Local Government Finance. 2025. Real Property Assessment File, Steuben County, 2025 Pay 2026. Indiana Gateway for Government Units. https://gateway.ifionline.org/public/download.aspx."
+    },
+    "parcels_in": {
+      "text": "Indiana Geographic Information Office. 2024. Parcel Boundaries of Indiana Current. IndianaMap. https://gisdata.in.gov/server/rest/services/Hosted/Parcel_Boundaries_of_Indiana_Current/FeatureServer."
     }
   },
   "reference_notes": {
