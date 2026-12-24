@@ -1,6 +1,6 @@
 # Steuben County: research list
 
-For Spencer. Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. What I found while checking this list is in `steuben-findings-1970-to-today.md`.
+For Spencer. Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
@@ -44,7 +44,7 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 A line or two and a rough year is enough. I'll record each answer as reported, from you.
 
 1. What stood at State Roads 120 and 127 before the outlets came in 1985?
-2. Which factories opened or closed in your lifetime, and where? We have Aro and Ingersoll-Rand, Owens Corning, Carlisle, Dana and Vestil.
+2. Which factories opened or closed in your lifetime, and where? We have Weatherhead and Dana, Aro and Ingersoll-Rand, Owens Corning, Carlisle, Autoform and Vestil. In 1962 there was also a plant making switchgear, one making vehicle parts and one printing business forms. Do you know their names?
 3. What happened to the shops on the Angola square after the big stores came? Was there a Kmart or another big store before Meijer?
 4. Which grade schools do you remember closing, and which buildings still stand? Hudson, Orland, Flint, Salem Center and Scott Center are the ones with no exact closing year.
 5. Did building on the lakes change after the central sewers were finished in 2005?
@@ -53,6 +53,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 8. Which of the 42 places do people still call by name? What do local people call places that the maps miss?
 9. Did people ever call the bank west of Center Lake the old electric or Paltytown line?
 10. Which one place shows the change since 1970 best?
+11. When did people start calling Holly's Follies "Fun Spot"?
 
 ## 2. Online
 
@@ -61,6 +62,8 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 | The first week of January 1917, the Valley Line wreck at Inverness | *Steuben Republican*, through INSPIRE and Newspapers.com | The date. The 1955 history gives both 31 December and 2 January |
 | The refrigerator company's name, 1907 to 1909 | Same paper, or the Angola fire insurance maps | The factory that never ran |
 | The Paltytown sale, 1922 | Same paper | Who bought it |
+| The Weatherhead announcement, 1940 to 1945 | *Angola Herald* and *Steuben Republican* | The year the brass plant came |
+| When Holly's Follies became Fun Spot, 1967 to 1984 | *Angola Herald* | The one missing date for the park |
 | Page post office, 1903 | *Postal Bulletin* | When it closed, and whether a mail route closed it |
 | The 1912 atlas, all twelve townships if you can | Ancestry, "U.S., Indexed County Land Ownership Maps, 1860-1918" | Both small railways, lake plats, schools |
 | The 1831 survey plats | glorecords.blm.gov, Indiana, 2nd Principal Meridian, Townships 36 to 38 North, Ranges 12 to 15 East. Start with 37 North, 13 East | Marsh, prairie, trails and lakes before the farms |
@@ -73,6 +76,8 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 
 - **Angola library:** the phone books, Harmon's school history, and Craig Berndt's book on the Lake James railway. Berndt used deeds and air photos, so it may prove the electric line's route. A second book, on the Valley Line, was nearly done in 2021.
 - **Indiana Historical Society, collection P 0676:** the 1908 and 1915 Valley Line timetables. The 1915 one should list every stop.
+- **Harris Indiana Industrial Directory,** 1960s to 1990s, at a larger library: plant names, products and sizes by year. This is now the best source for the factories.
+- **Lake James directories, 1998 and 2001:** on the Internet Archive. I can count where the owners lived, as I did for 1966.
 - **Your Valley Line map:** the title page of the book it came from, so we can cite it.
 - **Your boxes:** photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, or any lake before 1970. Also any county plat book from the 1960s to the 1990s, and anything you wrote for Aton Revisited.
 
@@ -82,6 +87,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - The recording date of each Lake James plat: Spring Point, Lake James Park and its additions, Red Sand Beach and its additions, Pleasant Point, Hickory Point, Eli's Point and Paltytown. Snow Lake Park, too.
 - Crooked Lake after 1888: Cedar Side, Crown Point and Old Point Comfort.
 - Parks with no plat date yet: Russell's Point (now Forest Park), Oakwood Place, Clark's Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight and Glen Eden.
+- Fox Lake: the first plat, 1926 or 1927, Tri-State Beach by 1951, and the north shore in 1966.
 - Subdivisions around Angola since 1945. A printed index of plats with dates would answer all of these at once.
 - Hamilton Lake deeds, 1889 to 1916. They would show who bought the lake from the failed Fort Wayne company.
 - Railroad deeds from 1903 and 1904, between Angola and Lake James.
@@ -92,6 +98,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - The list of regulated drains, with the year each was ordered.
 
 **Commissioners' records, at the Auditor or Clerk**
+- The 2026 vote on the plan for the Bledsoe's Beach site.
 - Who asked for the first Cedar Lake drain. Look from about 1870 to the summer of 1889.
 - Road openings, 1841 to 1869.
 
@@ -128,13 +135,20 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - **Outlets:** opened 1985 with four stores, 55 by 1998
 - **Lake sewers:** the district formed 18 February 1975, and the central plant was finished in 2005
 - **Homes on the lakes:** counted in 1976 for Lake James, Crooked Lake and the lakes around them
+- **Seasonal homes:** 1950, 1960 and 1980 to today
+- **Fox Lake:** from the land company in 1924 to the last lot in 1982
+- **Fun Spot:** opened 1967 as Holly's Follies, not 1956, and closed after 2008
+- **The brass plant:** closed by Dana in 1993
+- **How the county grows:** more deaths than births since 2020, made up by people moving in
+- **Casino:** voted down 3 November 2026
 - **Courtney Corner:** once Courtney's Corners, and Nine Mile Corners by 1955
 - **Excursion trains:** the first ran in July 2022
 - **Stores:** Meijer in 1999 and the Walmart Supercenter in 2001. Menards still needs its year
 
 ## 6. My jobs, not yours
 
-- Putting the new 1970 to today findings on the map
+- Counting the 1966 Lake James directory by hand from the page images
+- Checking the early factory counts, 1947 to 1977, against the page images
 - Checking the 1979 lake study's tables against the page images
 - Looking at the lake plat drawings in the 1955 history, pp. 465 to 470, for dates
 - Reading the rest of the 1955 history, for 1900 to 1955

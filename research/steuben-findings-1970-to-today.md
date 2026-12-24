@@ -1,6 +1,6 @@
 # Steuben County: findings for 1970 to today
 
-Gathered December 24, 2026, while checking the research lists. Not on the map yet. Labels match the case file.
+Gathered December 24, 2026, while checking the research lists. The main points are on the map, with more in the case file. Labels match the case file.
 
 ## The lakes in 1976
 

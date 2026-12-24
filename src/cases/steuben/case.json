@@ -304,24 +304,27 @@
     },
     "dana": {
       "label": "Weatherhead, later Dana, plant",
-      "value": "203 Weatherhead St., Angola; brass mill, closed by Dana; pollution left about 1,000 feet from the city well fields",
+      "value": "brass fittings plant, brought to Angola in the early 1940s; closed by Dana in 1993; pollution left about 1,000 feet from the city well fields",
       "status": "reported",
       "source": "KPC News; Greater Fort Wayne Business Weekly",
-      "date": "by 2016",
+      "date": "early 1940s to 1993",
       "refs": [
+        "morley1955",
         "kpc-univertical",
-        "fwbiz2016"
+        "fwbiz2016",
+        "ferrier-post45"
       ],
-      "note": "Univertical bought the plant in 1996 and faced a cleanup bill of more than $6 million. Opening date not found."
+      "note": "The 1955 history says the Chamber of Commerce, reorganized in 1940, got the plant for Angola. A state file has this kind of work on the site since 1942, and a business paper dates the first building to 1945. The history does not give a year. Univertical bought the plant in 1996 and faced a cleanup bill of more than $6 million."
     },
     "carlisle": {
       "label": "Carlisle Fluid Technologies, Angola",
-      "value": "company announced closing, more than 30 jobs",
+      "value": "closing announced October 2017, with 31 jobs",
       "status": "reported",
       "source": "Inside INdiana Business",
-      "date": "about 2017",
+      "date": "2017",
       "refs": [
-        "iib-carlisle"
+        "iib-carlisle",
+        "kpc-carlisle"
       ],
       "note": "Its line of descent from Ransburg needs a source before the page says so."
     },
@@ -337,14 +340,18 @@
     },
     "seasonal": {
       "label": "Seasonal homes",
-      "value": "almost 23% of county housing, and 10% of all seasonal homes in Indiana",
-      "status": "reported",
-      "source": "KPC News",
-      "date": "about 2024",
+      "value": "4,204 of 19,181, or 22 in 100",
+      "status": "documented",
+      "source": "US Bureau of the Census",
+      "date": "2020 to 2024",
       "refs": [
-        "kpc-tourism"
+        "acs2024",
+        "housing1950",
+        "housing1960",
+        "kpc-tourism",
+        "ferrier-post45"
       ],
-      "note": "The 2020 Census count of homes not lived in year-round, 26.9%, is in homes_2020. ACS table B25004 would separate seasonal homes from other empty ones."
+      "note": "Plus or minus 383. The share was 25 in 100 in 1950 and 37 in 100 in 1960. The newspaper figure, almost 23 percent, is close to it. It also says the county has 10 percent of all the seasonal homes in Indiana. The larger count in homes_2020 takes in every home without a year-round household."
     },
     "tollroad": {
       "label": "Indiana Toll Road",
@@ -2494,11 +2501,12 @@
     },
     "fox_lake": {
       "label": "Fox Lake resort",
-      "value": "land bought 1924; opened Sunday, 20 June 1926; listed 2001, enlarged 2026",
+      "value": "land bought 1924; opened Sunday, 20 June 1926; first cottage 1928; listed 2001, enlarged 2026",
       "status": "documented",
       "date": "1926",
       "refs": [
-        "foxlake-nr"
+        "foxlake-nr",
+        "foxlake2025"
       ],
       "note": "The Indianapolis Recorder of 19 June 1926 called it \"the long looked for Indiana lake resort for Colored people.\" The land company's owners were from Fort Wayne, Marion and Kokomo. The older file said 1928, the year of an early cottage.",
       "source": "National Park Service"
@@ -2721,16 +2729,18 @@
     },
     "outlets": {
       "label": "Outlet stores at the Toll Road and I-69",
-      "value": "started with four stores and had 55 by its sale to Prime in 1998; later called The Outlet Shoppes at Fremont",
+      "value": "opened in 1985 with four stores and had 55 in 1998; later called The Outlet Shoppes at Fremont",
       "status": "reported",
-      "date": "1998",
+      "date": "1985 to 2007",
       "refs": [
+        "kpc-outlets2007",
         "kpc-outlets",
+        "funbook1991",
         "ferrier-1222",
         "gnis"
       ],
-      "note": "Opening year not found. The name Valley Outlet Center was in the federal names file by July 1993. Spencer reports that the outlets rose and fell with the economy.",
-      "source": "KPC News; Spencer Ferrier; US Geological Survey"
+      "note": "Sold for $9.1 million in 1994, to Prime in 1998, and again in 2007, when several big names had already left. A 1991 visitors guide has the Valley Outlet Center at State Roads 120 and 127. Spencer reports that the outlets rose and fell with the economy.",
+      "source": "KPC News; Spencer Ferrier"
     },
     "big_box": {
       "label": "The big stores on the north side of Angola",
@@ -4058,6 +4068,153 @@
       ],
       "note": "Spencer pointed this out. The federal list has Pleasant Lake Elementary with 104 pupils in 2023-24 and Pleasant Lake Montessori School, the same school, with 99 in 2024-25. The change was the school board's decision, and a district notice, read in a search excerpt, describes it as a decision not to close the school.",
       "source": "National Center for Education Statistics; MontessoriPublic; Spencer Ferrier"
+    },
+    "homes_1960": {
+      "label": "Summer homes in 1960",
+      "value": "3,427 of 9,265 homes",
+      "status": "documented",
+      "date": "1960",
+      "refs": [
+        "housing1960",
+        "housing1950"
+      ],
+      "note": "The census prints 3,427 as seasonal. In 1950 it was 1,981 of 7,918. No later count has so large a share, but the definition changed.",
+      "source": "US Bureau of the Census; US Bureau of the Census"
+    },
+    "lake_james_1966": {
+      "label": "Where Lake James people came from",
+      "value": "of the cottages listed with a home address, Fort Wayne had more than four in ten and Angola about one in four",
+      "status": "reported",
+      "date": "1966",
+      "refs": [
+        "directory1966",
+        "ferrier-post45"
+      ],
+      "note": "Counted by computer from a printed directory, twice, with the same result within a few points. About three in ten were from other places, from New Haven and Toledo to Indianapolis and Dayton. Most entries give no home address, and some Angola addresses are rural routes that may be homes at the lake itself. Count by hand before printing a figure. One lake and one year. No names.",
+      "source": "Steuben Printing Company; Ferrier, Spencer"
+    },
+    "summer_1976": {
+      "label": "The lakes in summer, 1976",
+      "value": "about 17,000 summer people and 5,400 year-round people around Lakes James, Jimmerson, Crooked, Gage, Snow, Lime, Syl-Van and Otter Tail",
+      "status": "documented",
+      "date": "1976",
+      "refs": [
+        "epa1979"
+      ],
+      "note": "The study's own estimates, from air photographs and field work. It counted 4,171 homes, 2,358 of them seasonal. Lake James had 897 homes, 570 of them seasonal. The sewer district said most summer people lived within 100 miles, more in Fort Wayne than anywhere else. Read as scanned text.",
+      "source": "US Environmental Protection Agency, Region V, and WAPORA"
+    },
+    "lake_sewers": {
+      "label": "Sewers for the lakes",
+      "value": "district formed 18 February 1975; central plant and new sewers finished May 2005",
+      "status": "reported",
+      "date": "1975 to 2005",
+      "refs": [
+        "epa1979",
+        "slrwd"
+      ],
+      "note": "Before 2005 the district treated waste in filter beds. In 1979 nearly every lake home still had its own septic system. Orland, Wall Lake and Brown Lake were approved to join in 2007, and Lake Pleasant was reached in 2016. When each lake joined is not found.",
+      "source": "US Environmental Protection Agency, Region V, and WAPORA; Steuben Lakes Regional Waste District"
+    },
+    "buck_lake_ranch": {
+      "label": "Buck Lake Ranch",
+      "value": "80 acres of rides, picnic grounds and country music shows, opened about 1947",
+      "status": "reported",
+      "date": "about 1947",
+      "refs": [
+        "bucklake1998",
+        "morley1955",
+        "booklet1969"
+      ],
+      "note": "The ranch's own paper has the Smythes running it from 1947 to 1966. The 1955 history says 1948. The 1955 history has three shows every Sunday, and the 1969 booklet has 14 rides and parking for 3,000 cars.",
+      "source": "Buck Lake Ranch Gazette; Morley, Harvey W., ed; Angola Chamber of Commerce"
+    },
+    "fun_spot": {
+      "label": "Holly's Follies, later Fun Spot",
+      "value": "opened 1967; closed after the 2008 season",
+      "status": "reported",
+      "date": "1967 to 2009",
+      "refs": [
+        "shideler2026",
+        "booklet1969",
+        "wiki-funspot",
+        "ferrier-post45"
+      ],
+      "note": "Many accounts say 1956. Ted Shideler found air photographs of 1957 and 1958 with only corn at the site. The 1969 booklet has Holly's Follies between Crooked Lake and Lake James, with go-karts, kiddie rides and miniature golf. When the name changed is not found. On 25 March 2009 the owners said it would not reopen.",
+      "source": "Shideler, Ted; Angola Chamber of Commerce; wiki-funspot; Ferrier, Spencer"
+    },
+    "fox_lake_postwar": {
+      "label": "Fox Lake after the war",
+      "value": "about 76 cottages on the south side by 1959; the Mar-Fran Motel in the Green Book, 1959 to 1967; last lake lot sold 1982",
+      "status": "documented",
+      "date": "1945 to 1982",
+      "refs": [
+        "foxlake2025"
+      ],
+      "note": "About three dozen cottages were built from 1945 to 1964. Tri-State Beach was laid out by 1951, with 66 lots, and the north shore in 1966, with 31. The motel burned in 1966 and was rebuilt in 1967. A Talladega College alumni meeting drew more than 180 people in 1964. The form gives the first plat as both by 1926 and by 1927.",
+      "source": "Garner, Kurt West"
+    },
+    "plants": {
+      "label": "Plants that opened and closed",
+      "value": "Aro 1960, later Ingersoll-Rand, closed 2002; Owens Corning about 1984 to about 2002; Carlisle, once DeVilbiss, closed about the end of 2017",
+      "status": "reported",
+      "date": "1960 to 2017",
+      "refs": [
+        "kpc-ir2002",
+        "kpc-changes",
+        "kpc-carlisle",
+        "ferrier-post45"
+      ],
+      "note": "All three in Angola. Rieke moved a line to Hamilton about 2002, and Federal-Mogul sold its Orland camshaft plant about then. In 1962 the census counted two factories with 250 to 499 workers, one making switchgear and one making vehicle parts, and does not name them. Autoform Tool laid off about 240 people in March 2020.",
+      "source": "KPC News; KPC News; KPC News; Ferrier, Spencer"
+    },
+    "country_fair": {
+      "label": "Country Fair Shopping Center, Angola",
+      "value": "opened in the late 1970s on the north side",
+      "status": "reported",
+      "date": "late 1970s",
+      "refs": [
+        "kpc-countryfair",
+        "ferrier-post45"
+      ],
+      "note": "Chuck Sheets developed it and the Angola Industrial Park, by Trine University's account.",
+      "source": "KPC News; Ferrier, Spencer"
+    },
+    "growth_2025": {
+      "label": "How the county grows now",
+      "value": "369 more deaths than births and 736 more people moving in than out",
+      "status": "documented",
+      "date": "April 2020 to July 2025",
+      "refs": [
+        "popest2025"
+      ],
+      "note": "Census estimates. The county had 34,440 people in April 2020 and 34,799 in July 2025.",
+      "source": "US Bureau of the Census"
+    },
+    "casino_2026": {
+      "label": "The casino vote",
+      "value": "rejected, 6,234 to 4,394",
+      "status": "reported",
+      "date": "3 November 2026",
+      "refs": [
+        "kpc-casino"
+      ],
+      "note": "DeKalb County voters rejected it too.",
+      "source": "KPC News"
+    },
+    "resorts": {
+      "label": "The older lake resorts",
+      "value": "Bledsoe's Beach on Lake James from 1919; Cold Springs on Hamilton Lake, first cottage 1885 and hotel in the late 1890s; Potawatomi Inn, 1927",
+      "status": "reported",
+      "date": "1885 to 1927",
+      "refs": [
+        "ferrier-post45",
+        "morley1955",
+        "hamiltonlake",
+        "wiki-pokagonpark"
+      ],
+      "note": "Bledsoe's Beach was Weldon's Landing before. A basketball camp ran there from 1963. It went to auction in 2011, and in April 2026 the plan commission approved, with conditions, a plan to replace about 30 mobile homes. The county's later vote is not found.",
+      "source": "Ferrier, Spencer; Morley, Harvey W., ed; Hamilton Lake Association; Wikipedia"
     }
   },
   "series": {
@@ -4173,7 +4330,9 @@
         "ag2007",
         "ag2012",
         "ag2017",
-        "ag2022"
+        "ag2022",
+        "ag1987",
+        "ag1987"
       ],
       "points": [
         [
@@ -4245,6 +4404,10 @@
           651
         ],
         [
+          1987,
+          573
+        ],
+        [
           1992,
           500
         ],
@@ -4273,7 +4436,7 @@
           461
         ]
       ],
-      "note": "1987 not read. The census narrowed its definition of a farm in 1959 and 1974, and began adjusting for missed small farms about 1997, so do not read those steps as change on the ground alone."
+      "note": "The census narrowed its definition of a farm in 1959 and 1974, and began adjusting for missed small farms about 1997, so do not read those steps as change on the ground alone."
     },
     "avg_farm_acres": {
       "unit": "acres",
@@ -4294,7 +4457,9 @@
         "ag2007",
         "ag2012",
         "ag2017",
-        "ag2022"
+        "ag2022",
+        "ag1987",
+        "ag1987"
       ],
       "points": [
         [
@@ -4786,7 +4951,9 @@
         "ag2007",
         "ag2012",
         "ag2017",
-        "ag2022"
+        "ag2022",
+        "ag1987",
+        "ag1987"
       ],
       "points": [
         [
@@ -4850,6 +5017,10 @@
           142580
         ],
         [
+          1987,
+          132099
+        ],
+        [
           1992,
           121710
         ],
@@ -4878,7 +5049,7 @@
           96550
         ]
       ],
-      "note": "1890, 1959 and 1987 not read."
+      "note": "1890 and 1959 not read."
     },
     "town_population": {
       "unit": "people",
@@ -6349,7 +6520,48 @@
           12
         ]
       ],
-      "note": "Private employers with paid staff only. Government, farms and the self-employed are left out, so the inn at Pokagon may not be counted. Industry groups were redrawn in 1998, which moved restaurants out of retail, so do not compare retail across that year. From 2007 the Census Bureau alters small counts slightly to protect employers. A blank job count was withheld. Clothing includes shoe and jewelry stores from 1998."
+      "note": "Private employers with paid staff only. Government, farms and the self-employed are left out, so the inn at Pokagon may not be counted. Industry groups were redrawn in 1998, which moved restaurants out of retail, so do not compare retail across that year. From 2007 the Census Bureau alters small counts slightly to protect employers. A blank job count was withheld. Clothing includes shoe and jewelry stores from 1998.",
+      "manufacturing_early": {
+        "refs": [
+          "ccdb",
+          "cbp1962",
+          "cbp1984",
+          "ferrier-post45"
+        ],
+        "census_of_manufactures": [
+          [
+            1947,
+            411
+          ],
+          [
+            1954,
+            565
+          ],
+          [
+            1958,
+            512
+          ],
+          [
+            1963,
+            934
+          ],
+          [
+            1977,
+            2100
+          ]
+        ],
+        "county_business_patterns": [
+          [
+            1962,
+            1244
+          ],
+          [
+            1984,
+            3560
+          ]
+        ],
+        "note": "Two counts made in different ways. The first is a yearly average and the second is one week in March, so never join them as one line. 1962 and 1984 are checked in the scans. The others are as given in Spencer's notes. All counts of jobs of every kind from 1996 to 2000 are swollen by an employee leasing business, up to 7,106 jobs in 1997."
+      }
     },
     "college_enrollment": {
       "unit": "students",
@@ -6940,6 +7152,55 @@
         }
       ],
       "note": "Every home, lived in or empty. The twelve add up to the county total in each year. The 2010 and 2020 methods differ a little, so a small change may not be real."
+    },
+    "seasonal_homes": {
+      "unit": "[year, seasonal homes, all homes]",
+      "status": "documented",
+      "refs": [
+        "housing1950",
+        "housing1960",
+        "census2010-table9",
+        "acs2024",
+        "ferrier-post45"
+      ],
+      "points": [
+        [
+          1950,
+          1981,
+          7918
+        ],
+        [
+          1960,
+          3427,
+          9265
+        ],
+        [
+          1980,
+          5417,
+          15000
+        ],
+        [
+          1990,
+          4766,
+          15768
+        ],
+        [
+          2000,
+          3634,
+          17337
+        ],
+        [
+          2010,
+          4603,
+          19377
+        ],
+        [
+          2022,
+          4204,
+          19181
+        ]
+      ],
+      "note": "The census changed what it counted as seasonal between 1950 and 1990, so small steps may not be real. 1970 is not found. The last point is a survey of 2020 to 2024, plus or minus 383. The 1950, 1960 and last points are checked against the census. The 1980 to 2010 seasonal counts are as given in Spencer's notes, and the totals for 1990 to 2010 match the township counts."
     }
   },
   "references": {
@@ -7410,6 +7671,78 @@
     },
     "spencer-1224": {
       "text": "Spencer Ferrier. Local knowledge, given 24 December 2026."
+    },
+    "ferrier-post45": {
+      "text": "Ferrier, Spencer. 2026. Steuben County after 1945: economy by decade, Fox Lake, lake resorts, Fun Spot. Research notes, 24 December. In research/steuben-findings-after-1945.md."
+    },
+    "housing1950": {
+      "text": "US Bureau of the Census. 1953. Census of Housing 1950, vol. 1, pt. 3, Indiana, Table 26."
+    },
+    "housing1960": {
+      "text": "US Bureau of the Census. 1963. Census of Housing 1960, vol. 1, pt. 3, Indiana, Table 28, 16-87."
+    },
+    "acs2024": {
+      "text": "US Bureau of the Census. 2025. American Community Survey, 2020-2024, tables B25001 and B25004."
+    },
+    "cbp1962": {
+      "text": "US Bureau of the Census. 1963. County Business Patterns, First Quarter 1962, Indiana. https://archive.org/details/countybusinesspa1962unit"
+    },
+    "cbp1984": {
+      "text": "US Bureau of the Census. 1986. County Business Patterns 1984, Indiana. https://archive.org/details/micro_IA41152823_0023"
+    },
+    "ccdb": {
+      "text": "US Bureau of the Census. 1957 and 1967. County and City Data Book, 1956 and 1967. https://archive.org/details/countycitydatabo1956unit"
+    },
+    "popest2025": {
+      "text": "US Bureau of the Census. 2026. County Population Estimates, 2020 to 2025."
+    },
+    "ag1987": {
+      "text": "US Bureau of the Census. 1989. 1987 ferrier-news10 https://archive.org/details/micro_IA41152605_0929"
+    },
+    "directory1966": {
+      "text": "Steuben Printing Company. 1966. Directory of Residents of Lake James. https://archive.org/details/directoryofresid1966keye"
+    },
+    "booklet1969": {
+      "text": "Angola Chamber of Commerce. 1969. Visitors booklet. https://archive.org/details/willennar-2013.07.14.D1-29.104"
+    },
+    "funbook1991": {
+      "text": "Summer Funbook. 1991. Angola. https://archive.org/details/willennar-2013.07.14.D1-29.115"
+    },
+    "bucklake1998": {
+      "text": "Buck Lake Ranch Gazette. 1998. https://archive.org/details/willennar-2013.07.14.D1-29.116"
+    },
+    "foxlake2025": {
+      "text": "Garner, Kurt West. 2025. Fox Lake, Additional Documentation and Boundary Increase. National Register of Historic Places form. https://www.in.gov/dnr/historic-preservation/files/hp-Fox-Lake-Additional-Documentation-and-Boundary-Increase.pdf"
+    },
+    "shideler2026": {
+      "text": "Shideler, Ted. 2026. I've heard it was a Fun Spot. 16 June. Read by Spencer Ferrier. https://tedshideler.com/2026/06/16/ive-heard-it-was-a-fun-spot/"
+    },
+    "epa1979": {
+      "text": "US Environmental Protection Agency, Region V, and WAPORA. 1979. Draft Environmental Impact Statement, Steuben Lakes Regional Waste District, 75-95. https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=9101CJ7M.TXT"
+    },
+    "slrwd": {
+      "text": "Steuben Lakes Regional Waste District. About. https://slrwd.org/about/"
+    },
+    "kpc-outlets2007": {
+      "text": "KPC News. 2007. Outlet center sold. 22 August. https://www.kpcnews.com/article_2caed97c-993e-58ba-b974-e97359bbff1f.html"
+    },
+    "kpc-ir2002": {
+      "text": "KPC News. 2002. Ingersoll-Rand closing in Angola. https://www.kpcnews.com/article_3b4176b3-9d10-5592-914b-486535108b1f.html"
+    },
+    "kpc-changes": {
+      "text": "KPC News. About 2002. Business changes. https://www.kpcnews.com/article_ca99cf1a-aafd-5efa-9ee8-04da1f05fd88.html"
+    },
+    "kpc-carlisle": {
+      "text": "KPC News. 2017. Carlisle closing in Angola. https://www.kpcnews.com/news/latest/heraldrepublican/article_4b2f639d-20e4-5c58-8c80-88864ef5e2fd.html"
+    },
+    "kpc-countryfair": {
+      "text": "KPC News. 2014. Hobby Lobby to open in Country Fair. https://www.kpcnews.com/news/latest/heraldrepublican/article_347a657a-b900-11e3-8208-001a4bcf6878.html"
+    },
+    "kpc-casino": {
+      "text": "KPC News. 2026. People speak their minds about casino. 3 November. https://www.kpcnews.com/election/article_6535ac9b-1c6c-4d40-ae5b-96c6a51775ac.html"
+    },
+    "wiki-funspot": {
+      "text": "Wikipedia. Fun Spot Amusement Park & Zoo. Read 24 December 2026. https://en.wikipedia.org/wiki/Fun_Spot_Amusement_Park_%26_Zoo"
     }
   },
   "communities": [
@@ -7482,8 +7815,16 @@
           "both light lines stop"
         ],
         [
+          1942,
+          "brass fittings plant, about this year"
+        ],
+        [
           1943,
           "last passenger train, 17 July, by its line"
+        ],
+        [
+          1947,
+          "Buck Lake Ranch opens to the west, about this year"
         ],
         [
           1955,
@@ -7498,12 +7839,28 @@
           "takes in Pleasant Lake High School"
         ],
         [
+          1960,
+          "Aro plant"
+        ],
+        [
           1967,
           "I-69"
         ],
         [
           1975,
           "Tri-State University"
+        ],
+        [
+          1978,
+          "Country Fair Shopping Center, about this year"
+        ],
+        [
+          1993,
+          "Dana closes the brass plant"
+        ],
+        [
+          2002,
+          "the old Aro plant closes"
         ],
         [
           2008,
@@ -7523,7 +7880,11 @@
         "atlas1876",
         "morley1955",
         "ferrier-news10",
-        "wiki-angola"
+        "wiki-angola",
+        "bucklake1998",
+        "kpc-countryfair",
+        "kpc-ir2002",
+        "ferrier-post45"
       ],
       "kind": "city",
       "group": "Towns",
@@ -7606,6 +7967,10 @@
         [
           1986,
           "grade school gone, by this year"
+        ],
+        [
+          2007,
+          "approved to join the lake sewers"
         ]
       ],
       "refs": [
@@ -7618,7 +7983,8 @@
         "atlas1876",
         "morley1955",
         "nces-ccd",
-        "schooldir1955"
+        "schooldir1955",
+        "slrwd"
       ],
       "kind": "town",
       "group": "Towns",
@@ -7704,6 +8070,14 @@
         [
           1956,
           "Toll Road"
+        ],
+        [
+          1985,
+          "four outlet stores at the highways"
+        ],
+        [
+          1998,
+          "55 outlet stores"
         ]
       ],
       "refs": [
@@ -7716,7 +8090,8 @@
         "morley1955",
         "ferrier-news10",
         "nei1920",
-        "wiki-state-roads"
+        "wiki-state-roads",
+        "kpc-outlets2007"
       ],
       "note": "When Brockville became Fremont is dated three ways: a first Fremont postmaster on 11 November 1845 (1955 history), 1848 (postal list and Wikipedia), and 1851 (both old books). A second Fremont postmaster was named on 7 January 1850, so 1851 is too late. Wikipedia has settlers in 1834. Both county histories have the first of them in August 1835, a year after the first land was bought.",
       "kind": "town",
@@ -7903,6 +8278,10 @@
           "elementary school, 216 pupils"
         ],
         [
+          1991,
+          "steam train carries sightseers to Steubenville and back"
+        ],
+        [
           2022,
           "elementary school still open, with 127 pupils"
         ],
@@ -7922,7 +8301,8 @@
         "ferrier-news10",
         "nces-ccd",
         "montessoripublic2024",
-        "spencer-1224"
+        "spencer-1224",
+        "funbook1991"
       ],
       "earlier_names": [
         "Steubenville"
@@ -8305,12 +8685,40 @@
           "opens 20 June"
         ],
         [
+          1928,
+          "first cottage"
+        ],
+        [
+          1932,
+          "two brothers buy the land company, and make the farmhouse a hotel"
+        ],
+        [
           1936,
           "electricity"
         ],
         [
           1938,
           "owners' association"
+        ],
+        [
+          1951,
+          "Tri-State Beach laid out, by this year"
+        ],
+        [
+          1959,
+          "about 76 cottages, and a motel listed in the Green Book"
+        ],
+        [
+          1966,
+          "north shore laid out in 31 lots; the motel burns"
+        ],
+        [
+          1967,
+          "motel rebuilt"
+        ],
+        [
+          1982,
+          "last lake lot sold"
         ],
         [
           2001,
@@ -8323,7 +8731,8 @@
       ],
       "refs": [
         "foxlake-nr",
-        "gnis"
+        "gnis",
+        "foxlake2025"
       ],
       "kind": "unincorporated",
       "group": "Other lakes",
@@ -8359,6 +8768,10 @@
           "electric railway stops"
         ],
         [
+          1919,
+          "Bledsoe's Beach begins, with a dance hall"
+        ],
+        [
           1923,
           "state survey draws the cottages, and Paltytown's hotel and dance hall"
         ],
@@ -8385,6 +8798,22 @@
         [
           1942,
           "CCC leaves"
+        ],
+        [
+          1963,
+          "basketball camp at Bledsoe's Beach"
+        ],
+        [
+          1966,
+          "a directory lists the cottagers, most from outside the county"
+        ],
+        [
+          1976,
+          "897 homes, 570 of them seasonal"
+        ],
+        [
+          2005,
+          "central sewers finished"
         ]
       ],
       "refs": [
@@ -8394,7 +8823,11 @@
         "map1899",
         "lj1923",
         "gnis",
-        "cult1936"
+        "cult1936",
+        "ferrier-post45",
+        "directory1966",
+        "epa1979",
+        "slrwd"
       ],
       "note": "The first cottage date is not found.",
       "kind": "unincorporated",
@@ -8449,7 +8882,8 @@
         "ferrier-news10",
         "nces-ccd",
         "montessoripublic2024",
-        "spencer-1224"
+        "spencer-1224",
+        "funbook1991"
       ],
       "note": "The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
       "kind": "unincorporated",
@@ -9003,6 +9437,10 @@
           "named on the map, where two highways cross"
         ],
         [
+          1955,
+          "called Nine Mile Corners, nine miles east of Angola"
+        ],
+        [
           1961,
           "named on the map"
         ]
@@ -9010,7 +9448,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -9019,7 +9458,11 @@
         41.62949
       ],
       "gnis": 433047,
-      "township": "York"
+      "township": "York",
+      "earlier_names": [
+        "Courtney's Corners",
+        "Nine Mile Corners"
+      ]
     },
     {
       "id": "berlien",
@@ -9226,6 +9669,22 @@
         [
           1941,
           "cottages on three shores"
+        ],
+        [
+          1967,
+          "Holly's Follies opens nearby, later Fun Spot"
+        ],
+        [
+          1976,
+          "673 homes on the main basin, 480 of them seasonal"
+        ],
+        [
+          2005,
+          "central sewers finished"
+        ],
+        [
+          2009,
+          "Fun Spot will not reopen"
         ]
       ],
       "refs": [
@@ -9234,7 +9693,11 @@
         "usgs1960",
         "gnis",
         "nei1920",
-        "wiki-crookedlake"
+        "wiki-crookedlake",
+        "shideler2026",
+        "epa1979",
+        "slrwd",
+        "wiki-funspot"
       ],
       "note": "Wikipedia gives the post office as 1838 to 1843.",
       "kind": "unincorporated",
@@ -9254,6 +9717,10 @@
         "reported"
       ],
       "events": [
+        [
+          1870,
+          "land bought by Simpson Watkins"
+        ],
         [
           1885,
           "first cottage"
@@ -9290,7 +9757,8 @@
         "usgs1960",
         "gnis",
         "dryer1889",
-        "morley1955"
+        "morley1955",
+        "ferrier-post45"
       ],
       "note": "The county tourism bureau gives 1899 for the hotel.",
       "kind": "unincorporated",
@@ -9397,7 +9865,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Hamilton Lake",
@@ -9406,7 +9875,8 @@
         41.55061
       ],
       "gnis": 434662,
-      "township": "Otsego"
+      "township": "Otsego",
+      "note": "The 1955 history treats this and Russell's Point as one place."
     },
     {
       "id": "russels_point",
@@ -9428,7 +9898,8 @@
       "refs": [
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Hamilton Lake",
@@ -9437,7 +9908,8 @@
         41.55394
       ],
       "gnis": 442419,
-      "township": "Otsego"
+      "township": "Otsego",
+      "note": "The Russell family platted a mile and a half of shore, and sixty cottages came after World War I. The 1955 history treats this and Forest Park as one place."
     },
     {
       "id": "oakwood",
@@ -9594,6 +10066,10 @@
           "cottages, named Wildwood Landing"
         ],
         [
+          1946,
+          "being laid out"
+        ],
+        [
           1959,
           "many more cottages, named Wildwood"
         ],
@@ -9606,7 +10082,8 @@
         "gnis",
         "usgs1940",
         "usgs1960",
-        "wiki-wildwood"
+        "wiki-wildwood",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Big Turkey Lake",
@@ -9739,6 +10216,10 @@
           "a row of cottages on Long Lake"
         ],
         [
+          1954,
+          "about 100 cottages"
+        ],
+        [
           1959,
           "the row is longer"
         ]
@@ -9747,7 +10228,8 @@
         "usgs1940",
         "usgs1960",
         "gnis",
-        "kpc-dredge"
+        "kpc-dredge",
+        "morley1955"
       ],
       "kind": "unincorporated",
       "group": "Other lakes",
@@ -10497,6 +10979,24 @@
       "text": "Private power companies would not run wires to farms, so farmers incorporate a cooperative on 29 March."
     },
     {
+      "year": 1942,
+      "scale": "community",
+      "place": "Angola",
+      "title": "A brass plant comes to Angola",
+      "status": "reported",
+      "fact": "dana",
+      "lead": false,
+      "chapter": "D",
+      "text": "The Chamber of Commerce gets the Weatherhead plant for Angola, and it makes brass fittings. In 1947 the whole county has 411 factory jobs. By 1999 it will have 7,890.",
+      "refs": [
+        "morley1955",
+        "ccdb",
+        "cbp",
+        "ferrier-post45"
+      ],
+      "when": "early 1940s"
+    },
+    {
       "year": 1943,
       "scale": "community",
       "place": "Fremont",
@@ -10539,6 +11039,22 @@
       "lead": false,
       "chapter": "E",
       "text": "Tri-State College has 170 students in 1945. A year later it has more than 1,300, most of them back from the war."
+    },
+    {
+      "year": 1947,
+      "scale": "community",
+      "place": "Buck Lake",
+      "title": "Country music at Buck Lake",
+      "status": "reported",
+      "fact": "buck_lake_ranch",
+      "lead": false,
+      "chapter": "E",
+      "text": "A Chicago couple open Buck Lake Ranch in the woods west of Angola. It has rides, a zoo and two hundred picnic tables, and on Sundays three shows.",
+      "refs": [
+        "morley1955",
+        "bucklake1998"
+      ],
+      "when": "about 1947"
     },
     {
       "year": 1953,
@@ -10601,6 +11117,28 @@
       "text": "The census counts 1,086 farms, at 157 acres each. In 1900 the average was 95."
     },
     {
+      "year": 1959,
+      "scale": "community",
+      "place": "Fox Lake",
+      "title": "A motel in the Green Book",
+      "status": "documented",
+      "fact": "fox_lake_postwar",
+      "lead": false,
+      "chapter": "E",
+      "text": "Fox Lake has about 76 cottages on its south side. The Mar-Fran Motel, above the lake, is listed in the Green Book, the guide Black travelers used to find places that would take them in."
+    },
+    {
+      "year": 1960,
+      "scale": "county",
+      "place": "the lakes",
+      "title": "More than a third of homes are for summer",
+      "status": "documented",
+      "fact": "homes_1960",
+      "lead": false,
+      "chapter": "E",
+      "text": "The census counts 9,265 homes, and 3,427 of them are seasonal. Ten years earlier it was one home in four."
+    },
+    {
       "year": 1961,
       "scale": "community",
       "place": "Clear Lake",
@@ -10627,6 +11165,17 @@
       ]
     },
     {
+      "year": 1966,
+      "scale": "county",
+      "place": "Lake James",
+      "title": "Whose cottages are they?",
+      "status": "reported",
+      "fact": "lake_james_1966",
+      "lead": false,
+      "chapter": "E",
+      "text": "A printed directory lists the people of Lake James. Of the home addresses it gives, more than four in ten are in Fort Wayne. About one in four are in Angola."
+    },
+    {
       "year": 1967,
       "scale": "region",
       "place": "county",
@@ -10638,6 +11187,17 @@
       "text": "The interstate meets the Toll Road in the county."
     },
     {
+      "year": 1967,
+      "scale": "community",
+      "place": "Crooked Lake",
+      "title": "Holly's Follies",
+      "status": "reported",
+      "fact": "fun_spot",
+      "lead": false,
+      "chapter": "E",
+      "text": "A small park of go-karts, kiddie rides and miniature golf opens between Crooked Lake and Lake James. It grows into Fun Spot, with roller coasters."
+    },
+    {
       "year": 1973,
       "scale": "region",
       "place": "Steubenville to Waterloo",
@@ -10647,6 +11207,17 @@
       "lead": false,
       "chapter": "F",
       "text": "By this year, and maybe years earlier, the 1870 line has lost its connection south of Steubenville. The track through Angola and Pleasant Lake stays."
+    },
+    {
+      "year": 1976,
+      "scale": "county",
+      "place": "the lakes",
+      "title": "Seventeen thousand summer people",
+      "status": "documented",
+      "fact": "summer_1976",
+      "lead": false,
+      "chapter": "F",
+      "text": "A federal study looks at Lake James, Crooked Lake and the lakes near them. About 5,400 people live there all year. In summer about 17,000 more come, most often from Fort Wayne."
     },
     {
       "year": 1980,
@@ -10683,10 +11254,21 @@
       "fact": "series.farms",
       "lead": false,
       "chapter": "F",
-      "text": "The count is 500, lower than in any farm census from 1880 to 1982. The average farm is 243 acres.",
+      "text": "The count is 500, lower than in any farm census before it. The average farm is 243 acres.",
       "refs": [
         "ag1997"
       ]
+    },
+    {
+      "year": 1993,
+      "scale": "community",
+      "place": "Angola",
+      "title": "The brass plant closes",
+      "status": "reported",
+      "fact": "dana",
+      "lead": false,
+      "chapter": "F",
+      "text": "Dana shuts the plant that Angola won in the 1940s. The ground under it is polluted, about 1,000 feet from the city wells. The next owner faces a cleanup of more than $6 million."
     },
     {
       "year": 1997,
@@ -10708,8 +11290,9 @@
       "fact": "outlets",
       "lead": false,
       "chapter": "F",
-      "text": "The outlet stores near Fremont grow from four shops to 55. The county counts 49 clothing stores this year. In 1986 it had 18.",
+      "text": "Four outlet stores opened near Fremont in 1985. Now there are 55. The county counts 49 clothing stores this year, up from 18 in 1986. By 2007 several of the big names have left.",
       "refs": [
+        "kpc-outlets2007",
         "kpc-outlets",
         "cbp"
       ]
@@ -10754,6 +11337,17 @@
       "when": "1999 to about 2005"
     },
     {
+      "year": 2005,
+      "scale": "county",
+      "place": "the lakes",
+      "title": "Sewers reach the lakes",
+      "status": "reported",
+      "fact": "lake_sewers",
+      "lead": false,
+      "chapter": "G",
+      "text": "The lake sewer district finishes a central plant and new sewers in May. The state set it up in 1975. As late as 1979 nearly every lake home still had its own septic system."
+    },
+    {
       "year": 2007,
       "scale": "county",
       "place": "county",
@@ -10774,6 +11368,22 @@
       "lead": false,
       "chapter": "G",
       "text": "The college on the hill takes a new name, for trustees Ralph and Sheri Trine. It has been Tri-State, for the three states that meet nearby, since 1884."
+    },
+    {
+      "year": 2009,
+      "scale": "community",
+      "place": "Crooked Lake",
+      "title": "Fun Spot does not reopen",
+      "status": "reported",
+      "fact": "fun_spot",
+      "lead": false,
+      "chapter": "G",
+      "text": "After the summer of 2008 the gates stay shut. In March the owners say the park will not open again. The county is losing factory jobs quickly in the same months.",
+      "refs": [
+        "wiki-funspot",
+        "shideler2026",
+        "cbp"
+      ]
     },
     {
       "year": 2010,
@@ -10842,6 +11452,18 @@
       "text": "Pleasant Lake Elementary is down to 104 pupils. It turns into a public Montessori school and stays open. Metz, Hudson, Orland and Ashley have all lost the schools they had in town."
     },
     {
+      "year": 2025,
+      "scale": "county",
+      "place": "county",
+      "title": "The county grows by moving vans",
+      "status": "documented",
+      "fact": "growth_2025",
+      "lead": false,
+      "chapter": "G",
+      "text": "In just over five years the county has 369 more deaths than births. It still grows, because 736 more people move in than move out.",
+      "when": "2020 to 2025"
+    },
+    {
       "year": 2026,
       "scale": "region",
       "place": "county",
@@ -10867,6 +11489,17 @@
         "usgs1940",
         "ferrier-1223"
       ]
+    },
+    {
+      "year": 2026,
+      "scale": "county",
+      "place": "county",
+      "title": "Voters turn down a casino",
+      "status": "reported",
+      "fact": "casino_2026",
+      "lead": false,
+      "chapter": "G",
+      "text": "On 3 November the county votes no, 6,234 to 4,394. DeKalb County votes no too."
     }
   ],
   "moments_note": "Each moment is a scene. chapter is the era key. text is draft wording for Spencer. when is given if the year is not exact and must show on the page. The three unsourced leads of the first list are settled: the Wabash and Erie Canal and the Michigan railroad are kept as sourced region scenes, and the Erie Canal is folded into the Butler family's 1838 journey in the profile.",
@@ -12275,7 +12908,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 91. No moment is marked as a lead.",
+    "Moments went from 19 to 103. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back.",
@@ -12288,7 +12921,8 @@
     "Added Spencer's answers of 24 December 2026: schools at Hudson and Ashley, post offices at Clear Lake and the second Steubenville, the last passenger trains, and Lakeside Park. Added dated openings and closings for the county's post offices. Orland's incorporation is found, 1915. Fremont's new name moves from 1851 to about 1848.",
     "Read Wikipedia's pages on 22 towns and places and all 12 townships, sent by Spencer on 24 December 2026. Added first settlers and first land entries for every township from the 1885 and 1955 histories, homes by township from 1990 to 2020, Fremont's hospital and the 2020 town counts. Alvarado's population figures and the joined history of Steubenville were not used.",
     "Added Spencer's fourth set of findings, received 24 December 2026. The last passenger train on the Jackson line is now documented in a newspaper of that week. Railway guides prove a mixed train on the Wabash in 1944 and 1951, Helmer included. Clear Lake's post office closed in 1903, not 1906. Ashley's last town school closed in 1997.",
-    "Read the History sections on Wikipedia again against the open questions, at Spencer's prompt. Hamilton was incorporated in November 1914, and 1844 is when its name was recorded. Added the state roads, Alvarado's first school, and which grade schools were open in 1955-56, 1986 and 2022."
+    "Read the History sections on Wikipedia again against the open questions, at Spencer's prompt. Hamilton was incorporated in November 1914, and 1844 is when its name was recorded. Added the state roads, Alvarado's first school, and which grade schools were open in 1955-56, 1986 and 2022.",
+    "Entered Spencer's findings on the county after 1945 and the 1970-to-today findings: seasonal homes since 1950, early factory jobs, Fox Lake after the war, Lake James in 1966, the lakes in 1976, sewers, outlets, plants, Buck Lake Ranch and Fun Spot. The old Fox Lake start of 1928 is the first cottage."
   ],
   "eras": [
     {
