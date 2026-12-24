@@ -1,12 +1,64 @@
 # Steuben County: research list
 
-For Spencer. Updated December 23, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`.
+For Spencer. Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`.
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
-## The five that would help most
+## The four you're working on now
 
-1. **Your own memory of 1970 to 1999.** The questions are in part 1. This is the thinnest era, and you can fill some of it tonight.
+The 1955 county history already answers part of this. Page numbers are from that book.
+
+**1. Schools at Hudson and Ashley**
+
+- **Found for Hudson:** school was already being held when fire took the first building in 1873 or 1874. A frame school followed in 1876 or 1877, a brick one in 1883, and a larger brick one soon after 1894. The high school ended about 1920 because the town could not raise enough tax (p. 93). The grade school was still open in 1954 (p. 422).
+- **Still needed for Hudson:** the year the grade school closed, and where the children went.
+- **Still needed for Ashley:** the year its first school opened, the year the high school opened, and the years the high school and grade school closed. It was running by about 1917, and yearbooks survive for 1948 to 1954. It may have closed when DeKalb High School opened in 1967, but nothing I've read says so.
+- **Where:** the [1951 Ashley yearbook](https://www.e-yearbook.com/yearbooks/Ashley_High_School_Ace_Yearbook/1951/Page_6.html), which has a town history. Then the DeKalb Central school district, a DeKalb County library or historical society, and the Ashley-Hudson *Times*, a weekly begun in 1892.
+
+**2. Post offices at Clear Lake and the second Steubenville**
+
+- **Found:** a postal list gives Clear Lake as 1870 to 1903 and Steubenville as 1839 to 1932, both with breaks it does not date.
+- **Still needed:** the year Clear Lake reopened after 1872, the year Steubenville reopened after 1851, and whether 1932 is right for its closing.
+- **Where:** "U.S., Appointments of U.S. Postmasters, 1832-1971" on Ancestry. Look under Indiana, Steuben County. It lists each office with its opening, closing and postmasters.
+
+**3. The last passenger trains**
+
+- **Found for Fremont:** the last passenger train ran 17 July 1943 (p. 87).
+- **Found for Helmer:** passenger service ended about 1928 (p. 74).
+- **Still needed for Angola and Pleasant Lake:** proof that they lost their trains the same day as Fremont. They were on the same line, so it is likely.
+- **Still needed for Hamilton, Hudson and Ashley:** the year trains stopped calling. They were on Helmer's line, but bigger stations may have kept trains longer.
+- **Where:** the *Steuben Republican* for July 1943, and for 1927 to 1929. Then the [Wabash timetable page](https://www.michiganrailroads.com/timetables-routes/345-wabash-railway-timetables/5103-time-table-wabash-4th-district) and the [Pleasant Lake station page](https://www.michiganrailroads.com/stations-locations/155-steuben-county-in/2283-pleasant-lake-in). I can't open either from here.
+
+**4. Lakeside Park**
+
+- **Found:** the ground was sold as swamp land in 1853, and nine summer homes stood there by about 1955 (p. 312).
+- **Still needed:** the year it was laid out in lots.
+- **Where:** the LaGrange County Recorder first. The federal names file puts it just over the county line.
+
+## Gaps by community
+
+These are the blanks in the community rows on the map, beyond the four above.
+
+| Place | Still missing |
+|---|---|
+| Hamilton | The year it was incorporated, 1844 or 1914. The year its first school opened |
+| Orland | The year its lower grades closed or moved, after the high school left in 1964 |
+| Pleasant Lake | What happened to the grade school after the high school closed in 1958 |
+| Flint | What happened to the grade school after 1959 |
+| Salem Center | What happened to the grade school after 1964 |
+| Scott Center | How long the lower grades stayed after 1955 |
+| Ashley | The year its post office closed, if it did. One list marks it closed and gives no year |
+| Turkey Creek | Whether the post office moved to Helmer in 1893 (1955 history) or closed in 1900 (postal list) |
+| Fremont | Whether the name changed in 1848 or 1851. The postmaster list above should settle it |
+| Alvarado and Otsego Center | When their schools opened and closed |
+| Courtney Corner | Where the name came from, and when. The first map to show it is from 1939 |
+| Lake parks | The first lots at Forest Park, Russels Point, Clarks Landing, Ravinia Oaks, Wildwood, Westview and Meadow Shores Park |
+| Townships | The year each was formed, except Otsego, York, Richland and Scott |
+| State roads | When the state took over Roads 4, 727 and 827. Road 327 is found, 8 July 1935 in Salem Township |
+
+## The five that would help most after that
+
+1. **Your own memory of 1970 to 1999.** The questions are in part 1. This is the thinnest era.
 2. **Old phone books or city directories** at the Angola library, for about 1975, 1985, 1995 and 2005. They would date most plants, shops and resorts.
 3. **The history of the county's schools** by Wilma Harmon, 1976, at the same library. It is the best lead on when the one-room schools closed.
 4. **The 1912 county atlas** by Harvey Morley. It was made while both small railways were running.
@@ -19,7 +71,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 1. When did Fremont's outlet mall open, and what was there before?
 2. Which factories opened or closed in your lifetime, and where?
 3. What happened to the shops on the Angola square after the big stores came? Was there a Kmart or another big store before Meijer?
-4. Which grade schools do you remember closing, and which buildings still stand? Did Scott Center keep its lower grades after 1955?
+4. Which grade schools do you remember closing, and which buildings still stand? Hudson, Ashley, Orland, Pleasant Lake, Flint, Salem Center and Scott Center are the ones with no closing year.
 5. When did the lakes get sewers, and did building change after that?
 6. Which lakes turned from cottages to year-round houses first?
 7. Do you remember any of these on US 20 or US 27: Wards Cut Rate, the Pines, Morgans, Fifth Wheel Sinclair, Arnolds Shell, or the two stations called Midway? Which side of Angola was each one on?
@@ -54,7 +106,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 **Recorder**
 - The recording date of each Lake James plat: Spring Point, Lake James Park and its additions, Red Sand Beach and its additions, Pleasant Point, Hickory Point, Eli's Point and Paltytown. Snow Lake Park, too.
 - Crooked Lake after 1888: Cedar Side, Crown Point and Old Point Comfort.
-- Parks with no date yet: Forest Park, Russels Point, Oakwood Place, Clarks Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight and Glen Eden.
+- Parks with no plat date yet: Forest Park, Russels Point, Oakwood Place, Clarks Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight and Glen Eden.
 - Subdivisions around Angola since 1945. A printed index of plats with dates would answer all of these at once.
 - Hamilton Lake deeds, 1889 to 1916. They would show who bought the lake from the failed Fort Wayne company.
 - Railroad deeds from 1903 and 1904, between Angola and Lake James.
@@ -82,12 +134,14 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - **Railways:** the Valley Line's path, and the end of the Lake James cars
 - **Water:** the Pigeon Creek dredging, and the Fort Wayne plan for Hamilton Lake
 - **Lakes:** the first plat on Crooked, Clear, Hamilton, Gage and George, and dates for Cold Springs, Penn Park, Island Park, Panama, Fountain Park and Circle Park
-- **Post offices:** the closing years, and the first rural mail routes
-- **Schools:** the high schools, and when most townships joined their schools
+- **Post offices:** most closing years, and the first rural mail routes
+- **Schools:** the high schools, when most townships joined their schools, and Helmer's school, built in 1906 and closed in 1934
+- **Towns:** Orland was incorporated 16 April 1915
 - **Stores:** Meijer in 1999 and the Walmart Supercenter in 2001. Menards still needs its year
 
 ## 6. My jobs, not yours
 
+- Adding the new dates from the 1955 history to the case file and the community rows: Hudson, Helmer, Orland, Fremont, Lakeside Park and Road 327
 - Reading the rest of the 1955 history, for 1900 to 1955
 - Checking on the 1960 maps whether the five local roads were cut by the Toll Road
 - Census and farm census figures
