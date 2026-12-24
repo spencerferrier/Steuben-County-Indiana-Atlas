@@ -6,7 +6,7 @@ Updated December 24, 2026, after your findings on the courthouse list. Weakest f
 |---|---|---|---|
 | 1 | 1841 to 1869 | Town, mill, and post office dates. The county in 1849, trades in 1858, and 16 mills with dates. The main roads of 1841 | Any map with houses, and probably none was made. Local roads, year by year |
 | 2 | 1970 to 1999 | People, farms, jobs, and seasonal homes. The outlets, the lakes in 1976, plat books from 1972. Who owned six of the plants | When most plants opened. The Angola square after 1975 |
-| 3 | 2000 to today | People, homes, farms, and jobs. The big stores, the outlets by five counts, and a dozen firms with job losses | What became of five of those firms |
+| 3 | 2000 to today | People, homes, farms, and jobs. The big stores, the outlets by five counts, and a dozen firms with job losses | What became of Cequent, and how strong the evidence is for EMF |
 | 4 | 1821 to 1840 | Treaties, the survey of 1831, first settlers, and a Potawatomi leader's own words at Angola in 1894 | What the bands themselves know of this county. When people left each village |
 | 5 | 1900 to 1944 | People, farms, both small railways with their whole routes, the dredging, the last trains, the country schools counted in 1912 and 1934, and two full maps, 1912 and 1933, now traced. The lake surveys of 1923, with about 525 buildings on three lakes | Lake James plat dates. Houses away from the lakes between 1883 and 1933 |
 
@@ -41,7 +41,7 @@ Updated December 24, 2026, after your findings on the courthouse list. Weakest f
 
 1. **The bands themselves.** Simon Pokagon spoke at Angola on August 16, 1894. He declined to describe the removal. His words are a place to begin, and he spoke for the Pokagon band, not for every village here.
 2. **The 1894 newspaper.** The *Steuben Republican*, August 1894, would show the speech as first printed. We have a reprint.
-3. **The first land entry.** September 17, 1831, for the county, and November 28, 1832, for Millgrove Township. The land office index would prove both.
+3. **The first land entry.** Settled. September 17, 1832, for the county, and November 28, 1832, for Millgrove Township, both read in the state's index. What is left is whether anyone bought land here before Langdon.
 4. **Wet ground.** The 1933 soil map marks 19,776 acres of muck and peat, one-tenth of the county. It is now drawn on the page from 1925 to 1935. It could also be laid faintly under the map of 1831, as wet ground read from soils.
 
 ## 5. The years 1900 to 1944

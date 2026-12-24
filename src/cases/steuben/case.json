@@ -62,21 +62,23 @@
         "interstate1885",
         "beers1880"
       ],
-      "note": "1885 history, PDF p. 273. The 1880 atlas says there was \"some dispute\" about who came first. All arrived in spring 1831."
+      "note": "1885 history, PDF p. 273. The 1880 atlas says there was \"some dispute\" about who came first. All arrived in spring 1831. They lived here more than a year before they bought. The first entry was in September 1832."
     },
     "first_entry": {
       "label": "First land entry",
-      "value": "September 17, 1831, by Gideon Langdon, east half of the southwest quarter of section 5, township 37 north, range 12 east",
-      "status": "reported",
-      "source": "County history as transcribed",
-      "date": "1831",
+      "value": "September 17, 1832, by Gideon Langdon, 80 acres on Jackson Prairie, the east half of the southwest quarter of section 5, township 37 north, range 12 east",
+      "status": "documented",
+      "source": "Index of the Fort Wayne land office, Indiana Archives",
+      "date": "1832",
       "refs": [
+        "landoffice",
+        "atlas1876",
+        "morley1955",
         "interstate1885",
         "beers1880",
-        "atlas1876",
-        "notes-weak"
+        "notes-online"
       ],
-      "note": "John Stayner entered land in the same section ten days later. Both books give the southeast quarter in one place and the southwest in another. The federal land records would settle it. The 1876 atlas agrees on the day, the man, and the tract, but puts the entry in 1832, the year after he built his cabin. The 1832 date in some accounts is the first entry in Millgrove Township, November 28, 1832."
+      "note": "Read in the state's index of the Fort Wayne land office, not in the original register. The 1880 and 1885 books give the same buyer, day, and tract, but print 1831. The 1876 atlas has 1832, and the 1955 history has John Stayner going to Fort Wayne on September 27, 1832, ten days after Langdon. The 1955 history also prints 1831 in another chapter. The survey plats were certified on December 9, 1831, so 1832 fits them too. Whether anyone bought land here before Langdon was not checked."
     },
     "jamestown_entries": {
       "label": "Land entered in Jamestown Township",
@@ -306,9 +308,9 @@
     },
     "dana": {
       "label": "Weatherhead, later Dana, plant",
-      "value": "brass fittings plant on Weatherhead Street, open by June 1946; closed by Dana in 1993; pollution left about 1,000 feet from the city well fields",
+      "value": "plant at 203 Weatherhead Street that made brass fittings, open by June 1946; a brass mill added in 1965; closed by Dana in 1993; pollution left about 1,000 feet from the city well fields",
       "status": "reported",
-      "source": "KPC News; Greater Fort Wayne Business Weekly",
+      "source": "Company advertisement, June 1946; Angola yearbook, 1947; a newspaper review of 1965; KPC News; Greater Fort Wayne Business Weekly",
       "date": "1946 to 1993",
       "refs": [
         "morley1955",
@@ -318,9 +320,11 @@
         "weatherhead1946",
         "key1947",
         "key1975",
-        "notes-gaps"
+        "notes-gaps",
+        "duguid1965",
+        "notes-online"
       ],
-      "note": "A company advertisement of June 1946 announces the new Angola plant, the newest of six. The 1947 yearbook has the high school band marching for the governor at its opening. The 1955 history says the Chamber of Commerce, reorganized in 1940, got the plant for Angola. A state file has this kind of work on the site since 1942. The 1975 yearbook reports layoffs. KPC gives 1993 for the closing and one worker's obituary gives 1991. Univertical bought the plant in 1996 and faced a cleanup bill of more than $6 million."
+      "note": "A company advertisement of June 1946 announces the new Angola plant, the newest of six. The 1947 yearbook has the high school band marching for the governor at its opening. The 1955 history says the Chamber of Commerce, reorganized in 1940, got the plant for Angola. A state file has this kind of work on the site since 1942. The 1975 yearbook reports layoffs. KPC gives 1993 for the closing and one worker's obituary gives 1991. Univertical bought the plant in 1996 and faced a cleanup bill of more than $6 million. The brass mill came later than the plant. A local newspaper's review of 1965 lists its opening, and the research notes put the open house in December. Two stories on the cleanup give 1993, so 1993 is used. The 1991 in the obituary may be the year that worker left. The purchase by Univertical is given as 1995 in one source."
     },
     "carlisle": {
       "label": "Carlisle Fluid Technologies, Angola",
@@ -529,7 +533,7 @@
         "beers1880",
         "notes-gaps"
       ],
-      "note": "All twelve plats are read. The file copies are certified December 9, 1831. The 1880 atlas says the land went on sale the next year, but also dates the first entry to September 1831. The Fort Wayne land office index would settle it. The survey left part of section 19 at Clear Lake to be done again. A label near Hamilton Lake reads \"Canal line,\" and no canal is known here.",
+      "note": "All twelve plats are read. The file copies are certified December 9, 1831. The 1880 atlas says the land went on sale the next year, which fits. The land office index puts the first entry in September 1832. The survey left part of section 19 at Clear Lake to be done again. A label near Hamilton Lake reads \"Canal line,\" and no canal is known here.",
       "source": "US General Land Office"
     },
     "valley_line": {
@@ -2168,9 +2172,10 @@
         "census-addr",
         "notes-palty",
         "sgs2003",
-        "notes-court"
+        "notes-court",
+        "notes-online"
       ],
-      "note": "A map copyrighted 1899 names it, five years before the electric cars. So the electric company did not start it. A state survey of 1923 calls it Lake James Beach (Paltytown) and draws the hotel, the dance hall, and the grocery. The survey fits the section corners well, but it draws this end of the shore about 215 feet too far south. So the buildings were placed by the shoreline beside them. Their spots are inferred, good to about 100 feet. By 1914 it also had cottages, a photo gallery, and a dance pavilion. Waller's House is reported to be the only original building left. Sources disagree on the sale: 1922 and 1928 by one account, 1929 by the camp's own. The camp says its first youth weeks came in the summer of 1931. A lot here sold for $50 in the transfers printed April 17, 1901, three years before the electric cars.",
+      "note": "A map copyrighted 1899 names it, five years before the electric cars. So the electric company did not start it. A state survey of 1923 calls it Lake James Beach (Paltytown) and draws the hotel, the dance hall, and the grocery. The survey fits the section corners well, but it draws this end of the shore about 215 feet too far south. So the buildings were placed by the shoreline beside them. Their spots are inferred, good to about 100 feet. By 1914 it also had cottages, a photo gallery, and a dance pavilion. Waller's House is reported to be the only original building left. Sources disagree on the sale: 1922 and 1928 by one account, 1929 by the camp's own. The camp says its first youth weeks came in the summer of 1931. A lot here sold for $50 in the transfers printed April 17, 1901, three years before the electric cars. The name is older than Sims thought. A restaurant and a prohibition meeting there are reported for about the summer of 1891.",
       "source": "Rakestraw, O; Tucker, W; Lake James Christian Assembly; KPC News; Wikipedia; US Census Bureau; Research notes",
       "buildings_1923": {
         "status": "inferred",
@@ -2756,9 +2761,11 @@
         "nei1920",
         "notes-news9",
         "morley1955",
-        "notes-news10"
+        "notes-news10",
+        "register1903",
+        "notes-online"
       ],
-      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. Oufa has not been placed on the map. Clear Lake, Nevada Mills, and York had earlier breaks in service. The 1920 history says rural delivery replaced \"scores of small offices,\" which supports the cause. The postmaster list in the 1955 history gives the day for eight of them. See post_office_dates. Page has no closing date there, and Clear Lake is printed there as October 31, 1906, which is a mistake for 1903.",
+      "note": "Twelve closings, all after the first rural route in October 1899, and five of them in 1903. Oufa has not been placed on the map. Clear Lake, Nevada Mills, and York had earlier breaks in service. The 1920 history says rural delivery replaced \"scores of small offices,\" which supports the cause. The postmaster list in the 1955 history gives the day for eight of them. See post_office_dates. Page has no closing date there, and Clear Lake is printed there as October 31, 1906, which is a mistake for 1903. Page was still open on July 1, 1903, by the federal register, so it closed in the second half of that year.",
       "source": "Wikipedia"
     },
     "cedar_lake_change": {
@@ -3180,9 +3187,10 @@
       "date": "1906 to about 1908",
       "refs": [
         "sims1912",
-        "notes-news9"
+        "notes-news9",
+        "notes-online"
       ],
-      "note": "Sims, pp. 34–35, 78–79, and 176–77. A rival village wanted the railway, probably Fremont. A neighboring city offered the college a bonus to move. The factory company was bankrupt when it came. About five hundred people had bought stock. More than 600 people came to a \"Big Booster Banquet\" for the refrigerator factory. Its name is not found.",
+      "note": "Sims, pp. 34–35, 78–79, and 176–77. A rival village wanted the railway, probably Fremont. A neighboring city offered the college a bonus to move. The factory company was bankrupt when it came. About five hundred people had bought stock. More than 600 people came to a \"Big Booster Banquet\" for the refrigerator factory. Its name is not found. Not found in 526 issues of the Fort Wayne Sentinel, the 1908 list of new Indiana companies, or the 1912 atlas plans. It is not the Fort Wayne Refrigerator Company of 1909. It may have been chartered in another state.",
       "source": "Sims, Newell LeRoy"
     },
     "cottages_1910": {
@@ -4234,9 +4242,10 @@
         "shideler2026",
         "booklet1969",
         "wiki-funspot",
-        "notes-post45"
+        "notes-post45",
+        "notes-online"
       ],
-      "note": "Many accounts say 1956. Ted Shideler found air photographs of 1957 and 1958 with only corn at the site. The 1969 booklet has Holly's Follies between Crooked Lake and Lake James, with go-karts, kiddie rides, and miniature golf. When the name changed is not found. On March 25, 2009, the owners said it would not reopen.",
+      "note": "Many accounts say 1956. Ted Shideler found air photographs of 1957 and 1958 with only corn at the site. The 1969 booklet has Holly's Follies between Crooked Lake and Lake James, with go-karts, kiddie rides, and miniature golf. When the name changed is not found. On March 25, 2009, the owners said it would not reopen. The name Fun Spot was in use by 1986, when a guide to amusement parks lists it, or by June 1987 at the latest. It was still Holly's Follies in the 1970s, by one reader's memory. The park was listed for sale on June 2, 1974.",
       "source": "Shideler, Ted; Angola Chamber of Commerce; wiki-funspot; Research notes"
     },
     "fox_lake_postwar": {
@@ -4267,7 +4276,7 @@
         "fwbiz-aaa",
         "notes-gaps"
       ],
-      "note": "All three in Angola. Rieke moved a line to Hamilton about 2002, and Federal-Mogul sold its Orland camshaft plant about then. In 1962 the census counted two factories with 250 to 499 workers, one making switchgear and one making vehicle parts, and does not name them. Autoform Tool laid off about 240 people in March 2020. Moore Business Forms advertised in the 1959 yearbook and still did in 1975. Modernair, a division of Aro, was here by 1964. DeVilbiss made electronic controls in a building of 12,800 square feet in 1975 and put up a new one in 1980. AAA Sales and Engineering, founded in 1968, announced its closing in October 2020, with about 53 workers.",
+      "note": "All three in Angola. Rieke moved a line to Hamilton about 2002, and Federal-Mogul sold its Orland camshaft plant about then. In 1962 the census counted two factories with 250 to 499 workers, one making switchgear and one making vehicle parts, and does not name them. Autoform Tool laid off about 240 people in March 2020. Moore Business Forms advertised in the 1959 yearbook and still did in 1975. Modernair, a division of Aro, was here by 1964. DeVilbiss made electronic controls in a building of 12,800 square feet in 1975 and put up a new one in 1980. AAA Sales and Engineering, founded in 1968, announced its closing in October 2020, with about 53 workers. Owens Corning was at 1211 Wohlert Street from 1984, and closed after eighteen years with 30 jobs.",
       "source": "KPC News; Research notes"
     },
     "country_fair": {
@@ -4562,7 +4571,10 @@
         "taa",
         "notes-weak"
       ],
-      "note": "A certificate means the government agreed that jobs were lost to imports or to work moving abroad. It does not prove that a plant closed. An earlier one, for Electric Cord Sets in Angola, dates to October 1999."
+      "note": "A certificate means the government agreed that jobs were lost to imports or to work moving abroad. It does not prove that a plant closed. An earlier one, for Electric Cord Sets in Angola, dates to October 1999.",
+      "related": [
+        "plant_outcomes"
+      ]
     },
     "closings_2020s": {
       "label": "Closings in Angola in the 2020s",
@@ -5105,6 +5117,45 @@
       "note": "Pigeon Creek is still legally the George Shrimplin drain. A list of every drain with the year it was ordered is not online.",
       "unit": "miles",
       "source": "Research notes"
+    },
+    "millgrove_entry": {
+      "label": "First land entry in Millgrove Township",
+      "value": "November 28, 1832, by Garret Van Antwerp, 40 acres in section 29, township 38 north, range 12 east",
+      "status": "documented",
+      "date": "1832",
+      "refs": [
+        "landoffice-millgrove",
+        "interstate1885"
+      ],
+      "note": "Receipt 1837, in the state's index of the Fort Wayne land office.",
+      "source": "Indiana Archives; History of Steuben County, Indiana"
+    },
+    "plant_outcomes": {
+      "label": "What followed five trade certificates",
+      "value": "Trans-Guard shut in 2011; Air-Way, Brammall, and EMF still had plants here by the latest sources; Cequent not found",
+      "status": "reported",
+      "date": "2008 to 2026",
+      "refs": [
+        "tydenbrooks",
+        "notes-online"
+      ],
+      "note": "Brammall gave notice for 60 workers from July 11, 2008, but its successor still names an Angola plant. The evidence for EMF is weak. Of the five, only Trans-Guard is known to have closed, so a certificate should never be drawn as a closing.",
+      "source": "TydenBrooks; Research notes"
+    },
+    "furnace_company": {
+      "label": "Angola Furnace Company",
+      "value": "raised its capital in July 1905 and moved to Decatur, Indiana, in 1907",
+      "status": "reported",
+      "date": "1905 to 1907",
+      "refs": [
+        "sos1908",
+        "notes-online"
+      ],
+      "note": "It became the Decatur Furnace Company. So Angola lost a second factory in the years of the refrigerator company. Sims does not mention it. The research notes read the increase as $80,000 and say to check it.",
+      "source": "Indiana Secretary of State; Research notes",
+      "related": [
+        "valley_bidding"
+      ]
     }
   },
   "series": {
@@ -8163,6 +8214,10 @@
           "St. Joseph Valley Railway"
         ],
         [
+          1907,
+          "Angola Furnace Company moves to Decatur, Indiana"
+        ],
+        [
           1910,
           "Angola Hospital, with 15 beds"
         ],
@@ -8201,6 +8256,10 @@
         [
           1960,
           "Aro plant"
+        ],
+        [
+          1965,
+          "brass mill added to the Weatherhead plant"
         ],
         [
           1967,
@@ -8261,6 +8320,10 @@
         [
           2008,
           "Trine University"
+        ],
+        [
+          2011,
+          "Trans-Guard plant shut"
         ]
       ],
       "refs": [
@@ -10200,6 +10263,10 @@
           "673 homes on the main basin, 480 of them seasonal"
         ],
         [
+          1986,
+          "the park is called Fun Spot, by this year"
+        ],
+        [
           2005,
           "central sewers finished"
         ],
@@ -10902,12 +10969,23 @@
       "year": 1831,
       "scale": "county",
       "place": "Jackson Prairie",
-      "title": "First land entry",
+      "title": "First settlers on Jackson Prairie",
       "status": "reported",
+      "fact": "first_settlers",
+      "lead": false,
+      "chapter": "A",
+      "text": "In spring Gideon Langdon and the families of John and Jacob Stayner arrive on open prairie south of where Orland will stand. They farm for more than a year before any of them owns the ground."
+    },
+    {
+      "year": 1832,
+      "scale": "county",
+      "place": "Jackson Prairie",
+      "title": "First land entry",
+      "status": "documented",
       "fact": "first_entry",
       "lead": false,
       "chapter": "A",
-      "text": "Gideon Langdon and the Stayner brothers settle on Jackson Prairie. On September 17, Langdon enters the first tract of land in the county."
+      "text": "On September 17, Gideon Langdon buys eighty acres at the federal land office in Fort Wayne. Local histories call it the first land entry in the county. John Stayner makes the same trip ten days later."
     },
     {
       "year": 1834,
@@ -12455,7 +12533,7 @@
           "first settlers in the county, in May"
         ],
         [
-          1831,
+          1832,
           "first land entry in the county, September 17"
         ],
         [
@@ -13903,11 +13981,11 @@
           "id": "land",
           "to": "fortwayne",
           "kind": "rule",
-          "y0": 1831,
+          "y0": 1832,
           "y1": 1852,
           "status": "reported",
           "label": "Land sold here",
-          "text": "The federal land office at Fort Wayne sells the county's land from the first entry in 1831 until the office closes in 1852.",
+          "text": "The federal land office at Fort Wayne sells the county's land from the first entry in 1832 until the office closes in 1852.",
           "refs": [
             "iara-landoffice",
             "interstate1885"
@@ -15036,7 +15114,7 @@
     "Every place on the county list the author sent on December 22, 2026, is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 124. No moment is marked as a lead.",
+    "Moments went from 19 to 125. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 schoolhouses in 1894, fifteen high school rows from the high school data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake, and Hudson, which a script error had dropped, are back.",
@@ -15066,7 +15144,8 @@
     "Counted where the tax bills for lakeshore homes go, lake by lake, from the 2025 assessment file. Totals only, with no names or addresses.",
     "Compared the schools on the 1912 atlas and the 1933 soil map: 78 country schoolhouses, then 13 school signs. Both are drawn on the county map.",
     "Traced the lake surveys of 1923: about 525 buildings on Lake James, Lake George, and Lake Gage. Added the lake chapters of the 1955 history, and the first school in Otsego Township.",
-    "Entered the findings on the courthouse list: lake lots in 1912, the plan for the old Bledsoe's Beach, school districts, and sewers. The county minutes, the 1901 lot sale, and the Hamilton Lake sewer district were checked at the source."
+    "Entered the findings on the courthouse list: lake lots in 1912, the plan for the old Bledsoe's Beach, school districts, and sewers. The county minutes, the 1901 lot sale, and the Hamilton Lake sewer district were checked at the source.",
+    "Moved the first land entry from 1831 to September 17, 1832, after reading it in the state's land office index. The first settlers stay in 1831. Entered the other findings on the online questions."
   ],
   "eras": [
     {
@@ -15571,7 +15650,7 @@
       "text": "Wabash Railroad. 1961. Time Table, May 21. https://archive.org/details/willennar-2013.07.14.B4.226."
     },
     "register1903": {
-      "text": "US Department of Commerce and Labor. 1903. *Official Register of the United States*, vol. 2. https://archive.org/details/officialregister02unit."
+      "text": "US Department of Commerce and Labor. 1903. *Official Register of the United States*. Vol. 2. https://archive.org/details/officialregister02unit."
     },
     "register1905": {
       "text": "US Department of Commerce and Labor. 1905. *Official Register of the United States*, vol. 2. https://archive.org/details/officialregister52unit."
@@ -15905,6 +15984,24 @@
     },
     "dnr-conservancy": {
       "text": "Indiana Department of Natural Resources. 2025. Conservancy Districts of Indiana. https://gisdata.in.gov/server/rest/services/Hosted/Conservancy_Districts_of_Indiana_20250528/FeatureServer/54."
+    },
+    "notes-online": {
+      "text": "2026. Steuben County: Findings on the Online Questions. Research notes, December 24. In research/steuben-findings-online-questions.md."
+    },
+    "landoffice": {
+      "text": "Indiana Archives. Land Office Index, Fort Wayne. Gideon Langdon, purchase of September 17, 1832. https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00103&WORK_RECORD_ID=37875."
+    },
+    "landoffice-millgrove": {
+      "text": "Indiana Archives. Land Office Index, Fort Wayne. Garret Van Antwerp, purchase of November 28, 1832. https://researchindiana.iara.in.gov/DigitalRecords/Detail.html?WORK_FILENAME=NDX00103&WORK_RECORD_ID=66762."
+    },
+    "duguid1965": {
+      "text": "Duguid, Lee, comp. Scrapbook with a local newspaper's review of the year 1965. https://archive.org/details/historicalsketch04dugu."
+    },
+    "sos1908": {
+      "text": "Indiana Secretary of State. 1908. Annual Report. https://archive.org/details/annualreport04indigoog."
+    },
+    "tydenbrooks": {
+      "text": "TydenBrooks. n.d. \"Our History.\" https://tydenbrooks.com/our-company/our-history/."
     }
   },
   "reference_notes": {

@@ -267,7 +267,7 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 |---|---|---|---|---|
 | Clear Lake | March 1836 | 1836 | Not found. First part of Brockville Township | 818 and 912 |
 | Fremont | June 23, 1834 | August 1835 | Probably June 26, 1837, as Brockville | 2,851 and 1,211 |
-| Jackson | September 17, 1831 | May 1831 | By 1832, in LaGrange County then | 1,633 and 887 |
+| Jackson | September 17, 1832 | May 1831 | By 1832, in LaGrange County then | 1,633 and 887 |
 | Jamestown | May 10, 1835 | 1835 | June 26, 1837 | 3,269 and 2,724 |
 | Millgrove | November 28, 1832 | 1834 | Not found | 1,619 and 960 |
 | Otsego | January 28, 1835 | March 1835 | June 26, 1837 | 2,466 and 1,780 |
@@ -299,7 +299,7 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 
 ## 6. St1 to St7
 
-- **St1, property before towns. Holds, and more strongly.** Eight early towns were sold as lots and never lasted. First entry 1831 or 1832, heavy buying in 1835 and 1836, towns platted 1835 to 1838. A store at Fremont, opened by a man from Fort Wayne in 1836 or 1837, sold mainly to Native customers, but that is after the survey. One thing pushes back. The plats show trails already in use, and Angola's square stands almost on one. The survey set the lots, but older paths helped choose the places.
+- **St1, property before towns. Holds, and more strongly.** Eight early towns were sold as lots and never lasted. First entry September 1832, more than a year after the first settlers came in 1831 and nine months after the survey plats were certified, heavy buying in 1835 and 1836, towns platted 1835 to 1838. A store at Fremont, opened by a man from Fort Wayne in 1836 or 1837, sold mainly to Native customers, but that is after the survey. One thing pushes back. The plats show trails already in use, and Angola's square stands almost on one. The survey set the lots, but older paths helped choose the places.
 - **St2, rail chose the towns. Partly.** The first sorting came before any railroad. The courthouse, water power, and the settlers at Orland decided which towns of the 1830s lived. Sims thought the college did more for Angola than the railroad did, and that the railroad boom was over by 1874. The unfinished line made and unmade towns. But Fremont had the railroad and grew only from 632 to 729 between 1880 and 1920, while Angola had the railroad, the courthouse, and the college and doubled.
 - **St3, people left before farms merged. Holds, with one correction.** It was not only the countryside. Ashley and Hudson, both new railroad towns, lost people too after 1900. Angola grew by taking in farm families while its own graduates left.
 - **St4, lakes drew city money. Not at first, near Angola.** Sims says Angola people owned 76 percent of the cottage property on the nearby lakes in about 1910. So this one has to be split by lake and by date, as the author suggests. At Clear Lake, Fort Wayne men laid out the lots about 1890, and buyers came from Fort Wayne, Toledo, and Dayton. A Fort Wayne company owned Hamilton Lake by 1889 and lost it after 1900. New York merchants bought the town that became Hamilton, Fort Wayne buyers were at Crooked Lake by 1885, and Fox Lake's company was from Fort Wayne, Marion, and Kokomo. But county people gave the land for Pokagon. By 1953 lake lots were 20.2 percent of the county's real estate tax. In 1966 a printed directory of Lake James gives more than four in ten home addresses in Fort Wayne and about one in four in Angola. So the city money is plain there by then. Clear Lake about 1890, Angola's lakes about 1910, and Lake James in 1966 give three different answers, and owner records would show when it turned. The 2025 assessment file now covers every lake. Fifty-three percent of the homes on the shore have a mailing address outside the county, from 69 percent at Lake Gage and 68 at Clear Lake and Big Turkey Lake to 32 at Long Lake near Pleasant Lake. Away from the shore it is 13 percent.
@@ -313,15 +313,15 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 |---|---|---|
 | Year of the removal | 1840 in the 1880 atlas, the 1885 history, and the Nottawaseppi Huron Band. 1838 and 1839 elsewhere in the 1885 history | 1840 |
 | Fremont renamed | 1851 in both old books, 1845 in the postmaster list, 1848 on Wikipedia and in a second postal list. A Fremont postmaster was named in January 1850, so 1851 is too late | About 1848 |
-| First land entry | September 17, 1831 (1880 and 1885 books), September 17, 1832 (1876 atlas) | 1831. The federal land records would settle it |
+| First land entry | Settled. September 17, 1832, in the state's land office index, the 1876 atlas, and one chapter of the 1955 history. The 1880 and 1885 books print 1831 | 1832 |
 | York and Richland schools join at Metz | 1919 (Metz file), 1915 (1955 history) | Both shown, and Metz is not touched |
 | Angola platted | April 5, 1838 (1880 atlas), June 28, 1838 (1920 and 1955 histories) | Both shown |
 | Steubenville, the second, platted | March 10 (1880 atlas), April 5, 1873 (1920 history) | Both shown |
 | Ray platted | May 26 (1880 atlas), November 19, 1873 (1920 history) | Both shown |
 | First lake plat | Lakewood 1891 (1955 history), Pleasant Hill 1888 (1920 history) | Pleasant Hill |
 | Hudson first platted | 1867 (1885 history), August 1869 (atlas) | Post office 1868 |
-| John Stayner's 1831 tract | Southeast or southwest quarter. Both books contradict themselves | Section only |
-| Land sale year | Atlas says 1832, after the first entry it dates to 1831 | Both shown |
+| John Stayner's 1832 tract | Southeast or southwest quarter. Both books contradict themselves | Section only |
+| Land sale year | Settled. The atlas says 1832, and the first entry is now dated to September 1832 too | 1832 |
 | First mill at Flint | Edward Griswold or Gillette | Neither named |
 | Hamilton incorporated | Settled. November 1914 (1920 history, Wikipedia). The year 1844 is when the name was recorded | 1914 |
 | York post office opens | Settled. Two offices. York from 1839 with breaks, York Centre from 1855 | Both |

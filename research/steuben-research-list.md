@@ -1,6 +1,6 @@
 # Steuben County: research list
 
-Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your newest notes are in `steuben-findings-courthouse-list.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, two more sets are in `steuben-findings-weakest-eras.md` and `steuben-findings-gaps-by-community.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
+Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your newest notes are in `steuben-findings-online-questions.md` and `steuben-findings-courthouse-list.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, two more sets are in `steuben-findings-weakest-eras.md` and `steuben-findings-gaps-by-community.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
@@ -60,17 +60,14 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 
 | Look for | Where | It would settle |
 |---|---|---|
-| Simon Pokagon's address at Angola, August 16, 1894 | *Steuben Republican*, through INSPIRE and Newspapers.com | The speech as first printed. We have a reprint of 1994 |
+| Simon Pokagon's address at Angola, August 16, 1894 | *Steuben Republican*, August 16 to 31, 1894, through INSPIRE and Newspapers.com | The speech as first printed. We have a reprint of 1994 |
 | Fremont's hospital, 1921 to 1923 | Same paper | When it closed |
-| The refrigerator company's name, 1907 to 1909 | Same paper, or the Angola fire insurance maps | The factory that never ran |
+| The refrigerator company's name, 1907 to 1909 | *Steuben Republican*, "refrigerator" with "Commercial Club" or "Booster Banquet" | The factory that never ran. The Fort Wayne paper, the state's lists, and the 1912 atlas are ruled out |
 | The Paltytown sale, 1922 | Same paper | Who bought it |
-| When Angola won the Weatherhead plant, 1940 to 1946 | *Angola Herald* and *Steuben Republican* | It was open by June 1946. The older date of 1942 belongs to the building |
-| Whether the Weatherhead plant closed in 1991 or 1993 | *Herald Republican*, 1991 to 1993 | Two accounts disagree |
+| The Weatherhead plant's opening day, 1945 to 1947 | *Angola Herald*, "Weatherhead" with "Gates" | It was open by June 1946, and the governor came for the dedication |
 | Menards, December 2004, and January 2005 | *Herald Republican* | The opening day. We have December 21, 2004, from a store list |
-| When Holly's Follies became Fun Spot, 1967 to 1984 | *Angola Herald* | The one missing date for the park |
-| Page post office, 1903 | *Postal Bulletin* | When it closed, and whether a mail route closed it |
-| What became of EMF, Brammall, Cequent, Trans-Guard, and Air-Way | *Herald Republican*, 2005 to 2010 | Whether each plant closed. We have only the trade certificates |
-| The first land entries, September 17, 1831, and November 28, 1832 | Fort Wayne land office entries, Indiana Digital Archives | The first is the county's and the second Millgrove Township's, by the local histories. The index would prove both |
+| When Holly's Follies became Fun Spot, 1974 to 1986 | *South Bend Tribune*, June 2, 1974, the for-sale ad | The name the park had that year |
+| What became of Cequent, late 2008 to 2009 | *Herald Republican* | The last of the five plants with a trade certificate and no outcome |
 
 **A larger copy of the 1923 [Crooked Lake survey](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271).** Yours is on file, but the cottage squares are too small to count. If the page offers a larger download size, that one would do it.
 
@@ -158,7 +155,10 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - **Seasonal homes:** 1950, 1960, and 1980 to today
 - **Fox Lake:** from the land company in 1924 to the last lot in 1982
 - **Fun Spot:** opened 1967 as Holly's Follies, not 1956, and closed after 2008
-- **The brass plant:** open by June 1946, and closed by Dana in 1991 or 1993
+- **The brass plant:** open by June 1946, with a brass mill added in 1965, and closed by Dana in 1993
+- **First land entries:** September 17, 1832, and November 28, 1832, from the state's index
+- **Trade certificates:** Trans-Guard shut in 2011, and three of the other four still had plants here
+- **Page post office:** closed in the second half of 1903
 - **The survey of 1831:** all twelve plats, with the lakes, the trails, two Native villages, a field, and a wigwam
 - **Roads in 1841:** from a state map of that year
 - **Plat books:** fourteen, from 1972 to 2004

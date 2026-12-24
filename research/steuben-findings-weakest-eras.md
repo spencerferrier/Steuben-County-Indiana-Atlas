@@ -14,7 +14,7 @@ December 24, 2026. Answers the list in "the weakest eras." Labels match the case
 | 1841 to 1869 | Mills and what was shipped | County totals for 1849, trades for 1858, and 16 mills with dates |
 | 1841 to 1869 | When townships formed | Clear Lake 1849 to 1852. Pleasant by 1838. Millgrove and Steuben by 1840 |
 | 1821 to 1840 | A Potawatomi account | **Found:** Simon Pokagon's address at Angola, August 16, 1894 |
-| 1821 to 1840 | First land entry, 1831 or 1832 | 1831 for the county. 1832 is Millgrove Township's first |
+| 1821 to 1840 | First land entry, 1831 or 1832 | **Corrected: 1832.** September 17, 1832, for the county and November 28, 1832, for Millgrove Township |
 | 1821 to 1840 | Marshes | Can be drawn from the 1933 muck soils |
 | 1970 to 1999 | Plants | Amcast wheel plant, Fremont, 1984. Owens Corning about 1984 supported |
 | 1970 to 1999 | Other lakes | Hamilton Lake had 371 shoreline dwellings about 1974. The rest not found |
@@ -183,7 +183,7 @@ The refusal may be the strongest thing on the page for this era. It answers the 
 
 ### First land entry
 
-Settled as far as local histories can settle it. The county's first was September 17, 1831, on Jackson Prairie. The 1832 date is the first entry in Millgrove Township, November 28, 1832. Reported. The land office index would make it documented.
+Corrected December 24, 2026, from the state's Fort Wayne land office index. Gideon Langdon's purchase on Jackson Prairie is dated September 17, 1832. The county histories print 1831, a year early. Millgrove Township's first entry, November 28, 1832, is confirmed. Documented, from the index. Details are in the online questions findings.
 
 ### Marshes
 
