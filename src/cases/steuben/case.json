@@ -7573,10 +7573,6 @@
           "schools consolidated"
         ],
         [
-          1943,
-          "post office closed, by the Metz file"
-        ],
-        [
           1948,
           "a postmaster is named, 16 January"
         ],
@@ -7590,7 +7586,7 @@
         ],
         [
           1959,
-          "rural post office station closed, by one list"
+          "post office closed"
         ]
       ],
       "refs": [
@@ -7610,7 +7606,7 @@
       ],
       "gnis": 439053,
       "township": "York",
-      "note": "The 1955 history dates the joined school to 1915, not 1919. Post office closing: 1943 in the Metz file. The 1955 history names postmasters on 3 February 1944 and 16 January 1948, and a postal list has a rural station from 1957 to 1959."
+      "note": "The 1955 history dates the joined school to 1915, not 1919. The post office ran from 1849 to 1959. Spencer confirmed the closing on 24 December 2026 from Jim Forte's postal history list, which gives it in three parts: 1849 to 1934, 1943 to 1944, and a rural station from 1957 to 1959. The 1955 history names postmasters in 1920, 1944 and 1948, so it was open for at least some of the years between those parts. The Metz Interactive still says 1943."
     },
     {
       "id": "clear_lake",

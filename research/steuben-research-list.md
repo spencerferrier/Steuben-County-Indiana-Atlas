@@ -14,7 +14,6 @@ You answered nearly all of it on December 24. These are the ends still loose, an
 | The last year of Ashley Elementary, after 1989 | DeKalb Central office, Waterloo |
 | Whether Clear Lake's post office closed in 1903 or 1906 | *Postal Bulletin* for November 1903, or the postmaster records on Ancestry |
 | Whether Steubenville's post office closed in 1932 | Same records |
-| **When the Metz post office closed.** Your Metz file says 1943, but the 1955 history names new postmasters in February 1944 and January 1948 | Same records, or your source for 1943 |
 | A timetable for the Wabash trains, to back up 1933 and 1960 | A Wabash timetable, or the Public Service Commission |
 | The *Republican* for July 1943, to confirm that Angola and Pleasant Lake lost their trains with Fremont | Newspapers.com |
 | The Lakeside Park plat | Steuben County Recorder first, then LaGrange. The federal point is just inside LaGrange County, but the 1955 history counts the land in Steuben |
@@ -117,6 +116,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - **Railways:** the Valley Line's path, and the end of the Lake James cars
 - **Water:** the Pigeon Creek dredging, and the Fort Wayne plan for Hamilton Lake
 - **Lakes:** the first plat on Crooked, Clear, Hamilton, Gage and George, and dates for Cold Springs, Penn Park, Island Park, Panama, Fountain Park and Circle Park
+- **Metz post office:** 1849 to 1959
 - **Post offices:** opening and closing dates for most of them, from the 1955 history's own list, and the first rural mail routes
 - **Schools:** the high schools, when most townships joined their schools, and Helmer's school, built in 1906 and closed in 1934
 - **School towns:** Hudson and Ashley, from the first building to the last high school class

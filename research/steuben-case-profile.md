@@ -218,7 +218,7 @@ A listing shows that a school had joined the state athletic association. It does
 | Fremont | 1835 | Surveyed 8 Jan 1837 as Brockville. Incorporated 1867. Railroad 1870. Last passenger train 17 Jul 1943 | Year renamed |
 | Hamilton | 1836 as Enterprise | Post office 1839, renamed 1849. Failed railroad 1873. Wabash 1892 | Year incorporated |
 | Pleasant Lake | 1835 as Steubenville, close by | Post office renamed 1851. Laid out on the railroad 1870. Resort by 1880. High school closed 1958 | |
-| Metz | 1854, surveyed 22 Aug | Post office 1849 to 1943 | Own interactive |
+| Metz | 1854, surveyed 22 Aug | Post office 1849 to 1959 | Own interactive |
 | Clear Lake | 1836 | Two hotels by 1880. Oakwood lots 9 Sep 1890, Lakewood 1891, Oak Park 1897. Incorporated 1932 | 1932 or 1933 |
 | Hudson | 1868 as North Benton | Enlarged 1873. Post office Hudson 1875. Wabash and incorporated 1892. High school to about 1922, grade school closed by 1969 | First plat 1867 or 1869 |
 | Ashley | 1892, 18 Jul | Platted and incorporated as the Wabash came. School 1892, sold to a DeKalb County township 1929. High school ended about 1967 | Last year of the elementary school |
@@ -309,7 +309,7 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Hamilton incorporated | 1914 or 1844 | Left open |
 | York post office opens | Settled. Two offices. York from 1839 with breaks, York Centre from 1855 | Both |
 | Clear Lake incorporated | 1 February 1932 (*The Clear Lake Story*), 1933 (Wikipedia) | 1932 |
-| Metz post office closes | 1943 (Metz file). The 1955 history names postmasters in February 1944 and January 1948. A postal list has it closed in 1934, open again 1943 to 1944, then a rural station 1957 to 1959 | All shown, with the row pale from 1948 to 1959. Metz itself is not touched |
+| Metz post office closes | Settled. 1959, confirmed by Spencer from the postal list. The list shows gaps between 1934 and 1957, but the 1955 history names postmasters in 1944 and 1948. The Metz Interactive says 1943 | 1849 to 1959. Metz itself is not touched |
 | Clear Lake post office closes | 1903 (postal list), 31 October 1906 (1955 history, perhaps a misprint) | 1903 |
 | Turkey Creek post office closes | Settled. 31 May 1900 in the postmaster list. A township chapter of the same book says it moved in 1893 | 1900 |
 | Hudson high school ends | About 1920 (1955 history), about 1922 (family memoir and the athletic list) | 1922 |
