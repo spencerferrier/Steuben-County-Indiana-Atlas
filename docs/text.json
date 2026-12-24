@@ -1,0 +1,392 @@
+{
+ "county": "Steuben County, Indiana",
+ "credit": "Created by Spencer Ferrier",
+ "play": "Play",
+ "pause": "Pause",
+ "prev": "Earlier",
+ "next": "Later",
+ "speeds": [
+  "Slow",
+  "Normal",
+  "Fast"
+ ],
+ "gone": "What's gone",
+ "about": "How to read",
+ "close": "Close",
+ "sources": "Where this comes from",
+ "on": "On the map in",
+ "how": [
+  "Drag to turn the map. Pinch or scroll to move in. Slide through the years, or step from moment to moment.",
+  "Hills are raised eight times. They are measured from today's ground, so highway cuts show in every year.",
+  "Houses and roads were read from the old maps by computer and checked by eye in samples. Some are missing, and a few are mistakes.",
+  "County, Region, and State and lakes show the same year at three scales. The small map in the corner shows the next scale up, with the line that mattered most to the county that year. Which line that was is a reading.",
+  "Lines glow red for ten years after they are built.",
+  "Solid lines come from records, maps, and counts made at the time. Fainter lines come from later accounts, or are worked out from other evidence."
+ ],
+ "people": "people",
+ "farms": "farms",
+ "counted": "counted in",
+ "views": {
+  "county": "Whole county",
+  "lakes": "Lake James",
+  "angola": "Angola",
+  "south": "The south"
+ },
+ "bands": [
+  {
+   "from": 1821,
+   "ground": "1831",
+   "key": "The lakes, trails, Jackson Prairie, and Native places are drawn as the federal surveyors marked them in 1831. The surveyors gave the villages no names. No houses are drawn, because no map from these years shows them."
+  },
+  {
+   "from": 1841,
+   "ground": "1831",
+   "key": "The lakes and the prairie are from the survey of 1831. The pale roads join towns that a map of 1841 connects. No houses are drawn, because no map from these years shows them."
+  },
+  {
+   "from": 1870,
+   "ground": "1883",
+   "key": "The 1880 atlas marks about 2,500 houses outside the towns. They stay pale until the year they were mapped. Seven lakes keep their 1880 shape. The others, Loon and Silver among them, follow today's shore."
+  },
+  {
+   "from": 1880,
+   "ground": "1883",
+   "key": "About 2,500 houses outside the towns, and the roads, as the 1880 atlas marks them. Seven lakes keep their 1880 shape. The others, Loon and Silver among them, follow today's shore."
+  },
+  {
+   "from": 1900,
+   "ground": "1910",
+   "key": "The pale houses and roads are from 1880. The railways and the red schoolhouses, which show from 1905, are from the county atlas of 1912. The lakes follow today's shore."
+  },
+  {
+   "from": 1912,
+   "ground": "1910",
+   "key": "The pale houses and roads are from 1880. The railways and red schoolhouses are from the county atlas of 1912. The green roofs are lake buildings from state surveys of 1923, on three lakes only. The lakes follow today's shore."
+  },
+  {
+   "from": 1925,
+   "ground": "1933",
+   "key": "The pale buildings, roads, and red schoolhouses are from the soil survey map of 1933, which misses some schools. Green roofs are from lake surveys of 1923. The gold ground is muck and peat, from old marshes and shallow lakes."
+  },
+  {
+   "from": 1930,
+   "ground": "1933",
+   "key": "About 2,250 buildings, the roads, and 13 red schoolhouses, from the soil survey map of 1933. It misses some schools and most business blocks. Green roofs are from lake surveys of 1923. Gold is muck and peat, from old marshes."
+  },
+  {
+   "from": 1936,
+   "ground": "1940",
+   "key": "About 6,200 buildings, as a government survey of 1939 to 1942 marks them. The survey left out the hatched strip. The lakes follow today's shore."
+  },
+  {
+   "from": 1945,
+   "ground": "1940",
+   "key": "The pale buildings, roads, woods, and marsh are from about 1940. The next county map is from about 1960."
+  },
+  {
+   "from": 1955,
+   "ground": "1960",
+   "key": "About 8,100 houses and other buildings, as government maps of 1959 to 1961 mark them, with the roads and woods. Barns are left out. They are pale before and after the years of the maps. The hatched ground is not on these maps."
+  },
+  {
+   "from": 1966,
+   "ground": "1960",
+   "key": "Pale buildings are from about 1960. Red roofs are about 2,000 more, added by about 1981. Only three maps show them, for the middle of the county, so the edges look emptier than they were."
+  },
+  {
+   "from": 2000,
+   "ground": "2026",
+   "key": "About 26,000 buildings traced from air photographs, most from October 2019. Orange marks the largest. Barns and sheds are counted, so the number cannot be set beside the older maps. Roads are from 2024, and woods and lakes are today's."
+  }
+ ],
+ "renamed": {
+  "Fremont": [
+   "Brockville",
+   1848
+  ],
+  "Hamilton": [
+   "Enterprise",
+   1849
+  ],
+  "Hudson": [
+   "North Benton",
+   1875
+  ]
+ },
+ "major": [
+  "Angola",
+  "Fremont",
+  "Orland",
+  "Hamilton",
+  "Pleasant Lake",
+  "Metz",
+  "Hudson",
+  "Ashley"
+ ],
+ "labels": [
+  {
+   "text": "Lake James",
+   "at": [
+    -3529,
+    -7549
+   ],
+   "cls": "water"
+  },
+  {
+   "text": "Clear Lake",
+   "at": [
+    12915,
+    -10924
+   ],
+   "cls": "water"
+  },
+  {
+   "text": "Crooked Lake",
+   "at": [
+    -6053,
+    -4040
+   ],
+   "cls": "water"
+  },
+  {
+   "text": "Fish Lake",
+   "at": [
+    7025,
+    10379
+   ],
+   "cls": "water",
+   "years": [
+    1821,
+    1899
+   ]
+  },
+  {
+   "text": "Hamilton Lake",
+   "at": [
+    7025,
+    10379
+   ],
+   "cls": "water",
+   "years": [
+    1900,
+    2026
+   ]
+  },
+  {
+   "text": "Lake George",
+   "at": [
+    -787,
+    -12304
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Lake Gage",
+   "at": [
+    -9670,
+    -6347
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Big Turkey Lake",
+   "at": [
+    -15538,
+    6794
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Golden Lake",
+   "at": [
+    -5262,
+    4625
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Silver Lake",
+   "at": [
+    -5505,
+    1643
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Hogback Lake",
+   "at": [
+    -7057,
+    2351
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Fox Lake",
+   "at": [
+    -2083,
+    1886
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Loon Lake",
+   "at": [
+    -4257,
+    -761
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Long Lake",
+   "at": [
+    -2223,
+    6955
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Lake Pleasant",
+   "at": [
+    -7347,
+    -12210
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Ball Lake",
+   "at": [
+    4777,
+    11606
+   ],
+   "cls": "water",
+   "near": 62
+  },
+  {
+   "text": "Center Lake",
+   "at": [
+    -970,
+    -523
+   ],
+   "cls": "water",
+   "near": 62,
+   "years": [
+    1821,
+    1888
+   ]
+  },
+  {
+   "text": "Cedar Lake",
+   "at": [
+    8470,
+    -11011
+   ],
+   "cls": "water",
+   "near": 62,
+   "years": [
+    1821,
+    1888
+   ]
+  }
+ ],
+ "data": "Older maps are the 1880 county atlas and the sheets of the US Geological Survey. Today's buildings are from Microsoft's US Building Footprints, under the Open Database License. Today's roads are from the US Census Bureau. The region and state maps use today's shores, state lines, and county lines. Relief is from public elevation tiles. Rail lines that are gone are joined from town to town, and only closings inside the county are dated.",
+ "compare": "Compare",
+ "kinds": {
+  "mail": "Post office",
+  "school": "School",
+  "rail": "Passenger trains",
+  "gov": "Town or county government",
+  "road": "Main highway"
+ },
+ "kindAt": {
+  "mail": [
+   "Post offices at {p}",
+   "Post offices at {p}"
+  ],
+  "school": [
+   "Schools on file at {p}",
+   "Schools on file at {p}"
+  ],
+  "rail": [
+   "Passenger trains at {p}",
+   "Passenger trains at {p}"
+  ],
+  "gov": [
+   "Town or county government at {p}",
+   "Town or county government at {p}"
+  ],
+  "road": [
+   "A main highway through {p}",
+   "A main highway through {p}"
+  ]
+ },
+ "cmp": {
+  "title": "What changed from {a} to {b}",
+  "added": "New",
+  "lost": "Gone",
+  "both": "Came and went",
+  "renamed": "Renamed",
+  "places": "Places first on record: {p}",
+  "became": "{a} became {b}",
+  "longer": "{n}, made longer",
+  "count": "{a} {w} in {ya} became {b} in {yb}.",
+  "one": "{b} {w} were counted in {yb}.",
+  "none": "Nothing on file changed between these years.",
+  "key": "Red is new, dashed is gone, and faint lines were there in both years. Houses are left out, because each old map draws them by its own rules. Only events with a year on file are counted. The trails and villages of 1831 are left out, because when each was first used, and when it was left, is not found."
+ },
+ "rows": {
+  "button": "Communities",
+  "title": "Communities through time",
+  "note": "A thicker bar means a place held more of these at once. Pale means the end or the start is uncertain, or not found. Tap a place for its story.",
+  "groups": [
+   "Towns, villages, and crossroads",
+   "Lake places",
+   "Townships"
+  ],
+  "nodate": "no date found",
+  "unknown": "start not found",
+  "to": "to",
+  "noend": "no end found",
+  "show": "Show {n} on the map",
+  "was": "Once called {n}.",
+  "twpNote": "Each shape shows the people counted since 1850, drawn to that township's own highest count. The outline on the map is today's boundary.",
+  "twp": "{p} people and {h} homes in {y}. Its highest count was {m} people, in {my}.",
+  "ppl": "{p} people in {y}",
+  "twpTop": "{p} people and {h} homes in {y}. That is its highest count of people.",
+  "now": "today"
+ },
+ "about_title": "How to read this map",
+ "levels": {
+  "county": "County",
+  "region": "Region",
+  "state": "State and lakes"
+ },
+ "home": "Steuben County",
+ "beyond": "beyond this map",
+ "openLevel": {
+  "region": "Open the map of the region",
+  "state": "Open the map of the state and the Great Lakes"
+ },
+ "pull": "What tied the county to other places",
+ "pullState": "Ties, and what the state decided",
+ "acts": "What the State of Indiana did",
+ "tie": {
+  "goods": "Goods",
+  "money": "Owners and money",
+  "people": "People",
+  "rule": "Law and government"
+ },
+ "plateKey": {
+  "region": "Arcs join the county to places it traded with, worked for, or drew people from. Circles grow with each city's last census. Pale lines are joined from town to town, or are worked out from other evidence.",
+  "state": "The county is the small red outline. Arcs show who bought, owned, settled, or decided things here. Circles grow with each city's last census. Pale lines are joined from town to town."
+ }
+}

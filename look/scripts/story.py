@@ -30,7 +30,7 @@ for m in case['moments']:
     src=[short(r) for r in rs if r not in NOTES]
     assert src,m['title']
     M.append(dict(id=s,y=m['year'],when=m.get('when'),era=m['chapter'],place=m['place'],scale=m['scale'],title=m['title'],text=m['text'],st=m['status'],at=cam(m['place']),src=sorted(src[:6],key=lambda q:re.sub(r'^\W*(The )?','',q).lower())))
-held=[e['key'] for e in case['eras'] if e['key']=='A']   # waits for the Potawatomi bands. The public build leaves it out
+held=[e['key'] for e in case['eras'] if e['key']=='A']   # left out only by PUBLIC=1. The live page includes it
 L=[]
 def once(lines,d=45):                                   # one road, one line, though the source repeats it under each of its names
     out=[]; cover=None

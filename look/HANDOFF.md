@@ -6,7 +6,9 @@ The author approved this look on December 23, 2026, and asked for the county map
 
 `cd look && npm install && npm run build`, then serve `look/dist`. `?m=opening-day-at-fox-lake` opens one moment, `?y=1960` a year, `?level=region&y=1860` a wider map (`region` or `state`), `&v=lakes` a view (`county`, `lakes`, `angola`, `south`), `&gone` the lines that are gone. The page uses its own small renderer (`look/look.js`), not the Metz engine, and the Metz repository was not touched.
 
-`PUBLIC=1 sh build.sh` leaves out the first chapter, on Potawatomi country, with its trails and Native places, and the region and state ties that end by 1841. It waits for talks with the bands. The 1894 speech of Simon Pokagon stays in, since he gave it in public and it is quoted from print. Raise it in those talks all the same. The plain build is the working version.
+`sh publish.sh` puts the page in `docs/`, which GitHub Pages serves. Run it before each push that should change the live page.
+
+On December 24, 2026, the author chose to publish the first chapter, on Potawatomi country, with its trails and Native places, to remind residents of the past. The talks with the bands are still ahead, and what they say may change it. Burial places, mounds, and cemeteries stay off the page and out of the code. `PUBLIC=1 sh build.sh` still builds a page without the chapter, if it is ever needed.
 
 ## Change the story without touching code
 

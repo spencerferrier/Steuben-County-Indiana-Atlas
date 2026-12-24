@@ -1,7 +1,10 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Steuben County</title><link rel="stylesheet" href="./look.css"></head><body>
+<title>Steuben County, Indiana</title>
+<meta name="description" content="An interactive map of Steuben County, Indiana. Move through the years and watch its towns, railways, lakes, farms, and highways change.">
+<meta property="og:title" content="Steuben County, Indiana"><meta property="og:type" content="website"><meta property="og:description" content="An interactive map of a county in the northeast corner of Indiana, and how it changed.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23A23B2A'/%3E%3Cpath d='M0 11 16 5' stroke='%23E9E2D0' stroke-width='2'/%3E%3C/svg%3E"><link rel="stylesheet" href="./look.css"></head><body>
 <canvas id="c" aria-label="Map of Steuben County in relief"></canvas><div id="labels" aria-hidden="true"></div>
-<header><p id="eyebrow"></p><h1 id="title"></h1><p id="deck"></p><div id="diff"></div><details id="pull" hidden><summary></summary><ul></ul></details><details id="src"><summary></summary><ul></ul></details></header>
+<header><p id="eyebrow"></p><h1 id="title">Steuben County</h1><p id="deck">The map is loading. It can take a little while the first time.</p><div id="diff"></div><details id="pull" hidden><summary></summary><ul></ul></details><details id="src"><summary></summary><ul></ul></details></header>
 <nav id="views" aria-label="Places"></nav>
 <section id="rows" hidden aria-labelledby="rowtitle"><div id="rowhead"><h2 id="rowtitle"></h2><button id="rowclose"></button><p id="rownote"></p><ul id="rowkey"></ul></div><div id="rowlist"></div></section>
 <footer>
@@ -14,4 +17,8 @@
  </div>
 </footer>
 <dialog id="panel"><h2></h2><div id="how"></div><h3></h3><ul id="list"></ul><p id="data"></p><p id="credit"></p><form method="dialog"><button id="close"></button></form></dialog>
+<script>
+(function () { function say() { if (!window.__ready) document.getElementById('deck').textContent = 'The map could not open. It needs a recent browser with 3D graphics turned on. Try loading the page again, or use another browser.'; }
+addEventListener('error', say, true); addEventListener('unhandledrejection', say); })();
+</script>
 <script type="module" src="./look.js"></script></body></html>
