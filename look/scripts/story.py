@@ -29,6 +29,7 @@ for m in case['moments']:
     if m['title']=='A brass plant comes to Angola' or not rs: rs=m.get('refs',[])   # the fact covers the plant's whole life; this story needs its own list
     src=[short(r) for r in rs if r not in NOTES]
     assert src,m['title']
+    if m['title'] in V.get('no_source_line',[]): src=[]  # the case file keeps the source
     M.append(dict(id=s,y=m['year'],when=m.get('when'),era=m['chapter'],place=m['place'],scale=m['scale'],title=m['title'],text=m['text'],st=m['status'],at=cam(m['place']),src=sorted(src[:6],key=lambda q:re.sub(r'^\W*(The )?','',q).lower())))
 held=[e['key'] for e in case['eras'] if e['key']=='A']   # left out only by PUBLIC=1. The live page includes it
 L=[]

@@ -1,4 +1,7 @@
 {
+ "no_source_line": [
+  "A hotel and restaurant for the railroad"
+ ],
  "_note": "Where the map goes for each moment. Keyed by the moment's place in case.json. A string borrows a community's own point. An array is [longitude, latitude, width of view in km]. county means the whole map.",
  "county": "county",
  "county north": [

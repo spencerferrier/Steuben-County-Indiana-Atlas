@@ -17,6 +17,8 @@ On December 24, 2026, the author chose to publish the first chapter, on Potawato
 - `community-functions.json` says when each place held a post office, school, railroad, or government, taken from its events in the case file. `story.py` stops if a year there has no event behind it. Main highways are added from the map.
 - `text.json` holds every other word on the page, and the note under the slider for each run of years.
 
+To take "Where this comes from" off one card, add its title to `no_source_line` in `story-views.json`. The source stays in the case file.
+
 ## Compare and Communities
 
 - **Compare** takes two years (`?from=1880&y=1920`) and lists what was added, lost, renamed, or came and went. It leaves houses out, because each old map draws them by its own rules.
