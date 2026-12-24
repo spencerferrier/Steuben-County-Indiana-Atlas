@@ -18,7 +18,7 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 ## Compare and Communities
 
 - **Compare** takes two years (`?from=1880&y=1920`) and lists what was added, lost, renamed, or came and went. It leaves houses out, because each old map draws them by its own rules.
-- **Communities** (`&places`) gives each place a row on the slider's time scale. A thicker bar means more functions at once. Pale means no end date, or no start date, has been found. Tapping a town on the map opens its row.
+- **Communities** (`&places`) gives each place a row on the slider's time scale. A thicker bar means more functions at once. Pale means no end date, or no start date, has been found. In `community-functions.json` a 1 in fourth place means a source shows it is still there today, so the bar stays solid. Tapping a town on the map opens its row.
 - **Townships** close the same list. Each shape is the people of every census since 1850, drawn to that township's own highest count. "Show on the map" outlines today's boundary until the map moves on. Dates come from `townships` in the case file, and counts from `township_population` and `township_homes`.
 - People and farms sit on separate strips above the slider, because they are different scales.
 

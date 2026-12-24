@@ -4021,6 +4021,43 @@
       ],
       "note": "Metz is listed in the postal guides of July 1939 and July 1953, and postmasters were named in 1944 and 1948, so the office was open through the years the postal history list leaves blank.",
       "source": "Forte, Jim; US Post Office Department; US Post Office Department; Morley, Harvey W., ed; Ferrier, Spencer"
+    },
+    "state_roads": {
+      "label": "State roads after the first highways",
+      "value": "827 in 1934; 327 in 1935; 4 about 1950; 727 at Pokagon about 1968",
+      "status": "reported",
+      "date": "1934 to 1968",
+      "refs": [
+        "wiki-state-roads",
+        "morley1955"
+      ],
+      "note": "Road 827 joined Angola and Fremont and was planned as part of a Tri-State Scenic Highway from Toledo, to take traffic off US 20. The county bought most of the land for it by the middle of 1935, and all of it was paved by 1962. Road 727 first ran from Ashley to Pleasant Lake, from 1934. It got its present place, from Road 127 to Pokagon State Park, about 1968. Road 4 reached from Ashley to US 27 in 1949 or 1950 and was cut back to I-69 in 1970 or 1971. Road 327 was authorized in 1934. Road 127 began in 1931 at Pokagon and took over the old US 27 about 1968.",
+      "source": "Wikipedia; Morley, Harvey W., ed"
+    },
+    "grade_schools_1955": {
+      "label": "Schools open in the county, 1955-56",
+      "value": "Fremont, Flint, Orland, Hamilton, Salem Center, Hudson, Scott Center, Pleasant Lake, Metz and Angola",
+      "status": "documented",
+      "date": "1955-56",
+      "refs": [
+        "schooldir1955",
+        "nces-ccd"
+      ],
+      "note": "From the state school directory. Every other school-house had closed. Clear Lake and Jamestown Townships sent all their pupils elsewhere. By 1986 the federal list has Angola, Pleasant Lake, Fremont and Hamilton, and Prairie Heights over the line in LaGrange County.",
+      "source": "Indiana Department of Public Instruction"
+    },
+    "pleasant_lake_montessori": {
+      "label": "Pleasant Lake keeps its school",
+      "value": "a public Montessori school since August 2024, with 99 pupils in 2024-25",
+      "status": "documented",
+      "date": "2024",
+      "refs": [
+        "nces-ccd",
+        "montessoripublic2024",
+        "spencer-1224"
+      ],
+      "note": "Spencer pointed this out. The federal list has Pleasant Lake Elementary with 104 pupils in 2023-24 and Pleasant Lake Montessori School, the same school, with 99 in 2024-25. The change was the school board's decision, and a district notice, read in a search excerpt, describes it as a decision not to close the school.",
+      "source": "National Center for Education Statistics; MontessoriPublic; Spencer Ferrier"
     }
   },
   "series": {
@@ -7364,6 +7401,15 @@
     },
     "landorder2025": {
       "text": "Steuben County, Indiana. 2025. Land Order. https://www.in.gov/dlgf/files/2026-reports/Steuben-County-2025-Land-Order.pdf"
+    },
+    "wiki-state-roads": {
+      "text": "Wikipedia. Indiana State Road 4, 127, 327, 727 and 827. Read 24 December 2026. https://en.wikipedia.org/wiki/Indiana_State_Road_827"
+    },
+    "montessoripublic2024": {
+      "text": "MontessoriPublic. 2024. Newly converted public Montessori school in IN attracts interest. 10 October. Read in a search excerpt. https://www.montessoripublic.org/2024/10/10-11-24-newly-converted-public-montessori-school-in-in-attracts-interest/"
+    },
+    "spencer-1224": {
+      "text": "Spencer Ferrier. Local knowledge, given 24 December 2026."
     }
   },
   "communities": [
@@ -7546,12 +7592,20 @@
           "railway stops"
         ],
         [
+          1955,
+          "grades 1 to 12 in one school"
+        ],
+        [
           1959,
           "takes in Flint High School"
         ],
         [
           1964,
           "high school joins Prairie Heights"
+        ],
+        [
+          1986,
+          "grade school gone, by this year"
         ]
       ],
       "refs": [
@@ -7562,7 +7616,9 @@
         "ferrier-hs",
         "sims1912",
         "atlas1876",
-        "morley1955"
+        "morley1955",
+        "nces-ccd",
+        "schooldir1955"
       ],
       "kind": "town",
       "group": "Towns",
@@ -7638,6 +7694,10 @@
           "high school on the athletic list, by this year"
         ],
         [
+          1934,
+          "state road to Angola, part of a scenic highway to Toledo"
+        ],
+        [
           1943,
           "last passenger train, 17 July"
         ],
@@ -7655,7 +7715,8 @@
         "atlas1876",
         "morley1955",
         "ferrier-news10",
-        "nei1920"
+        "nei1920",
+        "wiki-state-roads"
       ],
       "note": "When Brockville became Fremont is dated three ways: a first Fremont postmaster on 11 November 1845 (1955 history), 1848 (postal list and Wikipedia), and 1851 (both old books). A second Fremont postmaster was named on 7 January 1850, so 1851 is too late. Wikipedia has settlers in 1834. Both county histories have the first of them in August 1835, a year after the first land was bought.",
       "kind": "town",
@@ -7695,6 +7756,10 @@
           "post office"
         ],
         [
+          1844,
+          "recorded as the Town of Hamilton"
+        ],
+        [
           1849,
           "post office renamed Hamilton"
         ],
@@ -7703,8 +7768,12 @@
           "railroad graded, then dropped"
         ],
         [
+          1878,
+          "two-story brick school"
+        ],
+        [
           1880,
-          "graded school, by this year"
+          "graded school on the atlas"
         ],
         [
           1889,
@@ -7719,8 +7788,16 @@
           "the Fort Wayne company fails"
         ],
         [
+          1902,
+          "school enlarged"
+        ],
+        [
           1909,
           "high school on the athletic list, by this year"
+        ],
+        [
+          1914,
+          "incorporated, in November"
         ],
         [
           1916,
@@ -7756,9 +7833,10 @@
         "sentinel1900",
         "ferrier-news10",
         "wiki-hamilton",
-        "orguide1951"
+        "orguide1951",
+        "nei1920"
       ],
-      "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled. One post office list has Enterprise from 1837 and Hamilton from 1844.",
+      "note": "The town was incorporated in November 1914, by the 1920 history and Wikipedia. The year 1844 is when the name Hamilton was recorded. One post office list has Enterprise from 1837 and Hamilton from 1844.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -7819,6 +7897,18 @@
         [
           1958,
           "high school joins Angola"
+        ],
+        [
+          1986,
+          "elementary school, 216 pupils"
+        ],
+        [
+          2022,
+          "elementary school still open, with 127 pupils"
+        ],
+        [
+          2024,
+          "elementary school becomes a public Montessori school"
         ]
       ],
       "refs": [
@@ -7829,7 +7919,10 @@
         "forte",
         "atlas1876",
         "morley1955",
-        "ferrier-news10"
+        "ferrier-news10",
+        "nces-ccd",
+        "montessoripublic2024",
+        "spencer-1224"
       ],
       "earlier_names": [
         "Steubenville"
@@ -8137,6 +8230,14 @@
           "regular passenger trains end"
         ],
         [
+          1934,
+          "state road to Pleasant Lake"
+        ],
+        [
+          1950,
+          "State Road 4, about this year"
+        ],
+        [
           1951,
           "a mixed train still takes passengers, three days a week"
         ],
@@ -8174,7 +8275,8 @@
         "dekalb1987",
         "orguide1951",
         "nces-ccd",
-        "dekalbhs1967"
+        "dekalbhs1967",
+        "wiki-state-roads"
       ],
       "kind": "town",
       "group": "Towns",
@@ -8344,7 +8446,10 @@
         "forte",
         "atlas1876",
         "morley1955",
-        "ferrier-news10"
+        "ferrier-news10",
+        "nces-ccd",
+        "montessoripublic2024",
+        "spencer-1224"
       ],
       "note": "The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
       "kind": "unincorporated",
@@ -8396,8 +8501,16 @@
           "high school on the athletic list, by this year"
         ],
         [
+          1955,
+          "grades 1 to 12 in one school"
+        ],
+        [
           1959,
           "high school joins Orland"
+        ],
+        [
+          1986,
+          "grade school gone, by this year"
         ]
       ],
       "refs": [
@@ -8407,7 +8520,9 @@
         "gnis",
         "ferrier-hs",
         "nei1920",
-        "morley1955"
+        "morley1955",
+        "nces-ccd",
+        "schooldir1955"
       ],
       "note": "Not platted when the 1880 atlas was made. The 1920 history gives 5 December 1887. First mill owner is given as Griswold and as Gillette.",
       "kind": "unincorporated",
@@ -8443,8 +8558,16 @@
           "post office again, 15 May"
         ],
         [
+          1879,
+          "brick school"
+        ],
+        [
           1905,
           "post office closed"
+        ],
+        [
+          1955,
+          "no school left in the township, by this year"
         ]
       ],
       "refs": [
@@ -8453,7 +8576,8 @@
         "wiki-nevada",
         "gnis",
         "morley1955",
-        "ferrier-news10"
+        "ferrier-news10",
+        "schooldir1955"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -8572,6 +8696,10 @@
           "Methodist church built"
         ],
         [
+          1850,
+          "log school, about this year"
+        ],
+        [
           1855,
           "post office"
         ],
@@ -8586,6 +8714,14 @@
         [
           1904,
           "post office closed"
+        ],
+        [
+          1915,
+          "the townships vote to join their schools at Metz"
+        ],
+        [
+          1919,
+          "the joined school at Metz is open, by this year"
         ]
       ],
       "refs": [
@@ -8594,7 +8730,9 @@
         "wiki-alvarado",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "wiki-townships",
+        "morley1955"
       ],
       "note": "The 1885 history prints the post office year as 1885, which must be a misprint because the atlas already shows it in 1880. Wikipedia gives about 300 people in 1890, 321 in 1900, 30 in 1920 and 5 in 1930, from old atlases and directories. The Census counted 687 in all of Richland Township in 1900, so 321 is hard to believe for the village and is not used.",
       "kind": "unincorporated",
@@ -8643,8 +8781,16 @@
           "stores and homes at the crossroads, about this year"
         ],
         [
+          1955,
+          "grades 1 to 12 in one school"
+        ],
+        [
           1964,
           "high school joins Prairie Heights"
+        ],
+        [
+          1986,
+          "grade school gone, by this year"
         ]
       ],
       "refs": [
@@ -8655,7 +8801,9 @@
         "usgs1960",
         "gnis",
         "ferrier-hs",
-        "cult1936"
+        "cult1936",
+        "nces-ccd",
+        "schooldir1955"
       ],
       "note": "The 1885 history has a post office here on the 1849 mail route. The postmaster list says 1852.",
       "kind": "unincorporated",
@@ -8779,6 +8927,10 @@
           "school and church on the atlas"
         ],
         [
+          1955,
+          "the only school left in the township is at Hamilton, by this year"
+        ],
+        [
           1959,
           "named on the map, a crossroads"
         ]
@@ -8788,7 +8940,8 @@
         "interstate1885",
         "usgs1940",
         "usgs1960",
-        "gnis"
+        "gnis",
+        "schooldir1955"
       ],
       "note": "The 1939 map does not name it. The first houses here are not dated.",
       "kind": "unincorporated",
@@ -9002,6 +9155,10 @@
           "school closed"
         ],
         [
+          1935,
+          "state takes over the road to Orland, now State Road 327"
+        ],
+        [
           1942,
           "street grid and spur to Stroh on the map"
         ],
@@ -9029,7 +9186,8 @@
         "morley1955",
         "ferrier-news10",
         "orguide1945",
-        "orguide1951"
+        "orguide1951",
+        "wiki-state-roads"
       ],
       "note": "The 1892 post office comes from a gazetteer read only through a search summary. Closing year not found. The 1955 history ends its passenger service about 1928, but the railway guides of 1944 and 1951 still show a train stopping here.",
       "kind": "unincorporated",
@@ -10283,6 +10441,17 @@
       "text": "Company 556 of the Civilian Conservation Corps moves into Pokagon and builds for eight years."
     },
     {
+      "year": 1934,
+      "scale": "region",
+      "place": "Fremont",
+      "title": "A scenic road to Toledo",
+      "status": "reported",
+      "fact": "state_roads",
+      "lead": false,
+      "chapter": "D",
+      "text": "The state takes on a road from Angola to Fremont. It is part of a planned Tri-State Scenic Highway to Toledo, meant to draw traffic off US 20. Today it is State Road 827."
+    },
+    {
       "year": 1936,
       "scale": "county",
       "place": "Angola",
@@ -10660,6 +10829,17 @@
       "lead": false,
       "chapter": "G",
       "text": "There were 1,956 in 1900. Seventeen of today's farms have 1,000 acres or more."
+    },
+    {
+      "year": 2024,
+      "scale": "community",
+      "place": "Pleasant Lake",
+      "title": "A village keeps its school",
+      "status": "documented",
+      "fact": "pleasant_lake_montessori",
+      "lead": false,
+      "chapter": "G",
+      "text": "Pleasant Lake Elementary is down to 104 pupils. It turns into a public Montessori school and stays open. Metz, Hudson, Orland and Ashley have all lost the schools they had in town."
     },
     {
       "year": 2026,
@@ -11298,12 +11478,14 @@
       ],
       "gnis": null,
       "township": "Scott",
-      "note": "High school from 1921 to 1955 on the state athletic list. The 1939 to 1942 and 1959 to 1961 maps both draw Scott Center School at a crossroads in the middle of the township. The point is read from the map. The federal names file does not list it.",
+      "note": "High school from 1921 to 1955 on the state athletic list. The 1939 to 1942 and 1959 to 1961 maps both draw Scott Center School at a crossroads in the middle of the township. The point is read from the map. The federal names file does not list it. In 1955-56 the building still held grades 1 to 8, with 148 pupils. It is not on the federal school list of 1986.",
       "refs": [
         "ferrier-hs",
         "ferrier-1223",
         "usgs1940",
-        "usgs1960"
+        "usgs1960",
+        "nces-ccd",
+        "schooldir1955"
       ]
     }
   ],
@@ -12093,7 +12275,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 89. No moment is marked as a lead.",
+    "Moments went from 19 to 91. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back.",
@@ -12105,7 +12287,8 @@
     "Added Spencer's updated findings, checked against the 1955 and 1920 histories and the Fort Wayne Sentinel: eight vanished towns, the first lake plats, 10,055 lake lots, the end of the Hamilton Lake plan and the Toll Road's route.",
     "Added Spencer's answers of 24 December 2026: schools at Hudson and Ashley, post offices at Clear Lake and the second Steubenville, the last passenger trains, and Lakeside Park. Added dated openings and closings for the county's post offices. Orland's incorporation is found, 1915. Fremont's new name moves from 1851 to about 1848.",
     "Read Wikipedia's pages on 22 towns and places and all 12 townships, sent by Spencer on 24 December 2026. Added first settlers and first land entries for every township from the 1885 and 1955 histories, homes by township from 1990 to 2020, Fremont's hospital and the 2020 town counts. Alvarado's population figures and the joined history of Steubenville were not used.",
-    "Added Spencer's fourth set of findings, received 24 December 2026. The last passenger train on the Jackson line is now documented in a newspaper of that week. Railway guides prove a mixed train on the Wabash in 1944 and 1951, Helmer included. Clear Lake's post office closed in 1903, not 1906. Ashley's last town school closed in 1997."
+    "Added Spencer's fourth set of findings, received 24 December 2026. The last passenger train on the Jackson line is now documented in a newspaper of that week. Railway guides prove a mixed train on the Wabash in 1944 and 1951, Helmer included. Clear Lake's post office closed in 1903, not 1906. Ashley's last town school closed in 1997.",
+    "Read the History sections on Wikipedia again against the open questions, at Spencer's prompt. Hamilton was incorporated in November 1914, and 1844 is when its name was recorded. Added the state roads, Alvarado's first school, and which grade schools were open in 1955-56, 1986 and 2022."
   ],
   "eras": [
     {

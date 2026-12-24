@@ -22,20 +22,16 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 
 | Place | Still missing |
 |---|---|
-| Hamilton | The year it was incorporated, 1844 or 1914. The year its first school opened |
-| Orland | The year its lower grades closed or moved, after the high school left in 1964 |
-| Pleasant Lake | What happened to the grade school after the high school closed in 1958 |
-| Flint | What happened to the grade school after 1959 |
-| Salem Center | What happened to the grade school after 1964 |
-| Scott Center | How long the lower grades stayed after 1955 |
-| Ashley | Whether its post office is still open. One list marks it closed and gives no year |
-| Fremont | When Brockville became Fremont, between 1845 and 1849. The map uses 1848 |
-| Alvarado and Otsego Center | When their schools opened and closed |
+| Hamilton | The year its first school opened. The brick one was built in 1878 |
+| Orland | The year its grade school closed. It was between 1964 and 1986 |
+| Flint | The year its grade school closed. It was between 1959 and 1986 |
+| Salem Center | The year its grade school closed. It was between 1964 and 1986 |
+| Scott Center | The year its grade school closed. It was between 1956 and 1986 |
+| Otsego Center | When its school opened and closed. It was gone by 1955 |
 | Courtney Corner | Where the name came from, and when. The first map to show it is from 1939 |
 | Lake parks | The first lots at Forest Park, Russels Point, Clarks Landing, Ravinia Oaks, Wildwood, Westview and Meadow Shores Park |
 | Townships | The year Clear Lake, Millgrove, Pleasant and Steuben were formed. Fremont was probably formed as Brockville on 26 June 1837. The first Commissioners' record book, 1837 to 1850, should settle all five |
 | Fremont's hospital | The year it closed. Dr. Wade opened it in 1914, and it was the only one in the county |
-| State roads | When the state took over Roads 4, 727 and 827. Road 327 is found, 8 July 1935 in Salem Township |
 
 ## The five that would help most after that
 
@@ -52,7 +48,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 1. When did Fremont's outlet mall open, and what was there before?
 2. Which factories opened or closed in your lifetime, and where?
 3. What happened to the shops on the Angola square after the big stores came? Was there a Kmart or another big store before Meijer?
-4. Which grade schools do you remember closing, and which buildings still stand? Hudson, Orland, Pleasant Lake, Flint, Salem Center and Scott Center are the ones with no exact closing year.
+4. Which grade schools do you remember closing, and which buildings still stand? Hudson, Orland, Flint, Salem Center and Scott Center are the ones with no exact closing year.
 5. When did the lakes get sewers, and did building change after that?
 6. Which lakes turned from cottages to year-round houses first?
 7. Do you remember any of these on US 20 or US 27: Wards Cut Rate, the Pines, Morgans, Fifth Wheel Sinclair, Arnolds Shell, or the two stations called Midway? Which side of Angola was each one on?
@@ -118,6 +114,10 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - **Metz post office:** 1849 to 1959
 - **Clear Lake post office:** closed 1903. The 1906 in the 1955 history is a mistake
 - **Ashley Elementary:** closed 1997
+- **Hamilton:** incorporated November 1914. The year 1844 is when its name was recorded
+- **Fremont's name:** 1848
+- **Pleasant Lake's school:** a public Montessori school since August 2024
+- **State roads:** 827 in 1934, 327 in 1935, 4 about 1950, 727 at Pokagon about 1968
 - **Townships:** first land entries, first settlers, and homes from 1990 to 2020
 - **Wikipedia:** the pages on 22 places and all 12 townships are read
 - **Post offices:** opening and closing dates for most of them, from the 1955 history's own list, and the first rural mail routes

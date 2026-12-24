@@ -216,8 +216,8 @@ A listing shows that a school had joined the state athletic association. It does
 | Angola | 1836 first house | Surveyed 5 Apr 1838. Courthouse 1841. Incorporated 1866. Railroad 1870. College 1884. City 1906. Took in three high schools 1955 to 1958 | |
 | Orland | 1834 | Post office 9 Mar 1837. Plat recorded 19 Mar 1838. Valley Line 1907. Incorporated 16 Apr 1915. High school closed 1964 | |
 | Fremont | 1835 | Surveyed 8 Jan 1837 as Brockville. Incorporated 1867. Railroad 1870. Last passenger train 17 Jul 1943 | Year renamed |
-| Hamilton | 1836 as Enterprise | Post office 1839, renamed 1849. Failed railroad 1873. Wabash 1892 | Year incorporated |
-| Pleasant Lake | 1835 as Steubenville, close by | Post office renamed 1851. Laid out on the railroad 1870. Resort by 1880. High school closed 1958 | |
+| Hamilton | 1836 as Enterprise | Post office 1839, renamed 1849. Failed railroad 1873. Brick school 1878. Wabash 1892. Incorporated November 1914 | First school |
+| Pleasant Lake | 1835 as Steubenville, close by | Post office renamed 1851. Laid out on the railroad 1870. Resort by 1880. High school closed 1958. Grade school became a public Montessori school in 2024 | |
 | Metz | 1854, surveyed 22 Aug | Post office 1849 to 1959 | Own interactive |
 | Clear Lake | 1836 | Two hotels by 1880. Oakwood lots 9 Sep 1890, Lakewood 1891, Oak Park 1897. Incorporated 1932 | 1932 or 1933 |
 | Hudson | 1868 as North Benton | Enlarged 1873. Post office Hudson 1875. Wabash and incorporated 1892. High school to about 1922, grade school closed between 1956 and 1969 | First plat 1867 or 1869 |
@@ -321,7 +321,7 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | John Stayner's 1831 tract | Southeast or southwest quarter. Both books contradict themselves | Section only |
 | Land sale year | Atlas says 1832, after the first entry it dates to 1831 | Both shown |
 | First mill at Flint | Edward Griswold or Gillette | Neither named |
-| Hamilton incorporated | 1914 or 1844 | Left open |
+| Hamilton incorporated | Settled. November 1914 (1920 history, Wikipedia). The year 1844 is when the name was recorded | 1914 |
 | York post office opens | Settled. Two offices. York from 1839 with breaks, York Centre from 1855 | Both |
 | Clear Lake incorporated | 1 February 1932 (*The Clear Lake Story*), 1933 (Wikipedia) | 1932 |
 | Metz post office closes | Settled. 1959, confirmed by Spencer from the postal list, the last two years as a rural station. The list shows gaps between 1934 and 1957, but the postal guides of 1939 and 1953 have Metz, and postmasters are named in 1944 and 1948. The Metz Interactive says 1943 | 1849 to 1959. Metz itself is not touched |

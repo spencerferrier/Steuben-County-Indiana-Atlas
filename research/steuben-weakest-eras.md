@@ -19,7 +19,7 @@ For Spencer. Updated December 24, 2026. Weakest first. Where to look for each it
 3. **Sewers.** When each lake was connected, and whether houses followed.
 4. **Lake lots and subdivisions.** A county plat book from any year between 1970 and 1996. The 1981 maps cover only the middle of the county, so Orland, Clear Lake, Hamilton and Metz matter most.
 5. **The Angola square.** Which shops left, and when.
-6. **Grade schools.** When they closed. Orland, Pleasant Lake, Flint, Salem Center and Scott Center have no year on file. Hudson's closed between 1956 and 1969.
+6. **Grade schools.** When they closed. Orland, Flint, Salem Center and Scott Center closed between about 1956 and 1986. Pleasant Lake's became a Montessori school in 2024. Hudson's closed between 1956 and 1969.
 
 ## 2. The years 1841 to 1869
 

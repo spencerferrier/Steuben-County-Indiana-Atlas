@@ -78,10 +78,12 @@ for st in ('documented','inferred'):
 for st in ('reported','inferred'): add('electric-'+st,'Electric cars to Lake James',[r['line'] for r in G['electric'] if r['st']==st],1904,1918,st,'light')
 import collections; hw=collections.defaultdict(list)
 for l in metz['lines']:
+    for k,y in(('827',1934),('327',1935),('State Rd 4',1950),('727',1968)):                              # state roads dated from Wikipedia and the 1955 history
+        if l['cls']=='state' and l['name'].endswith(k): hw[(y,'highway')].append(l['pts'])
     if l['cls'] in('us20','state') and l['spans'][0][0]<=1937: hw[(l['spans'][0][0],'highway')].append(l['pts'])
     if l['cls']=='toll': hw[(1956,'toll')].append(l['pts'])
     if l['cls']=='interstate': hw[(1967,'interstate')].append(l['pts'])
-nm={1917:'US 20 and the road west',1918:'US 27, now State Roads 127 and 427',1930:'State Road 1',1937:'State Road 120',1956:'Indiana Toll Road',1967:'Interstate 69'}
+nm={1934:'State Road 827',1935:'State Road 327',1950:'State Road 4',1968:'State Road 727',1917:'US 20 and the road west',1918:'US 27, now State Roads 127 and 427',1930:'State Road 1',1937:'State Road 120',1956:'Indiana Toll Road',1967:'Interstate 69'}
 for (y,k),ls in sorted(hw.items()): add(f'{k}-{y}',nm[y],once(ls),y,2027,'reported',k)
 tr=pyproj.Transformer.from_crs(4269,26916,always_xy=True).transform; rd=[]
 for s in shapefile.Reader(sys.argv[3]).iterShapeRecords():
@@ -96,10 +98,10 @@ for i,c in C.items():
 FN=json.load(open(HERE+'community-functions.json')); assert set(FN)<={t['id'] for t in TW}
 for t in TW:
     ys={e[0] for e in t['ev']}; t['fn']=FN.get(t['id'],[])
-    for k,p,q,*u in t['fn']: assert all(v is None or v in ys for v in (p,q,*u)),(t['id'],k,p,q,u)      # a year with no event behind it stops the build
+    for k,p,q,*u in t['fn']: assert all(v is None or v in ys for v in (p,q,*(x for x in u if x!=1))),(t['id'],k,p,q,u)      # a year with no event behind it stops the build; 1 in fourth place means still there today
     if t['group'] in('Towns','Villages and crossroads'):                                              # a state highway or US route through the place
         near=[l['y0'] for l in L if l['kind']=='highway' and min(LineString(q).distance(Point(t['at'])) for q in l['lines'])<450]
-        if near: t['fn']=t['fn']+[['road',max(min(near),t['y0'] or 0),None]]
+        if near: t['fn']=t['fn']+[['road',max(min(near),t['y0'] or 0),None,1]]
 VT=[dict(name=v['name'].split(',')[0]+(', the first' if v['name'].startswith('Steuben,') else ''),at=one(v['lonlat']),y0=v['platted']) for v in case['vanished_towns']['rows']]
 S=case['series']; by=lambda k:{r['place']:[[y,v] for y,v in zip(S[k]['years'],r['values']) if v is not None] for r in S[k]['rows']}; PP,HH=by('township_population'),by('township_homes'); TS=[]
 edge={l['name']:l['pts'] for l in metz['lines'] if l['cls']=='township'}
