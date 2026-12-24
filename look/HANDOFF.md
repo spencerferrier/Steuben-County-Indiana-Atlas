@@ -78,6 +78,7 @@ The author approved this look on December 23, 2026, and asked for the county map
 - The street tracks in Angola start in 1912 because that is the map's date. They do not glow, because they may be older.
 - The 1933 marks miss buildings that touch lettering, lines, or dark colors, and nearly all of the business blocks. Of the marks kept, 85 percent stand within 60 m of a 1940 building. Never print the 2,250 as a count of houses.
 - The 1933 muck reads as 18,098 acres, against 19,776 in the survey's own table. Print the survey's figure.
+- The red schoolhouses are read by eye: 78 outside the towns from the 1912 atlas, shown 1905 to 1924, and 13 school signs from the 1933 soil map, shown 1925 to 1935. They are in `evidence/schools-1912-1933.json`, and the scripts are in `scripts/readers/schools`. Five of the 1933 signs touch other marks and are less certain. The atlas draws schoolhouses that had already closed, and the soil map leaves out schools that were open. So never read a missing mark as a closing. The closing count, about 60 of 78 by fall 1934, comes from the state directories.
 - The 1933 roads are the 1940 roads that the soil map also draws, about 77 percent by length. A gap may be a road the reader missed.
 - The strip along Michigan is blank on the 1940 sheets.
 - On the 1940 sheets, dashes within 16 m of a township line and isolated groups of heavy lettering were removed by rule (151 and 215 marks). A few real buildings may have gone with them.
@@ -92,6 +93,5 @@ The author approved this look on December 23, 2026, and asked for the county map
 
 ## Suggested next steps
 
-1. Compare the schools on the 1912 atlas and the 1933 soil map, to see which closed between them.
-2. The ledger and its charts.
-3. Print pictures and a recorded time lapse.
+1. The ledger and its charts.
+2. Print pictures and a recorded time lapse.

@@ -86,7 +86,7 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 
 ## 3. Libraries and your own boxes
 
-- **Angola library:** the phone books, Wilma Harmon's 1976 school history for closings before 1934, and Craig Berndt's book on the Lake James railway for its stops.
+- **Angola library:** the phone books, Wilma Harmon's 1976 school history for the year each country school closed between 1909 and 1934, starting with Salem, Steuben, Otsego, and Scott Townships, and Craig Berndt's book on the Lake James railway for its stops.
 - **Harris Indiana Industrial Directory,** 1960s to 1990s, at a larger library: plant names, products, and sizes by year. This is still the best source for the factories.
 - **Lake James directories, 1998 and 2001:** on the Internet Archive. I can count where the owners lived, as I did for 1966.
 - **Your Valley Line map:** the title page of the book it came from, so we can cite it.
@@ -167,11 +167,11 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - **Pokagon's address at Angola,** August 16, 1894
 - **Fremont's wheel plant:** Amcast, 1984 to 2006
 - **The last small schools:** closed about 1935 and between 1940 and 1946
+- **Country schoolhouses:** 78 on the 1912 atlas, about 60 of them closed by fall 1934
 - **The first hospitals:** Angola's, 1900 and 1910. Fremont's came in 1914 and was not the only one
 
 ## 6. My jobs, not yours
 
-- Comparing the schools on those two maps, to see which closed between them
 - Counting the 1966 Lake James directory by hand from the page images
 - Checking the early factory counts, 1947 to 1977, against the page images
 - Checking the 1979 lake study's tables against the page images

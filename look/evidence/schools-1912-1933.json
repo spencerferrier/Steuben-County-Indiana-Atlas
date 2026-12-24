@@ -1,0 +1,848 @@
+{
+ "note": "1912: schoolhouses drawn outside the towns on the 12 township plates of the county atlas, read by eye; one mark in Otsego section 23 is doubtful and not counted. 1933: school signs on the soil map, read by eye; clear is false where the sign touches a line, a letter, or other buildings. A school missing from a map is a lead, not proof it had closed.",
+ "schools_1912": [
+  {
+   "township": "millgrove",
+   "section": 21,
+   "at": [
+    -12161,
+    -10826
+   ],
+   "sure": true
+  },
+  {
+   "township": "millgrove",
+   "section": 23,
+   "at": [
+    -9560,
+    -10860
+   ],
+   "sure": true
+  },
+  {
+   "township": "millgrove",
+   "section": 26,
+   "at": [
+    -9505,
+    -8905
+   ],
+   "sure": true
+  },
+  {
+   "township": "millgrove",
+   "section": 33,
+   "at": [
+    -12316,
+    -7434
+   ],
+   "sure": true
+  },
+  {
+   "township": "jamestown",
+   "section": 20,
+   "at": [
+    -5468,
+    -10968
+   ],
+   "sure": true
+  },
+  {
+   "township": "jamestown",
+   "section": 15,
+   "at": [
+    -1803,
+    -11451
+   ],
+   "sure": true
+  },
+  {
+   "township": "jamestown",
+   "section": 24,
+   "at": [
+    1266,
+    -10632
+   ],
+   "sure": true
+  },
+  {
+   "township": "jamestown",
+   "section": 30,
+   "at": [
+    -7100,
+    -8654
+   ],
+   "sure": true
+  },
+  {
+   "township": "jamestown",
+   "section": 26,
+   "at": [
+    -458,
+    -8037
+   ],
+   "sure": true
+  },
+  {
+   "township": "fremont",
+   "section": 13,
+   "at": [
+    9756,
+    -12462
+   ],
+   "sure": true
+  },
+  {
+   "township": "fremont",
+   "section": 21,
+   "at": [
+    5068,
+    -11337
+   ],
+   "sure": true
+  },
+  {
+   "township": "fremont",
+   "section": 25,
+   "at": [
+    9983,
+    -8844
+   ],
+   "sure": true
+  },
+  {
+   "township": "fremont",
+   "section": 32,
+   "at": [
+    4229,
+    -6880
+   ],
+   "sure": true
+  },
+  {
+   "township": "clearlake",
+   "section": 17,
+   "at": [
+    14278,
+    -11996
+   ],
+   "sure": true
+  },
+  {
+   "township": "clearlake",
+   "section": 33,
+   "at": [
+    15243,
+    -8322
+   ],
+   "sure": true
+  },
+  {
+   "township": "clearlake",
+   "section": 31,
+   "at": [
+    12872,
+    -6926
+   ],
+   "sure": true
+  },
+  {
+   "township": "jackson",
+   "section": 1,
+   "at": [
+    -7900,
+    -5841
+   ],
+   "sure": true
+  },
+  {
+   "township": "jackson",
+   "section": 3,
+   "at": [
+    -10350,
+    -5301
+   ],
+   "sure": true
+  },
+  {
+   "township": "jackson",
+   "section": 3,
+   "at": [
+    -11772,
+    -4479
+   ],
+   "sure": true
+  },
+  {
+   "township": "jackson",
+   "section": 13,
+   "at": [
+    -8450,
+    -2816
+   ],
+   "sure": true
+  },
+  {
+   "township": "jackson",
+   "section": 16,
+   "at": [
+    -13212,
+    -1535
+   ],
+   "sure": true
+  },
+  {
+   "township": "jackson",
+   "section": 29,
+   "at": [
+    -14653,
+    1851
+   ],
+   "sure": true
+  },
+  {
+   "township": "jackson",
+   "section": 34,
+   "at": [
+    -11603,
+    2101
+   ],
+   "sure": true
+  },
+  {
+   "township": "jackson",
+   "section": 25,
+   "at": [
+    -8336,
+    1597
+   ],
+   "sure": true
+  },
+  {
+   "township": "pleasant",
+   "section": 1,
+   "at": [
+    682,
+    -6378
+   ],
+   "sure": true
+  },
+  {
+   "township": "pleasant",
+   "section": 9,
+   "at": [
+    -4013,
+    -4566
+   ],
+   "sure": true
+  },
+  {
+   "township": "pleasant",
+   "section": 10,
+   "at": [
+    -403,
+    -3239
+   ],
+   "sure": true
+  },
+  {
+   "township": "pleasant",
+   "section": 12,
+   "at": [
+    1915,
+    -3326
+   ],
+   "sure": true
+  },
+  {
+   "township": "pleasant",
+   "section": 21,
+   "at": [
+    -3092,
+    -1367
+   ],
+   "sure": true
+  },
+  {
+   "township": "pleasant",
+   "section": 19,
+   "at": [
+    -6367,
+    -575
+   ],
+   "sure": true
+  },
+  {
+   "township": "pleasant",
+   "section": 29,
+   "at": [
+    -4303,
+    1113
+   ],
+   "sure": true
+  },
+  {
+   "township": "pleasant",
+   "section": 33,
+   "at": [
+    -3176,
+    2798
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 8,
+   "at": [
+    5178,
+    -4792
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 18,
+   "at": [
+    3621,
+    -3235
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 11,
+   "at": [
+    8602,
+    -3536
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 16,
+   "at": [
+    6252,
+    -1816
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 19,
+   "at": [
+    3723,
+    -82
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 27,
+   "at": [
+    7110,
+    -82
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 27,
+   "at": [
+    8301,
+    1210
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 32,
+   "at": [
+    4625,
+    1881
+   ],
+   "sure": true
+  },
+  {
+   "township": "scott",
+   "section": 31,
+   "at": [
+    2714,
+    3144
+   ],
+   "sure": true
+  },
+  {
+   "township": "york",
+   "section": 6,
+   "at": [
+    11694,
+    -5283
+   ],
+   "sure": true
+  },
+  {
+   "township": "york",
+   "section": 8,
+   "at": [
+    14613,
+    -4991
+   ],
+   "sure": true
+  },
+  {
+   "township": "york",
+   "section": 19,
+   "at": [
+    11853,
+    -1921
+   ],
+   "sure": true
+  },
+  {
+   "township": "york",
+   "section": 20,
+   "at": [
+    14972,
+    -1335
+   ],
+   "sure": true
+  },
+  {
+   "township": "york",
+   "section": 25,
+   "at": [
+    10469,
+    -221
+   ],
+   "sure": true
+  },
+  {
+   "township": "york",
+   "section": 29,
+   "at": [
+    13602,
+    1076
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 5,
+   "at": [
+    -14691,
+    4504
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 3,
+   "at": [
+    -11215,
+    4268
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 11,
+   "at": [
+    -8385,
+    5404
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 10,
+   "at": [
+    -11151,
+    6671
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 17,
+   "at": [
+    -13820,
+    6884
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 13,
+   "at": [
+    -8125,
+    8210
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 22,
+   "at": [
+    -11338,
+    8468
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 27,
+   "at": [
+    -11221,
+    11515
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 29,
+   "at": [
+    -13959,
+    10109
+   ],
+   "sure": true
+  },
+  {
+   "township": "salem",
+   "section": 32,
+   "at": [
+    -13878,
+    12411
+   ],
+   "sure": true
+  },
+  {
+   "township": "steuben",
+   "section": 4,
+   "at": [
+    -3822,
+    4090
+   ],
+   "sure": true
+  },
+  {
+   "township": "steuben",
+   "section": 10,
+   "at": [
+    -1753,
+    4916
+   ],
+   "sure": true
+  },
+  {
+   "township": "steuben",
+   "section": 12,
+   "at": [
+    1105,
+    4832
+   ],
+   "sure": true
+  },
+  {
+   "township": "steuben",
+   "section": 8,
+   "at": [
+    -5272,
+    5846
+   ],
+   "sure": true
+  },
+  {
+   "township": "steuben",
+   "section": 20,
+   "at": [
+    -4117,
+    8260
+   ],
+   "sure": true
+  },
+  {
+   "township": "steuben",
+   "section": 20,
+   "at": [
+    -5111,
+    9094
+   ],
+   "sure": true
+  },
+  {
+   "township": "steuben",
+   "section": 25,
+   "at": [
+    1367,
+    11116
+   ],
+   "sure": true
+  },
+  {
+   "township": "steuben",
+   "section": 33,
+   "at": [
+    -2465,
+    11389
+   ],
+   "sure": true
+  },
+  {
+   "township": "otsego",
+   "section": 2,
+   "at": [
+    9147,
+    3036
+   ],
+   "sure": true
+  },
+  {
+   "township": "otsego",
+   "section": 4,
+   "at": [
+    5286,
+    4479
+   ],
+   "sure": true
+  },
+  {
+   "township": "otsego",
+   "section": 9,
+   "at": [
+    7236,
+    6079
+   ],
+   "sure": true
+  },
+  {
+   "township": "otsego",
+   "section": 18,
+   "at": [
+    4019,
+    6593
+   ],
+   "sure": true
+  },
+  {
+   "township": "otsego",
+   "section": 15,
+   "at": [
+    7768,
+    7662
+   ],
+   "sure": true
+  },
+  {
+   "township": "otsego",
+   "section": 30,
+   "at": [
+    4150,
+    9492
+   ],
+   "sure": true
+  },
+  {
+   "township": "otsego",
+   "section": 36,
+   "at": [
+    10742,
+    10876
+   ],
+   "sure": true
+  },
+  {
+   "township": "otsego",
+   "section": 23,
+   "at": [
+    10525,
+    7668
+   ],
+   "sure": false
+  },
+  {
+   "township": "richland",
+   "section": 5,
+   "at": [
+    14328,
+    2797
+   ],
+   "sure": true
+  },
+  {
+   "township": "richland",
+   "section": 17,
+   "at": [
+    14646,
+    5841
+   ],
+   "sure": true
+  },
+  {
+   "township": "richland",
+   "section": 19,
+   "at": [
+    13754,
+    7507
+   ],
+   "sure": true
+  },
+  {
+   "township": "richland",
+   "section": 20,
+   "at": [
+    14094,
+    7482
+   ],
+   "sure": true
+  },
+  {
+   "township": "richland",
+   "section": 28,
+   "at": [
+    15636,
+    9840
+   ],
+   "sure": true
+  },
+  {
+   "township": "richland",
+   "section": 31,
+   "at": [
+    12594,
+    11028
+   ],
+   "sure": true
+  }
+ ],
+ "schools_1933": [
+  {
+   "name": "Orland",
+   "at": [
+    -14502,
+    -9527
+   ],
+   "clear": true,
+   "site1912": null,
+   "metres_apart": null
+  },
+  {
+   "name": "Flint",
+   "at": [
+    -10594,
+    -340
+   ],
+   "clear": false,
+   "site1912": null,
+   "metres_apart": null
+  },
+  {
+   "name": "Pleasant Lake",
+   "at": [
+    -844,
+    7687
+   ],
+   "clear": false,
+   "site1912": null,
+   "metres_apart": null
+  },
+  {
+   "name": "Metz",
+   "at": [
+    13729,
+    2653
+   ],
+   "clear": true,
+   "site1912": null,
+   "metres_apart": null
+  },
+  {
+   "name": "Scott Center",
+   "at": [
+    6187,
+    -1857
+   ],
+   "clear": false,
+   "site1912": 35,
+   "metres_apart": 76
+  },
+  {
+   "name": "Clear Lake Township, section 17",
+   "at": [
+    14288,
+    -11929
+   ],
+   "clear": true,
+   "site1912": 13,
+   "metres_apart": 67
+  },
+  {
+   "name": "Jackson Prairie, section 3",
+   "at": [
+    -11817,
+    -4419
+   ],
+   "clear": true,
+   "site1912": 18,
+   "metres_apart": 75
+  },
+  {
+   "name": "Pleasant Township, section 10",
+   "at": [
+    -309,
+    -3164
+   ],
+   "clear": true,
+   "site1912": 26,
+   "metres_apart": 120
+  },
+  {
+   "name": "Pleasant Township, section 12",
+   "at": [
+    1789,
+    -3225
+   ],
+   "clear": false,
+   "site1912": 27,
+   "metres_apart": 162
+  },
+  {
+   "name": "Pleasant Township, section 21",
+   "at": [
+    -3140,
+    -1379
+   ],
+   "clear": true,
+   "site1912": 28,
+   "metres_apart": 50
+  },
+  {
+   "name": "Helmer",
+   "at": [
+    -13883,
+    12401
+   ],
+   "clear": true,
+   "site1912": 56,
+   "metres_apart": 11
+  },
+  {
+   "name": "Jamestown Township, section 26",
+   "at": [
+    -506,
+    -8001
+   ],
+   "clear": true,
+   "site1912": 8,
+   "metres_apart": 60
+  },
+  {
+   "name": "Fremont Township, section 32",
+   "at": [
+    4268,
+    -6885
+   ],
+   "clear": false,
+   "site1912": 12,
+   "metres_apart": 39
+  }
+ ]
+}

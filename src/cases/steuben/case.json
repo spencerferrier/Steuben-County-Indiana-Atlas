@@ -2981,7 +2981,7 @@
         "schooldir1935",
         "notes-comm"
       ],
-      "note": "Known so far: Jamestown Township Nos. 1, 3, and 4, in 1940, 1943, and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found. The state calls Collins, closed 1943, among the last rural schools open in the county. A local writer says the townships around Orland gave theirs up by the end of the 1930s. So the closings ran from about 1919 to 1946, township by township. The townships joined their schools between 1909 and 1926. See township_consolidation."
+      "note": "Known so far: Jamestown Township Nos. 1, 3, and 4, in 1940, 1943, and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found. The state calls Collins, closed 1943, among the last rural schools open in the county. A local writer says the townships around Orland gave theirs up by the end of the 1930s. So the closings ran from about 1919 to 1946, township by township. The townships joined their schools between 1909 and 1926. See township_consolidation. About 60 of the 78 country schoolhouses on the 1912 atlas had closed by fall 1934. See schools_1912_1933."
     },
     "scott_center_school": {
       "label": "Scott Center School",
@@ -4838,6 +4838,73 @@
       "note": "Plots in the farm classes, by deeded acreage. Half of the outside acreage goes to other parts of Indiana beyond Allen County, some of it surely next door.",
       "unit": "percent",
       "source": "Indiana Department of Local Government Finance"
+    },
+    "schoolhouses_1912": {
+      "label": "Country schoolhouses on the 1912 atlas",
+      "value": "78 outside the towns: Salem 10; Scott 9; Jackson, Pleasant, and Steuben 8 each; Otsego 7; Richland and York 6 each; Jamestown 5; Fremont and Millgrove 4 each; Clear Lake 3",
+      "status": "documented",
+      "date": "1912",
+      "refs": [
+        "atlas1912"
+      ],
+      "note": "Read by eye from the twelve township plates. One more mark, in Otsego section 23, is smudged and not counted. The atlas shows buildings, not whether a school was open. It draws all eight of Jackson's country schoolhouses, though the township joined its schools at Flint in 1909.",
+      "unit": "schoolhouses",
+      "source": "Morley, H",
+      "by_township": {
+        "millgrove": 4,
+        "jamestown": 5,
+        "fremont": 4,
+        "clearlake": 3,
+        "jackson": 8,
+        "pleasant": 8,
+        "scott": 9,
+        "york": 6,
+        "salem": 10,
+        "steuben": 8,
+        "otsego": 7,
+        "richland": 6
+      },
+      "related": [
+        "township_consolidation",
+        "last_small_schools",
+        "schoolhouses_1894"
+      ]
+    },
+    "school_signs_1933": {
+      "label": "School signs on the 1933 soil map",
+      "value": "13: Orland, Flint, Pleasant Lake, Metz, Scott Center, and Helmer, and seven in the country",
+      "status": "documented",
+      "date": "1933",
+      "refs": [
+        "soil1940"
+      ],
+      "note": "Read by eye. The seven are in Clear Lake Township section 17, Fremont section 32, Jackson section 3, Jamestown section 26, and Pleasant sections 10, 12, and 21. Eight signs are clear. Five, at Flint, Pleasant Lake, Scott Center, Fremont section 32, and Pleasant section 12, touch other marks, and are less certain. The map misses schools: it shows no sign at Collins, open to 1943, at Salem Center, at Alvarado, or in Angola.",
+      "unit": "signs",
+      "source": "US Department of Agriculture, Bureau of Plant Industry",
+      "related": [
+        "township_consolidation",
+        "last_small_schools",
+        "schoolhouses_1894"
+      ]
+    },
+    "schools_1912_1933": {
+      "label": "Country schools between the two maps",
+      "value": "about 60 of the 78 schoolhouses drawn in 1912 were no longer schools by fall 1934",
+      "status": "inferred",
+      "date": "1912 to 1934",
+      "refs": [
+        "atlas1912",
+        "soil1940",
+        "schooldir1935",
+        "morley1955"
+      ],
+      "note": "The two maps cannot settle it alone. Nine of the 78 places still have a school sign in 1933, but the map leaves some open schools out. The state directories for 1934 and after list 13 small schools: five in Jamestown, four in Pleasant, two in Richland, one in Clear Lake, and Helmer. Scott Center and Salem Center kept township schools at the same crossroads, which makes 15. Two more places have a sign in 1933 but no school in the directory pages read, in Fremont section 32, and Jackson section 3. That leaves 61 to 63 closed. Which year each one closed is not found.",
+      "source": "Morley, H; US Department of Agriculture, Bureau of Plant Industry; Indiana Department of Public Instruction; Morley, Harvey W., ed",
+      "related": [
+        "township_consolidation",
+        "last_small_schools",
+        "schoolhouses_1894"
+      ]
     }
   },
   "series": {
@@ -11150,6 +11217,21 @@
       "when": "1912"
     },
     {
+      "year": 1912,
+      "scale": "county",
+      "place": "county",
+      "title": "Seventy-eight country schoolhouses",
+      "status": "documented",
+      "fact": "schoolhouses_1912",
+      "lead": false,
+      "chapter": "D",
+      "text": "A new county atlas draws a schoolhouse every two miles or so, 78 of them outside the towns. Not all of them are still schools. Jackson Township joined its nine schools into one at Flint in 1909, and the eight old schoolhouses are still on the page.",
+      "refs": [
+        "atlas1912",
+        "morley1955"
+      ]
+    },
+    {
       "year": 1915,
       "scale": "region",
       "place": "Columbia, Ohio",
@@ -11279,6 +11361,22 @@
       "text": "Soil surveyors map the county field by field. One acre in ten is muck or peat, the black bed of an old marsh or shallow lake. Where the ditches have dried it, farmers grow onions for distant markets.",
       "refs": [
         "soil1940"
+      ]
+    },
+    {
+      "year": 1933,
+      "scale": "county",
+      "place": "county",
+      "title": "The country schools thin out",
+      "status": "inferred",
+      "fact": "schools_1912_1933",
+      "lead": false,
+      "chapter": "D",
+      "text": "Only 13 school signs are on the new soil map, and five of them mark the larger schools that townships built to replace the small ones. The map misses a few that are still open. State school lists from 1934 fill the gap: about 60 of the 78 country schoolhouses of 1912 have closed.",
+      "refs": [
+        "soil1940",
+        "schooldir1935",
+        "morley1955"
       ]
     },
     {
@@ -14664,7 +14762,7 @@
     "Every place on the county list the author sent on December 22, 2026, is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 120. No moment is marked as a lead.",
+    "Moments went from 19 to 122. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 schoolhouses in 1894, fifteen high school rows from the high school data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake, and Hudson, which a script error had dropped, are back.",
@@ -14691,7 +14789,8 @@
     "Traced the 1933 soil map: about 2,250 building marks, the roads, and 18,098 acres of muck and peat. The years 1925 to 1935 now have their own map.",
     "Added crops, apple trees, onions, and tenancy from the soil survey.",
     "The page no longer prints the words documented or reported. The case file keeps them.",
-    "Counted where the tax bills for lakeshore homes go, lake by lake, from the 2025 assessment file. Totals only, with no names or addresses."
+    "Counted where the tax bills for lakeshore homes go, lake by lake, from the 2025 assessment file. Totals only, with no names or addresses.",
+    "Compared the schools on the 1912 atlas and the 1933 soil map: 78 country schoolhouses, then 13 school signs. Both are drawn on the county map."
   ],
   "eras": [
     {

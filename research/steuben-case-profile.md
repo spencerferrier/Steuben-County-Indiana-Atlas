@@ -183,7 +183,7 @@ School numbers were read at reduced size. Count them again when tracing.
 
 ## 4a. Schools and the college
 
-**One-room schools.** The first ones were taught at Steubenville in 1836, Orland and Salem in 1837, York and Angola in 1838, Jamestown in 1839, Clear Lake in 1843, and Scott in 1844. A tax after 1852 paid for schoolhouses in every township. The highest school numbers on the twelve 1880 sheets add up to 94, and a later count for 1894 gives the same number, 72 of brick, and 22 of wood. When they closed is known for only a few: Jamestown Nos. 1, 3, and 4 in 1940, 1943, and 1946, and the York and Richland schools joined at Metz in 1919.
+**One-room schools.** The first ones were taught at Steubenville in 1836, Orland and Salem in 1837, York and Angola in 1838, Jamestown in 1839, Clear Lake in 1843, and Scott in 1844. A tax after 1852 paid for schoolhouses in every township. The highest school numbers on the twelve 1880 sheets add up to 94, and a later count for 1894 gives the same number, 72 of brick, and 22 of wood. The 1912 county atlas still draws 78 schoolhouses outside the towns, though Jackson's eight had already joined at Flint in 1909. By fall 1934 about 60 of the 78 had closed. The 1933 soil map marks only 13 schools, five of them the larger township schools at Orland, Flint, Pleasant Lake, Metz, and Scott Center. That map misses schools that were open, so the count rests on the state directories. The last small ones closed between 1935 and 1946, with Jamestown Nos. 1, 3, and 4 in 1940, 1943, and 1946. The York and Richland schools joined at Metz in 1915 or 1919.
 
 **Town schools.** Orland's academy ran from 1850 to 1878, then joined the common schools. Fremont built in 1845, 1856, and 1877, the last after a fire. Pleasant Lake, Hamilton, and Alvarado had graded schools by 1885, and Angola had a high school.
 
@@ -367,9 +367,9 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 1. **What the bands know of this county.** Simon Pokagon's address at Angola in 1894 is now in the file. He spoke for the Pokagon band and declined to describe the removal. The surveyors' written notes of 1831 are still to read.
 2. **More lake plat dates.** Each large lake has a first date from 1888 to 1905. Twelve Lake James plats were on the map by 1912, without their dates.
 3. **Drain dates.** Pigeon Creek is now dated, 1901 to 1904. The others are not.
-4. **Schools between two maps.** The 1912 atlas and the 1933 soil map are traced for the electric line, the street tracks, the houses, the roads, and the wet ground. Both also mark schools, and those are still to compare.
+4. **The year each country school closed.** The two maps are compared: 78 country schoolhouses in 1912, about 60 of them closed by fall 1934. The maps cannot give the year for each one.
 5. **Air photos.** The State Archives lists sets for 1938, 1957, 1964, and 1973.
-6. **One-room and grade school closings** by township. The high schools are done. Wilma Harmon's *The History of Steuben County Schools* (1976) is at the Carnegie Public Library in Angola and is the best place to look.
+6. **One-room and grade school closings** by township. The high schools are done, and the last small schools are dated. Wilma Harmon's *The History of Steuben County Schools* (1976) is at the Carnegie Public Library in Angola and is the best place to look.
 7. **Freight and coal** at the stations, and ice shipped.
 8. **The year each house was built,** and tax by township. Owner addresses are now counted for 2025, as totals only. Fifty-three percent of the lakeshore homes have a mailing address outside the county, against 13 percent of the homes elsewhere.
 9. The 1987 farm census, and Royce's map sheet from the Library of Congress, which also would not load.
