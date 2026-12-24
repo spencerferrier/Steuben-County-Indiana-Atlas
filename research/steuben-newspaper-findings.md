@@ -176,7 +176,7 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 
 ## 11. What A Hoosier Village adds (Sims, 1912)
 
-"Aton" is Angola, per Spencer. Figures checked on page scans are marked with a star.
+"Aton" is Angola, per the author. Figures checked on page scans are marked with a star.
 
 - **This cuts against St4.** In 1885 there were 23 cottages on the lakes near Angola. By about 1910 there were over 300, worth more than $250,000, and 76 percent was owned by Angola people.* (p. 111)
 - So lake money near Angola was mostly local at first. Clear Lake and the Hamilton Lake company point the other way. St4 should be split by lake and by date.
@@ -206,7 +206,7 @@ Reported (1955 history; The Clear Lake Story; Wikipedia for Spring Point).
 
 ## 13. Lakeside Park
 
-- On Big Turkey Lake, at the county line: 41°35'30"N 85°11'21"W (GNIS 451893). Spencer places the point just inside LaGrange County. Other signs agree: real estate listings put a "Lakeside Add, Big Turkey Lake" in the LaGrange ZIP code 46761, and the 1955 Salem Township map (p. 451) marks Wildwood and Dennison's addition but no Lakeside Park. The 1955 history still counts the land among Steuben's swamp tracts.
+- On Big Turkey Lake, at the county line: 41°35'30"N 85°11'21"W (GNIS 451893). The author places the point just inside LaGrange County. Other signs agree: real estate listings put a "Lakeside Add, Big Turkey Lake" in the LaGrange ZIP code 46761, and the 1955 Salem Township map (p. 451) marks Wildwood and Dennison's addition but no Lakeside Park. The 1955 history still counts the land among Steuben's swamp tracts.
 - **Second candidate:** Steuben County's 2025 land order names a Lakeside Park on Lake James in Pleasant Township. The parts of that order that were read list no Lakeside Park in Salem Township; the full file is long and was not read to the end.
 - Best next step: ask the LaGrange County Recorder for the Lakeside Park or Lakeside Addition plat, Milford Township.
 - The land was state swamp land. Indiana sold it, 3.15 acres, to George W. McConnell for $3.94. The state got its swamp patent 1 November 1852 and issued most of the county's onward patents in October 1853. So about 1853. Reported (1955 history, p. 312, checked on the page scan); the year for this tract is inferred.

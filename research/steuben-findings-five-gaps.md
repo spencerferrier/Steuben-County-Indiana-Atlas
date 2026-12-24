@@ -2,11 +2,11 @@
 
 > **Checked for the map, December 24, 2026.** These hold against the sources themselves: the twelve plats and their dates, surveyors, trails, and the prairie, the two trails that meet by Angola's square, the 1841 roads, the Weatherhead advertisement of June 1946, and the crossing with the Valley Line, which falls within about ten meters of the path already on the map.
 >
-> **Corrections.** Carlisle's notice to the state is dated October 30, 2017, and takes effect December 31, 2017, for 31 workers, so the plant closed at the end of 2017, not 2018. Meijer is 1999 by Spencer's memory and April 4, 2000, on the store list, so the map says 1999 or 2000. Eh's Point is Eli's Point. Lakewood in 1891 is not the first lake plat, because Pleasant Hill on Crooked Lake was laid out in March 1888.
+> **Corrections.** Carlisle's notice to the state is dated October 30, 2017, and takes effect December 31, 2017, for 31 workers, so the plant closed at the end of 2017, not 2018. Meijer is 1999 by the author's memory and April 4, 2000, on the store list, so the map says 1999 or 2000. Eh's Point is Eli's Point. Lakewood in 1891 is not the first lake plat, because Pleasant Hill on Crooked Lake was laid out in March 1888.
 >
 > **Added.** The plats also mark two Native villages, a field, and a wigwam. They are on the map.
 >
-> The rest is taken as given. The text below is Spencer's own, unchanged.
+> The rest is taken as given. The text below is as received, except that a name is left out.
 
 24 December 2026. Companion to the newspaper questions note. Labels match the case file: documented, reported, inferred, not found.
 
@@ -153,7 +153,7 @@ A founding year is not the year a firm moved to Wohlert Street. Building permits
 
 - A fan-kept store list gives 21 December 2004. Reported.
 - KPC wrote that the store had been open "a few weeks" before a weeklong grand opening that started on a Sunday and ended with a children's event on 22 January. In 2005 that date was a Saturday, exactly a week. In 2004 it was a Thursday, which does not fit. The website stamps the article February 2006, which looks like an upload date.
-- Reading: opened December 2004, grand opening January 2005. Spencer remembers 2003, which may be the announcement or construction. The Herald Republican for January 2005 would settle it.
+- Reading: opened December 2004, grand opening January 2005. The author remembers 2003, which may be the announcement or construction. The Herald Republican for January 2005 would settle it.
 
 ### Closings
 
@@ -215,7 +215,7 @@ The file copies of all the plats checked are certified 9 December 1831. The coun
 
 ## Changes to make in the case file
 
-Not made yet. For Spencer to approve.
+Not made yet. For the author to approve.
 
 1. Weatherhead: add "open by June 1946."
 2. Carlisle: change "about 2017" to end of 2018, and note the DeVilbiss origin.

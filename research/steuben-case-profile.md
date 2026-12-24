@@ -1,6 +1,6 @@
 # Steuben County, Indiana: case profile
 
-Session 0, December 22, 2026. Waiting for Spencer's approval. Created by Spencer Ferrier.
+Session 0, December 22, 2026. Waiting for approval.
 
 The facts, sources, and statuses are in `src/cases/steuben/case.json`. This file says what they add up to. Statuses are documented, reported, inferred, and not found (stored as "unknown").
 
@@ -8,7 +8,7 @@ The facts, sources, and statuses are in `src/cases/steuben/case.json`. This file
 
 **The idea: lines cross one county.** In each era, someone draws a line across Steuben County, usually from far away. A treaty line, a railroad, an electric car line, an interstate. Each line decides which ground is worth having, and people here bend it, miss it, or live beside it. Underneath runs the water. It is marsh, then drained field, then ice, then beach, then a channel with a dock. The lines come and go. The lakes stay, and what they are for keeps changing.
 
-**The county is an access corridor, not a hub.** This is Spencer's reading, and it is what the lines add up to. The Great Lakes cities pull from every side: Fort Wayne, Toledo, Detroit, Chicago. The canal passed to the south and the first Michigan railroad to the north. When lines did cross the county, they carried things through. What the county sells is access, to a train, a lake, or an interchange. Newell Sims saw it from the inside in 1912, when he studied Angola under the name Aton. Nearly every change he traced had come from outside. The village would move, he wrote, when it was "found on a route of travel."
+**The county is an access corridor, not a hub.** This is the author's reading, and it is what the lines add up to. The Great Lakes cities pull from every side: Fort Wayne, Toledo, Detroit, Chicago. The canal passed to the south and the first Michigan railroad to the north. When lines did cross the county, they carried things through. What the county sells is access, to a train, a lake, or an interchange. Newell Sims saw it from the inside in 1912, when he studied Angola under the name Aton. Nearly every change he traced had come from outside. The village would move, he wrote, when it was "found on a route of travel."
 
 Some facts push back, and the page should show them. In 2020, 65.2% of working residents had jobs inside the county. And Angola has been a real center for the county since 1837. The county has a center. The region does not find its center here. Angola also paid for its own access. It raised $75,000 for the first railroad and $50,000 for the Valley Line.
 
@@ -155,7 +155,7 @@ School numbers were read at reduced size. Count them again when tracing.
 
 ## 4. The eras: facts, readings, and gaps
 
-**Spencer approved these dates on December 22, 2026** and asked for one more era after 1970. He accepted the break at 2000 the same day.
+**The author approved these dates on December 22, 2026** and asked for one more era after 1970. The break at 2000 was accepted the same day.
 
 | Era | Slider year | Span | Why |
 |---|---|---|---|
@@ -187,7 +187,7 @@ School numbers were read at reduced size. Count them again when tracing.
 
 **Town schools.** Orland's academy ran from 1850 to 1878, then joined the common schools. Fremont built in 1845, 1856, and 1877, the last after a fire. Pleasant Lake, Hamilton, and Alvarado had graded schools by 1885, and Angola had a high school.
 
-**High schools.** These come from Spencer's data bank.
+**High schools.** These come from the high school data bank.
 
 | School | On the state athletic list | What happened |
 |---|---|---|
@@ -196,7 +196,7 @@ School numbers were read at reduced size. Count them again when tracing.
 | Hamilton | 1909 to today, with gaps | Building is on the DeKalb County side. Listed as Bellefountain 1957 to 1959, a reading |
 | Hudson | 1915 to 1922 | No successor on file |
 | Helmer | 1919 to 1921 | No successor on file |
-| Jackson Township | 1928-29 only | This is Flint, listed by mistake under the township's name. Confirmed by Spencer |
+| Jackson Township | 1928-29 only | This is Flint, listed by mistake under the township's name. Confirmed by the author |
 | Scott Center | 1921 to 1955 | Into Angola. At a crossroads in the middle of Scott Township, on both county maps |
 | Metz | 1919 to 1957 | Into Angola, with some students to Hamilton |
 | Pleasant Lake | 1914 to 1958 | Into Angola |
@@ -227,7 +227,7 @@ A listing shows that a school had joined the state athletic association. It does
 | Lake James | 1895, part of Spring Point platted | Electric line 1904 to 1918. Park 1925 | First cottage |
 | Fox Lake | 1924, land bought | Opened 20 Jun 1926. National Register 2001 and 2026 | |
 
-**Every place on the county list is now in the file.** Spencer asked for all of them on December 22, 2026: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas. Fox Lake stays too, though it is not on that list. Each place has a map point from the federal names file.
+**Every place on the county list is now in the file.** The author asked for all of them on December 22, 2026: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas. Fox Lake stays too, though it is not on that list. Each place has a map point from the federal names file.
 
 **Villages and crossroads**
 
@@ -302,8 +302,8 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 - **St1, property before towns. Holds, and more strongly.** Eight early towns were sold as lots and never lasted. First entry 1831 or 1832, heavy buying in 1835 and 1836, towns platted 1835 to 1838. A store at Fremont, opened by a man from Fort Wayne in 1836 or 1837, sold mainly to Native customers, but that is after the survey. One thing pushes back. The plats show trails already in use, and Angola's square stands almost on one. The survey set the lots, but older paths helped choose the places.
 - **St2, rail chose the towns. Partly.** The first sorting came before any railroad. The courthouse, water power, and the settlers at Orland decided which towns of the 1830s lived. Sims thought the college did more for Angola than the railroad did, and that the railroad boom was over by 1874. The unfinished line made and unmade towns. But Fremont had the railroad and grew only from 632 to 729 between 1880 and 1920, while Angola had the railroad, the courthouse, and the college and doubled.
 - **St3, people left before farms merged. Holds, with one correction.** It was not only the countryside. Ashley and Hudson, both new railroad towns, lost people too after 1900. Angola grew by taking in farm families while its own graduates left.
-- **St4, lakes drew city money. Not at first, near Angola.** Sims says Angola people owned 76 percent of the cottage property on the nearby lakes in about 1910. So this one has to be split by lake and by date, as Spencer suggests. At Clear Lake, Fort Wayne men laid out the lots about 1890, and buyers came from Fort Wayne, Toledo, and Dayton. A Fort Wayne company owned Hamilton Lake by 1889 and lost it after 1900. New York merchants bought the town that became Hamilton, Fort Wayne buyers were at Crooked Lake by 1885, and Fox Lake's company was from Fort Wayne, Marion, and Kokomo. But county people gave the land for Pokagon. By 1953 lake lots were 20.2 percent of the county's real estate tax. In 1966 a printed directory of Lake James gives more than four in ten home addresses in Fort Wayne and about one in four in Angola. So the city money is plain there by then. Clear Lake about 1890, Angola's lakes about 1910, and Lake James in 1966 give three different answers, and owner records would show when it turned.
-- **St5, people and farming parted after 1959. The date is wrong.** People were rising and farms falling by the 1940s. The later rise in farm numbers to 2007 also breaks the straight line. There is now a likely cause: factory jobs went from 565 in 1954 to 7,890 in 1999 while farms fell. Spencer's notes suggest saying that people followed factories and lakes, not farms.
+- **St4, lakes drew city money. Not at first, near Angola.** Sims says Angola people owned 76 percent of the cottage property on the nearby lakes in about 1910. So this one has to be split by lake and by date, as the author suggests. At Clear Lake, Fort Wayne men laid out the lots about 1890, and buyers came from Fort Wayne, Toledo, and Dayton. A Fort Wayne company owned Hamilton Lake by 1889 and lost it after 1900. New York merchants bought the town that became Hamilton, Fort Wayne buyers were at Crooked Lake by 1885, and Fox Lake's company was from Fort Wayne, Marion, and Kokomo. But county people gave the land for Pokagon. By 1953 lake lots were 20.2 percent of the county's real estate tax. In 1966 a printed directory of Lake James gives more than four in ten home addresses in Fort Wayne and about one in four in Angola. So the city money is plain there by then. Clear Lake about 1890, Angola's lakes about 1910, and Lake James in 1966 give three different answers, and owner records would show when it turned.
+- **St5, people and farming parted after 1959. The date is wrong.** People were rising and farms falling by the 1940s. The later rise in farm numbers to 2007 also breaks the straight line. There is now a likely cause: factory jobs went from 565 in 1954 to 7,890 in 1999 while farms fell. the research notes suggest saying that people followed factories and lakes, not farms.
 - **St6, the county carries costs for flows that serve elsewhere. Open.** The plan to store Fort Wayne's water in Hamilton Lake is an early case, but the company failed and no water is known to have been sent. Toll Road, plant pollution, and the proposed line support it. Five local roads had no crossing on the Toll Road plan. The other side was argued in 1955, that lake lots would rise and industry would come. No figure yet for what the county gets back.
 - **St7, local institutions can bend the pattern. Supported, not tested.** Sims argued the opposite in 1912, that nothing important began inside the town. But his own pages show Angola raising money for two railroads and the college, so show both. The electric cooperative, the courthouse bid, the college, the park gift, the Fox Lake owners' association and the Chamber of Commerce bringing in Weatherhead are good evidence. The high schools cut the other way, because six local ones closed in ten years. No comparison county yet.
 
@@ -326,7 +326,7 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Hamilton incorporated | Settled. November 1914 (1920 history, Wikipedia). The year 1844 is when the name was recorded | 1914 |
 | York post office opens | Settled. Two offices. York from 1839 with breaks, York Centre from 1855 | Both |
 | Clear Lake incorporated | February 1, 1932 (*The Clear Lake Story*), 1933 (Wikipedia) | 1932 |
-| Metz post office closes | Settled. 1959, confirmed by Spencer from the postal list, the last two years as a rural station. The list shows gaps between 1934 and 1957, but the postal guides of 1939 and 1953 have Metz, and postmasters are named in 1944 and 1948. The Metz Interactive says 1943 | 1849 to 1959. Metz itself is not touched |
+| Metz post office closes | Settled. 1959, confirmed by the author from the postal list, the last two years as a rural station. The list shows gaps between 1934 and 1957, but the postal guides of 1939 and 1953 have Metz, and postmasters are named in 1944 and 1948. The Metz Interactive says 1943 | 1849 to 1959. Metz itself is not touched |
 | Clear Lake post office closes | Settled. The federal register has it in July 1903 and not in July 1905, so the 1906 in the 1955 history is a mistake | 1903 |
 | Turkey Creek post office closes | Settled. May 31, 1900, in the postmaster list. A township chapter of the same book says it moved in 1893 | 1900 |
 | Hudson high school ends | About 1920 (1955 history), about 1922 (family memoir and the athletic list) | 1922 |
@@ -334,16 +334,16 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Which county Lakeside Park is in | LaGrange (federal names file), Steuben (1955 history) | Kept, on the line |
 | Hamilton post office renamed | February 26, 1849 (postmaster list), 1844 (postal list) | 1849 |
 | Salem Center post office opens | Winter of 1848 to 1849, or April 26, 1852 | Both shown |
-| Order of the big stores in Angola | Settled. Spencer confirms Meijer came first, in 1999, and the yearly counts agree | Meijer 1999, Walmart Supercenter 2001, then Menards |
+| Order of the big stores in Angola | Settled. The author confirms Meijer came first, in 1999, and the yearly counts agree | Meijer 1999, Walmart Supercenter 2001, then Menards |
 | Where Berlien stood | The Valley Line map puts it nearly three miles farther west than the 1939 county map | The 1939 map |
 | Steubenville post office closes | 1932 (Wikipedia). That record may mix the two Steubenvilles | Marked for checking |
-| Valley Line reaches Columbia, Ohio | 1915 (state historical society). An AI summary Spencer sent says about 1908 | 1915 |
+| Valley Line reaches Columbia, Ohio | 1915 (state historical society). An AI summary the author sent says about 1908 | 1915 |
 | Herbert Bucklen's death | 1916 (state historical society), 1917 (Craig Berndt) | Both shown |
 | Last electric car | September 8 or October 15, 1918 | 1918 |
 | I-69 finished | November 1967 (Metz file), January 1968 link to Michigan | 1967 |
 | White Rose Mills owner, 1880 | J. G. Croxton on the view, Jacob Van Orden in the text | Neither named |
-| Where Metz high school students went in 1957 | Angola (Spencer's data bank), Angola and Hamilton (Metz file) | Both shown |
-| Jackson Township High School, 1928-29 | Settled. Spencer confirms it was Flint, a clerical error | Flint |
+| Where Metz high school students went in 1957 | Angola (the high school data bank), Angola and Hamilton (Metz file) | Both shown |
+| Jackson Township High School, 1928-29 | Settled. The author confirms it was Flint, a clerical error | Flint |
 | First train at Angola | 1870 (1885 history, 1880 atlas), 1869 (Sims) | 1870 |
 | Steubenville's offer for the courthouse | $16,200 (1885 history), $16,000 (Sims) | $16,200 |
 | First settlers at Fremont | 1834 (Wikipedia), August 1835 (1885 and 1955 histories). Land there was bought on June 23, 1834 | 1835 |
@@ -389,12 +389,12 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 - Who first ditched Cedar Lake, east of Fremont. It was gone by the summer of 1889, so look from about 1870 to 1889.
 - The file on the George Shrimplin Regulated Drain, from 1901 on. It should have a map of Pigeon Creek and its lakes before the dredging.
 - Proof of the electric line's route: any old map, road plan, or deed that draws it north of town. The first half mile is on Craig Berndt's map. A shelf on a hillside, a curved bank in the marsh west of Center Lake and a fence row across County Road 100 North carry it on, but that link is inferred. The path measures 3.87 miles against a reported 3.9. The map dated 1902 mentions something electric in its torn corner. The one unlabeled line it draws toward Paltytown follows a ditch, so it is probably a drain.
-- When Paltytown was sold. It seems to have changed hands in 1919 and 1922, then gone to the church group by an agreement of 1928, with the camp giving 1929. Its site is settled: Spencer found that it is Lake James Christian Assembly, on the south end of the lake. A 1923 state survey draws the hotel, the dance hall, and the grocery. They are placed by the shoreline, good to about 100 feet.
-- The Valley Line is settled. Spencer found its bank at Fish Creek, and the federal elevation data shows the rest.
+- When Paltytown was sold. It seems to have changed hands in 1919 and 1922, then gone to the church group by an agreement of 1928, with the camp giving 1929. Its site is settled: the author found that it is Lake James Christian Assembly, on the south end of the lake. A 1923 state survey draws the hotel, the dance hall, and the grocery. They are placed by the shoreline, good to about 100 feet.
+- The Valley Line is settled. The author found its bank at Fish Creek, and the federal elevation data shows the rest.
 - How much of the 1873 grading lies under the Wabash. The line drawn in 1880 and the Wabash bed run within about 250 feet of each other at all 23 points checked, and no second grade shows. Railroad right-of-way deeds of 1872 to 1874 and 1891 to 1893 at the Recorder could settle it.
 - When the track south of Steubenville came up. One source says 1973. Another suggests the 1960s, before the Penn Central merger. The map of about 1960 still draws it. Only 0.27 mile of it is in the county.
 
-### From Spencer
+### From the author
 - Photographs and postcards, especially Paltytown, Fox Lake, Pleasant Lake, and the 1950s lakes.
 - Whether the five roads marked "no structure planned" were really cut by the Toll Road.
 - Morley's 1912 atlas, if you can borrow it. Photographs of the pages would do.
@@ -408,7 +408,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 
 | Session | Work | Done when |
 |---|---|---|
-| 1. Look test | Two stills of the county, 1883 and about 1940, in three dimensions, with relief, water, track, and type | Spencer picks the look |
+| 1. Look test | Two stills of the county, 1883 and about 1940, in three dimensions, with relief, water, track, and type | The author picks the look |
 | 2. Case-neutral engine | Read case, years, and opening level from the case file. Pictures of Metz before and after | Metz is identical |
 | 3. Trace 1880 | Fit the atlas to the grid. Roads, schools, mills, ditches, railroads | Plate 3a is real |
 | 4. County level | All seven eras, corrected dates, four statuses, relief | The slider runs 1821 to today |
@@ -416,6 +416,6 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 | 6. Time lapse | Play, what changed, compare, reduced motion | It runs in about 50 seconds |
 | 7. Region and state | Shared slider, locator | Changing scale keeps the year |
 | 8. Community plates | Pleasant Lake, Clear Lake, Fox Lake, Angola first | Each opens from the map |
-| 9. Ledger, theory, checks | One tap away. Print, phone, full fact check | Spencer decides on publishing |
+| 9. Ledger, theory, checks | One tap away. Print, phone, full fact check | The author decides on publishing |
 
-The engine work does not start until Spencer approves this profile.
+The engine work does not start until the author approves this profile.

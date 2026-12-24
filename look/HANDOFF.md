@@ -1,12 +1,12 @@
 # County map: how it is built
 
-Spencer approved this look on December 23, 2026, and asked for the county map to be built on from here. It is now one page with one year slider, 1821 to 2026.
+The author approved this look on December 23, 2026, and asked for the county map to be built on from here. It is now one page with one year slider, 1821 to 2026.
 
 ## Run it
 
 `cd look && npm install && npm run build`, then serve `look/dist`. `?m=opening-day-at-fox-lake` opens one moment, `?y=1960` a year, `&v=lakes` a view (`county`, `lakes`, `angola`, `south`), `&gone` the lines that are gone. The page uses its own small renderer (`look/look.js`), not the Metz engine, and the Metz repository was not touched.
 
-`PUBLIC=1 sh build.sh` leaves out the first chapter, on Potawatomi country, with its trails and Native places, which waits until Spencer has spoken with the bands. The plain build is the working version.
+`PUBLIC=1 sh build.sh` leaves out the first chapter, on Potawatomi country, with its trails and Native places, which waits for talks with the bands. The plain build is the working version.
 
 ## Change the story without touching code
 

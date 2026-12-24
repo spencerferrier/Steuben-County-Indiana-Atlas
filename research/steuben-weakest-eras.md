@@ -1,11 +1,11 @@
 # Steuben County: the weakest eras
 
-For Spencer. Updated December 24, 2026. Weakest first. Where to look for each item is in `steuben-research-list.md`.
+Updated December 24, 2026. Weakest first. Where to look for each item is in `steuben-research-list.md`.
 
 | Rank | Era | What is solid | What is missing |
 |---|---|---|---|
 | 1 | 1841 to 1869 | Town, mill, and post office dates. The main roads of 1841 | Any map with houses, and probably none was made. Local roads. Sawmills, and what was shipped |
-| 2 | 1900 to 1944 | People, farms, both small railways, the dredging, the state roads, the last trains | The middle of the electric line's route, Lake James plats, one-room school closings, houses between 1900, and 1935 |
+| 2 | 1900 to 1944 | People, farms, both small railways, the dredging, the state roads, the last trains | The middle of the electric line's route, Lake James plats, one-room school closings, houses between 1900 and 1935 |
 | 3 | 1821 to 1840 | Treaties, the full survey of 1831 with its lakes, trails, and two villages, first settlers, the eight towns that vanished | A Potawatomi account of this county. When people left each village |
 | 4 | 1970 to 1999 | People, farms, jobs, and seasonal homes. The outlets, the lakes in 1976, the brass plant, Country Fair, plat books from 1972 | When most plants opened. The Angola square after 1975 |
 | 5 | 2000 to today | People, homes, farms, and jobs. The big stores, the lake sewers, several plant closings, Fun Spot, the casino vote | The other plant closings, and the outlets since 2007 |

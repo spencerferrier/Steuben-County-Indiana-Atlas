@@ -19,13 +19,16 @@ def cam(place):
     if isinstance(v,str): v=special.get(v) or [*C[v]['lonlat'],7]
     return one(v[:2])+[v[2]]
 def short(k):                                            # a reference in a line, for the tap
-    s=R[k] if isinstance(R[k],str) else R[k].get('text',''); s=re.sub(r'\s*https?://\S+','',s); return ' '.join(q for q in re.split(r'(?<=[.])\s+(?=[A-Z])',s) if not re.match(r'(Read |Both read|A smaller scan|The maps are a record|The written histor|Local knowledge|Sent by|Supplied by)',q)).strip()   # working remarks stay in the case file
+    s=R[k] if isinstance(R[k],str) else R[k].get('text',''); s=re.sub(r'\s*https?://\S+','',s); return ' '.join(q for q in re.split(r'(?<=[.])\s+(?=[A-Z])',s) if not re.match(r'(Read |Both read|A smaller scan|The maps are a record|The written histor|Sent by|Supplied by)',q)).strip()   # working remarks stay in the case file
 def slug(s): return re.sub(r'[^a-z0-9]+','-',s.lower()).strip('-')
+NOTES=[k for k,v in R.items() if 'Research notes' in str(v) or k=='notes-palty']   # our own notes are not a source to show
 M=[]; seen={}
 for m in case['moments']:
     s=slug(m['title']); assert s not in seen,s; seen[s]=1; f=m['fact']; src=[]
-    if f and f in F: src=[short(r) for r in F[f]['refs']]
-    elif f: src=[short(r) for r in case['series'][f.split('.')[1]].get('refs',[])]
+    rs=F[f]['refs'] if f and f in F else case['series'][f.split('.')[1]].get('refs',[]) if f else []
+    if m['title']=='A brass plant comes to Angola' or not rs: rs=m.get('refs',[])   # the fact covers the plant's whole life; this story needs its own list
+    src=[short(r) for r in rs if r not in NOTES]
+    assert src,m['title']
     M.append(dict(id=s,y=m['year'],when=m.get('when'),era=m['chapter'],place=m['place'],scale=m['scale'],title=m['title'],text=m['text'],st=m['status'],at=cam(m['place']),src=sorted(src[:6],key=lambda q:re.sub(r'^\W*(The )?','',q).lower())))
 held=[e['key'] for e in case['eras'] if e['key']=='A']   # waits for the Potawatomi bands. The public build leaves it out
 L=[]

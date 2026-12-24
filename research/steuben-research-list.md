@@ -1,6 +1,6 @@
 # Steuben County: research list
 
-For Spencer. Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
+Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
