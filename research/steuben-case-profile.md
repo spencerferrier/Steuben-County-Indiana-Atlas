@@ -244,9 +244,9 @@ A listing shows that a school had joined the state athletic association. It does
 | Ray | Fremont | 1872 | Laid out May 26, 1873. Post office closed 1960 | |
 | Steubenville, the second | Steuben | 1873 | Laid out for a railroad that never came. Post office from September 19, 1893 | Post office closing, given as 1932 |
 | Ellis | Scott | 1888 | Post office closed 1903 | |
-| Helmer | Salem | 1892 | Came with the Wabash. School 1906 to 1934. A mixed passenger train still stopped in 1951. Spur to Stroh gone by 1959 | Post office closing |
+| Helmer | Salem | 1892 | Came with the Wabash. School 1906, closed between 1937 and 1939. A mixed passenger train still stopped in 1951. Spur to Stroh gone by 1959 | Post office closing |
 | Berlien | Scott | 1911 | Made by the Valley Line, which built a town here in 1912 by the 1955 history. Faded with it | Track in 1911 is a lead |
-| Inverness | Jackson | 1907 | Made by the Valley Line, and faded with it. A wreck here killed three at the turn of 1917 | 31 Dec 1916 or 2 Jan 1917 |
+| Inverness | Jackson | 1907 | Made by the Valley Line, and faded with it. A wreck here on December 30, 1916, killed three | |
 | Courtney Corner | York | Not found | Named on the 1939 map | Start |
 
 **Lake places**
@@ -334,7 +334,7 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Which county Lakeside Park is in | LaGrange (federal names file), Steuben (1955 history) | Kept, on the line |
 | Hamilton post office renamed | February 26, 1849 (postmaster list), 1844 (postal list) | 1849 |
 | Salem Center post office opens | Winter of 1848 to 1849, or April 26, 1852 | Both shown |
-| Order of the big stores in Angola | Settled. The author confirms Meijer came first, in 1999, and the yearly counts agree | Meijer 1999, Walmart Supercenter 2001, then Menards |
+| Order of the big stores in Angola | Settled on December 24, 2026, by a store list. Meijer opened April 4, 2000 | Meijer 2000, Walmart Supercenter 2001, then Menards |
 | Where Berlien stood | The Valley Line map puts it nearly three miles farther west than the 1939 county map | The 1939 map |
 | Steubenville post office closes | 1932 (Wikipedia). That record may mix the two Steubenvilles | Marked for checking |
 | Valley Line reaches Columbia, Ohio | 1915 (state historical society). An AI summary the author sent says about 1908 | 1915 |
@@ -364,10 +364,10 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 
 ## 9. Gaps, most important first
 
-1. **A Potawatomi account of this county.** The 1831 plats are now read, but they are the surveyors' view. The written notes that go with them are still to read.
-2. **More lake plat dates.** Each large lake now has a first date from 1888 to 1905. Lake James needs the rest of its plats, and so do the smaller lakes.
+1. **What the bands know of this county.** Simon Pokagon's address at Angola in 1894 is now in the file. He spoke for the Pokagon band and declined to describe the removal. The surveyors' written notes of 1831 are still to read.
+2. **More lake plat dates.** Each large lake has a first date from 1888 to 1905. Twelve Lake James plats were on the map by 1912, without their dates.
 3. **Drain dates.** Pigeon Creek is now dated, 1901 to 1904. The others are not.
-4. **A county map or plat book between 1880 and 1939.** The best one is now known: Harvey Morley's *Atlas of Steuben County*, 1912, made while both small railways were running. The Indiana State Library has it. His 1955 county history is now in hand from the Internet Archive. The library says the full 1912 images are on Ancestry. It also lists free scans of a 1902 map with owners, a 1910 rural mail map, 1923 lake maps, and two county maps of about 1936. One of those marks homes, churches, schools, and factories. The scans have to be downloaded by hand, because the site blocks automated readers.
+4. **Tracing two maps.** The 1912 atlas and the 1933 soil map are both on the Internet Archive. The electric line, the 1933 houses, and the wet ground still have to be traced from them.
 5. **Air photos.** The State Archives lists sets for 1938, 1957, 1964, and 1973.
 6. **One-room and grade school closings** by township. The high schools are done. Wilma Harmon's *The History of Steuben County Schools* (1976) is at the Carnegie Public Library in Angola and is the best place to look.
 7. **Freight and coal** at the stations, and ice shipped.
@@ -388,7 +388,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 - Any map of drains before 1940.
 - Who first ditched Cedar Lake, east of Fremont. It was gone by the summer of 1889, so look from about 1870 to 1889.
 - The file on the George Shrimplin Regulated Drain, from 1901 on. It should have a map of Pigeon Creek and its lakes before the dredging.
-- Proof of the electric line's route: any old map, road plan, or deed that draws it north of town. The first half mile is on Craig Berndt's map. A shelf on a hillside, a curved bank in the marsh west of Center Lake and a fence row across County Road 100 North carry it on, but that link is inferred. The path measures 3.87 miles against a reported 3.9. The map dated 1902 mentions something electric in its torn corner. The one unlabeled line it draws toward Paltytown follows a ditch, so it is probably a drain.
+- The electric line's route is settled. The 1912 atlas draws all of it, west on Maumee Street, past the Center Lakes, and north to Paltytown.
 - When Paltytown was sold. It seems to have changed hands in 1919 and 1922, then gone to the church group by an agreement of 1928, with the camp giving 1929. Its site is settled: the author found that it is Lake James Christian Assembly, on the south end of the lake. A 1923 state survey draws the hotel, the dance hall, and the grocery. They are placed by the shoreline, good to about 100 feet.
 - The Valley Line is settled. The author found its bank at Fish Creek, and the federal elevation data shows the rest.
 - How much of the 1873 grading lies under the Wabash. The line drawn in 1880 and the Wabash bed run within about 250 feet of each other at all 23 points checked, and no second grade shows. Railroad right-of-way deeds of 1872 to 1874 and 1891 to 1893 at the Recorder could settle it.
@@ -397,7 +397,6 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 ### From the author
 - Photographs and postcards, especially Paltytown, Fox Lake, Pleasant Lake, and the 1950s lakes.
 - Whether the five roads marked "no structure planned" were really cut by the Toll Road.
-- Morley's 1912 atlas, if you can borrow it. Photographs of the pages would do.
 - Local names for lakes and corners that the maps miss.
 
 ## 10. The engine and the later sessions
@@ -414,7 +413,7 @@ The atlas also says Baron Steuben died at Camden in 1780. That was another offic
 | 4. County level | All seven eras, corrected dates, four statuses, relief | The slider runs 1821 to today |
 | 5. Story | Chapters, scenes, links, community rows | It reads from start to end |
 | 6. Time lapse | Play, what changed, compare, reduced motion | It runs in about 50 seconds |
-| 7. Region and state | Shared slider, locator | Changing scale keeps the year |
+| 7. Region and state | Shared slider, locator. Built December 24, 2026 | Changing scale keeps the year |
 | 8. Community plates | Pleasant Lake, Clear Lake, Fox Lake, Angola first | Each opens from the map |
 | 9. Ledger, theory, checks | One tap away. Print, phone, full fact check | The author decides on publishing |
 

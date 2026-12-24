@@ -31,6 +31,7 @@
   "Drag to turn the map. Pinch or scroll to move in. Slide through the years, or step from moment to moment.",
   "Hills are raised eight times. They are measured from today's ground, so highway cuts show in every year.",
   "Houses and roads were read from the old maps by computer and checked by eye in samples. Some are missing, and a few are mistakes.",
+  "County, Region, and State and lakes show the same year at three scales. The small map in the corner shows the next scale up, with the line that mattered most to the county that year. Which line that was is a reading.",
   "Lines glow red for ten years after they are built."
  ],
  "people": "people",
@@ -293,7 +294,7 @@
    ]
   }
  ],
- "data": "Older maps are the 1880 county atlas and the sheets of the US Geological Survey. Today's buildings are from Microsoft's US Building Footprints, under the Open Database License. Today's roads are from the US Census Bureau.",
+ "data": "Older maps are the 1880 county atlas and the sheets of the US Geological Survey. Today's buildings are from Microsoft's US Building Footprints, under the Open Database License. Today's roads are from the US Census Bureau. The region and state maps use today's shores, state lines, and county lines. Relief is from public elevation tiles. Rail lines that are gone are joined from town to town, and only closings inside the county are dated.",
  "compare": "Compare",
  "kinds": {
   "mail": "Post office",
@@ -359,5 +360,29 @@
   "twpTop": "{p} people and {h} homes in {y}. That is its highest count of people.",
   "now": "today"
  },
- "about_title": "How to read this map"
+ "about_title": "How to read this map",
+ "levels": {
+  "county": "County",
+  "region": "Region",
+  "state": "State and lakes"
+ },
+ "home": "Steuben County",
+ "beyond": "beyond this map",
+ "openLevel": {
+  "region": "Open the map of the region",
+  "state": "Open the map of the state and the Great Lakes"
+ },
+ "pull": "What tied the county to other places",
+ "pullState": "Ties, and what the state decided",
+ "acts": "What the State of Indiana did",
+ "tie": {
+  "goods": "Goods",
+  "money": "Owners and money",
+  "people": "People",
+  "rule": "Law and government"
+ },
+ "plateKey": {
+  "region": "Arcs join the county to places it traded with, worked for, or drew people from. Circles grow with each city's last census. Pale lines are joined from town to town, or are inferred.",
+  "state": "The county is the small red outline. Arcs show who bought, owned, settled, or decided things here. Circles grow with each city's last census. Pale lines are joined from town to town."
+ }
 }

@@ -1,58 +1,56 @@
 # Steuben County: the weakest eras
 
-Updated December 24, 2026. Weakest first. Where to look for each item is in `steuben-research-list.md`.
+Updated December 24, 2026, after your findings on the weakest eras and on the gaps by community. Weakest first. Where to look for each item is in `steuben-research-list.md`.
 
 | Rank | Era | What is solid | What is missing |
 |---|---|---|---|
-| 1 | 1841 to 1869 | Town, mill, and post office dates. The main roads of 1841 | Any map with houses, and probably none was made. Local roads. Sawmills, and what was shipped |
-| 2 | 1900 to 1944 | People, farms, both small railways, the dredging, the state roads, the last trains | The middle of the electric line's route, Lake James plats, one-room school closings, houses between 1900 and 1935 |
-| 3 | 1821 to 1840 | Treaties, the full survey of 1831 with its lakes, trails, and two villages, first settlers, the eight towns that vanished | A Potawatomi account of this county. When people left each village |
-| 4 | 1970 to 1999 | People, farms, jobs, and seasonal homes. The outlets, the lakes in 1976, the brass plant, Country Fair, plat books from 1972 | When most plants opened. The Angola square after 1975 |
-| 5 | 2000 to today | People, homes, farms, and jobs. The big stores, the lake sewers, several plant closings, Fun Spot, the casino vote | The other plant closings, and the outlets since 2007 |
+| 1 | 1841 to 1869 | Town, mill, and post office dates. The county in 1849, trades in 1858, and 16 mills with dates. The main roads of 1841 | Any map with houses, and probably none was made. Local roads, year by year |
+| 2 | 1970 to 1999 | People, farms, jobs, and seasonal homes. The outlets, the lakes in 1976, plat books from 1972. Who owned six of the plants | When most plants opened. The Angola square after 1975 |
+| 3 | 2000 to today | People, homes, farms, and jobs. The big stores, the outlets by five counts, and a dozen firms with job losses | What became of five of those firms. The vote on Bledsoe's Beach |
+| 4 | 1821 to 1840 | Treaties, the survey of 1831, first settlers, and a Potawatomi leader's own words at Angola in 1894 | What the bands themselves know of this county. When people left each village |
+| 5 | 1900 to 1944 | People, farms, both small railways with their whole routes, the dredging, the last trains, the last small schools, two full maps, 1912 and 1933 | Lake James plat dates. The 1933 houses, which I still have to trace |
 
-**What moved.** The 1831 plats lift the earliest years from second to third. They would be stronger still with a Potawatomi account. The years 1970 to 1999 drop to fourth. The years 1900 to 1944 move up to second only because the others improved. The two strongest eras are still 1870 to 1899 and 1945 to 1969. Your notes on the five gaps are in `steuben-findings-five-gaps.md`.
+**What moved.** The years 1900 to 1944 go from second weakest to strongest of the five, because of the 1912 atlas and the 1933 soil map. The years 1821 to 1840 gain a Potawatomi voice. The years since 1970 move up the list only because the others improved. The two strongest eras are still 1870 to 1899 and 1945 to 1969.
 
 ## 1. The years 1841 to 1869
 
-1. **Houses.** No county map from these years is listed anywhere we looked. The map keeps the ground empty of houses until 1880.
-2. **Local roads.** A state map of 1841 gives the main ones. The commissioners recorded each road as it was opened. The roads out of Angola matter most, and the road from Fremont toward Coldwater.
-3. **Mills.** The federal industry schedules of 1850, 1860, and 1870 list mills with their power, workers, and output. Ancestry has many of them, under non-population schedules.
-4. **The newspaper from 1860.** The *Steuben Republican* for wheat, wool, lumber, stage lines, and mail routes.
-5. **Townships.** The years Clear Lake, Millgrove, Pleasant, and Steuben were formed.
+1. **Local roads.** The commissioners recorded each road as it was opened. The roads out of Angola matter most, and the road from Fremont toward Coldwater, Michigan. The 1858 directory now shows why. Fremont's goods came by rail to Coldwater, sixteen miles away.
+2. **Sawmills.** The 1849 gazetteer counts nineteen, and we can name about ten. The federal industry schedules of 1850 and 1860 list each mill with its power, workers, and output. Ancestry has many of them, under non-population schedules.
+3. **The newspaper from 1860.** The *Steuben Republican* for wheat, wool, lumber, stage lines, and mail routes.
+4. **Townships.** Clear Lake was formed between November 1848 and 1852. The exact date is in the commissioners' record book.
+5. **Houses.** No county map from these years is listed anywhere we looked. The map keeps the ground empty of houses until 1880.
 
-## 2. The years 1900 to 1944
+## 2. The years 1970 to 1999
 
-1. Craig Berndt's Lake James railway book, or the 1903 and 1904 deeds. The route between US 20 and County Road 100 North is the part still missing.
-2. Lake James plat dates.
-3. Harmon's school history, for the one-room schools. All of them had closed by 1955.
-4. The 1915 Valley Line timetable, for every stop.
-5. The date of the Inverness wreck, December 31, 1916, or January 2, 1917.
-6. Any map showing houses or roads between 1900 and 1935. The county map still shows the 1880 houses for those years, drawn pale.
-
-## 3. The years 1821 to 1840
-
-1. A Potawatomi account, whenever your conversations are ready. The plats give two villages with no names, and all the words we have come from settlers.
-2. Whether the first land entry was in 1831 or 1832.
-3. The marshes. The plats show them only as scattered marks, so they are not drawn.
-
-## 4. The years 1970 to 1999
-
-1. **Plants.** More than 3,000 factory jobs arrived between 1986 and 1999. Owens Corning came about 1984 and Vestil in 1981 or 1982. Which others came, and when? The *Harris Indiana Industrial Directory* names plants and their sizes year by year.
-2. **More from the plat books.** Fourteen are in hand, 1972 to 2004. They give windows for the subdivisions, and could do the same for the lakes and the city limits. This is my job.
+1. **Plants.** More than 3,000 factory jobs arrived between 1986 and 1999. The Amcast wheel plant came to Fremont in 1984 and Owens Corning to Angola about 1984. Which others came, and when? The *Harris Indiana Industrial Directory* names plants and their sizes year by year.
+2. **The Ransburg plant's first years.** Your Ransburg project has the site opening about 1977. A company report of 1975 lists a DeVilbiss plant in Angola built between 1960 and 1970. Both can be right if the company moved within Angola.
 3. **The Angola square.** Which shops left, and when. The school yearbooks list shops up to 1975. After that there is nothing yet.
-4. **Grade schools.** Orland, Flint, Salem Center, and Scott Center closed between about 1956 and 1986. Hudson's closed between 1956 and 1969.
-5. **The other lakes.** The 1979 study leaves out Clear Lake, Hamilton Lake, Fox Lake, Lake George, and Pleasant Lake. How many homes did they have in the 1970s, and when did they get sewers?
+4. **Grade schools.** Orland, Flint, and Salem Center were open in fall 1970 and closed by 1986.
+5. **The other lakes.** Hamilton Lake had about 371 homes on the shore about 1974. Clear Lake, Fox Lake, Lake George, and Pleasant Lake are not counted, and neither are their sewers.
 6. **Your own memory.** Which lakes turned from cottages to year-round houses first?
 
-## 5. The years 2000 to today
+## 3. The years 2000 to today
 
-1. The opening day at Menards. A store list says December 21, 2004.
-2. Which other plants closed between 2000 and 2010. Ingersoll-Rand went in 2002 and Owens Corning about the same time. Dana's Wohlert Street plant closed about 2006, Carlisle at the end of 2017 and AAA Sales after October 2020. The county lost more than half its factory jobs in those years, so many are still missing.
-3. The outlets since 2007: how many stores were left in each year you can find, and how the buildings are used now.
-4. When the Family Dollar warehouse at Ashley opened. Ground was broken in May 2011.
-5. The final county vote on the plan for the Bledsoe's Beach site, spring or summer 2026.
-6. Your own dated photographs, taken from the road, of the outlets, the big stores, the industrial parks, and the interchange.
+1. **Five firms with trade certificates.** EMF, Brammall, Cequent, Trans-Guard, and Air-Way lost jobs to imports or to work moved abroad. Did each plant close, shrink, or stay?
+2. **Bledsoe's Beach.** The final county vote, from June 2026 on.
+3. **The outlets.** Seven stores are left in December 2026. How are the other buildings used?
+4. **Family Dollar at Ashley.** The building was finished by April 2012. The opening day is not found.
+5. **Your own dated photographs,** taken from the road, of the outlets, the big stores, the industrial parks, and the interchange.
+
+## 4. The years 1821 to 1840
+
+1. **The bands themselves.** Simon Pokagon spoke at Angola on August 16, 1894. He declined to describe the removal. His words are a place to begin, and he spoke for the Pokagon band, not for every village here.
+2. **The 1894 newspaper.** The *Steuben Republican*, August 1894, would show the speech as first printed. We have a reprint.
+3. **The first land entry.** September 17, 1831, for the county, and November 28, 1832, for Millgrove Township. The land office index would prove both.
+4. **Wet ground.** The 1933 soil map marks 19,776 acres of muck and peat, one tenth of the county. I can draw it as wet ground from soils.
+
+## 5. The years 1900 to 1944
+
+1. **Lake James plats.** Twelve were on the map by 1912. The recorder has the dates.
+2. **One-room schools before 1934.** The last ones closed about 1935 and in the war years. Harmon's school history should date the earlier ones.
+3. **Fremont's hospital.** It closed, or changed hands, about 1921 to 1923.
+4. **My part.** Trace the electric line, the 1933 houses, and the wet ground from the two maps.
 
 ## A question to carry with you
 
-If the county is an access corridor and not a hub, where does the money stop? Some answers are in. In 1966 a printed directory of Lake James gave more home addresses in Fort Wayne than anywhere else, and only about one in four in Angola. In 1979 more of the summer people came from Fort Wayne than from anywhere else, and many from Toledo. The outlets were started by a Fort Wayne developer and later sold to national chains. Next, look for who owned the plants, and in which cities. A company's home town is enough. No private names.
+If the county is an access corridor and not a hub, where does the money stop? The region map now draws the answers we have. The lake homes point to Fort Wayne. Of the six large plants with a known owner, three belonged at some time to Toledo companies, one to Cleveland, one to Dayton, and one to Bryan, Ohio. Work points another way. About two in three working residents have jobs inside the county, and more people drive in from Branch and Hillsdale Counties in Michigan than drive out to them. Six plants are too few to call it a pattern. The home towns of Moore Business Forms, Vestil, Autoform, Cequent, Trans-Guard, and Air-Way would test it. No private names.

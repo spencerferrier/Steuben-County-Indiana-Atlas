@@ -1,12 +1,12 @@
 # County map: how it is built
 
-The author approved this look on December 23, 2026, and asked for the county map to be built on from here. It is now one page with one year slider, 1821 to 2026.
+The author approved this look on December 23, 2026, and asked for the county map to be built on from here. It is now one page with one year slider, 1821 to 2026, at three scales: the county, the region, and the state with the Great Lakes.
 
 ## Run it
 
-`cd look && npm install && npm run build`, then serve `look/dist`. `?m=opening-day-at-fox-lake` opens one moment, `?y=1960` a year, `&v=lakes` a view (`county`, `lakes`, `angola`, `south`), `&gone` the lines that are gone. The page uses its own small renderer (`look/look.js`), not the Metz engine, and the Metz repository was not touched.
+`cd look && npm install && npm run build`, then serve `look/dist`. `?m=opening-day-at-fox-lake` opens one moment, `?y=1960` a year, `?level=region&y=1860` a wider map (`region` or `state`), `&v=lakes` a view (`county`, `lakes`, `angola`, `south`), `&gone` the lines that are gone. The page uses its own small renderer (`look/look.js`), not the Metz engine, and the Metz repository was not touched.
 
-`PUBLIC=1 sh build.sh` leaves out the first chapter, on Potawatomi country, with its trails and Native places, which waits for talks with the bands. The plain build is the working version.
+`PUBLIC=1 sh build.sh` leaves out the first chapter, on Potawatomi country, with its trails and Native places, and the region and state ties that end by 1841. It waits for talks with the bands. The 1894 speech of Simon Pokagon stays in, since he gave it in public and it is quoted from print. Raise it in those talks all the same. The plain build is the working version.
 
 ## Change the story without touching code
 
@@ -21,6 +21,16 @@ The author approved this look on December 23, 2026, and asked for the county map
 - **Communities** (`&places`) gives each place a row on the slider's time scale. A thicker bar means more functions at once. Pale means no end date, or no start date, has been found. In `community-functions.json` a 1 in fourth place means a source shows it is still there today, so the bar stays solid. Tapping a town on the map opens its row.
 - **Townships** close the same list. Each shape is the people of every census since 1850, drawn to that township's own highest count. "Show on the map" outlines today's boundary until the map moves on. Dates come from `townships` in the case file, and counts from `township_population` and `township_homes`.
 - People and farms sit on separate strips above the slider, because they are different scales.
+
+## Region and State
+
+- **Why they are there.** The county's economy was tied to other places: who bought its wheat, who owned its plants and lake homes, where people worked, and what Indiana decided. The same year shows at every scale. The arcs are those ties, colored by goods, owners and money, people, and government.
+- **The words, dates, statuses, and sources** are in `plates` in the case file. `beats` are the cards, `ties` the arcs, `acts` what the State of Indiana did, `routes` the lines, and `key_lines` the small map in the corner. Then run `scripts/plates/plates.py` to rebuild `geo/plates.json`. It joins them to paths, city counts, and relief.
+- A moment with the scale `region` or `state` in the case file opens on that map.
+- **Paths.** Rail lines follow today's track where it is still down. Where it is gone they are straight pieces from town to town, drawn pale. The canals follow the rivers they ran beside. US 20 and US 27 are joined from town to town. The toll roads and interstates are today's.
+- **What is left out.** Only closings inside the county are dated, so rail lines elsewhere stay on the map after they were gone. Lines that touch neither the county nor its markets are not drawn. Other interstates appear from 2000, because their opening years are not on file.
+- **City circles** use area for population, at the last census before the year shown. The two maps use different scales.
+- **The line in the corner map** is a reading of what mattered most to the county, not a measurement.
 
 ## How years are drawn
 
@@ -39,6 +49,7 @@ The author approved this look on December 23, 2026, and asked for the county map
 | `geo/map1960.json` | About 8,100 houses and other buildings and the roads of 1959 to 1961, and about 2,000 buildings added by about 1981, made by `scripts/year1960.py` |
 | `geo/buildings-now.json` | 26,130 buildings, `[x, z, length, width, angle]`, made by `scripts/today.py` from Microsoft's US Building Footprints, version 2, Open Database License. Barns and sheds are in it, so never set the count beside 1940 or 1960 |
 | `geo/ground-1831.jpg`, `ground-1910.jpg`, `ground-1960.jpg`, `ground-2026.jpg`, `trees-1960.json`, `roads-2024.json` | More grounds, made by `scripts/grounds_more.py` and `scripts/year1960.py`; today's roads from the Census |
+| `geo/plates.json`, `ground-region.jpg`, `ground-state.jpg` | The region and state maps: relief, lines, cities, ties, and cards, made by the scripts in `scripts/plates/` from the case file, Census shapefiles, Natural Earth, and public elevation tiles |
 | `evidence/1831/` | From the twelve survey plats: `trails-and-prairie.json` (trails, Jackson Prairie, and the four Native places the surveyors marked, in the map's own frame), `plat-fits.json` (how each sheet was placed), `lakes-8m.png` |
 | `evidence/1960/` | For each sheet, the marks kept as houses, the marks added by 1981, and road scores. `cover-8m.png` uses the 1940 key |
 | `evidence/1880/` | For each atlas township map: `houses` and `roads` in `NAME.json`, traced dark areas (lakes, plats, and many false ones) in `NAME-areas.json`. `lakes-and-plats-8m.png` has 1 for lake, 2 for plat, 3 for both |
@@ -74,5 +85,6 @@ The author approved this look on December 23, 2026, and asked for the county map
 
 ## Suggested next steps
 
-1. Region and state levels on the same slider.
-2. Print pictures and a recorded time lapse.
+1. Trace the electric line from the 1912 atlas, and the houses and wet ground from the 1933 soil map.
+2. The ledger and its charts.
+3. Print pictures and a recorded time lapse.

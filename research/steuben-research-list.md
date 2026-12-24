@@ -1,6 +1,6 @@
 # Steuben County: research list
 
-Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
+Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, your two newest sets are in `steuben-findings-weakest-eras.md` and `steuben-findings-gaps-by-community.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
@@ -10,7 +10,7 @@ You answered nearly all of the earlier questions on December 24. These are the e
 
 | Still needed | Where |
 |---|---|
-| The year Hudson's grade school closed. It was between 1956 and 1969, most likely 1964 to 1966 | Prairie Heights school office, or a state school directory from after 1955-56 |
+| The year Hudson's grade school closed. It was between 1956 and 1968. Scott Center's falls in the same years | Prairie Heights and Angola school offices, or a state school directory from between those years |
 | Whether Steubenville's post office closed in 1932. It was gone by July 1939 | *Postal Bulletin* for 1932, or the postmaster records on Ancestry |
 | The last day of the Wabash mixed train, between September 1951 and May 1961. Also whether regular trains ended on April 1, 1933 | Public Service Commission, 1933 and 1960 |
 | The Lakeside Park plat | LaGrange County Recorder first, for Lakeside Park or Lakeside Addition in Milford Township, then Steuben |
@@ -19,25 +19,24 @@ You answered nearly all of the earlier questions on December 24. These are the e
 
 These are the blanks in the community rows on the map, beyond the loose ends above.
 
-| Place | Still missing |
-|---|---|
-| Hamilton | The year its first school opened. The brick one was built in 1878 |
-| Orland | The year its grade school closed. It was between 1964 and 1986 |
-| Flint | The year its grade school closed. It was between 1959 and 1986 |
-| Salem Center | The year its grade school closed. It was between 1964 and 1986 |
-| Scott Center | The year its grade school closed. It was between 1956 and 1986 |
-| Otsego Center | When its school opened and closed. It was gone by 1955 |
-| Lake parks | The year of the first lots at Russell's Point, now Forest Park, and at Clark's Landing, Ravinia Oaks, Westview, Meadow Shores Park, and Moonlight. Also Wildwood, which was under way by 1946 |
-| Townships | The year Clear Lake, Millgrove, Pleasant, and Steuben were formed. Fremont was probably formed as Brockville on June 26, 1837. The first Commissioners' record book, 1837 to 1850, should settle all five |
-| Fremont's hospital | The year it closed. Dr. Wade opened it in 1914, and it was the only one in the county |
+| Place | Now known | Still missing |
+|---|---|---|
+| Hudson, Scott Center | Grade schools gone by fall 1968 | The year each closed, 1956 to 1968 |
+| Orland, Flint, Salem Center | Grade schools open in fall 1970 | The year each closed, 1971 to 1986 |
+| Otsego Center | School gone by fall 1934 | The year it opened |
+| Hamilton | Brick school of 1878 | The year of the first school |
+| Clear Lake Township | Formed between November 1848 and 1852 | The date |
+| Pleasant, Millgrove, Steuben, and Fremont Townships | Formed between June 1837 and November 1840 | The dates. The first Commissioners' record book, 1837 to 1850, should settle all five |
+| Fremont's hospital | Opened 1914. Dr. Wade had left by 1923 | The closing day, about 1920 to 1923 |
+| Lake parks | Moonlight Bay about 1893. Ravinia Oaks between 1984 and 1988. Meadow Shores Park by 2002. Russell's Point after the First World War. Westview was never recorded | Plat dates, and the first lots at Westview and Clark's Landing |
 
 ## The five that would help most after that
 
-1. **The road from the Angola square to Lake James.** Craig Berndt's book on the electric line should print the route. Its first half mile and its crossing with the Valley Line are known. The part between US 20 and County Road 100 North is not.
+1. **The *Harris Indiana Industrial Directory***, 1999 and 2007 first. Both can be borrowed on the Internet Archive with a free account. Compare the Angola pages, and you have the plants that vanished.
 2. **Old phone books or city directories** at the Angola library, for about 1975, 1985, 1995, and 2005. They would date most plants, shops, and resorts. Your own memory helps here too. The questions are in part 1.
-3. **The history of the county's schools** by Wilma Harmon, 1976, at the same library. It is the best lead on when the one-room schools closed.
-4. **The 1912 county atlas** by Harvey Morley. It was made while both small railways were running.
-5. **Lake James plat dates** from the County Recorder. It is the big lake with the most dates missing. The names to ask for are in part 4.
+3. **The Prairie Heights school office,** for the last year at Orland, Flint, Salem Center, and Hudson.
+4. **Lake James plat dates** from the County Recorder. It is the big lake with the most dates missing. The names to ask for are in part 4.
+5. **The first Commissioners' record book,** 1837 to 1850. It should date five townships and the first roads.
 
 You can stop looking for a county map with houses from before 1870. Neither the Library of Congress list nor the State Library list has one, and it was probably never made. If one turns up anyway, it would still be the best find of all.
 
@@ -46,14 +45,14 @@ You can stop looking for a county map with houses from before 1870. Neither the 
 A line or two and a rough year is enough. I'll record each answer as reported, from you.
 
 1. What stood at State Roads 120 and 127 before the outlets came in 1985?
-2. Which factories opened or closed in your lifetime, and where? We have Weatherhead and Dana, Aro and Ingersoll-Rand, Owens Corning, Carlisle, Autoform, and Vestil. In 1962 there was also a plant making switchgear, one making vehicle parts and one printing business forms. Do you know their names?
-3. What happened to the shops on the Angola square after the big stores came? Was there a Kmart or another big store before Meijer? When did the first Walmart open?
+2. Which factories opened or closed in your lifetime, and where? We have Weatherhead and Dana, Aro and Ingersoll-Rand, Owens Corning, Amcast, Ransburg and Carlisle, Autoform, and Vestil. In 1962 there was also a plant making switchgear, one making vehicle parts and one printing business forms. Do you know their names?
+3. What happened to the shops on the Angola square after the big stores came? Was there a Kmart or another big store before Meijer came in 2000? When did the first Walmart open?
 4. Which grade schools do you remember closing, and which buildings still stand? Hudson, Orland, Flint, Salem Center, and Scott Center are the ones with no exact closing year.
 5. Did building on the lakes change after the central sewers were finished in 2005?
 6. Which lakes turned from cottages to year-round houses first?
 7. Do you remember any of these on US 20 or US 27: Wards Cut Rate, the Pines, Morgans, Fifth Wheel Sinclair, Arnolds Shell, or the two stations called Midway? Which side of Angola was each one on?
 8. Which of the 42 places do people still call by name? What do local people call places that the maps miss?
-9. Did people ever call the bank west of Center Lake the old electric or Paltytown line?
+9. Did the DeVilbiss or Ransburg plant move within Angola before it stood on North Wayne Street? Your project has that site opening about 1977, and a company report has a plant built between 1960 and 1970.
 10. Which one place shows the change since 1970 best?
 11. When did people start calling Holly's Follies "Fun Spot"?
 
@@ -61,7 +60,8 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 
 | Look for | Where | It would settle |
 |---|---|---|
-| The first week of January 1917, the Valley Line wreck at Inverness | *Steuben Republican*, through INSPIRE and Newspapers.com | The date. The 1955 history gives both December 31 and January 2 |
+| Simon Pokagon's address at Angola, August 16, 1894 | *Steuben Republican*, through INSPIRE and Newspapers.com | The speech as first printed. We have a reprint of 1994 |
+| Fremont's hospital, 1921 to 1923 | Same paper | When it closed |
 | The refrigerator company's name, 1907 to 1909 | Same paper, or the Angola fire insurance maps | The factory that never ran |
 | The Paltytown sale, 1922 | Same paper | Who bought it |
 | When Angola won the Weatherhead plant, 1940 to 1946 | *Angola Herald* and *Steuben Republican* | It was open by June 1946. The older date of 1942 belongs to the building |
@@ -69,8 +69,8 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 | Menards, December 2004, and January 2005 | *Herald Republican* | The opening day. We have December 21, 2004, from a store list |
 | When Holly's Follies became Fun Spot, 1967 to 1984 | *Angola Herald* | The one missing date for the park |
 | Page post office, 1903 | *Postal Bulletin* | When it closed, and whether a mail route closed it |
-| The 1912 atlas, all twelve townships if you can | Ancestry, "U.S., Indexed County Land Ownership Maps, 1860-1918" | Both small railways, lake plats, schools |
-| The first land entry, 1831 or 1832 | Fort Wayne land office entries, Indiana Digital Archives | Two old books disagree by a year. The 1831 plats were copied for the land office on December 9, 1831 |
+| What became of EMF, Brammall, Cequent, Trans-Guard, and Air-Way | *Herald Republican*, 2005 to 2010 | Whether each plant closed. We have only the trade certificates |
+| The first land entries, September 17, 1831, and November 28, 1832 | Fort Wayne land office entries, Indiana Digital Archives | The first is the county's and the second Millgrove Township's, by the local histories. The index would prove both |
 
 **Three more 1923 lake surveys**, if they open for you. They draw each cottage.
 [Lake George](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/6015), [Lake Gage](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/5991) and [Crooked Lake](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271).
@@ -81,13 +81,13 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 
 - What the Pokagon Band and the Nottawaseppi Huron Band know of the two villages, near Salem Center and north of Hamilton Lake, whenever your conversations are ready.
 - The surveyors' written notes for the sections with the villages, the field, and the wigwam. They are on the Internet Archive with the plats, and I can read them.
+- Simon Pokagon's speech is a place to begin such a talk. He declined to describe the removal, and the page says so.
 - Any account of when people left each village. The map keeps both to 1840 because no date is on file.
 
 ## 3. Libraries and your own boxes
 
-- **Angola library:** the phone books, Harmon's school history, and Craig Berndt's book on the Lake James railway. Berndt used deeds and air photos, so it may prove the electric line's route. A second book, on the Valley Line, was nearly done in 2021.
-- **Indiana Historical Society, collection P 0676:** the 1908 and 1915 Valley Line timetables. The 1915 one should list every stop.
-- **Harris Indiana Industrial Directory,** 1960s to 1990s, at a larger library: plant names, products, and sizes by year. This is now the best source for the factories.
+- **Angola library:** the phone books, Wilma Harmon's 1976 school history for closings before 1934, and Craig Berndt's book on the Lake James railway for its stops.
+- **Harris Indiana Industrial Directory,** 1960s to 1990s, at a larger library: plant names, products, and sizes by year. This is still the best source for the factories.
 - **Lake James directories, 1998 and 2001:** on the Internet Archive. I can count where the owners lived, as I did for 1966.
 - **Your Valley Line map:** the title page of the book it came from, so we can cite it.
 - **Your boxes:** photographs and postcards of Paltytown, Fox Lake, Pleasant Lake, the Angola square, or any lake before 1970. Also any county plat book from the 1960s, and anything you wrote for Aton Revisited.
@@ -95,13 +95,12 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 ## 4. County offices
 
 **Recorder**
-- The recording date of each Lake James plat: Spring Point, Lake James Park and its additions, Red Sand Beach and its additions, Pleasant Point, Hickory Point, Eli's Point, Weldon's Landing (now Bledsoe's Beach), Lake James Beach, Windemere Beach, Grand View, Fountain Park, Gleneyre Beach, Lone Tree Point, and Paltytown. Snow Lake Park, too.
-- Crooked Lake after 1888: Cedar Side, Crown Point, and Old Point Comfort.
+- The recording date of each Lake James plat: Spring Point, Lake James Park and its additions, Red Sand Beach and its additions, Pleasant Point, Hickory Point, Eli's Point, Weldon's Landing (now Bledsoe's Beach), Lake James Beach, Windemere Beach, Grand View, Fountain Park, Gleneyre Beach, Lone Tree Point, and Paltytown. Snow Lake Park, too. Twelve of them were on the map by 1912.
+- Crooked Lake after 1888: Cedar Side, Crown Point, Old Point Comfort, Shady Side, Rose Lawn, and Pebble Beach, all by 1912.
 - Parks with no plat date yet: Russell's Point (now Forest Park), Oakwood Place, Clark's Landing, Ravinia Oaks, Wildwood, Westview, Meadow Shores Park, Moonlight, and Glen Eden.
 - Fox Lake: the first plat, 1926 or 1927, Tri-State Beach by 1951, and the north shore in 1966.
 - Subdivisions around Angola since 1945. Start with Redding Heights, Timbercreek, Ridgeview, Sunnyfield, Easton Place, Herrington Heights, and the Country Fair Addition. The plat books show the first year each one appears, not the year it was recorded. A printed index of plats with dates would answer all of these at once.
 - Hamilton Lake deeds, 1889 to 1916. They would show who bought the lake from the failed Fort Wayne company.
-- Railroad deeds from 1903 and 1904, between Angola and Lake James.
 - Toll Road deeds, 1954 to 1956. The number of deeds and acres is enough. No names.
 
 **Drainage Board and Surveyor**
@@ -124,8 +123,9 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 ## 5. Done, thank you
 
 - **Maps:** 1876, 1899, 1902, 1910, both from about 1936, and the 1923 Lake James survey
+- **More maps:** the 1912 county atlas and the 1933 soil map, both on the Internet Archive
 - **Books:** *A Hoosier Village* and the 1955 county history
-- **Railways:** the Valley Line's path, and the end of the Lake James cars
+- **Railways:** the Valley Line's path, stops, and wreck, December 30, 1916. The electric line's whole route, and the end of its cars
 - **Water:** the Pigeon Creek dredging, and the Fort Wayne plan for Hamilton Lake
 - **Lakes:** the first plat on Crooked, Clear, Hamilton, Gage, and George, and dates for Cold Springs, Penn Park, Island Park, Panama, Fountain Park, and Circle Park
 - **Metz post office:** 1849 to 1959
@@ -138,7 +138,7 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - **Townships:** first land entries, first settlers, and homes from 1990 to 2020
 - **Wikipedia:** the pages on 22 places and all 12 townships are read
 - **Post offices:** opening and closing dates for most of them, from the 1955 history's own list, and the first rural mail routes
-- **Schools:** the high schools, when most townships joined their schools, and Helmer's school, built in 1906 and closed in 1934
+- **Schools:** the high schools, when most townships joined their schools, and Helmer's school, built in 1906 and closed between 1937 and 1939
 - **School towns:** Hudson and Ashley, from the first building to the last high school class
 - **Trains:** the last passenger train on the Fort Wayne to Jackson line, July 17, 1943, found in a newspaper of that week. A mixed train on the Wabash is proven for 1944 and 1951, and gone by May 1961
 - **Towns:** Orland was incorporated April 16, 1915
@@ -160,10 +160,17 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - **Casino:** voted down November 3, 2026
 - **Courtney Corner:** once Courtney's Corners, and Nine Mile Corners by 1955
 - **Excursion trains:** the first ran in July 2022
-- **Stores:** Meijer in 1999 and the Walmart Supercenter in 2001. Menards in December 2004
+- **Stores:** Meijer on April 4, 2000, by the store list you chose. The Walmart Supercenter in 2001. Menards on December 21, 2004, by a store list
+- **The Ransburg and Carlisle plant:** its owners in order, and its closing on December 31, 2017, from your project
+- **Pokagon's address at Angola,** August 16, 1894
+- **Fremont's wheel plant:** Amcast, 1984 to 2006
+- **The last small schools:** closed about 1935 and between 1940 and 1946
+- **The first hospitals:** Angola's, 1900 and 1910. Fremont's came in 1914 and was not the only one
 
 ## 6. My jobs, not yours
 
+- Tracing the electric line from the 1912 atlas, and the houses and wet ground from the 1933 soil map
+- Comparing the schools on those two maps, to see which closed between them
 - Counting the 1966 Lake James directory by hand from the page images
 - Checking the early factory counts, 1947 to 1977, against the page images
 - Checking the 1979 lake study's tables against the page images

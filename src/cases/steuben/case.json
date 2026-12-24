@@ -73,9 +73,10 @@
       "refs": [
         "interstate1885",
         "beers1880",
-        "atlas1876"
+        "atlas1876",
+        "notes-weak"
       ],
-      "note": "John Stayner entered land in the same section ten days later. Both books give the southeast quarter in one place and the southwest in another. The federal land records would settle it. The 1876 atlas agrees on the day, the man, and the tract, but puts the entry in 1832, the year after he built his cabin."
+      "note": "John Stayner entered land in the same section ten days later. Both books give the southeast quarter in one place and the southwest in another. The federal land records would settle it. The 1876 atlas agrees on the day, the man, and the tract, but puts the entry in 1832, the year after he built his cabin. The 1832 date in some accounts is the first entry in Millgrove Township, November 28, 1832."
     },
     "jamestown_entries": {
       "label": "Land entered in Jamestown Township",
@@ -323,7 +324,7 @@
     },
     "carlisle": {
       "label": "Carlisle Fluid Technologies, Angola",
-      "value": "closing announced October 2017 for the end of the year, with 31 jobs; the plant began as DeVilbiss",
+      "value": "closing set for December 31, 2017, with 31 jobs; before that the plant was DeVilbiss, then Ransburg",
       "status": "reported",
       "source": "Inside INdiana Business",
       "date": "2017",
@@ -331,9 +332,12 @@
         "iib-carlisle",
         "kpc-carlisle",
         "champion1975",
-        "notes-gaps"
+        "notes-gaps",
+        "notes-weak",
+        "notes-ransburg",
+        "fwbiz-carlisle"
       ],
-      "note": "The state notice is dated October 30, 2017, and takes effect December 31. Its building goes back to DeVilbiss, not to Ransburg. Any Ransburg link came later and still needs a source."
+      "note": "The state notice is dated October 30, 2017. The plant at 1910 North Wayne Street began as DeVilbiss and took the Ransburg name after Illinois Tool Works joined the two in 1990. See ransburg_plant."
     },
     "vestil": {
       "label": "Vestil Manufacturing",
@@ -461,7 +465,7 @@
         "kpc-dredge",
         "notes-news8"
       ],
-      "note": "From a 2014 watershed plan, quoted by Hippensteel. It covers the watershed, which runs outside the county, so it is not a county figure. No county acreage is found.",
+      "note": "From a 2014 watershed plan, quoted by Hippensteel. It covers the watershed, which runs outside the county, so it is not a county figure. No county acreage is found. For the county, see muck_1933.",
       "unit": "acres"
     },
     "coal": {
@@ -482,9 +486,11 @@
         "nei1920",
         "morley1955",
         "wiki-lakejames",
-        "notes-news9"
+        "notes-news9",
+        "atlas1912",
+        "notes-weak"
       ],
-      "note": "Four of the dates come from the plat list in the 1920 history. The 1955 history calls Lakewood of 1891 the first lake plat, but the 1920 list has two before it. On Hamilton Lake, the Island followed in 1913 and Penn Park in 1916. The 1955 history draws 30 or so of the lake plats lot by lot. Lake James needs more dates from the Recorder. Names to ask the Recorder for on Lake James are Eh's Point, Hickory Point, Lake James Park, Weldon's Landing, Lake James Beach, Windemere Beach, Grand View, Red Sand Beach, Fountain Park, Glen Eden, Gleneyre Beach, and Lone Tree Point.",
+      "note": "Four of the dates come from the plat list in the 1920 history. The 1955 history calls Lakewood of 1891 the first lake plat, but the 1920 list has two before it. On Hamilton Lake, the Island followed in 1913 and Penn Park in 1916. The 1955 history draws 30 or so of the lake plats lot by lot. Lake James needs more dates from the Recorder. Names to ask the Recorder for on Lake James are Eh's Point, Hickory Point, Lake James Park, Weldon's Landing, Lake James Beach, Windemere Beach, Grand View, Red Sand Beach, Fountain Park, Glen Eden, Gleneyre Beach, and Lone Tree Point. The 1912 atlas shows the lots of twelve Lake James places, among them Lake James Park, Red Sand Beach, Hickory Point, Lone Tree Point, Eli's Point, Spring Point, Grand View, and Paltytown, so those were laid out by 1912. On Crooked Lake it has Crown Point, Old Point Comfort, Shady Side, Rose Lawn, Pebble Beach, and Cedar Side. It lacks Weldon's Landing, Lake James Beach, Windemere Beach, Fountain Park, Glen Eden, and Gleneyre Beach, which probably came later.",
       "source": "History of Northeast Indiana; Morley, Harvey W., ed; Wikipedia; Research notes"
     },
     "potawatomi_today": {
@@ -535,9 +541,11 @@
         "kpc-valley",
         "kpc-valley2",
         "fwrailfan",
-        "sims1912"
+        "sims1912",
+        "sjv-system",
+        "notes-weak"
       ],
-      "note": "Paid for by Herbert E. Bucklen of Elkhart, who made his money from a patent salve and wanted to join the Chicago and Toledo electric lines. Only about nine miles, Elkhart to Bristol, were electric. In this county it ran steam and gas trains, with freight and passengers. The historical society gives his death as 1916, Berndt as 1917. The 1911 date is a lead. The maps of 1939 to 1942 draw no track, but they do draw its banks. See valley_route for the path.",
+      "note": "Paid for by Herbert E. Bucklen of Elkhart, who made his money from a patent salve and wanted to join the Chicago and Toledo electric lines. Only about nine miles, Elkhart to Bristol, were electric. In this county it ran steam and gas trains, with freight and passengers. The historical society gives his death as 1916, Berndt as 1917. The 1911 date is a lead. The maps of 1939 to 1942 draw no track, but they do draw its banks. See valley_route for the path. Passenger trains reached Berlien in the fall of 1913, North Metz in 1914, and Columbia in 1915, by a history of the railway. To the end in 1918 the stops were Inverness, Angola Junction, and Berlien. Ellis had a shelter but was in no timetable.",
       "source": "Indiana Historical Society; Berndt, Craig, quoted in KPC News; KPC News; The Fort Wayne Railfan forum"
     },
     "valley_debt": {
@@ -1780,7 +1788,7 @@
     "electric_route": {
       "label": "Path of the electric railway to Lake James",
       "value": "from the circle west along Maumee Street, over the railroad, then north beside the city water and light plant, northwest over the marsh by Center Lake, north across County Road 100 North, and on to Paltytown",
-      "status": "inferred",
+      "status": "reported",
       "date": "1904 to 1918",
       "refs": [
         "berndt-map",
@@ -1792,9 +1800,11 @@
         "dryer1889",
         "notes-news8",
         "sjv-system",
-        "notes-gaps"
+        "notes-gaps",
+        "atlas1912",
+        "notes-weak"
       ],
-      "note": "The first half mile is reported: a published map draws it, leaving Maumee just west of the railroad. After that a narrow shelf along a hillside lines up with a curved bank 0.57 mile long in the marsh west of Center Lake, and a low fence row runs on across County Road 100 North, where the news story places the old roadbed. Those pieces show in the elevation data, but that they are the electric line is inferred. The fence row also follows a survey line. About 1.9 miles are joined up by eye. The path measures 3.87 miles; the news accounts give 3.75 and 3.9. Dryer found Center Lake already ditched in 1889, so the bank there could be drainage work. No source yet names Center Lake on the route. A book on the Valley Line, as given in the research notes, puts the crossing of the two railways 0.35 mile north of County Road 100 North and 20 feet west of County Road 150 West. The path drawn here passes within about 10 meters of that point.",
+      "note": "The first half mile is reported: a published map draws it, leaving Maumee just west of the railroad. After that a narrow shelf along a hillside lines up with a curved bank 0.57 mile long in the marsh west of Center Lake, and a low fence row runs on across County Road 100 North, where the news story places the old roadbed. Those pieces show in the elevation data, but that they are the electric line is inferred. The fence row also follows a survey line. About 1.9 miles are joined up by eye. The path measures 3.87 miles; the news accounts give 3.75 and 3.9. Dryer found Center Lake already ditched in 1889, so the bank there could be drainage work. No source yet names Center Lake on the route. A book on the Valley Line, as given in the research notes, puts the crossing of the two railways 0.35 mile north of County Road 100 North and 20 feet west of County Road 150 West. The path drawn here passes within about 10 meters of that point. The county atlas of 1912 draws the line whole, on pages 15, 29, and 31, past Little Center, and Middle Center Lakes and along the west side of Center Lake. So the lake route is now on a map of the time, as read in the research notes. The page still draws it from the elevation data until the atlas is traced. The atlas puts the crossing of the two railways about two-thirds of a mile north of County Road 100 North, and the railway history 0.35 mile.",
       "source": "Berndt, Craig; KPC News; US Geological Survey; Lake James Christian Assembly; US Census Bureau",
       "runs": [
         {
@@ -2741,22 +2751,24 @@
     },
     "outlets": {
       "label": "Outlet stores at the Toll Road and I-69",
-      "value": "opened in 1985 with four stores and had 55 in 1998; later called The Outlet Shoppes at Fremont",
+      "value": "opened in 1985 with four stores, had 55 in 1998, and lists 7 in December 2026",
       "status": "reported",
-      "date": "1985 to 2007",
+      "date": "1985 to 2026",
       "refs": [
         "kpc-outlets2007",
         "kpc-outlets",
         "funbook1991",
         "local-1222",
-        "gnis"
+        "gnis",
+        "outlet-directory",
+        "notes-weak"
       ],
-      "note": "Sold for $9.1 million in 1994, to Prime in 1998, and again in 2007, when several big names had already left. A 1991 visitors guide has the Valley Outlet Center at State Roads 120 and 127. The author reports that the outlets rose and fell with the economy.",
+      "note": "Sold for $9.1 million in 1994, to Prime in 1998, and again in 2007, when several big names had already left. A 1991 visitors guide has the Valley Outlet Center at State Roads 120 and 127. The author reports that the outlets rose and fell with the economy. Counts from web pages, dated by the age of each page, give 27 about 2013, 23 in 2019, which is weak, and 10 in the spring of 2025.",
       "source": "KPC News; Local knowledge"
     },
     "big_box": {
       "label": "The big stores on the north side of Angola",
-      "value": "Walmart opened in 1991; Meijer in 1999 or 2000; Walmart became a Supercenter in 2001; Menards opened in December 2004",
+      "value": "Walmart opened in 1991; Meijer on April 4, 2000; Walmart became a Supercenter in 2001; Menards opened in December 2004",
       "status": "reported",
       "date": "1991 to 2004",
       "refs": [
@@ -2767,7 +2779,7 @@
         "notes-gaps",
         "kpc-kohls"
       ],
-      "note": "The author remembers Meijer in 1999. A list kept by fans gives April 4, 2000. The same list gives December 21, 2004, for Menards, and a news item on its grand opening fits January 2005. The Supercenter year is from the author, and a community wiki gives July 18, 2001. Kohl's was planned for October 2008. The yearly counts fit this order. See big_box_counts.",
+      "note": "The Meijer date is from a store list kept by fans, and the author chose it on December 24, 2026, over the 1999 of memory. It also fits the counts. General store jobs went from 334 in March 1999 to 585 in March 2000, when a store about to open would already have its staff. The same list gives December 21, 2004, for Menards, and a news item on its grand opening fits January 2005. The Supercenter year is from the author, and a community wiki gives July 18, 2001. Kohl's was planned for October 2008. See big_box_counts.",
       "source": "Local knowledge; KPC News; Bluepages (a community wiki)"
     },
     "big_box_counts": {
@@ -2778,7 +2790,7 @@
       "refs": [
         "cbp"
       ],
-      "note": "The counts do not name stores. General store jobs went from 334 in March 1999 to 585 in March 2000 and 756 in March 2001. The first rise fits Meijer opening in 1999. The home center fits Menards opening between March 2004 and March 2005. Both matches are inferred.",
+      "note": "The counts do not name stores. General store jobs went from 334 in March 1999 to 585 in March 2000 and 756 in March 2001. The first rise fits a Meijer hired up to open that April. The home center fits Menards opening between March 2004 and March 2005. Both matches are inferred.",
       "source": "US Bureau of the Census"
     },
     "ashley_warehouses": {
@@ -2788,9 +2800,11 @@
       "date": "2011",
       "refs": [
         "ashley-dc",
-        "local-1222"
+        "local-1222",
+        "patriot",
+        "notes-weak"
       ],
-      "note": "Reports place them on the DeKalb County side of Ashley, so their jobs are not in the Steuben counts. Opening dates not found.",
+      "note": "Reports place them on the DeKalb County side of Ashley, so their jobs are not in the Steuben counts. Opening dates not found. The building of the Family Dollar warehouse was finished by April 2012, by the engineer's account.",
       "source": "Area Development; Local knowledge"
     },
     "growth_push": {
@@ -2911,13 +2925,15 @@
     },
     "district_school_closings": {
       "label": "When the one-room schools closed",
-      "value": null,
-      "status": "unknown",
-      "source": "not found",
-      "date": "",
+      "value": "about 1909 to 1946, township by township; the last ones are dated in last_small_schools",
+      "status": "reported",
+      "source": "Morley, Harvey W., ed; Indiana Department of Public Instruction",
+      "date": "1909 to 1946",
       "refs": [
         "morley1955",
-        "notes-news9"
+        "notes-news9",
+        "schooldir1935",
+        "notes-comm"
       ],
       "note": "Known so far: Jamestown Township Nos. 1, 3, and 4, in 1940, 1943, and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found. The state calls Collins, closed 1943, among the last rural schools open in the county. A local writer says the townships around Orland gave theirs up by the end of the 1930s. So the closings ran from about 1919 to 1946, township by township. The townships joined their schools between 1909 and 1926. See township_consolidation."
     },
@@ -3869,13 +3885,15 @@
     },
     "inverness_wreck": {
       "label": "The wreck at Inverness",
-      "value": "a steam train ran into a motor car unloading passengers at Inverness station; three people died, and 27 to more than 30 were hurt",
+      "value": "a freight train ran into a motor coach stopped at Inverness station; three people died, and 45 were seriously hurt",
       "status": "reported",
-      "date": "1916 or 1917",
+      "date": "December 30, 1916, 5:30 p.m.",
       "refs": [
-        "morley1955"
+        "sjv-system",
+        "morley1955",
+        "notes-weak"
       ],
-      "note": "The same book gives two dates, New Year's Eve 1916 in the Jackson Township chapter and January 2, 1917, in the Millgrove chapter. One chapter says the damage suits helped end the railway, and others blame the war and Bucklen's death. A newspaper of the first week of January 1917 would settle the date.",
+      "note": "The date and the count of the hurt are from a history of the railway, which gives them from the federal inquiry. One of the three died on January 16, 1917. The 1955 history has two other dates, New Year's Eve 1916, and January 2, 1917, and 27 to more than 30 hurt. The federal report is online but too blurred to read by machine.",
       "source": "Morley, Harvey W., ed"
     },
     "last_trains_jackson": {
@@ -4009,15 +4027,18 @@
       "source": "Wikipedia"
     },
     "fremont_hospital": {
-      "label": "The county's first hospital",
-      "value": "opened by Dr. R. L. Wade at Fremont, in a building put up for it in 1914",
+      "label": "Dr. Wade's hospital at Fremont",
+      "value": "a brick hospital at Toledo and Pleasant Streets, opened by Dr. R. L. Wade in 1914",
       "status": "reported",
       "date": "1914",
       "refs": [
         "nei1920",
-        "wiki-fremont"
+        "wiki-fremont",
+        "ama1912",
+        "ama1923",
+        "notes-comm"
       ],
-      "note": "The 1920 history calls it the only hospital in the county. When it closed is not found.",
+      "note": "The state marker and the 1920 history call it the first or only hospital in the county. The medical directory of 1912 already lists two at Angola: Wood Hospital, set up in 1900 with 12 beds, and Angola Hospital, set up in 1910 with 15. So Fremont's may be the first put up as a hospital. Dr. Wade was at Fremont in 1921 and at Coldwater, Michigan, by 1923. The hospital probably closed, or passed to another doctor, in between.",
       "source": "History of Northeast Indiana; Wikipedia"
     },
     "ashley_elementary": {
@@ -4067,9 +4088,12 @@
       "date": "1955–56",
       "refs": [
         "schooldir1955",
-        "nces-ccd"
+        "nces-ccd",
+        "schools1968",
+        "schools1970",
+        "notes-comm"
       ],
-      "note": "From the state school directory. Every other schoolhouse had closed. Clear Lake and Jamestown Townships sent all their pupils elsewhere. By 1986 the federal list has Angola, Pleasant Lake, Fremont, and Hamilton, and Prairie Heights over the line in LaGrange County.",
+      "note": "From the state school directory. Every other schoolhouse had closed. Clear Lake and Jamestown Townships sent all their pupils elsewhere. By 1986 the federal list has Angola, Pleasant Lake, Fremont, and Hamilton, and Prairie Heights over the line in LaGrange County. Hudson and Scott Center are missing from the federal list of 1968–69. In fall 1970 Orland had 307 pupils, Salem Center 255, and Flint 146, so those three closed between 1971 and 1986.",
       "source": "Indiana Department of Public Instruction"
     },
     "pleasant_lake_montessori": {
@@ -4288,7 +4312,7 @@
         "interstate1885",
         "morley1955"
       ],
-      "note": "All of this comes from settlers and their families, and much of it is told unkindly. They remember a camp on a farm just west of Angola, people of Baw Beese's band trading at Fremont and Jamestown, berries traded for bread, and cranberries carried to market at Coldwater. In section 2 of Salem Township, settlers of the 1830s could still see the hills of an old Native cornfield and called the place Indian Fields. Traders sold whisky. No Potawatomi account of this county has been found yet. The two histories also place burials. Those are left out here."
+      "note": "All of this comes from settlers and their families, and much of it is told unkindly. They remember a camp on a farm just west of Angola, people of Baw Beese's band trading at Fremont and Jamestown, berries traded for bread, and cranberries carried to market at Coldwater. In section 2 of Salem Township, settlers of the 1830s could still see the hills of an old Native cornfield and called the place Indian Fields. Traders sold whisky. No Potawatomi account that names a place in this county has been found. Simon Pokagon spoke at Angola in 1894. See pokagon_1894. The two histories also place burials. Those are left out here."
     },
     "lakes_1831": {
       "label": "The lakes before the ditches and dams",
@@ -4362,6 +4386,180 @@
         "notes-gaps"
       ],
       "note": "A partial list, from advertisements in the 1975 yearbook. Each yearbook from the 1920s to 1975 could give another."
+    },
+    "ransburg_plant": {
+      "label": "Who owned the plant at 1910 North Wayne Street, Angola",
+      "value": "DeVilbiss of Toledo, then Illinois Tool Works from about 1990, Graco from 2012, and Carlisle from 2015 until it closed at the end of 2017",
+      "status": "reported",
+      "source": "Research notes; Champion Spark Plug Company; Encyclopedia of Indianapolis",
+      "date": "before 1975 to 2017",
+      "refs": [
+        "notes-ransburg",
+        "champion1975",
+        "champion1980",
+        "kpc-carlisle",
+        "iib-carlisle",
+        "fwbiz-carlisle",
+        "indy-ransburg"
+      ],
+      "note": "Ransburg of Indianapolis patented a way to paint with static electricity in 1941. Illinois Tool Works bought it on April 1, 1989, and had joined DeVilbiss to it by the end of 1990, and the Angola plant took the Ransburg name. Graco bought the business in 2012 but was made to hold it apart, and sold it to Carlisle in 2015. In a straight line the head office was about 75 miles away in Toledo, 147 in Glenview, Illinois, 475 in Minneapolis, and 1,570 in Scottsdale, Arizona, when the plant closed. Opening date in conflict: the Ransburg module gives about 1977, from a news report that the plant had been here about 40 years. The 1975 report of Champion Spark Plug, which owned DeVilbiss, already lists an electronics plant here, built between 1960, and 1970, and its 1980 report has a new building. The two may both be right if the 1970s building replaced the first."
+    },
+    "pokagon_1894": {
+      "label": "Simon Pokagon at Angola",
+      "value": "he was asked to describe the removal and declined",
+      "status": "reported",
+      "source": "Pokagon, Simon",
+      "date": "August 16, 1894",
+      "refs": [
+        "pokagon1894",
+        "kpc-pokagon",
+        "pokagon",
+        "notes-weak"
+      ],
+      "note": "He spoke to the yearly meeting of the county's early settlers. Read from a reprint of 1994. He said his mother had told him of the removal and that he had tried all his life to forget it. He told the settlers that the land they had inherited was still sacred to him. He also said that in the fall of 1837 his father, Leopold Pokagon, went to Washington with other leaders to speak for their homes, and he described the long effort to collect money owed under the treaties. He spoke for the Pokagon band, near South Bend, and named no place in this county. The band most often named here was Baw Beese's. He spoke as if his people had vanished. They had not. The Pokagon Band of Potawatomi is a nation today with more than 4,300 citizens. This does not take the place of talks with the nations themselves."
+    },
+    "county_1849": {
+      "label": "The county in 1849",
+      "value": "about 6,000 people, 19 sawmills, 5 flour mills, 15 dry goods stores, and 200,000 bushels of wheat sent out in a year",
+      "status": "documented",
+      "source": "Indiana Gazetteer",
+      "date": "1849",
+      "refs": [
+        "gazetteer1849",
+        "notes-weak"
+      ],
+      "note": "About half the county was in timber, a third in oak openings, and a sixth in prairie. Angola had 400 people, Orland about 300, and Brockville, now Fremont, 250."
+    },
+    "trade_1858": {
+      "label": "Trade in 1858",
+      "value": "Fremont's goods were bought in New York and came by railway to Coldwater, Michigan, 16 miles away",
+      "status": "documented",
+      "source": "Hawes, George W",
+      "date": "1858",
+      "refs": [
+        "hawes1858",
+        "notes-weak"
+      ],
+      "note": "The directory says the Erie Railway. Fremont had 215 people. Angola had 700, with a steam sawmill, a steam saw, and flour mill, a planing mill, a foundry, leather dealers, and three hotels."
+    },
+    "mills_dated": {
+      "label": "Mills with a date",
+      "value": "sixteen, from the sawmill at Flint in 1834 to the Hudson flour mill of 1866",
+      "status": "reported",
+      "source": "History of Steuben County, Indiana; Morley, Harvey W., ed",
+      "date": "1834 to 1866",
+      "refs": [
+        "interstate1885",
+        "morley1955",
+        "notes-weak"
+      ],
+      "note": "Flint, sawmill 1834, and grist mill about 1840, burned in December 1858, rebuilt in 1861, and burned in 1917. Nevada Mills, from 1835. Jamestown, 1836. Orland, 1836, or 1838. Hamilton, after 1837, and a flour mill about 1859. Hollister's Corners in Salem, about 1844. The Pepper Mill on Fish Creek, 1844. Powers sawmill in York, 1845. Peters steam sawmill in York, 1846. Cline's Mill on Pigeon Creek in Scott, about 1845 to about 1870. A steam sawmill in Salem, on land bought in 1853. Hudson sawmill, 1855, and steam flour mill, December 1866, rebuilt in 1884. A steam sawmill in Otsego, 1855. Water came first, at creeks and lake outlets. Steam, from 1846, let mills move away from water. That pattern is a reading."
+    },
+    "townships_formed": {
+      "label": "When the townships were formed",
+      "value": "Jackson, Jamestown, Otsego, and Fremont in June 1837; Salem in spring 1837; York in November 1837; Pleasant by 1838; Millgrove, Steuben, and Richland by November 1840; Scott in March 1849; Clear Lake between November 1848 and 1852",
+      "status": "reported",
+      "source": "History of Steuben County, Indiana; Indiana Gazetteer",
+      "date": "1837 to 1852",
+      "refs": [
+        "interstate1885",
+        "gazetteer1849",
+        "notes-comm",
+        "notes-weak"
+      ],
+      "note": "Fremont was first called Brockville. The record of the first session puts it in township 36, which is almost surely a slip for 38. Pleasant took a strip from the west side of York in 1838. Scott was cut from York in 1849, and York got a mile back in 1850. Clear Lake is in no list of 1849 and has a vote for president in 1852, so its date is worked out from those. It was most likely split from Fremont. The first record book of the Commissioners would settle each one."
+    },
+    "last_small_schools": {
+      "label": "The last small schools, by the state directories",
+      "value": "four in Pleasant Township, Pleasant Point, and Jughandle closed by fall 1935; Alvarado by fall 1936; Sand and Helmer between 1937 and 1939; Dewey, Jamestown, and Nevada Mills between 1941 and 1946; Collins in 1943",
+      "status": "documented",
+      "source": "Indiana Department of Public Instruction",
+      "date": "1934 to 1946",
+      "refs": [
+        "schooldir1935",
+        "morley1955",
+        "notes-comm"
+      ],
+      "note": "The four in Pleasant were Crooked Lake, Sand Hill, Sowle Settlement, and Loon Lake. In two years the lower grades at Angola grew from 380 pupils to 506. By fall 1934 every school in Otsego Township but Hamilton was gone. The small schools seem to have ended in two steps, about 1935 and during the war. That is a reading."
+    },
+    "amcast": {
+      "label": "Amcast wheel plant, Fremont",
+      "value": "announced August 1983; opened 1984; closing set for June 2006, with about 260 jobs",
+      "status": "reported",
+      "source": "Amcast Industrial Corporation; KPC News",
+      "date": "1984 to 2006",
+      "refs": [
+        "amcast",
+        "kpc-amcast",
+        "taa",
+        "notes-weak"
+      ],
+      "note": "Aluminum wheels for cars. The company was from Ohio, once called Dayton Malleable. A state certificate of July 20, 2006, says the jobs were lost to foreign trade. With the Dana plant on Wohlert Street, about 510 jobs were set to go in the first half of 2006, two years before the recession."
+    },
+    "trade_certificates": {
+      "label": "Job losses certified as caused by trade",
+      "value": "EMF 2005, Amcast 2006, Brammall 2008, Cequent 2009, Trans-Guard 2010, and Air-Way at Hamilton 2010",
+      "status": "documented",
+      "source": "Indiana Department of Workforce Development",
+      "date": "2005 to 2010",
+      "refs": [
+        "taa",
+        "notes-weak"
+      ],
+      "note": "A certificate means the government agreed that jobs were lost to imports or to work moving abroad. It does not prove that a plant closed. An earlier one, for Electric Cord Sets in Angola, dates to October 1999."
+    },
+    "closings_2020s": {
+      "label": "Closings in Angola in the 2020s",
+      "value": "AAA Sales from December 2020, about 53 jobs; the Children's Factory from March 2023, 26 jobs",
+      "status": "reported",
+      "source": "Greater Fort Wayne Business Weekly",
+      "date": "2020 to 2023",
+      "refs": [
+        "fwbiz-aaa",
+        "fwbiz-children",
+        "notes-weak"
+      ]
+    },
+    "plant_owners": {
+      "label": "Where the owners of Angola and Fremont plants had their head offices",
+      "value": "Weatherhead, Cleveland; Dana, Toledo; DeVilbiss, Toledo; Owens Corning, Toledo; Aro, Bryan, Ohio; Amcast, Dayton; later Glenview, Minneapolis, and Scottsdale",
+      "status": "reported",
+      "source": "Research notes; Champion Spark Plug Company; Encyclopedia of Cleveland History; Wikipedia",
+      "date": "1946 to 2017",
+      "refs": [
+        "notes-weak",
+        "notes-ransburg",
+        "champion1975",
+        "ech-weatherhead",
+        "wiki-dana",
+        "wiki-owens",
+        "aro-history"
+      ],
+      "note": "Of six plants with a known first owner, three answered to Toledo, and all six to Ohio. Dana bought Weatherhead in 1977. The three Toledo firms were all part of the glass, auto parts, and paint trades. The sample is small, and plants owned from Indiana or by local people are left out of it."
+    },
+    "muck_1933": {
+      "label": "Wet ground, from soils mapped in 1933",
+      "value": "19,776 acres of muck and peat, a tenth of the county",
+      "status": "documented",
+      "source": "US Department of Agriculture",
+      "date": "1933",
+      "refs": [
+        "soil1940",
+        "notes-weak"
+      ],
+      "note": "Muck and peat form only where land stays wet for a very long time, so they show old marsh. That reading is inferred. The Center Lake basin northwest of Angola is one wide belt of muck, which fits the single lake on the 1831 plat. The same map marks farmhouses and cottages one by one. It has not been traced yet."
+    },
+    "hamilton_lake_1974": {
+      "label": "Homes on Hamilton Lake",
+      "value": "about 371 along the shore, all counted on septic tanks",
+      "status": "documented",
+      "source": "US Environmental Protection Agency",
+      "date": "1973 to 1974",
+      "refs": [
+        "hamlake1976",
+        "notes-weak"
+      ],
+      "note": "An estimate in a federal study."
     }
   },
   "series": {
@@ -7396,6 +7594,10 @@
           "college"
         ],
         [
+          1900,
+          "Wood Hospital, with 12 beds"
+        ],
+        [
           1904,
           "electric railway to Lake James"
         ],
@@ -7410,6 +7612,10 @@
         [
           1907,
           "St. Joseph Valley Railway"
+        ],
+        [
+          1910,
+          "Angola Hospital, with 15 beds"
         ],
         [
           1912,
@@ -7477,7 +7683,7 @@
         ],
         [
           2000,
-          "Meijer, this year or the one before"
+          "Meijer opens, April 4"
         ],
         [
           2001,
@@ -7531,7 +7737,8 @@
         "platbooks",
         "malls",
         "notes-gaps",
-        "kpc-dana2005"
+        "kpc-dana2005",
+        "ama1912"
       ],
       "kind": "city",
       "group": "Towns",
@@ -7612,6 +7819,10 @@
           "high school joins Prairie Heights"
         ],
         [
+          1970,
+          "grade school still open, with 307 pupils"
+        ],
+        [
           1986,
           "grade school gone, by this year"
         ],
@@ -7631,7 +7842,8 @@
         "morley1955",
         "nces-ccd",
         "schooldir1955",
-        "slrwd"
+        "slrwd",
+        "schools1970"
       ],
       "kind": "town",
       "group": "Towns",
@@ -7679,6 +7891,10 @@
           "post office renamed Fremont, about this year"
         ],
         [
+          1858,
+          "its goods come from New York by railway to Coldwater"
+        ],
+        [
           1867,
           "incorporated"
         ],
@@ -7700,11 +7916,15 @@
         ],
         [
           1914,
-          "first hospital in the county"
+          "Dr. Wade's hospital"
         ],
         [
           1918,
           "high school on the athletic list, by this year"
+        ],
+        [
+          1923,
+          "Dr. Wade has moved to Coldwater, by this year"
         ],
         [
           1934,
@@ -7719,12 +7939,24 @@
           "Toll Road"
         ],
         [
+          1984,
+          "Amcast wheel plant"
+        ],
+        [
           1985,
           "four outlet stores at the highways"
         ],
         [
           1998,
           "55 outlet stores"
+        ],
+        [
+          2006,
+          "Amcast wheel plant closes"
+        ],
+        [
+          2026,
+          "7 stores left at the outlets"
         ]
       ],
       "refs": [
@@ -7738,7 +7970,11 @@
         "notes-news10",
         "nei1920",
         "wiki-state-roads",
-        "kpc-outlets2007"
+        "kpc-outlets2007",
+        "ama1923",
+        "hawes1858",
+        "notes-comm",
+        "notes-weak"
       ],
       "note": "When Brockville became Fremont is dated three ways: a first Fremont postmaster on November 11, 1845 (1955 history), 1848 (postal list and Wikipedia), and 1851 (both old books). A second Fremont postmaster was named on January 7, 1850, so 1851 is too late. Wikipedia has settlers in 1834. Both county histories have the first of them in August 1835, a year after the first land was bought.",
       "kind": "town",
@@ -7949,7 +8185,9 @@
         "nces-ccd",
         "montessoripublic2024",
         "local-1224",
-        "funbook1991"
+        "funbook1991",
+        "schooldir1935",
+        "notes-weak"
       ],
       "earlier_names": [
         "Steubenville"
@@ -8201,8 +8439,8 @@
           "last mixed train that took passengers, about this year"
         ],
         [
-          1969,
-          "grade school closed, by this year"
+          1968,
+          "grade school closed, by this fall"
         ]
       ],
       "refs": [
@@ -8216,7 +8454,9 @@
         "morley1955",
         "ashleyhudson",
         "orguide1951",
-        "schooldir1955"
+        "schooldir1955",
+        "schools1968",
+        "notes-comm"
       ],
       "earlier_names": [
         "North Benton",
@@ -8502,6 +8742,10 @@
           "settled"
         ],
         [
+          1836,
+          "Knott's saw and grist mills"
+        ],
+        [
           1837,
           "post office as Crooked Creek"
         ],
@@ -8516,6 +8760,14 @@
         [
           1903,
           "post office closed, still named Crooked Creek"
+        ],
+        [
+          1941,
+          "school still open"
+        ],
+        [
+          1946,
+          "school closed, by this year"
         ]
       ],
       "refs": [
@@ -8530,7 +8782,9 @@
         "nces-ccd",
         "montessoripublic2024",
         "local-1224",
-        "funbook1991"
+        "funbook1991",
+        "schooldir1935",
+        "notes-weak"
       ],
       "note": "The 1885 history says it \"has no railroad,\" so its people traded at Fremont or Angola.",
       "kind": "unincorporated",
@@ -8578,6 +8832,10 @@
           "nine schools joined in one brick building"
         ],
         [
+          1917,
+          "the mill burns"
+        ],
+        [
           1918,
           "high school on the athletic list, by this year"
         ],
@@ -8588,6 +8846,10 @@
         [
           1959,
           "high school joins Orland"
+        ],
+        [
+          1970,
+          "lower grades still open, with 146 pupils"
         ],
         [
           1986,
@@ -8603,7 +8865,9 @@
         "nei1920",
         "morley1955",
         "nces-ccd",
-        "schooldir1955"
+        "schooldir1955",
+        "schools1970",
+        "notes-weak"
       ],
       "note": "Not platted when the 1880 atlas was made. The 1920 history gives December 5, 1887. First mill owner is given as Griswold and as Gillette.",
       "kind": "unincorporated",
@@ -8627,6 +8891,10 @@
       ],
       "events": [
         [
+          1835,
+          "mills, from this year"
+        ],
+        [
           1867,
           "post office"
         ],
@@ -8647,8 +8915,12 @@
           "post office closed"
         ],
         [
-          1955,
-          "no school left in the township, by this year"
+          1941,
+          "school still open"
+        ],
+        [
+          1946,
+          "school closed, by this year"
         ]
       ],
       "refs": [
@@ -8658,7 +8930,9 @@
         "gnis",
         "morley1955",
         "notes-news10",
-        "schooldir1955"
+        "schooldir1955",
+        "schooldir1935",
+        "notes-comm"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -8803,6 +9077,10 @@
         [
           1919,
           "the joined school at Metz is open, by this year"
+        ],
+        [
+          1936,
+          "the village school has closed, by this fall"
         ]
       ],
       "refs": [
@@ -8813,7 +9091,9 @@
         "usgs1960",
         "gnis",
         "wiki-townships",
-        "morley1955"
+        "morley1955",
+        "schooldir1935",
+        "notes-comm"
       ],
       "note": "The 1885 history prints the post office year as 1885, which must be a misprint because the atlas already shows it in 1880. Wikipedia gives about 300 people in 1890, 321 in 1900, 30 in 1920, and 5 in 1930, from old atlases and directories. The Census counted 687 in all of Richland Township in 1900, so 321 is hard to believe for the village and is not used.",
       "kind": "unincorporated",
@@ -8870,6 +9150,10 @@
           "high school joins Prairie Heights"
         ],
         [
+          1970,
+          "grade school still open, with 255 pupils"
+        ],
+        [
           1986,
           "grade school gone, by this year"
         ]
@@ -8884,7 +9168,8 @@
         "notes-hs",
         "cult1936",
         "nces-ccd",
-        "schooldir1955"
+        "schooldir1955",
+        "schools1970"
       ],
       "note": "The 1885 history has a post office here on the 1849 mail route. The postmaster list says 1852.",
       "kind": "unincorporated",
@@ -9008,8 +9293,8 @@
           "school and church on the atlas"
         ],
         [
-          1955,
-          "the only school left in the township is at Hamilton, by this year"
+          1934,
+          "school closed, by this fall"
         ],
         [
           1959,
@@ -9022,9 +9307,11 @@
         "usgs1940",
         "usgs1960",
         "gnis",
-        "schooldir1955"
+        "schooldir1955",
+        "schooldir1935",
+        "notes-comm"
       ],
-      "note": "The 1939 map does not name it. The first houses here are not dated.",
+      "note": "The 1939 map does not name it. The first houses here are not dated. The township's first schoolhouse was in the same section, but no year is given.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -9241,12 +9528,16 @@
           "regular passenger trains end"
         ],
         [
-          1934,
-          "school closed"
+          1935,
+          "state takes over the road to Orland, now State Road 327"
         ],
         [
           1935,
-          "state takes over the road to Orland, now State Road 327"
+          "school has 31 pupils and two teachers"
+        ],
+        [
+          1939,
+          "school closed, by this year"
         ],
         [
           1942,
@@ -9277,7 +9568,9 @@
         "notes-news10",
         "orguide1945",
         "orguide1951",
-        "wiki-state-roads"
+        "wiki-state-roads",
+        "schooldir1935",
+        "notes-comm"
       ],
       "note": "The 1892 post office comes from a gazetteer read only through a search summary. Closing year not found. The 1955 history ends its passenger service about 1928, but the railway guides of 1944 and 1951 still show a train stopping here.",
       "kind": "unincorporated",
@@ -9679,6 +9972,10 @@
           "fields and woods on the map, no houses"
         ],
         [
+          1988,
+          "on the plat book, by this year"
+        ],
+        [
           1993,
           "entered in the federal names file"
         ]
@@ -9686,7 +9983,9 @@
       "refs": [
         "gnis",
         "usgs1940",
-        "usgs1960"
+        "usgs1960",
+        "platbooks",
+        "notes-comm"
       ],
       "kind": "unincorporated",
       "group": "Hamilton Lake",
@@ -9795,12 +10094,18 @@
         [
           1993,
           "entered in the federal names file"
+        ],
+        [
+          2002,
+          "on the plat book, by this year"
         ]
       ],
       "refs": [
         "gnis",
         "usgs1940",
-        "usgs1960"
+        "usgs1960",
+        "platbooks",
+        "notes-comm"
       ],
       "kind": "unincorporated",
       "group": "Big Turkey Lake",
@@ -9855,6 +10160,10 @@
       ],
       "events": [
         [
+          1893,
+          "first lots laid out, about this year"
+        ],
+        [
           1903,
           "several cottages here before the dredge lowers the lake"
         ],
@@ -9876,7 +10185,8 @@
         "usgs1960",
         "gnis",
         "kpc-dredge",
-        "morley1955"
+        "morley1955",
+        "notes-comm"
       ],
       "kind": "unincorporated",
       "group": "Other lakes",
@@ -10075,7 +10385,7 @@
     },
     {
       "year": 1840,
-      "scale": "region",
+      "scale": "county",
       "place": "county",
       "title": "The Potawatomi are marched west",
       "status": "reported",
@@ -10211,6 +10521,20 @@
       "lead": false,
       "chapter": "B",
       "text": "Eleven people drown when a picnic boat goes down. People were already coming to the lakes for pleasure."
+    },
+    {
+      "year": 1858,
+      "scale": "region",
+      "place": "Coldwater, Michigan",
+      "title": "New York goods by way of Coldwater",
+      "status": "documented",
+      "fact": "trade_1858",
+      "lead": false,
+      "chapter": "B",
+      "text": "A directory says Fremont's stores buy their goods in New York. The goods come by railway to Coldwater, Michigan, and then sixteen miles by road. The nearest trains are still in another state.",
+      "refs": [
+        "hawes1858"
+      ]
     },
     {
       "year": 1861,
@@ -10381,7 +10705,7 @@
     },
     {
       "year": 1892,
-      "scale": "region",
+      "scale": "county",
       "place": "Hudson, Ashley, Hamilton",
       "title": "The Wabash crosses the south",
       "status": "reported",
@@ -10400,6 +10724,22 @@
       "lead": false,
       "chapter": "C",
       "text": "The county counts seventy-two brick schoolhouses and twenty-two of wood. They stand close enough together that no child should have to walk more than about two and a half miles."
+    },
+    {
+      "year": 1894,
+      "scale": "community",
+      "place": "Angola",
+      "title": "What Simon Pokagon would not tell",
+      "status": "reported",
+      "fact": "pokagon_1894",
+      "lead": false,
+      "chapter": "C",
+      "text": "The early settlers ask Simon Pokagon, a Potawatomi leader, to describe the removal of his people. He comes to Angola and tells them he cannot. His mother told him the story, and he has tried all his life to forget it. The land they inherited, he says, is still sacred to him.",
+      "refs": [
+        "pokagon1894",
+        "kpc-pokagon",
+        "pokagon"
+      ]
     },
     {
       "year": 1899,
@@ -10472,7 +10812,7 @@
     },
     {
       "year": 1907,
-      "scale": "region",
+      "scale": "county",
       "place": "Orland and Angola",
       "title": "The Valley Line comes in",
       "status": "reported",
@@ -10654,6 +10994,20 @@
       "lead": false,
       "chapter": "D",
       "text": "The state takes on a road from Angola to Fremont. It is part of a planned Tri-State Scenic Highway to Toledo, meant to draw traffic off US 20. Today it is State Road 827."
+    },
+    {
+      "year": 1935,
+      "scale": "county",
+      "place": "Pleasant Township",
+      "title": "Four schools close at once",
+      "status": "documented",
+      "fact": "last_small_schools",
+      "lead": false,
+      "chapter": "D",
+      "text": "Crooked Lake, Sand Hill, Sowle Settlement, and Loon Lake schools do not open this fall. In two years the lower grades at Angola grow from 380 pupils to 506. A few small schools hold on in Jamestown Township until the war.",
+      "refs": [
+        "schooldir1935"
+      ]
     },
     {
       "year": 1936,
@@ -10873,7 +11227,7 @@
     },
     {
       "year": 1964,
-      "scale": "region",
+      "scale": "county",
       "place": "Orland and Salem Center",
       "title": "High school moves over the county line",
       "status": "reported",
@@ -10921,7 +11275,7 @@
     },
     {
       "year": 1973,
-      "scale": "region",
+      "scale": "county",
       "place": "Steubenville to Waterloo",
       "title": "The track south is gone",
       "status": "reported",
@@ -10970,7 +11324,7 @@
     },
     {
       "year": 1985,
-      "scale": "region",
+      "scale": "county",
       "place": "Helmer, Hudson, and Ashley",
       "title": "A grain elevator keeps a railroad",
       "status": "reported",
@@ -10981,6 +11335,22 @@
       "refs": [
         "wiki-inrr",
         "indot-ab"
+      ]
+    },
+    {
+      "year": 1990,
+      "scale": "state",
+      "place": "North Wayne Street, Angola",
+      "title": "The boss moves to Illinois",
+      "status": "reported",
+      "fact": "ransburg_plant",
+      "lead": false,
+      "chapter": "F",
+      "text": "This plant began under DeVilbiss, a paint equipment maker in Toledo. Now it belongs to Illinois Tool Works, near Chicago, and takes the Ransburg name. Two more owners will follow, each with its head office farther away.",
+      "refs": [
+        "notes-ransburg",
+        "champion1975",
+        "indy-ransburg"
       ]
     },
     {
@@ -11067,12 +11437,12 @@
       "fact": "big_box",
       "lead": false,
       "chapter": "G",
-      "text": "Meijer opens in 1999 or 2000, beyond the Country Fair stores. Walmart grows into a Supercenter in 2001, and Menards opens in December 2004. The county has 237 shops of all kinds in 1998 and 153 in 2023.",
+      "text": "Meijer opens on April 4, 2000, beyond the Country Fair stores. Walmart grows into a Supercenter in 2001, and Menards opens in December 2004. The county has 237 shops of all kinds in 1998 and 153 in 2023.",
       "refs": [
         "local-1223",
         "cbp"
       ],
-      "when": "1999 to 2004"
+      "when": "2000 to 2004"
     },
     {
       "year": 2005,
@@ -11099,6 +11469,22 @@
         "kpc-dana2005"
       ],
       "when": "2005 to 2006"
+    },
+    {
+      "year": 2006,
+      "scale": "community",
+      "place": "Fremont",
+      "title": "Two plants in half a year",
+      "status": "reported",
+      "fact": "amcast",
+      "lead": false,
+      "chapter": "G",
+      "text": "Amcast has made aluminum wheels at Fremont since 1984. It is set to close in June, with about 260 jobs. Dana's closing in Angola takes about 250 more. The recession is still two years away.",
+      "refs": [
+        "kpc-amcast",
+        "taa",
+        "kpc-dana2005"
+      ]
     },
     {
       "year": 2007,
@@ -11151,7 +11537,7 @@
     },
     {
       "year": 2011,
-      "scale": "region",
+      "scale": "county",
       "place": "Ashley",
       "title": "Warehouses at the county line",
       "status": "reported",
@@ -11159,6 +11545,22 @@
       "lead": false,
       "chapter": "G",
       "text": "Two distribution centers are announced at Ashley beside I-69. Reports place both just over the line in DeKalb County."
+    },
+    {
+      "year": 2017,
+      "scale": "state",
+      "place": "North Wayne Street, Angola",
+      "title": "Closed from 1,570 miles away",
+      "status": "reported",
+      "fact": "ransburg_plant",
+      "lead": false,
+      "chapter": "G",
+      "text": "The old DeVilbiss and Ransburg plant is told to shut by the end of the year. Its last owner, Carlisle, has its head office in Arizona. Thirty-one people lose their jobs. The Ransburg name is still sold around the world.",
+      "refs": [
+        "notes-ransburg",
+        "iib-carlisle",
+        "fwbiz-carlisle"
+      ]
     },
     {
       "year": 2020,
@@ -11253,6 +11655,21 @@
       "lead": false,
       "chapter": "G",
       "text": "On November 3 the county votes no, 6,234 to 4,394. DeKalb County votes no too."
+    },
+    {
+      "year": 2026,
+      "scale": "community",
+      "place": "Fremont",
+      "title": "Seven stores left",
+      "status": "reported",
+      "fact": "outlets",
+      "lead": false,
+      "chapter": "G",
+      "text": "The outlet center lists seven stores. It had fifty-five in 1998.",
+      "refs": [
+        "outlet-directory",
+        "kpc-outlets2007"
+      ]
     }
   ],
   "moments_note": "Each moment is a scene. chapter is the era key. text is draft wording for the author. when is given if the year is not exact and must show on the page. The three unsourced leads of the first list are settled: the Wabash and Erie Canal and the Michigan railroad are kept as sourced region scenes, and the Erie Canal is folded into the Butler family's 1838 journey in the profile.",
@@ -11273,6 +11690,10 @@
         [
           1836,
           "first settlers and first land entry, in March"
+        ],
+        [
+          1852,
+          "formed by this year, after November 1848"
         ]
       ],
       "refs": [
@@ -11305,6 +11726,10 @@
         [
           1835,
           "first settlers, in August"
+        ],
+        [
+          1837,
+          "set off in June as Brockville Township, most likely"
         ]
       ],
       "refs": [
@@ -11341,6 +11766,10 @@
         [
           1832,
           "first election, and a name from Andrew Jackson"
+        ],
+        [
+          1837,
+          "named at the first county meeting, in June"
         ]
       ],
       "refs": [
@@ -11409,6 +11838,10 @@
         [
           1834,
           "settlers from Vermont"
+        ],
+        [
+          1840,
+          "formed by November"
         ]
       ],
       "refs": [
@@ -11477,6 +11910,10 @@
         [
           1836,
           "first settlers, February 17"
+        ],
+        [
+          1838,
+          "formed by this year, with a strip taken from York"
         ]
       ],
       "refs": [
@@ -11613,6 +12050,10 @@
         [
           1835,
           "first settlers and first log house"
+        ],
+        [
+          1840,
+          "formed by November"
         ]
       ],
       "refs": [
@@ -12652,6 +13093,1245 @@
     ],
     "note": "From the postmaster list in the 1955 history, 333–37, which was copied from a Washington record and read here on the page scans. The first date is when a postmaster was appointed, so the doors may have opened later. A blank means the list gives none. The 1906 printed for Clear Lake is wrong. See communities.clear_lake."
   },
+  "plates": {
+    "region": {
+      "label": "Region",
+      "beats": [
+        {
+          "y": 1821,
+          "title": "Land first, towns later",
+          "text": "Treaties take this land from the Potawatomi. The north goes in 1821. The south follows in 1828. The federal land office at Fort Wayne sells it. The county's first road follows an old trail, northwest from Defiance.",
+          "refs": [
+            "iara-landoffice",
+            "stevens1942",
+            "plats1831"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1841,
+          "title": "Wheat goes out by wagon",
+          "text": "The county grows more wheat than it can use, but no canal or railroad comes near. Farmers drive to Toledo. The canal passes to the south, through Fort Wayne.",
+          "refs": [
+            "beers1880",
+            "gazetteer1849",
+            "wiki-wabash-canal"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1852,
+          "title": "The way out is through Michigan",
+          "text": "Trains now run across southern Michigan to Chicago. For eighteen years, the county's nearest depots are in another state. Store goods and mail come through Coldwater.",
+          "refs": [
+            "hawes1858",
+            "wiki-lsms"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1870,
+          "title": "One track, two directions",
+          "text": "The first railroad joins Angola to Jackson, Michigan, in the north and Fort Wayne in the south. Timber, wool, apples, wheat, and live stock go out by train.",
+          "refs": [
+            "interstate1885",
+            "sims1912"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1888,
+          "title": "Fort Wayne comes for the water",
+          "text": "Fort Wayne people buy shore on Clear Lake, a Fort Wayne company buys Hamilton Lake for its water, and Fort Wayne wagons sell Pleasant Lake ice.",
+          "refs": [
+            "dryer1889",
+            "clearlakestory",
+            "morley1955"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1905,
+          "title": "A try at Toledo",
+          "text": "The Valley Line sets out from Elkhart to join the electric lines of Chicago and Toledo. It gets a few miles into Ohio and stops for good in 1918.",
+          "refs": [
+            "ihs-p0676",
+            "kpc-valley"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1919,
+          "title": "The road takes over",
+          "text": "The Valley Line is gone. The state takes over the main roads, and by 1936 two hard roads cross at the Angola circle. One leads toward Toledo and the other toward Fort Wayne.",
+          "refs": [
+            "usgs1940",
+            "morley1955"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1956,
+          "title": "Two big roads cross here",
+          "text": "The Toll Road opens in 1956 and Interstate 69 in 1967. They cross north of Angola. Traffic between Chicago and the East now passes through, and so do trucks between Fort Wayne and Michigan.",
+          "refs": [
+            "wiki-tollroad",
+            "wiki-i69in",
+            "wiki-i69"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1970,
+          "title": "Fort Wayne on the shore, Toledo in the shops",
+          "text": "Fort Wayne families own more of the listed Lake James cottages than any other town. In Angola, three plants belong at one time or another to Toledo companies.",
+          "refs": [
+            "directory1966",
+            "epa1979",
+            "champion1975",
+            "notes-weak"
+          ],
+          "status": "inferred"
+        },
+        {
+          "y": 2000,
+          "title": "Workers cross the line both ways",
+          "text": "In the counts of 2016 to 2020, close to two in three working residents have jobs inside the county. More people drive in to work from Branch County, Michigan, than from any other place.",
+          "refs": [
+            "acs-commute"
+          ],
+          "status": "documented"
+        }
+      ],
+      "ties": [
+        {
+          "id": "land",
+          "to": "fortwayne",
+          "kind": "rule",
+          "y0": 1831,
+          "y1": 1852,
+          "status": "reported",
+          "label": "Land sold here",
+          "text": "The federal land office at Fort Wayne sells the county's land from the first entry in 1831 until the office closes in 1852.",
+          "refs": [
+            "iara-landoffice",
+            "interstate1885"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "wheat",
+          "to": "toledo",
+          "kind": "goods",
+          "y0": 1837,
+          "y1": 1851,
+          "status": "reported",
+          "label": "Wheat",
+          "text": "Farmers near Fremont haul wheat to Toledo by wagon for fifty cents a bushel and bring home dried apples and salt. The exact years are not given.",
+          "refs": [
+            "beers1880"
+          ],
+          "dir": "out"
+        },
+        {
+          "id": "coldwater",
+          "to": "coldwater",
+          "kind": "goods",
+          "y0": 1852,
+          "y1": 1869,
+          "status": "documented",
+          "label": "Store goods and mail",
+          "text": "Fremont's stores get their goods from New York through the Coldwater depot, sixteen miles off. The directory that says so is from 1858.",
+          "refs": [
+            "hawes1858"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "defiance",
+          "to": "defiance",
+          "kind": "people",
+          "y0": 1831,
+          "y1": 1840,
+          "status": "documented",
+          "label": "The Defiance road",
+          "text": "Surveyors write only one road's name on this county in 1831. It runs from Defiance, Ohio, on the line of an older trail.",
+          "refs": [
+            "plats1831",
+            "stevens1942"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "freight",
+          "to": "fortwayne",
+          "kind": "goods",
+          "y0": 1870,
+          "y1": 1908,
+          "status": "reported",
+          "label": "Freight by rail",
+          "text": "Angola ships more than sixteen million pounds of freight in 1880 and thirteen million in 1908. How much went each way is not found.",
+          "refs": [
+            "sims1912"
+          ],
+          "dir": "out"
+        },
+        {
+          "id": "jackson",
+          "to": "jackson",
+          "kind": "goods",
+          "y0": 1870,
+          "y1": 1908,
+          "status": "reported",
+          "label": "Freight by rail",
+          "text": "The same track runs north to Jackson, Michigan.",
+          "refs": [
+            "interstate1885"
+          ],
+          "dir": "out"
+        },
+        {
+          "id": "ice",
+          "to": "fortwayne",
+          "kind": "goods",
+          "y0": 1909,
+          "y1": 1920,
+          "status": "reported",
+          "label": "Ice",
+          "text": "Moran and Company of Fort Wayne ships ice from four large houses at Pleasant Lake. It had done so for many years.",
+          "refs": [
+            "morley1955",
+            "sentinel1911",
+            "nei1920"
+          ],
+          "dir": "out"
+        },
+        {
+          "id": "shore",
+          "to": "fortwayne",
+          "kind": "money",
+          "y0": 1888,
+          "y1": 1970,
+          "status": "reported",
+          "label": "Lake lots and cottages",
+          "text": "Fort Wayne men lay out Oakwood on Clear Lake about 1890. In a Lake James directory of 1966, Fort Wayne has more than four in ten of the home addresses given.",
+          "refs": [
+            "clearlakestory",
+            "nei1920",
+            "directory1966"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "water",
+          "to": "fortwayne",
+          "kind": "money",
+          "y0": 1888,
+          "y1": 1900,
+          "status": "documented",
+          "label": "Hamilton Lake",
+          "text": "The Fort Wayne Water Power Company owns the whole lake and plans to store water for the city, forty miles away. No sign is found that any was sent.",
+          "refs": [
+            "dryer1889",
+            "sentinel1900"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "elkhart",
+          "to": "elkhart",
+          "kind": "money",
+          "y0": 1905,
+          "y1": 1918,
+          "status": "reported",
+          "label": "The Valley Line",
+          "text": "Herbert Bucklen of Elkhart pays for a railway across the county out of the money he made on a salve.",
+          "refs": [
+            "ihs-p0676",
+            "kpc-valley"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "scenic",
+          "to": "toledo",
+          "kind": "people",
+          "y0": 1934,
+          "y1": 1955,
+          "status": "reported",
+          "label": "A scenic road",
+          "text": "The state plans a scenic highway from Toledo to bring people to the lakes.",
+          "refs": [
+            "wiki-state-roads"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "aro",
+          "to": "bryan",
+          "kind": "money",
+          "y0": 1960,
+          "y1": 1990,
+          "status": "reported",
+          "label": "Aro plant",
+          "text": "The Aro company of Bryan, Ohio, has a plant in Angola. Ingersoll-Rand buys Aro in 1990, and the plant closes in 2002.",
+          "refs": [
+            "key1964",
+            "kpc-ir2002",
+            "aro-history"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "devilbiss",
+          "to": "toledo",
+          "kind": "money",
+          "y0": 1970,
+          "y1": 1990,
+          "status": "reported",
+          "label": "DeVilbiss plant",
+          "text": "DeVilbiss of Toledo runs a plant in Angola, built in the 1960s.",
+          "refs": [
+            "champion1975",
+            "champion1980",
+            "notes-ransburg"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "dana",
+          "to": "toledo",
+          "kind": "money",
+          "y0": 1977,
+          "y1": 2007,
+          "status": "reported",
+          "label": "Dana plants",
+          "text": "Dana of Toledo buys the brass plant's owner in 1977. It closes that plant in 1993 and sells a second one in 2005.",
+          "refs": [
+            "ech-weatherhead",
+            "wiki-dana",
+            "kpc-dana2005"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "owens",
+          "to": "toledo",
+          "kind": "money",
+          "y0": 1984,
+          "y1": 2002,
+          "status": "reported",
+          "label": "Owens Corning plant",
+          "text": "Owens Corning of Toledo has a small plant in Angola from about 1984 to about 2002.",
+          "refs": [
+            "kpc-changes",
+            "wiki-owens",
+            "notes-weak"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "summer",
+          "to": "fortwayne",
+          "kind": "people",
+          "y0": 1971,
+          "y1": 1999,
+          "status": "documented",
+          "label": "Summer people",
+          "text": "A federal study of 1976 counts about 17,000 summer people around eight of the lakes. More come from Fort Wayne than from anywhere else.",
+          "refs": [
+            "epa1979"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "w-branch",
+          "to": "coldwater",
+          "kind": "people",
+          "y0": 2016,
+          "y1": 2027,
+          "status": "documented",
+          "label": "1,410 in, 328 out",
+          "text": "Branch County, Michigan",
+          "refs": [
+            "acs-commute"
+          ],
+          "dir": "both",
+          "n": [
+            1410,
+            328
+          ]
+        },
+        {
+          "id": "w-dekalb",
+          "to": "auburn",
+          "kind": "people",
+          "y0": 2016,
+          "y1": 2027,
+          "status": "documented",
+          "label": "1,104 in, 1,710 out",
+          "text": "DeKalb County",
+          "refs": [
+            "acs-commute"
+          ],
+          "dir": "both",
+          "n": [
+            1104,
+            1710
+          ]
+        },
+        {
+          "id": "w-allen",
+          "to": "fortwayne",
+          "kind": "people",
+          "y0": 2016,
+          "y1": 2027,
+          "status": "documented",
+          "label": "378 in, 1,157 out",
+          "text": "Allen County, with Fort Wayne",
+          "refs": [
+            "acs-commute"
+          ],
+          "dir": "both",
+          "n": [
+            378,
+            1157
+          ]
+        },
+        {
+          "id": "w-williams",
+          "to": "bryan",
+          "kind": "people",
+          "y0": 2016,
+          "y1": 2027,
+          "status": "documented",
+          "label": "456 in, 306 out",
+          "text": "Williams County, Ohio",
+          "refs": [
+            "acs-commute"
+          ],
+          "dir": "both",
+          "n": [
+            456,
+            306
+          ]
+        },
+        {
+          "id": "w-lagrange",
+          "to": "lagrange",
+          "kind": "people",
+          "y0": 2016,
+          "y1": 2027,
+          "status": "documented",
+          "label": "322 in, 818 out",
+          "text": "LaGrange County",
+          "refs": [
+            "acs-commute"
+          ],
+          "dir": "both",
+          "n": [
+            322,
+            818
+          ]
+        },
+        {
+          "id": "w-hillsdale",
+          "to": "hillsdale",
+          "kind": "people",
+          "y0": 2016,
+          "y1": 2027,
+          "status": "documented",
+          "label": "403 in",
+          "text": "Hillsdale County, Michigan",
+          "refs": [
+            "acs-commute"
+          ],
+          "dir": "in",
+          "n": [
+            403,
+            0
+          ]
+        },
+        {
+          "id": "w-noble",
+          "to": "kendallville",
+          "kind": "people",
+          "y0": 2016,
+          "y1": 2027,
+          "status": "documented",
+          "label": "130 in, 394 out",
+          "text": "Noble County",
+          "refs": [
+            "acs-commute"
+          ],
+          "dir": "both",
+          "n": [
+            130,
+            394
+          ]
+        }
+      ]
+    },
+    "state": {
+      "label": "State and lakes",
+      "beats": [
+        {
+          "y": 1821,
+          "title": "The lakes are the road west",
+          "text": "The Erie Canal opens across New York in 1825, and ships carry settlers on from Buffalo. About seven in ten of the county's settlers before 1860 are from western New York. Indiana makes the county by law in 1835 and 1837.",
+          "refs": [
+            "wiki-erie",
+            "sims1912",
+            "interstate1885"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1841,
+          "title": "Canals to the south, trains to the north",
+          "text": "A canal joins Toledo to Lafayette in 1843. Railroads reach Chicago in 1852. Both miss the county. Its wheat and its store goods still go by wagon to the nearest port or depot.",
+          "refs": [
+            "wiki-wabash-canal",
+            "wiki-lsms",
+            "beers1880"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1870,
+          "title": "On a branch, not a main line",
+          "text": "Chicago, Detroit, Cleveland, and Toledo grow along the great rail lines. Angola sits on a branch between two of them. The Wabash line of 1892 runs across the south of the county toward Chicago.",
+          "refs": [
+            "interstate1885",
+            "wiki-lsms",
+            "wiki-ashley"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1900,
+          "title": "Cities send people out to the lakes",
+          "text": "The county loses people for twenty years while the cities grow. In summer some of the traffic turns around. In 1926 a bus comes from Indianapolis for the opening of Fox Lake, a resort for Black families.",
+          "refs": [
+            "census1870",
+            "foxlake-nr"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1945,
+          "title": "Factories come from other states",
+          "text": "A Cleveland company opens a brass plant in Angola in 1946. The Toll Road comes ten years later. The state builds the road, and the state's law of 1959 pushes small schools to join.",
+          "refs": [
+            "weatherhead1946",
+            "ech-weatherhead",
+            "wiki-tollroad",
+            "sboe-reorg"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1970,
+          "title": "The owners are somewhere else",
+          "text": "Several plants here belong to companies in Ohio, and later in Illinois and beyond. By 1999 the county has 7,890 factory jobs, its most ever.",
+          "refs": [
+            "cbp",
+            "ech-weatherhead",
+            "notes-ransburg",
+            "amcast"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 2000,
+          "title": "A small county inside a big region",
+          "text": "Planners call the cities around the lakes one megaregion, with about 55 million people. This county lies between its big cities, on the roads that join them. Factory jobs fall by more than half between 1999 and 2010.",
+          "refs": [
+            "wiki-megaregions",
+            "cbp",
+            "local-1222"
+          ],
+          "status": "reported"
+        }
+      ],
+      "ties": [
+        {
+          "id": "treaty",
+          "to": "chicago",
+          "kind": "rule",
+          "y0": 1821,
+          "y1": 1828,
+          "status": "documented",
+          "label": "Treaty of 1821",
+          "text": "At Chicago, the United States takes the land in the north of the county by treaty. The south follows in 1828.",
+          "refs": [
+            "treaty1821",
+            "nhbp"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "settlers",
+          "to": "buffalo",
+          "kind": "people",
+          "y0": 1831,
+          "y1": 1860,
+          "status": "reported",
+          "label": "Settlers",
+          "text": "About seven in ten of the settlers who came before 1860 were from western New York.",
+          "refs": [
+            "sims1912"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "capital",
+          "to": "indianapolis",
+          "kind": "rule",
+          "y0": 1835,
+          "y1": 2027,
+          "status": "reported",
+          "label": "State law and money",
+          "text": "Indianapolis decides the things listed below.",
+          "refs": [
+            "interstate1885"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "wheat",
+          "to": "toledo",
+          "kind": "goods",
+          "y0": 1837,
+          "y1": 1851,
+          "status": "reported",
+          "label": "Wheat",
+          "text": "Farmers near Fremont haul wheat to Toledo by wagon for fifty cents a bushel and bring home dried apples and salt. The exact years are not given.",
+          "refs": [
+            "beers1880"
+          ],
+          "dir": "out"
+        },
+        {
+          "id": "newyork",
+          "to": "newyork",
+          "kind": "goods",
+          "y0": 1852,
+          "y1": 1869,
+          "status": "documented",
+          "label": "Store goods from New York",
+          "text": "The 1858 directory has Fremont's goods bought in New York and sent by railway to Coldwater, Michigan.",
+          "refs": [
+            "hawes1858"
+          ],
+          "dir": "in",
+          "off": "New York"
+        },
+        {
+          "id": "foxlake",
+          "to": "indianapolis",
+          "kind": "people",
+          "y0": 1926,
+          "y1": 1964,
+          "status": "documented",
+          "label": "Fox Lake",
+          "text": "A five-dollar excursion bus brings people from Indianapolis on opening day. By the 1950s Fox Lake has a motel in the Green Book.",
+          "refs": [
+            "foxlake-nr",
+            "foxlake2025"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "shore",
+          "to": "fortwayne",
+          "kind": "money",
+          "y0": 1888,
+          "y1": 1999,
+          "status": "reported",
+          "label": "Lake homes",
+          "text": "More of the lake homes belong to Fort Wayne people than to those of any other city, by a directory of 1966 and a study of 1976.",
+          "refs": [
+            "directory1966",
+            "epa1979"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "weatherhead",
+          "to": "cleveland",
+          "kind": "money",
+          "y0": 1946,
+          "y1": 1976,
+          "status": "documented",
+          "label": "Brass plant",
+          "text": "The Weatherhead Company of Cleveland opens the newest of its six plants in Angola.",
+          "refs": [
+            "weatherhead1946",
+            "ech-weatherhead"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "toledo-plants",
+          "to": "toledo",
+          "kind": "money",
+          "y0": 1970,
+          "y1": 2007,
+          "status": "reported",
+          "label": "Dana, DeVilbiss, Owens Corning",
+          "text": "Three Toledo companies own plants in Angola at one time or another. The last of them, Dana, leaves by 2006.",
+          "refs": [
+            "champion1975",
+            "wiki-dana",
+            "wiki-owens",
+            "kpc-dana2005"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "amcast",
+          "to": "dayton",
+          "kind": "money",
+          "y0": 1984,
+          "y1": 2007,
+          "status": "reported",
+          "label": "Wheel plant",
+          "text": "Amcast, once Dayton Malleable, makes aluminum wheels at Fremont.",
+          "refs": [
+            "amcast",
+            "kpc-amcast"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "itw",
+          "to": "chicago",
+          "kind": "money",
+          "y0": 1990,
+          "y1": 2012,
+          "status": "reported",
+          "label": "Ransburg plant",
+          "text": "Illinois Tool Works, near Chicago, owns the old DeVilbiss plant and gives it the Ransburg name.",
+          "refs": [
+            "notes-ransburg"
+          ],
+          "dir": "in"
+        },
+        {
+          "id": "graco",
+          "to": "minneapolis",
+          "kind": "money",
+          "y0": 2012,
+          "y1": 2015,
+          "status": "reported",
+          "label": "Ransburg plant",
+          "text": "Graco of Minneapolis buys the business, and a federal order makes it hold the business apart.",
+          "refs": [
+            "notes-ransburg"
+          ],
+          "dir": "in",
+          "off": "Minneapolis"
+        },
+        {
+          "id": "carlisle",
+          "to": "scottsdale",
+          "kind": "money",
+          "y0": 2015,
+          "y1": 2018,
+          "status": "reported",
+          "label": "Ransburg plant",
+          "text": "Carlisle buys the business in 2015 and closes the Angola plant at the end of 2017. By then its head office is in Arizona, about 1,570 miles away.",
+          "refs": [
+            "notes-ransburg",
+            "iib-carlisle"
+          ],
+          "dir": "in",
+          "off": "Arizona"
+        }
+      ],
+      "acts": [
+        {
+          "y": 1835,
+          "text": "authorizes the county",
+          "refs": [
+            "wiki-steuben"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1837,
+          "text": "organizes the county, in force May 1",
+          "refs": [
+            "interstate1885"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1852,
+          "text": "sets up free schools under a new constitution, and the county begins a school tax",
+          "refs": [
+            "interstate1885"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1853,
+          "text": "starts selling the county's swamp land, 8,136 acres that the federal government had handed over",
+          "refs": [
+            "morley1955"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1919,
+          "text": "sets up the State Highway Commission for good, after a first law in 1917",
+          "refs": [
+            "wiki-indot"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1921,
+          "text": "begins to take over the county's main roads",
+          "refs": [
+            "morley1955"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1925,
+          "text": "accepts land on Lake James for a state park",
+          "refs": [
+            "wiki-pokagonpark"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1951,
+          "text": "creates a commission to build a toll road across the north",
+          "refs": [
+            "adams-tollroad"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1956,
+          "text": "opens the Toll Road through the county",
+          "refs": [
+            "wiki-tollroad",
+            "metz2026"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 1959,
+          "text": "has each county plan larger school districts. Prairie Heights opens in 1964",
+          "refs": [
+            "sboe-reorg",
+            "notes-hs"
+          ],
+          "status": "documented"
+        },
+        {
+          "y": 2006,
+          "text": "leases the Toll Road to a private company for seventy-five years",
+          "refs": [
+            "wiki-tollroad"
+          ],
+          "status": "reported"
+        },
+        {
+          "y": 2021,
+          "text": "awards $50 million to eleven counties in the northeast, this one among them",
+          "refs": [
+            "readi"
+          ],
+          "status": "reported"
+        }
+      ]
+    },
+    "routes": {
+      "canal-we": {
+        "kind": "canal",
+        "label": "Wabash and Erie Canal",
+        "y0": 1843,
+        "y1": 1874,
+        "status": "inferred",
+        "note": "Fort Wayne to Huntington opened in 1835, and Toledo to Lafayette in 1843. Drawn along the rivers it followed, so its place is approximate.",
+        "refs": [
+          "wiki-wabash-canal"
+        ]
+      },
+      "canal-we-first": {
+        "kind": "canal",
+        "label": "Wabash and Erie Canal",
+        "y0": 1835,
+        "y1": 1843,
+        "status": "inferred",
+        "note": "The first piece, from Fort Wayne to Huntington.",
+        "refs": [
+          "wiki-wabash-canal"
+        ]
+      },
+      "canal-me": {
+        "kind": "canal",
+        "label": "Miami and Erie Canal",
+        "y0": 1845,
+        "y1": 1913,
+        "status": "inferred",
+        "note": "Cincinnati to Toledo. The path is joined from town to town.",
+        "refs": [
+          "wiki-miami"
+        ]
+      },
+      "defiance-road": {
+        "kind": "trail",
+        "label": "Road from Defiance",
+        "y0": 1831,
+        "y1": 1870,
+        "status": "inferred",
+        "note": "The 1831 plats draw it inside the county. The rest is a straight line to Defiance.",
+        "refs": [
+          "plats1831",
+          "stevens1942"
+        ]
+      },
+      "msouthern": {
+        "kind": "rail",
+        "label": "Michigan Southern",
+        "y0": 1852,
+        "y1": 2027,
+        "status": "reported",
+        "note": "Rails reached Hillsdale in 1843 and Chicago in 1852.",
+        "refs": [
+          "wiki-lsms"
+        ]
+      },
+      "msouthern-first": {
+        "kind": "rail",
+        "label": "Michigan Southern",
+        "y0": 1843,
+        "y1": 1852,
+        "status": "reported",
+        "note": "From the east to Hillsdale.",
+        "refs": [
+          "wiki-lsms"
+        ]
+      },
+      "mcentral": {
+        "kind": "rail",
+        "label": "Michigan Central",
+        "y0": 1852,
+        "y1": 2027,
+        "status": "reported",
+        "note": "It crossed Michigan by 1849 and reached Chicago in 1852.",
+        "refs": [
+          "wiki-mc"
+        ]
+      },
+      "airline": {
+        "kind": "rail",
+        "label": "Northern Indiana Air Line",
+        "y0": 1858,
+        "y1": 2027,
+        "status": "reported",
+        "note": "The straight line from Toledo to Elkhart, by way of Butler.",
+        "refs": [
+          "wiki-lsms"
+        ]
+      },
+      "lakeshore": {
+        "kind": "rail",
+        "label": "Lake Shore line",
+        "y0": 1852,
+        "y1": 2027,
+        "status": "reported",
+        "note": "Buffalo to Toledo by way of Cleveland, open all the way from December 1852.",
+        "refs": [
+          "wiki-lsms"
+        ]
+      },
+      "twabash": {
+        "kind": "rail",
+        "label": "Toledo and Wabash",
+        "y0": 1856,
+        "y1": 2027,
+        "status": "reported",
+        "note": "Toledo to Fort Wayne in 1855 and on to Lafayette in 1856.",
+        "refs": [
+          "twain-wabash"
+        ]
+      },
+      "pfwc-first": {
+        "kind": "rail",
+        "label": "Ohio and Indiana",
+        "y0": 1854,
+        "y1": 1859,
+        "status": "reported",
+        "note": "To Fort Wayne from the east.",
+        "refs": [
+          "wiki-pfwc"
+        ]
+      },
+      "pfwc": {
+        "kind": "rail",
+        "label": "Pittsburgh, Fort Wayne, and Chicago",
+        "y0": 1859,
+        "y1": 2027,
+        "status": "reported",
+        "refs": [
+          "wiki-pfwc"
+        ]
+      },
+      "fwjs": {
+        "kind": "rail",
+        "label": "Fort Wayne, Jackson, and Saginaw",
+        "y0": 1870,
+        "y1": 2027,
+        "status": "reported",
+        "note": "The first railroad in the county.",
+        "refs": [
+          "interstate1885"
+        ]
+      },
+      "fwjs-south": {
+        "kind": "rail",
+        "label": "Fort Wayne, Jackson, and Saginaw",
+        "y0": 1870,
+        "y1": 1973,
+        "status": "reported",
+        "note": "The track south of Pleasant Lake was given up in 1973.",
+        "refs": [
+          "interstate1885",
+          "palimpsest2026"
+        ]
+      },
+      "gri": {
+        "kind": "rail",
+        "label": "Grand Rapids and Indiana",
+        "y0": 1870,
+        "y1": 2027,
+        "status": "reported",
+        "refs": [
+          "wiki-gri"
+        ]
+      },
+      "bo": {
+        "kind": "rail",
+        "label": "Baltimore and Ohio",
+        "y0": 1874,
+        "y1": 2027,
+        "status": "reported",
+        "refs": [
+          "wiki-bo"
+        ]
+      },
+      "wabash": {
+        "kind": "rail",
+        "label": "Wabash",
+        "y0": 1892,
+        "y1": 2027,
+        "status": "reported",
+        "note": "Toledo to Chicago, across the south of the county.",
+        "refs": [
+          "wiki-ashley"
+        ]
+      },
+      "valley": {
+        "kind": "light",
+        "label": "St. Joseph Valley Line",
+        "y0": 1907,
+        "y1": 1918,
+        "status": "reported",
+        "refs": [
+          "kpc-valley"
+        ]
+      },
+      "valley-first": {
+        "kind": "light",
+        "label": "St. Joseph Valley Line",
+        "y0": 1905,
+        "y1": 1907,
+        "status": "reported",
+        "refs": [
+          "kpc-valley"
+        ]
+      },
+      "us20": {
+        "kind": "highway",
+        "label": "US 20",
+        "y0": 1936,
+        "y1": 2027,
+        "status": "inferred",
+        "note": "Hard-surfaced across the county by 1936. Joined from town to town outside it.",
+        "refs": [
+          "usgs1940"
+        ]
+      },
+      "us27": {
+        "kind": "highway",
+        "label": "US 27",
+        "y0": 1936,
+        "y1": 2027,
+        "status": "inferred",
+        "note": "Hard-surfaced across the county by 1936. Joined from town to town outside it.",
+        "refs": [
+          "usgs1940"
+        ]
+      },
+      "turnpike": {
+        "kind": "toll",
+        "label": "Ohio Turnpike",
+        "y0": 1955,
+        "y1": 2027,
+        "status": "documented",
+        "refs": [
+          "wiki-turnpike"
+        ]
+      },
+      "tollroad": {
+        "kind": "toll",
+        "label": "Indiana Toll Road",
+        "y0": 1956,
+        "y1": 2027,
+        "status": "documented",
+        "refs": [
+          "wiki-tollroad"
+        ]
+      },
+      "i69-fw": {
+        "kind": "interstate",
+        "label": "Interstate 69",
+        "y0": 1962,
+        "y1": 2027,
+        "status": "documented",
+        "note": "The first piece, by Fort Wayne.",
+        "refs": [
+          "wiki-i69in"
+        ]
+      },
+      "i69-north": {
+        "kind": "interstate",
+        "label": "Interstate 69",
+        "y0": 1967,
+        "y1": 2027,
+        "status": "documented",
+        "refs": [
+          "wiki-i69in",
+          "wiki-i69mi"
+        ]
+      },
+      "i69-south": {
+        "kind": "interstate",
+        "label": "Interstate 69",
+        "y0": 1971,
+        "y1": 2027,
+        "status": "documented",
+        "note": "Finished to Indianapolis.",
+        "refs": [
+          "wiki-i69in"
+        ]
+      },
+      "i69-mi": {
+        "kind": "interstate",
+        "label": "Interstate 69",
+        "y0": 1973,
+        "y1": 2027,
+        "status": "reported",
+        "note": "To Lansing. The year is approximate.",
+        "refs": [
+          "wiki-i69mi"
+        ]
+      },
+      "others": {
+        "kind": "other",
+        "label": "Other interstates",
+        "y0": 2000,
+        "y1": 2027,
+        "status": "documented",
+        "note": "As they stand today. Their opening years are not in this file, so they are drawn only from 2000.",
+        "refs": [
+          "tiger-roads"
+        ]
+      },
+      "treaty": {
+        "kind": "treaty",
+        "label": "Treaty line of 1821",
+        "y0": 1821,
+        "y1": 1841,
+        "status": "inferred",
+        "note": "Due east from the south end of Lake Michigan.",
+        "refs": [
+          "treaty1821",
+          "nhbp"
+        ]
+      }
+    },
+    "key_lines": {
+      "note": "Which line mattered most is a reading, made from the ties on each plate.",
+      "region": [
+        [
+          1821,
+          null,
+          "No road or railroad yet"
+        ],
+        [
+          1831,
+          "defiance-road",
+          "The road from Defiance"
+        ],
+        [
+          1852,
+          "msouthern",
+          "The Michigan Southern Railroad"
+        ],
+        [
+          1870,
+          "fwjs",
+          "The railroad from Jackson to Fort Wayne"
+        ],
+        [
+          1936,
+          "us27",
+          "The hard roads that cross at Angola"
+        ],
+        [
+          1956,
+          "tollroad",
+          "The Toll Road"
+        ],
+        [
+          1967,
+          "i69-north",
+          "The Toll Road and Interstate 69"
+        ]
+      ],
+      "state": [
+        [
+          1821,
+          null,
+          "The lakes themselves"
+        ],
+        [
+          1852,
+          "msouthern",
+          "The railroads to Chicago"
+        ],
+        [
+          1956,
+          "tollroad",
+          "The toll roads, Chicago to the East"
+        ]
+      ]
+    },
+    "cities": {
+      "refs": [
+        "citypop"
+      ],
+      "note": "Circles grow with the last census before the year shown."
+    }
+  },
   "changes_session_0": [
     "Township population now runs 1850 to 2020 for all twelve townships, and each year adds up to the county total.",
     "Farm counts grew from 3 points to 24, 1880 to 2022. Land in farms and town population are new series.",
@@ -12661,7 +14341,7 @@
     "Every place on the county list the author sent on December 22, 2026, is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 110. No moment is marked as a lead.",
+    "Moments went from 19 to 117. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 schoolhouses in 1894, fifteen high school rows from the high school data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake, and Hudson, which a script error had dropped, are back.",
@@ -12679,7 +14359,11 @@
     "Read the twelve federal survey plats of 1831. The map now opens on the lakes, trails, and Native places as the surveyors drew them.",
     "The author asked on December 24, 2026, for the Native references to be included. Burial places and earthworks stay out.",
     "Era E is now called Highways, factories, and fewer farms. The author approved the name on December 24, 2026.",
-    "Entered the research notes on the five map gaps, with the Weatherhead plant moved from 1942 to 1946 and a second Dana plant added."
+    "Entered the research notes on the five map gaps, with the Weatherhead plant moved from 1942 to 1946 and a second Dana plant added.",
+    "Meijer is now dated April 4, 2000, from the store list.",
+    "Entered the findings on the weakest eras and on the gaps by community. Helmer's school closed between 1937 and 1939, not in 1934. Fremont's hospital was not the county's first. The Inverness wreck was on December 30, 1916.",
+    "Added the Ransburg module: who owned the plant on North Wayne Street and how far away each head office was. Its opening date is in conflict and both dates are shown.",
+    "Added the region plate and the state and Great Lakes plate. See plates."
   ],
   "eras": [
     {
@@ -13341,6 +15025,150 @@
     },
     "sjv-system": {
       "text": "*The St. Joseph Valley Railroad System in Indiana and Ohio, 1903 to 1918*. https://archive.org/details/the-st.-joseph-valley-railroad-system-in-indiana-and-ohio-1903."
+    },
+    "notes-weak": {
+      "text": "2026. Steuben County: Findings on the Weakest Eras. Research notes, December 24. In research/steuben-findings-weakest-eras.md."
+    },
+    "notes-comm": {
+      "text": "2026. Steuben County: Findings on the Gaps by Community. Research notes, December 24. In research/steuben-findings-gaps-by-community.md."
+    },
+    "notes-ransburg": {
+      "text": "\"Seven Coats on North Wayne Street.\" 2026. Steuben County palimpsest, Ransburg module, October."
+    },
+    "atlas1912": {
+      "text": "Morley, H. W. 1912. *Atlas of Steuben County, Indiana*. Angola, IN. https://archive.org/details/historicalatlassteu00morl."
+    },
+    "soil1940": {
+      "text": "US Department of Agriculture. 1940. Soil Survey of Steuben County, Indiana. Field work 1933. https://archive.org/details/usda-soil-survey-of-steuben-county-indiana-1940."
+    },
+    "gazetteer1849": {
+      "text": "Indiana Gazetteer. 1849. Indianapolis. https://archive.org/details/indianagazetteer1849indi."
+    },
+    "hawes1858": {
+      "text": "Hawes, George W. 1858. Indiana State Gazetteer and Business Directory. https://archive.org/details/gwhawesindianast00hawe."
+    },
+    "pokagon1894": {
+      "text": "Pokagon, Simon. 1894. Address to the early settlers of Steuben County, Angola, August 16. Reprinted from the Herald-Republican, August 24, 1994. http://steubenindianahistory.blogspot.com/2010/04/chief-pokagon-speech-in-angola.html."
+    },
+    "kpc-pokagon": {
+      "text": "*KPC News*. n.d. News item on Simon Pokagon's address in Angola. https://www.kpcnews.com/outdoors/article_e831e197-c9f1-5a12-929f-5c82ca7d21d3.html."
+    },
+    "kpc-amcast": {
+      "text": "*KPC News*. 2006. News item on the closing of the Amcast plant at Fremont. https://www.kpcnews.com/article_699cd3e9-9db9-5e19-b925-e1ca401db81f.html."
+    },
+    "amcast": {
+      "text": "Amcast Industrial Corporation. 1983 and 1984. Annual reports. https://archive.org/details/micro_IA41159607_0690."
+    },
+    "taa": {
+      "text": "Indiana Department of Workforce Development. 2026. Trade Adjustment Assistance certifications archive. https://www.in.gov/dwd/taa/certifications/taa-certifications-archive."
+    },
+    "fwbiz-children": {
+      "text": "*Greater Fort Wayne Business Weekly*. 2023. News item on the closing of the Children's Factory in Angola. https://www.fwbusiness.com/fwbusiness/article_da86af52-7ec4-57a2-8731-5bfe246514a9.html."
+    },
+    "outlet-directory": {
+      "text": "The Outlet Shoppes at Fremont. 2026. Directory. https://theoutletshoppesatfremont.com/directory."
+    },
+    "patriot": {
+      "text": "Patriot Engineering. n.d. Family Dollar Distribution Center No. 10. https://www.patrioteng.com/client-projects/industrial-energy-manufacturing/family-dollar-distribution-center-no-10/."
+    },
+    "hamlake1976": {
+      "text": "US Environmental Protection Agency. 1976. Report on Hamilton Lake, Steuben County, Indiana. National Eutrophication Survey. https://archive.org/details/micro_IA41159438_0402."
+    },
+    "schooldir1935": {
+      "text": "Indiana Department of Public Instruction. 1934 to 1946. *Indiana School Directory*. https://archive.org/details/indianaschdir193536."
+    },
+    "schools1968": {
+      "text": "US Office of Education. 1969. Directory of public elementary and secondary day schools, 1968–69, Great Lakes and Plains. https://archive.org/details/micro_IA41153009_0386."
+    },
+    "schools1970": {
+      "text": "US Office for Civil Rights. 1972. Directory of public elementary and secondary schools in selected districts, fall 1970. https://archive.org/details/micro_IA41153638_0581."
+    },
+    "ama1912": {
+      "text": "American Medical Association. 1912. American Medical Directory. https://archive.org/details/americanmedicald1912ameruoft."
+    },
+    "ama1923": {
+      "text": "American Medical Association. 1923. American Medical Directory. 8th ed. https://archive.org/details/americanmedicald00ameruoft."
+    },
+    "indy-ransburg": {
+      "text": "Encyclopedia of Indianapolis. n.d. Ransburg. https://indyencyclopedia.org/ransburg/."
+    },
+    "fwbiz-carlisle": {
+      "text": "*Greater Fort Wayne Business Weekly*. 2017. Carlisle Technologies closing Angola plant. https://www.fwbusiness.com/news/latest/businessweekly/article_152d1d47-848a-581e-9fc3-3679824aacba.html."
+    },
+    "ech-weatherhead": {
+      "text": "Encyclopedia of Cleveland History. n.d. Weatherhead Division of the Dana Corp. https://case.edu/ech/articles/w/weatherhead-division-of-the-dana-corp/."
+    },
+    "wiki-dana": {
+      "text": "*Wikipedia*. 2026. \"Dana Incorporated.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Dana_Incorporated."
+    },
+    "wiki-owens": {
+      "text": "*Wikipedia*. 2026. \"Owens Corning.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Owens_Corning."
+    },
+    "aro-history": {
+      "text": "Machinery Lubrication. 2010. ARO Brand Celebrates 80 Years of Industrial Success. https://www.machinerylubrication.com/Read/24562/ARO-celebrates-80-years."
+    },
+    "wiki-wabash-canal": {
+      "text": "*Wikipedia*. 2026. \"Wabash and Erie Canal.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Wabash_and_Erie_Canal."
+    },
+    "wiki-miami": {
+      "text": "*Wikipedia*. 2026. \"Miami and Erie Canal.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Miami_and_Erie_Canal."
+    },
+    "wiki-lsms": {
+      "text": "*Wikipedia*. 2026. \"Lake Shore and Michigan Southern Railway.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Lake_Shore_and_Michigan_Southern_Railway."
+    },
+    "wiki-mc": {
+      "text": "*Wikipedia*. 2026. \"Michigan Central Railroad.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Michigan_Central_Railroad."
+    },
+    "wiki-pfwc": {
+      "text": "*Wikipedia*. 2026. \"Pittsburgh, Fort Wayne and Chicago Railway.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Pittsburgh,_Fort_Wayne_and_Chicago_Railway."
+    },
+    "wiki-gri": {
+      "text": "*Wikipedia*. 2026. \"Grand Rapids and Indiana Railroad.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Grand_Rapids_and_Indiana_Railroad."
+    },
+    "wiki-bo": {
+      "text": "*Wikipedia*. 2026. \"Baltimore and Ohio and Chicago Railroad.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Baltimore_and_Ohio_and_Chicago_Railroad."
+    },
+    "wiki-turnpike": {
+      "text": "*Wikipedia*. 2026. \"Ohio Turnpike.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Ohio_Turnpike."
+    },
+    "wiki-tollroad": {
+      "text": "*Wikipedia*. 2026. \"Indiana Toll Road.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Indiana_Toll_Road."
+    },
+    "wiki-i69in": {
+      "text": "*Wikipedia*. 2026. \"Interstate 69 in Indiana.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Interstate_69_in_Indiana."
+    },
+    "wiki-i69mi": {
+      "text": "*Wikipedia*. 2026. \"Interstate 69 in Michigan.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Interstate_69_in_Michigan."
+    },
+    "wiki-indot": {
+      "text": "*Wikipedia*. 2026. \"Indiana Department of Transportation.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Indiana_Department_of_Transportation."
+    },
+    "wiki-megaregions": {
+      "text": "*Wikipedia*. 2026. \"Megaregions of the United States.\" Accessed December 24, 2026. https://en.wikipedia.org/wiki/Megaregions_of_the_United_States."
+    },
+    "twain-wabash": {
+      "text": "Twain's Geography. n.d. Toledo, Wabash and Western Railroad. https://twainsgeography.com/railroad/toledo-wabash-and-western-rr."
+    },
+    "iara-landoffice": {
+      "text": "Indiana Archives and Records Administration. 2026. Fort Wayne Land Office Entries, 1823 to 1852. https://secure.in.gov/iara/services-for-public/search-archives-holdings/land-records/fort-wayne-land-office-entries-1823-1852."
+    },
+    "acs-commute": {
+      "text": "US Census Bureau. 2023. American Community Survey, 2016 to 2020. Table 1, residence county to workplace county commuting flows. https://www.census.gov/data/tables/2020/demo/metro-micro/commuting-flows-2020.html."
+    },
+    "sboe-reorg": {
+      "text": "Indiana State Board of Education. 2018. School corporation reorganization memorandum. December 5. https://secure.in.gov/sboe/files/School-Corp-Reorganization-Memo-12-5-18-Copy.pdf."
+    },
+    "readi": {
+      "text": "Trade and Industry Development. 2021. Northeast Indiana region awarded $50 million. https://www.tradeandindustrydev.com/region/indiana/news/northeast-indiana-region-awarded-50-million-growin-18760."
+    },
+    "adams-tollroad": {
+      "text": "Adams, James D. n.d. Up to Now: Indiana Toll Road. Purdue Road School. https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=2699&context=roadschool."
+    },
+    "tiger-roads": {
+      "text": "US Census Bureau. 2024. TIGER/Line shapefiles: primary roads and rails. https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html."
+    },
+    "citypop": {
+      "text": "US Census Bureau. 1840 to 2020. Decennial census counts of cities, as given on *Wikipedia*'s page for each city. https://en.wikipedia.org/."
     }
   },
   "reference_notes": {
@@ -13398,7 +15226,21 @@
     "shideler2026": "Read by the author.",
     "fwbiz-aaa": "Read by the author.",
     "malls": "Read by the author.",
-    "kpc-kohls": "Read by the author."
+    "kpc-kohls": "Read by the author.",
+    "kpc-pokagon": "Read by the author.",
+    "kpc-amcast": "Read by the author.",
+    "amcast": "Read by the author.",
+    "taa": "Read by the author.",
+    "fwbiz-children": "Read by the author.",
+    "outlet-directory": "Read by the author.",
+    "patriot": "Read by the author.",
+    "hamlake1976": "Read by the author.",
+    "schools1968": "Read by the author.",
+    "schools1970": "Read by the author.",
+    "ama1912": "Read by the author.",
+    "ama1923": "Read by the author.",
+    "indy-ransburg": "Read by the author.",
+    "fwbiz-carlisle": "Read by the author."
   },
   "style_note": "Dates, lists, numbers, and references follow The Chicago Manual of Style, author and date. Asterisks in a reference mark italics."
 }

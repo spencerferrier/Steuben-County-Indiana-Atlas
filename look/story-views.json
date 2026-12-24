@@ -161,5 +161,11 @@
   41.655,
   13
  ],
- "Salem Center": "salem_center"
+ "Salem Center": "salem_center",
+ "Coldwater, Michigan": "county",
+ "North Wayne Street, Angola": [
+  -84.9994,
+  41.6555,
+  7
+ ]
 }
