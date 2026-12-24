@@ -35,7 +35,8 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 | Alvarado and Otsego Center | When their schools opened and closed |
 | Courtney Corner | Where the name came from, and when. The first map to show it is from 1939 |
 | Lake parks | The first lots at Forest Park, Russels Point, Clarks Landing, Ravinia Oaks, Wildwood, Westview and Meadow Shores Park |
-| Townships | The year each was formed, except Otsego, York, Richland and Scott |
+| Townships | The year Clear Lake, Millgrove, Pleasant and Steuben were formed. Fremont was probably formed as Brockville on 26 June 1837. The first Commissioners' record book, 1837 to 1850, should settle all five |
+| Fremont's hospital | The year it closed. Dr. Wade opened it in 1914, and it was the only one in the county |
 | State roads | When the state took over Roads 4, 727 and 827. Road 327 is found, 8 July 1935 in Salem Township |
 
 ## The five that would help most after that
@@ -117,6 +118,8 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 - **Water:** the Pigeon Creek dredging, and the Fort Wayne plan for Hamilton Lake
 - **Lakes:** the first plat on Crooked, Clear, Hamilton, Gage and George, and dates for Cold Springs, Penn Park, Island Park, Panama, Fountain Park and Circle Park
 - **Metz post office:** 1849 to 1959
+- **Townships:** first land entries, first settlers, and homes from 1990 to 2020
+- **Wikipedia:** the pages on 22 places and all 12 townships are read
 - **Post offices:** opening and closing dates for most of them, from the 1955 history's own list, and the first rural mail routes
 - **Schools:** the high schools, when most townships joined their schools, and Helmer's school, built in 1906 and closed in 1934
 - **School towns:** Hudson and Ashley, from the first building to the last high school class

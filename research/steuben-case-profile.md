@@ -259,7 +259,22 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 
 **Lakeside Park sits on the county line.** The federal names file puts its point about 100 metres inside LaGrange County, and the 1955 history counts its land in Steuben. It had nine summer homes by 1955.
 
-**Townships.** Otsego dates to June 1837, York to November 1837, Richland to May 1839 and Scott to March 1849. The other eight have no formation date yet.
+**Townships.** Every township now has its first land entry or first settlers, from the 1885 and 1955 histories. Homes are from the Census.
+
+| Township | First land entry | First settlers | Formed | People and homes, 2020 |
+|---|---|---|---|---|
+| Clear Lake | March 1836 | 1836 | Not found. First part of Brockville Township | 818 and 912 |
+| Fremont | 23 June 1834 | August 1835 | Probably 26 June 1837, as Brockville | 2,851 and 1,211 |
+| Jackson | 17 September 1831 | May 1831 | By 1832, in LaGrange County then | 1,633 and 887 |
+| Jamestown | 10 May 1835 | 1835 | 26 June 1837 | 3,269 and 2,724 |
+| Millgrove | 28 November 1832 | 1834 | Not found | 1,619 and 960 |
+| Otsego | 28 January 1835 | March 1835 | 26 June 1837 | 2,466 and 1,780 |
+| Pleasant | August 1835 | 17 February 1836 | Not found | 14,424 and 6,970 |
+| Richland | 11 October 1835 | 1836 | May 1839, from Otsego | 415 and 163 |
+| Salem | August 1835 | 1835 | Spring 1837 | 2,189 and 1,144 |
+| Scott | 27 April 1836 | 1836 | March 1849, from York | 1,197 and 460 |
+| Steuben | Not found | 1835 | Not found | 2,844 and 1,333 |
+| York | 12 May 1836 | 1836, at Metz | November 1837 | 710 and 293 |
 
 **Protected areas.** Pokagon dates to 1925. The state calls the Cedar Lake property Cedar Swamp, 982 acres, and lists Marsh Lake with Crane Marsh at 659 acres. When the state took on either one is not found.
 
@@ -329,6 +344,9 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Jackson Township High School, 1928-29 | Settled. Spencer confirms it was Flint, a clerical error | Flint |
 | First train at Angola | 1870 (1885 history, 1880 atlas), 1869 (Sims) | 1870 |
 | Steubenville's offer for the courthouse | $16,200 (1885 history), $16,000 (Sims) | $16,200 |
+| First settlers at Fremont | 1834 (Wikipedia), August 1835 (1885 and 1955 histories). Land there was bought on 23 June 1834 | 1835 |
+| First land entry in Salem Township | 26 August 1835 (1885 history), 16 August (1955 history) | August 1835 |
+| People at Alvarado in 1900 | 321 on Wikipedia, from an old atlas. The Census has 687 in all of Richland Township | Not used |
 | How the center moved to Angola | Sims says a southern row of townships was cut off to move it. The older books do not say so | Shown as reported, from Sims |
 | Angola's population | 1850: 226 (census), 266 (Sims). 1890: 1,840 (census), 1,644 (Sims) | The census |
 | Size of the county farm | 315 acres (1885), about 400 (1880) | Left out |

@@ -313,14 +313,19 @@
   "note": "A thicker bar means a place held more of these at once. Pale means the end or the start is uncertain, or not found. Tap a place for its story.",
   "groups": [
    "Towns, villages and crossroads",
-   "Lake places"
+   "Lake places",
+   "Townships"
   ],
   "nodate": "no date found",
   "unknown": "start not found",
   "to": "to",
   "noend": "no end found",
   "show": "Show {n} on the map",
-  "was": "Earlier names were {n}."
+  "was": "Earlier names were {n}.",
+  "twpNote": "Each shape shows the people counted since 1850, drawn to that township's own highest count. The outline on the map is today's boundary.",
+  "twp": "{p} people and {h} homes in {y}. Its highest count was {m} people, in {my}.",
+  "ppl": "{p} people in {y}",
+  "twpTop": "{p} people and {h} homes in {y}. That is its highest count of people."
  },
  "about_title": "How to read this map"
 }

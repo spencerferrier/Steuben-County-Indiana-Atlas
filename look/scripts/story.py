@@ -101,9 +101,15 @@ for t in TW:
         near=[l['y0'] for l in L if l['kind']=='highway' and min(LineString(q).distance(Point(t['at'])) for q in l['lines'])<450]
         if near: t['fn']=t['fn']+[['road',max(min(near),t['y0'] or 0),None]]
 VT=[dict(name=v['name'].split(',')[0]+(', the first' if v['name'].startswith('Steuben,') else ''),at=one(v['lonlat']),y0=v['platted']) for v in case['vanished_towns']['rows']]
-S=case['series']; pop=S['population']['points']; fk=next(k for k in S if k=='farms'); farms=[p[:2] for p in S[fk]['points'] if p[1]]
-D=dict(range=[1821,2026],held=held,eras=[dict(k=e['key'],name=e['name'],a=e['span'][0],b=e['span'][1]) for e in case['eras']],moments=M,lines=L,towns=TW,vanished=VT,pop=pop,farms=farms)
+S=case['series']; by=lambda k:{r['place']:[[y,v] for y,v in zip(S[k]['years'],r['values']) if v is not None] for r in S[k]['rows']}; PP,HH=by('township_population'),by('township_homes'); TS=[]
+edge={l['name']:l['pts'] for l in metz['lines'] if l['cls']=='township'}
+for t in case['townships']:                                                                          # today's boundary, the people of every census and the homes since 1990
+    n=t['name'].replace(' Township',''); g=Polygon(edge[n]); c=g.representative_point(); a=g.bounds
+    TS.append(dict(id=t['id'],name=t['name'],at=[round(c.x),round(c.y)],w=round(max(a[2]-a[0],(a[3]-a[1])*1.2)/1000+2,1),edge=[[round(x),round(y)] for x,y in edge[n]],y0=t['first'][0],ev=[e[:2] for e in t['events']],people=PP[n],homes=HH[n]))
+assert len(TS)==12
+pop=S['population']['points']; fk=next(k for k in S if k=='farms'); farms=[p[:2] for p in S[fk]['points'] if p[1]]
+D=dict(range=[1821,2026],held=held,eras=[dict(k=e['key'],name=e['name'],a=e['span'][0],b=e['span'][1]) for e in case['eras']],moments=M,lines=L,towns=TW,townships=TS,vanished=VT,pop=pop,farms=farms)
 json.dump(D,open(HERE+'geo/story.json','w'),ensure_ascii=False,separators=(',',':')); json.dump(rd,open(HERE+'geo/roads-2024.json','w'),separators=(',',':'))
-print(len(M),'moments',len(L),'lines',len(TW),'towns',len(rd),'roads today',{k:os.path.getsize(HERE+'geo/'+k)//1024 for k in('story.json','roads-2024.json')})
+print(len(M),'moments',len(L),'lines',len(TW),'towns',len(TS),'townships',len(rd),'roads today',{k:os.path.getsize(HERE+'geo/'+k)//1024 for k in('story.json','roads-2024.json')})
 for l in L: print(l['id'],l['y0'],l['y1'],l['st'],len(l['lines']),round(sum(LineString(q).length for q in l['lines'])/1000,1),'km')
 print([t['name'] for t in TW if not t['y0']],farms)

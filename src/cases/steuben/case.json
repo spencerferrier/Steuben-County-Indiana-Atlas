@@ -2591,9 +2591,10 @@
       "date": "after 1836",
       "refs": [
         "beers1880",
-        "interstate1885"
+        "interstate1885",
+        "wiki-hamilton"
       ],
-      "note": "The atlas names it the City of Steuben Company, the 1885 history the Steuben City Company.",
+      "note": "The atlas names it the City of Steuben Company, the 1885 history the Steuben City Company. Wikipedia, from the town's historical marker, names the New York buyer as Fisher Howe, who paid $15,000 for all but a sixteenth of the plat, and says sickness in 1838 gave the place a bad name and led to the change to Hamilton.",
       "source": "J; History of Steuben County, Indiana"
     },
     "advertising_1885": {
@@ -3949,6 +3950,42 @@
       ],
       "note": "The 1955 history, 69-70.",
       "source": "Morley, Harvey W., ed; Ferrier, Spencer"
+    },
+    "homes_and_people": {
+      "label": "A township with more homes than people",
+      "value": "Clear Lake Township has 912 homes and 818 people",
+      "status": "documented",
+      "date": "2020",
+      "refs": [
+        "census2010-table9",
+        "census2020"
+      ],
+      "note": "It was so in 1990 too, with 844 homes and 635 people. Jamestown has 2,724 homes for 3,269 people. In York, away from the lakes, there are 293 homes for 710 people.",
+      "source": "US Bureau of the Census; US Bureau of the Census"
+    },
+    "town_ages": {
+      "label": "The age of a lake town and a college town",
+      "value": "half the people of Hamilton are over 54, and half the people of Angola are under 30",
+      "status": "reported",
+      "date": "2020",
+      "refs": [
+        "wiki-hamilton",
+        "wiki-angola"
+      ],
+      "note": "Median ages of 54.2 and 29.8, given by Wikipedia from the 2020 Census. Hamilton is counted whole, with its part in DeKalb County. Trine University students are counted where they live, which is why Angola is young. That reason is inferred.",
+      "source": "Wikipedia; Wikipedia"
+    },
+    "fremont_hospital": {
+      "label": "The county's first hospital",
+      "value": "opened by Dr. R. L. Wade at Fremont, in a building put up for it in 1914",
+      "status": "reported",
+      "date": "1914",
+      "refs": [
+        "nei1920",
+        "wiki-fremont"
+      ],
+      "note": "The 1920 history calls it the only hospital in the county. When it closed is not found.",
+      "source": "History of Northeast Indiana; Wikipedia"
     }
   },
   "series": {
@@ -4851,6 +4888,10 @@
             [
               2010,
               8612
+            ],
+            [
+              2020,
+              9340
             ]
           ],
           "note": "1880 calculated. Sims (1912) also gives 166 for 1840 and 750 for 1860, which no census page read so far shows. He prints 266 for 1850 and 1,644 for 1890, against 226 and 1,840 here."
@@ -4917,6 +4958,10 @@
             [
               2010,
               2138
+            ],
+            [
+              2020,
+              2034
             ]
           ]
         },
@@ -4962,6 +5007,10 @@
             [
               2010,
               434
+            ],
+            [
+              2020,
+              389
             ]
           ]
         },
@@ -5007,6 +5056,10 @@
             [
               2010,
               1288
+            ],
+            [
+              2020,
+              1295
             ]
           ],
           "note": "Part in Steuben County."
@@ -5074,6 +5127,10 @@
             [
               1980,
               313
+            ],
+            [
+              2020,
+              359
             ]
           ],
           "note": "Part in Steuben County. The county line is its main street."
@@ -6686,6 +6743,131 @@
         }
       ],
       "note": "Sims, Table V, pp. 28-29, ten of its forty or so rows. A zero is a blank in his table."
+    },
+    "township_homes": {
+      "unit": "homes",
+      "status": "documented",
+      "refs": [
+        "census2010-table9",
+        "census2020"
+      ],
+      "years": [
+        1990,
+        2000,
+        2010,
+        2020
+      ],
+      "rows": [
+        {
+          "place": "Clear Lake",
+          "values": [
+            844,
+            755,
+            928,
+            912
+          ]
+        },
+        {
+          "place": "Fremont",
+          "values": [
+            765,
+            964,
+            1224,
+            1211
+          ]
+        },
+        {
+          "place": "Jackson",
+          "values": [
+            769,
+            853,
+            959,
+            887
+          ]
+        },
+        {
+          "place": "Jamestown",
+          "values": [
+            2591,
+            2635,
+            2937,
+            2724
+          ]
+        },
+        {
+          "place": "Millgrove",
+          "values": [
+            831,
+            941,
+            990,
+            960
+          ]
+        },
+        {
+          "place": "Otsego",
+          "values": [
+            1521,
+            1441,
+            1839,
+            1780
+          ]
+        },
+        {
+          "place": "Pleasant",
+          "values": [
+            5643,
+            6523,
+            6967,
+            6970
+          ]
+        },
+        {
+          "place": "Richland",
+          "values": [
+            145,
+            177,
+            187,
+            163
+          ]
+        },
+        {
+          "place": "Salem",
+          "values": [
+            1054,
+            1101,
+            1214,
+            1144
+          ]
+        },
+        {
+          "place": "Scott",
+          "values": [
+            304,
+            411,
+            456,
+            460
+          ]
+        },
+        {
+          "place": "Steuben",
+          "values": [
+            1108,
+            1284,
+            1385,
+            1333
+          ]
+        },
+        {
+          "place": "York",
+          "values": [
+            193,
+            252,
+            291,
+            293
+          ]
+        }
+      ],
+      "note": "Every home, lived in or empty. The twelve add up to the county total in each year. The 2010 and 2020 methods differ a little, so a small change may not be real."
     }
   },
   "references": {
@@ -7093,6 +7275,24 @@
     },
     "duguid": {
       "text": "Duguid, Lee. Historical Sketches of Northeast Fremont Township. https://archive.org/details/historicalsketch02dugu"
+    },
+    "wiki-angola": {
+      "text": "Wikipedia. 2026. \"Angola, Indiana.\" https://en.wikipedia.org/wiki/Angola,_Indiana. Read 24 December 2026."
+    },
+    "wiki-hamilton": {
+      "text": "Wikipedia. 2026. \"Hamilton, Indiana.\" https://en.wikipedia.org/wiki/Hamilton,_Indiana. Read 24 December 2026."
+    },
+    "wiki-wildwood": {
+      "text": "Wikipedia. 2026. \"Wildwood, Indiana.\" https://en.wikipedia.org/wiki/Wildwood,_Indiana. Read 24 December 2026."
+    },
+    "wiki-crookedlake": {
+      "text": "Wikipedia. 2026. \"Crooked Lake, Indiana.\" https://en.wikipedia.org/wiki/Crooked_Lake,_Indiana. Read 24 December 2026."
+    },
+    "wiki-townships": {
+      "text": "Wikipedia. 2026. Articles on the twelve townships of Steuben County, Indiana, such as \"Richland Township, Steuben County, Indiana.\" https://en.wikipedia.org/wiki/Richland_Township,_Steuben_County,_Indiana. Read 24 December 2026."
+    },
+    "census2010-table9": {
+      "text": "US Bureau of the Census. 2012. 2010 Census of Population and Housing, CPH-2-16, Indiana, table 9, population and housing units, 1990 to 2010."
     }
   },
   "communities": [
@@ -7205,7 +7405,8 @@
         "sims1912",
         "atlas1876",
         "morley1955",
-        "ferrier-news10"
+        "ferrier-news10",
+        "wiki-angola"
       ],
       "kind": "city",
       "group": "Towns",
@@ -7216,7 +7417,7 @@
       "gnis": 430179,
       "township": "Pleasant",
       "earlier_names": [],
-      "note": "Called Aton in Newell Sims's study of 1912."
+      "note": "Called Aton in Newell Sims's study of 1912. Wikipedia gives its founding as 28 June 1838, as the 1920 and 1955 histories do. The 1880 atlas has the survey on 5 April 1838."
     },
     {
       "id": "orland",
@@ -7314,6 +7515,10 @@
       ],
       "events": [
         [
+          1834,
+          "first land entry at the village, 23 June"
+        ],
+        [
           1835,
           "settled"
         ],
@@ -7354,6 +7559,10 @@
           "joint town and township school"
         ],
         [
+          1914,
+          "first hospital in the county"
+        ],
+        [
           1918,
           "high school on the athletic list, by this year"
         ],
@@ -7374,9 +7583,10 @@
         "ferrier-hs",
         "atlas1876",
         "morley1955",
-        "ferrier-news10"
+        "ferrier-news10",
+        "nei1920"
       ],
-      "note": "When Brockville became Fremont is dated three ways: a first Fremont postmaster on 11 November 1845 (1955 history), 1848 (postal list and Wikipedia), and 1851 (both old books). A second Fremont postmaster was named on 7 January 1850, so 1851 is too late.",
+      "note": "When Brockville became Fremont is dated three ways: a first Fremont postmaster on 11 November 1845 (1955 history), 1848 (postal list and Wikipedia), and 1851 (both old books). A second Fremont postmaster was named on 7 January 1850, so 1851 is too late. Wikipedia has settlers in 1834. Both county histories have the first of them in August 1835, a year after the first land was bought.",
       "kind": "town",
       "group": "Towns",
       "lonlat": [
@@ -7404,6 +7614,10 @@
         [
           1837,
           "dam raises the lake nine feet"
+        ],
+        [
+          1838,
+          "sickness, and a New York company in charge"
         ],
         [
           1839,
@@ -7465,7 +7679,8 @@
         "cult1936",
         "morley1955",
         "sentinel1900",
-        "ferrier-news10"
+        "ferrier-news10",
+        "wiki-hamilton"
       ],
       "note": "Incorporation is given as 1914 and, elsewhere, 1844. Not settled. One post office list has Enterprise from 1837 and Hamilton from 1844.",
       "kind": "town",
@@ -7561,6 +7776,10 @@
       ],
       "events": [
         [
+          1836,
+          "first settler's cabin"
+        ],
+        [
           1849,
           "post office"
         ],
@@ -7596,7 +7815,8 @@
         "ferrier-hs",
         "morley1955",
         "ferrier-news10",
-        "forte"
+        "forte",
+        "interstate1885"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -8222,7 +8442,7 @@
         "morley1955",
         "ferrier-news10"
       ],
-      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. It went twenty years without its own post office, until 19 September 1893. The last postmaster was named 8 October 1924, and one list closes the office in 1932. The first Steubenville's office ran from 15 May 1839 and became Pleasant Lake in 1851.",
+      "note": "A second town with the old name, at the south edge of the county. When it emptied is not found. It went twenty years without its own post office, until 19 September 1893. The last postmaster was named 8 October 1924, and one list closes the office in 1932. The first Steubenville's office ran from 15 May 1839 and became Pleasant Lake in 1851. Wikipedia joins the two Steubenvilles into one, so its dates of 1839 to 1932 cover both.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -8272,7 +8492,7 @@
         "usgs1960",
         "gnis"
       ],
-      "note": "The 1885 history prints the post office year as 1885, which must be a misprint because the atlas already shows it in 1880. Population counts given on Wikipedia, about 300 in 1890 and 5 in 1930, come from gazetteers and need checking.",
+      "note": "The 1885 history prints the post office year as 1885, which must be a misprint because the atlas already shows it in 1880. Wikipedia gives about 300 people in 1890, 321 in 1900, 30 in 1920 and 5 in 1930, from old atlases and directories. The Census counted 687 in all of Richland Township in 1900, so 321 is hard to believe for the village and is not used.",
       "kind": "unincorporated",
       "group": "Villages and crossroads",
       "lonlat": [
@@ -8737,7 +8957,8 @@
         "usgs1940",
         "usgs1960",
         "gnis",
-        "nei1920"
+        "nei1920",
+        "wiki-crookedlake"
       ],
       "note": "Wikipedia gives the post office as 1838 to 1843.",
       "kind": "unincorporated",
@@ -9108,7 +9329,8 @@
       "refs": [
         "gnis",
         "usgs1940",
-        "usgs1960"
+        "usgs1960",
+        "wiki-wildwood"
       ],
       "kind": "unincorporated",
       "group": "Big Turkey Lake",
@@ -10282,10 +10504,21 @@
       "place": "lakes",
       "title": "Houses without year-round people",
       "status": "documented",
-      "fact": "homes_2020",
+      "fact": "homes_and_people",
       "lead": false,
       "chapter": "G",
-      "text": "In Clear Lake Township six homes in ten have no year-round household. In Richland, away from the lakes, it is one in ten."
+      "text": "Clear Lake Township has 912 homes and 818 people. Six homes in ten there have no year-round household. In Richland, away from the lakes, it is one in ten."
+    },
+    {
+      "year": 2020,
+      "scale": "county",
+      "place": "Hamilton and Angola",
+      "title": "A lake town grows old, a college town stays young",
+      "status": "reported",
+      "fact": "town_ages",
+      "lead": false,
+      "chapter": "G",
+      "text": "Half the people of Hamilton are over 54. Half the people of Angola, where the university is, are under 30."
     },
     {
       "year": 2022,
@@ -10337,114 +10570,194 @@
       "id": "clear_lake_township",
       "name": "Clear Lake Township",
       "first": [
-        null,
-        "unknown"
+        1836,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1836,
+          "first settlers and first land entry, in March"
+        ]
+      ],
       "refs": [
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -84.83294,
         41.73119
       ],
       "gnis": 453223,
-      "school_district_2023": "Fremont Community Schools"
+      "school_district_2023": "Fremont Community Schools",
+      "note": "It was part of Brockville, now Fremont, Township at first. When it was set off is not found. It has voted on its own since 1852 at the latest."
     },
     {
       "id": "fremont_township",
       "name": "Fremont Township",
       "first": [
-        null,
-        "unknown"
+        1835,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1834,
+          "first land entry, 23 June"
+        ],
+        [
+          1835,
+          "first settlers, in August"
+        ]
+      ],
       "refs": [
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -84.91564,
         41.73066
       ],
       "gnis": 453317,
-      "school_district_2023": "Fremont Community Schools"
+      "school_district_2023": "Fremont Community Schools",
+      "note": "First named Brockville, and it took in Clear Lake Township. A township was set off on Aaron Goodwin's petition at the first county meeting, 26 June 1837. Goodwin was Brockville's postmaster, so it was probably this one, but the printed order gives the numbers of Otsego."
     },
     {
       "id": "jackson_township",
       "name": "Jackson Township",
       "first": [
-        null,
-        "unknown"
+        1831,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1831,
+          "first settlers in the county, in May"
+        ],
+        [
+          1831,
+          "first land entry in the county, 17 September"
+        ],
+        [
+          1832,
+          "first election, and a name from Andrew Jackson"
+        ]
+      ],
       "refs": [
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -85.13901,
         41.65652
       ],
       "gnis": 453469,
-      "school_district_2023": "Prairie Heights Community School Corporation"
+      "school_district_2023": "Prairie Heights Community School Corporation",
+      "note": "It was already a township of LaGrange County when Steuben was formed in 1837."
     },
     {
       "id": "jamestown_township",
       "name": "Jamestown Township",
       "first": [
-        null,
-        "unknown"
+        1835,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1835,
+          "first land entry, 10 May"
+        ],
+        [
+          1835,
+          "first settlers"
+        ],
+        [
+          1837,
+          "set off 26 June, at the first county meeting"
+        ]
+      ],
       "refs": [
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -85.02768,
         41.73017
       ],
       "gnis": 453476,
-      "school_district_2023": "Fremont Community Schools"
+      "school_district_2023": "Fremont Community Schools",
+      "note": "The 1955 history puts a first settler in 1834. The land entries and the 1885 history point to 1835."
     },
     {
       "id": "millgrove_township",
       "name": "Millgrove Township",
       "first": [
-        null,
-        "unknown"
+        1834,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1832,
+          "first land entry, 28 November"
+        ],
+        [
+          1834,
+          "settlers from Vermont"
+        ]
+      ],
       "refs": [
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -85.14,
         41.72999
       ],
       "gnis": 453629,
-      "school_district_2023": "Prairie Heights Community School Corporation"
+      "school_district_2023": "Prairie Heights Community School Corporation",
+      "note": "When it was formed is not found."
     },
     {
       "id": "otsego_township",
       "name": "Otsego Township",
       "first": [
-        1837,
+        1835,
         "reported"
       ],
       "events": [
         [
+          1835,
+          "first land entry, 28 January"
+        ],
+        [
+          1835,
+          "first settlers, in March"
+        ],
+        [
           1837,
-          "formed in June 1837"
+          "set off 26 June, at the first county meeting"
         ]
       ],
       "refs": [
         "beers1880",
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -84.9125,
@@ -10457,29 +10770,50 @@
       "id": "pleasant_township",
       "name": "Pleasant Township",
       "first": [
-        null,
-        "unknown"
+        1836,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1835,
+          "first land entry, in August"
+        ],
+        [
+          1836,
+          "first settlers, 17 February"
+        ]
+      ],
       "refs": [
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -85.02665,
         41.65699
       ],
       "gnis": 453749,
-      "school_district_2023": "Metropolitan School District of Steuben County"
+      "school_district_2023": "Metropolitan School District of Steuben County",
+      "note": "When it was formed is not found. By 1838 it was taking land from York."
     },
     {
       "id": "richland_township",
       "name": "Richland Township",
       "first": [
-        1839,
+        1836,
         "reported"
       ],
       "events": [
+        [
+          1835,
+          "first land entry, 11 October"
+        ],
+        [
+          1836,
+          "first settlers"
+        ],
         [
           1839,
           "separated from Otsego in May 1839"
@@ -10488,7 +10822,10 @@
       "refs": [
         "beers1880",
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -84.83055,
@@ -10501,29 +10838,54 @@
       "id": "salem_township",
       "name": "Salem Township",
       "first": [
-        null,
-        "unknown"
+        1835,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1835,
+          "first land entry, in August"
+        ],
+        [
+          1835,
+          "first settlers, a few months later"
+        ],
+        [
+          1837,
+          "organized in the spring, with twelve voters"
+        ]
+      ],
       "refs": [
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -85.13797,
         41.56968
       ],
       "gnis": 453825,
-      "school_district_2023": "Prairie Heights Community School Corporation"
+      "school_district_2023": "Prairie Heights Community School Corporation",
+      "note": "The land entry is 26 August in the 1885 history and 16 August in the 1955 history. The settlement was called Wiselberg before 1837."
     },
     {
       "id": "scott_township",
       "name": "Scott Township",
       "first": [
-        1849,
+        1836,
         "reported"
       ],
       "events": [
+        [
+          1836,
+          "first land entry, 27 April"
+        ],
+        [
+          1836,
+          "first settlers"
+        ],
         [
           1849,
           "formed in March 1849; a strip a mile wide went to York in 1850"
@@ -10533,7 +10895,9 @@
         "beers1880",
         "interstate1885",
         "gnis",
-        "census-districts"
+        "census-districts",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -84.92401,
@@ -10546,38 +10910,62 @@
       "id": "steuben_township",
       "name": "Steuben Township",
       "first": [
-        null,
-        "unknown"
+        1835,
+        "reported"
       ],
-      "events": [],
+      "events": [
+        [
+          1835,
+          "first settlers and first log house"
+        ]
+      ],
       "refs": [
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -85.0255,
         41.57032
       ],
       "gnis": 453874,
-      "school_district_2023": "Metropolitan School District of Steuben County"
+      "school_district_2023": "Metropolitan School District of Steuben County",
+      "note": "When it was formed is not found."
     },
     {
       "id": "york_township",
       "name": "York Township",
       "first": [
-        1837,
+        1836,
         "reported"
       ],
       "events": [
         [
+          1836,
+          "first land entry, 12 May"
+        ],
+        [
+          1836,
+          "first settler, where Metz now stands"
+        ],
+        [
           1837,
           "formed in November 1837; part split off in March 1849"
+        ],
+        [
+          1837,
+          "the Powers families arrive in July"
         ]
       ],
       "refs": [
         "beers1880",
         "gnis",
-        "census-districts"
+        "census-districts",
+        "interstate1885",
+        "morley1955",
+        "wiki-townships"
       ],
       "lonlat": [
         -84.84182,
@@ -11575,7 +11963,7 @@
     "Every place on the county list Spencer sent on 22 December 2026 is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 87. No moment is marked as a lead.",
+    "Moments went from 19 to 88. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 school-houses in 1894, fifteen high school rows from Spencer's data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake and Hudson, which a script error had dropped, are back.",
@@ -11585,7 +11973,8 @@
     "Read the full-size cultural map of about 1936: cottage rows on a dozen lakes, school bus routes, roadside stores. Checked the drain on the 1902 map against the elevation data.",
     "Added the 1876 state atlas: the earliest county map in hand, an outline of Jackson Prairie, four town plans and a county history.",
     "Added Spencer's updated findings, checked against the 1955 and 1920 histories and the Fort Wayne Sentinel: eight vanished towns, the first lake plats, 10,055 lake lots, the end of the Hamilton Lake plan and the Toll Road's route.",
-    "Added Spencer's answers of 24 December 2026: schools at Hudson and Ashley, post offices at Clear Lake and the second Steubenville, the last passenger trains, and Lakeside Park. Added dated openings and closings for the county's post offices. Orland's incorporation is found, 1915. Fremont's new name moves from 1851 to about 1848."
+    "Added Spencer's answers of 24 December 2026: schools at Hudson and Ashley, post offices at Clear Lake and the second Steubenville, the last passenger trains, and Lakeside Park. Added dated openings and closings for the county's post offices. Orland's incorporation is found, 1915. Fremont's new name moves from 1851 to about 1848.",
+    "Read Wikipedia's pages on 22 towns and places and all 12 townships, sent by Spencer on 24 December 2026. Added first settlers and first land entries for every township from the 1885 and 1955 histories, homes by township from 1990 to 2020, Fremont's hospital and the 2020 town counts. Alvarado's population figures and the joined history of Steubenville were not used."
   ],
   "eras": [
     {
