@@ -19,6 +19,16 @@ On December 24, 2026, the author chose to publish the first chapter, on Potawato
 
 To take "Where this comes from" off one card, add its title to `no_source_line` in `story-views.json`. The source stays in the case file.
 
+## The layer sandbox
+
+`sandbox.html` is a second page beside the storyboard. It is the same map with every layer on a switch, so old maps can be laid over new ones. The storyboard has a "Layer sandbox" button that opens it, and nothing else about the storyboard changes.
+
+- `sandbox-layers.json` holds every layer, its name, note, color, and years, and the sets under "Start from". Add a set or reword a layer there. No code is needed.
+- `sandbox.js` borrows the map from `look.js`, which hands its layers over in the `export` on its last line. A layer drawn there reaches both pages once it has an entry in `sandbox-layers.json`.
+- The address remembers the choices: `sandbox.html?on=roads-1880,roads-2024:50&g=1910` is two road maps, the second at half strength, on the plain ground. `&y=1940` keeps to one year.
+- Each map year has one color for its roads and houses. The colors were checked for color-blind readers.
+- Streams are today's, with no date, so they show in every year.
+
 ## Compare and Communities
 
 - **Compare** takes two years (`?from=1880&y=1920`) and lists what was added, lost, renamed, or came and went. It leaves houses out, because each old map draws them by its own rules.

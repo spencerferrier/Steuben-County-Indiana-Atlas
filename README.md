@@ -4,6 +4,10 @@ An interactive map of Steuben County, Indiana, and how it changed. Move through 
 
 **Open the map:** https://spencerferrier.github.io/Steuben-County-Indiana-Atlas/
 
+**Open the layer sandbox:** https://spencerferrier.github.io/Steuben-County-Indiana-Atlas/sandbox.html
+
+The map tells the story in order. The sandbox puts every layer of the same map on a switch, so you can lay old roads, houses, and railways over new ones.
+
 Drag to turn the map. Pinch or scroll to move in. Slide through the years, or step from moment to moment.
 
 ## What is here

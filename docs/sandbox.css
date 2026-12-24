@@ -1,0 +1,17 @@
+/* the layer sandbox. look.css sets the type, the colors, and the map */
+header{bottom:calc(var(--foot,64px) + 10px);overflow:auto;overscroll-behavior:contain;width:min(360px,36vw)}
+#intro{font-family:'Serif4',serif;font-size:15.5px;line-height:1.4;margin:0 0 8px}
+#sheet h2{font-size:14px;margin:0 0 6px}#sheet p{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px}.chips button{font-weight:400;font-size:13.5px;padding:6px 10px;min-height:38px}
+#sheet details{border-top:1px solid var(--line)}#sheet summary{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;font-weight:600;text-decoration:none;padding:8px 0;min-height:44px;list-style:none}#sheet summary::-webkit-details-marker{display:none}
+#sheet summary::before{content:'+';width:14px;font-weight:600;color:var(--accent)}#sheet details[open]>summary::before{content:'\2212'}#sheet summary b{flex:1}#sheet summary i{font-style:normal;font-weight:400;font-size:13px;color:var(--ink2)}
+.lay{padding:0 0 4px}.lay label{display:flex;align-items:center;gap:9px;min-height:42px;font-size:15px;cursor:pointer}.lay input[type=checkbox],#follow input{width:19px;height:19px;margin:0;flex:none;accent-color:var(--ink)}
+.lay .sw{flex:none;width:20px;height:7px;background:var(--k)}.lay .sw.dot{width:12px;height:12px;margin:0 4px}.lay em{font-style:normal;font-size:13px;color:var(--ink2);margin-left:auto}
+.lay p{font-size:13px;line-height:1.35;color:var(--ink2);padding:0 0 4px 28px}.lay .str{display:block;width:calc(100% - 28px);margin:0 0 4px 28px;height:32px;accent-color:var(--k)}.lay .str[hidden],.lay:not(.on) .str,.lay:not(.on) p{display:none}.lay.out label>span:not(.sw){color:var(--ink2)}
+#credits{font-size:13px;line-height:1.4;padding:0 0 10px}#credits p{margin:0 0 7px}#sheet a{color:var(--accent);font-weight:600;display:inline-block;padding:10px 0}
+footer{padding:8px 20px}#when{display:grid;grid-template-columns:auto 84px minmax(120px,1fr);gap:0 18px;align-items:center}#follow{display:flex;align-items:center;gap:9px;font-weight:600;font-size:15px;min-height:44px;cursor:pointer}#yr{font-family:'Alfa Slab One',serif;font-size:28px;line-height:1;font-variant-numeric:tabular-nums}
+#say{grid-column:1/-1;margin:0;font-size:13px;color:var(--ink2)}#pick{width:100%;height:44px;margin:0;accent-color:var(--accent)}#when.free #yr,#when.free #pick{opacity:.35}
+@media(max-width:700px) and (min-height:501px){header{bottom:auto;max-height:none;width:auto;padding:8px 16px 4px}#intro{font-size:14px;margin:0 0 4px}#sheet #views{position:static;display:flex;flex-direction:row;gap:0;margin:0 0 12px}#sheet #views button{flex:1 1 auto;margin-left:-1px;padding:6px 4px;font-size:13.5px;min-height:40px;text-align:center}footer{padding:4px 16px 0;display:flex;flex-direction:column;height:54vh;height:54dvh}#sheet{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;border-top:1px solid var(--line);padding-top:8px}#when{grid-template-columns:auto 60px 1fr;gap:0 10px}#yr{font-size:21px}#follow{font-size:14px}#say{padding-bottom:5px;font-size:12.5px}}
+@media(max-height:500px){header{bottom:var(--foot,60px);max-height:none}#when #say{display:none}footer{padding:2px 14px}}
+/* on a phone the choices run in one row that slides sideways */
+@media(max-width:700px),(max-height:500px){.chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-14px;padding-right:14px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}.chips button{flex:none}}

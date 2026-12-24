@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Steuben County, Indiana: Layer Sandbox</title>
+<meta name="description" content="Lay old maps of Steuben County, Indiana, over new ones. Turn roads, railways, houses, schools, and trails on and off.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23A23B2A'/%3E%3Cpath d='M0 11 16 5' stroke='%23E9E2D0' stroke-width='2'/%3E%3C/svg%3E"><link rel="stylesheet" href="./look.css"><link rel="stylesheet" href="./sandbox.css"></head><body data-sandbox="1" data-start="1912">
+<canvas id="c" aria-label="Map of Steuben County in relief"></canvas><div id="labels" aria-hidden="true"></div>
+<header><h1 id="name">Layer sandbox</h1><p id="intro">The map is loading. It can take a little while the first time.</p></header>
+<nav id="views" aria-label="Places"></nav>
+<section id="sheet" aria-label="Layers" hidden></section>
+<footer><div id="when"><label id="follow"><input type="checkbox"><span></span></label><output id="yr"></output><input id="pick" type="range" step="1" aria-label="Year" disabled><p id="say"></p></div></footer>
+<!-- parts of the storyboard that look.js fills in. The sandbox does not show them -->
+<div id="unused" hidden>
+<p id="eyebrow"></p><p id="title"></p><p id="deck"></p><div id="diff"></div><details id="pull"><summary></summary><ul></ul></details><details id="src"><summary></summary><ul></ul></details>
+<section id="rows" hidden><div id="rowhead"><h2 id="rowtitle"></h2><button id="rowclose"></button><p id="rownote"></p><ul id="rowkey"></ul></div><div id="rowlist"></div></section>
+<nav id="levels"></nav><button id="loc"></button><output id="year"></output><p id="counts"></p><svg id="chart"></svg><input id="from" type="range"><input id="slider" type="range"><div id="eras"></div>
+<button id="prev"></button><button id="play"></button><button id="next"></button><button id="speed"></button><p id="key"></p><button id="compare"></button><button id="places"></button><button id="gone"></button><button id="about"></button><button id="more"></button>
+<dialog id="panel"><h2></h2><div id="how"></div><h3></h3><ul id="list"></ul><p id="data"></p><p id="credit"></p><button id="close"></button></dialog></div>
+<script>
+(function () { var p = document.getElementById('intro'), loading = p.textContent; function say(e) { if (!window.__sandbox && p.textContent === loading && !/ResizeObserver/.test(e.message || '')) p.textContent = 'The map could not open. It needs a recent browser with 3D graphics turned on. Try loading the page again, or use another browser.'; }
+addEventListener('error', say, true); addEventListener('unhandledrejection', say); })();
+</script>
+<script type="module" src="./sandbox.js"></script></body></html>
