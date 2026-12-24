@@ -57,6 +57,8 @@ const b33 = place(sym(S33.b33), house(0xfffdf4, 0x6a4a3c), 11), b40 = place(sym(
 // a schoolhouse is a red house with a flag, larger than the houses around it
 const schoolhouse = (() => { const part = (w, h, d, x, y, z, c) => { const g = new THREE.BoxGeometry(w, h, d).toNonIndexed().translate(x, y, z); g.deleteAttribute('uv'); return col(g, c); }; return mergeGeometries([house(0xe04a3a, 0xb8281e), part(.09, 1.5, .09, .3, 1.35, 0, 0x2b2620), part(.62, .36, .06, .64, 1.92, 0, 0xc2342a)]); })();
 const [s12, s33] = ['1912', '1933'].map((k) => { const m = place(D0.schools[k].map(([x, z]) => [x, z, 1, 1, 0]), schoolhouse, 15); sets.at(-1).px = innerWidth < 700 ? 5 : 7; return m; });
+// the state lake surveys of 1923 draw every building on three shores
+const c23 = place(D0.cottages.map(([x, z], i) => [x, z, 1, 1, i % 2 ? 0 : Math.PI / 2]), house(0xffffff, 0x1f7a6c), 9);
 const real = (L) => L.map(([x, z, w, d, r]) => [x, z, w, d, -r * Math.PI / 180]), flat = col(new THREE.BoxGeometry(1, .5, 1).toNonIndexed().translate(0, .25, 0), 0xd0761c); flat.deleteAttribute('uv');
 const big = (b) => b[2] * b[3] > 2000, n1 = place(real(now.filter((b) => !big(b))), house(0xffffff, 0x4d5c66), 9), n2 = place(real(now.filter(big)), flat, 9); sets.at(-1).tall = 16; sets.at(-2).tall = 9; sets.at(-1).real = sets.at(-2).real = true;
 let wood, wood60; { const T = (L) => L.map(([x, z], i) => { const s = .8 + (i * 37 % 10) / 22; return [x, z, s, s, i]; }); const g = new THREE.ConeGeometry(.5, 1.25, 5).toNonIndexed(); g.translate(0, .7, 0); g.deleteAttribute('uv'); col(g, 0x6f9a58); wood = place(T(trees), g, 17); wood60 = place(T(trees60), g, 17); }
@@ -95,7 +97,7 @@ function setYear(y, { moment, camera } = {}) {
   // each old map is solid in the years it records and pale on either side
   const t = (a, b, c, d, p) => (Y >= b && Y < c ? 1 : Y >= a && Y < d ? p : 0);
   show(road80, t(1870, 1880, 1900, 1925, .38)); show(h80, t(1870, 1880, 1900, 1925, .3)); show(blocks, t(1870, 1880, 1900, 1925, .38));
-  show(road33, t(1925, 1930, 1936, 1936, .5)); show(b33, t(1925, 1930, 1936, 1936, .4)); show(s12, t(1905, 1909, 1916, 1925, .45)); show(s33, t(1925, 1930, 1936, 1936, .45));
+  show(road33, t(1925, 1930, 1936, 1936, .5)); show(b33, t(1925, 1930, 1936, 1936, .4)); show(s12, t(1905, 1909, 1916, 1925, .45)); show(c23, t(1912, 1920, 1928, 1936, .5)); show(s33, t(1925, 1930, 1936, 1936, .45));
   show(road40, t(1936, 1936, 1945, 1955, .5)); show(b40, t(1936, 1936, 1945, 1955, .4)); show(wood, t(1936, 1936, 1945, 1955, .5));
   show(road60, t(1955, 1957, 1966, 2000, .5)); show(b60, t(1955, 1957, 1966, 2000, .42)); show(wood60, t(1955, 1957, 1966, 1986, .5)); show(b81, t(1966, 1978, 1986, 2000, .42)); show(road24, Y >= 2000 ? 1 : 0); show(n1, t(2000, 2011, 9999, 9999, .45)); show(n2, t(2000, 2011, 9999, 9999, .45));
   locate(Y); if (level !== 'county') return drawPlate(Y, i, moment != null); if (cmp) { drawCompare(); return size(); } if (i !== cur) card(i); if (camera && i >= 0) spot(MO[i]); size(); }
@@ -149,7 +151,7 @@ const fill = (t, o) => t.replace(/\{(\w+)\}/g, (_, k) => o[k]);
 function setCompare(on) { if (cmp === on) return; if (on) setLevel('county'); cmp = on; outline(null); document.body.classList.toggle('compare', on); $('compare').setAttribute('aria-pressed', on); $('from').hidden = !on; cur = -1; for (const l of lab) l.e.classList.remove('fresh', 'dim'); for (const l of LAY) for (const o of l.objs) o.material.userData.dim = 1;
   if (on) { stop(); rows(false); if (Math.abs(from - year) < 1) from = Math.max(Y0, year - 40); $('from').value = from; } else { const u = new URL(location); u.search = ''; history.replaceState(null, '', u); } setYear(year); if (on || view === 'county') move(VIEWS.county, 'county'); }
 function drawCompare() { const Y = Math.floor(year + 1e-6), a = Math.min(from, Y), b = Math.max(from, Y), add = [], lost = [], both = [], ren = [], seen = new Set();
-  for (const o of [road80, h80, blocks, road33, b33, s12, s33, road40, b40, wood, road60, b60, wood60, b81, road24, n1, n2]) show(o, 0); skin(TX.bands.findLast((q) => q.from <= b).ground); document.body.classList.toggle('late', b >= 1936);
+  for (const o of [road80, h80, blocks, road33, b33, s12, s33, c23, road40, b40, wood, road60, b60, wood60, b81, road24, n1, n2]) show(o, 0); skin(TX.bands.findLast((q) => q.from <= b).ground); document.body.classList.toggle('late', b >= 1936);
   for (const l of LAY) { if (l.kind === 'path') { l.on = false; for (const o of l.objs) o.visible = false; if (l.ghost) l.ghost.visible = false; continue; } // no date for first use or last, so the trails stay out
     const A = a >= l.y0 && a < l.y1, B = b >= l.y0 && b < l.y1, came = !A && !B && l.y0 > a && l.y1 <= b; l.on = B; for (const o of l.objs) { o.visible = B; const m = o.material; m.userData.dim = A ? .3 : 1; m.color.copy(m.userData.c); if (!A && !(m.userData.w > 4.4 && !m.dashed)) m.color.lerp(HOT, .9); m.userData.hot = A ? 0 : 1; } if (l.ghost) l.ghost.visible = (A && !B) || came;
     const key = l.label + A + B + came; if (seen.has(key)) continue; if (B && !A) add.push([l.label]), seen.add(key); if (A && !B) lost.push([l.label]), seen.add(key); if (came) both.push([l.label]), seen.add(key); }

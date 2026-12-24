@@ -2211,7 +2211,7 @@
       "refs": [
         "lj1923"
       ],
-      "note": "The survey names Weldons Landing, Roby Place, Uncle Toms Plat, Bay View, Pleasant Point, Spring Point, Hickory Point, Baileys Landing, Glen Eyre Beach, Glen Eden Springs, Red Sand Beach, Bankhead, Grand View, and Paltytown. Each cottage is drawn as a small square, so they can be traced. The shoreline mostly fits today's, except at the south end, where it is off by about 215 feet. Some shore drawn as swamp in 1923 is open water or channels in today's elevation data.",
+      "note": "The survey names Weldons Landing, Roby Place, Uncle Toms Plat, Bay View, Pleasant Point, Spring Point, Hickory Point, Baileys Landing, Glen Eyre Beach, Glen Eden Springs, Red Sand Beach, Bankhead, Grand View, and Paltytown. Each cottage is drawn as a small square, so they can be traced. The shoreline mostly fits today's, except at the south end, where it is off by about 215 feet. Some shore drawn as swamp in 1923 is open water or channels in today's elevation data. About 340 buildings are drawn, counting Snow Lake. See lake_cottages_1923.",
       "source": "Tucker, W"
     },
     "lake_depths": {
@@ -2221,9 +2221,12 @@
       "date": "surveys mostly 2007 to 2019",
       "refs": [
         "lakedepths",
-        "lj1923"
+        "lj1923",
+        "cr1923",
+        "gage1923",
+        "lg1923"
       ],
-      "note": "A private site built from state surveys. It leaves out Lake James and Clear Lake, so its deepest lake is the deepest of the 19 only. The 1923 survey found 86 feet in Lake James. Get the state surveys before printing these. Clear Lake was sounded at 101 feet in 1889. See lakes_1889.",
+      "note": "A private site built from state surveys. It leaves out Lake James and Clear Lake, so its deepest lake is the deepest of the 19 only. The 1923 survey found 86 feet in Lake James. Get the state surveys before printing these. Clear Lake was sounded at 101 feet in 1889. See lakes_1889. The surveys of 1923 found 77 feet in Crooked Lake, 71 in Lake Gage, and 83 in Lake George.",
       "source": "Goklani Advisory; Tucker, W",
       "lakes": [
         {
@@ -3970,7 +3973,7 @@
         "notes-news10",
         "morley1955"
       ],
-      "note": "The railway guides list one mixed train between Gary and Montpelier, daily except Sunday in 1944 and three days a week each way in September 1951. It stopped at Helmer, Ashley-Hudson, and Hamilton. The Wabash timetable of May 21, 1961, no longer has it. Hobby sources give April 1, 1933, for the last regular passenger train and 1960 for the last mixed train. Those two years are reported. Hudson and Ashley shared one station.",
+      "note": "The railway guides list one mixed train between Gary and Montpelier, daily except Sunday in 1944 and three days a week each way in September 1951. It stopped at Helmer, Ashley-Hudson, and Hamilton. The Wabash timetable of May 21, 1961, no longer has it. Hobby sources give April 1, 1933, for the last regular passenger train and 1960 for the last mixed train. Those two years are reported. Hudson and Ashley shared one station. Other leads run later. A photograph caption, seen only as a search excerpt, has a mixed train at Gary in September 1961, and a search summary gives fall 1962. The printed timetable may have left the train out. So the end lies between September 1951 and fall 1962.",
       "source": "Research notes; Morley, Harvey W., ed"
     },
     "ashley_school_sold": {
@@ -4084,7 +4087,7 @@
         "ama1923",
         "notes-comm"
       ],
-      "note": "The state marker and the 1920 history call it the first or only hospital in the county. The medical directory of 1912 already lists two at Angola: Wood Hospital, set up in 1900 with 12 beds, and Angola Hospital, set up in 1910 with 15. So Fremont's may be the first put up as a hospital. Dr. Wade was at Fremont in 1921 and at Coldwater, Michigan, by 1923. The hospital probably closed, or passed to another doctor, in between.",
+      "note": "The state marker and the 1920 history call it the first or only hospital in the county. The medical directory of 1912 already lists two at Angola: Wood Hospital, set up in 1900 with 12 beds, and Angola Hospital, set up in 1910 with 15. So Fremont's may be the first put up as a hospital. Dr. Wade was at Fremont in 1921 and at Coldwater, Michigan, by 1923. The hospital probably closed, or passed to another doctor, in between. A search summary gives 1922 for the move to Coldwater, where Dr. Wade's hospital opened. No page read confirms the year.",
       "source": "History of Northeast Indiana; Wikipedia"
     },
     "ashley_elementary": {
@@ -4905,6 +4908,104 @@
         "last_small_schools",
         "schoolhouses_1894"
       ]
+    },
+    "lake_cottages_1923": {
+      "label": "Buildings on three lakeshores, 1923",
+      "value": "about 340 on Lake James and Snow Lake, 100 on the Indiana side of Lake George, and 85 on Lake Gage",
+      "status": "documented",
+      "date": "1923",
+      "refs": [
+        "lj1923",
+        "lg1923",
+        "gage1923"
+      ],
+      "note": "Each square is one building on the survey. Read by computer and corrected by eye, so good to a few in a hundred. The count takes in hotels, dance halls, and stores, which the surveys draw the same way, but most are cottages. The exact readings are 338, 100, and 86. Lake George has 31 more on the Michigan side. Crooked Lake was surveyed the same summer, but the copy is too small to count. The counts do not say who owned them or which were lived in all year.",
+      "unit": "buildings",
+      "source": "Tucker, W",
+      "by_lake": {
+        "lake_james": 338,
+        "lake_george": 100,
+        "lake_gage": 86
+      }
+    },
+    "lake_george_1923": {
+      "label": "Lake George, surveyed",
+      "value": "about 509 acres and 83 feet deep",
+      "status": "documented",
+      "date": "1923",
+      "refs": [
+        "lg1923"
+      ],
+      "note": "The survey names Spring Bank, Wayne, Forest Park, Lake George Beach, Nipigon Beach, and Kope Kon Point, with a mill and a grocery at Jamestown. The state line crosses the lake. The last figure of the acreage is hard to read in this copy.",
+      "source": "Tucker, W"
+    },
+    "lake_gage_1923": {
+      "label": "Lake Gage, surveyed",
+      "value": "327 acres and 71 feet deep",
+      "status": "documented",
+      "date": "1923",
+      "refs": [
+        "gage1923"
+      ],
+      "note": "The survey names Shady Nook, with a hotel, and Panama, Hickory Bluff, Oak Bluff, and Clipper Landing. The surface stood at 958.27 feet.",
+      "source": "Tucker, W"
+    },
+    "crooked_lake_1923": {
+      "label": "Crooked Lake, surveyed",
+      "value": "802 acres and 77 feet deep",
+      "status": "documented",
+      "date": "1923",
+      "refs": [
+        "cr1923"
+      ],
+      "note": "Cottages are drawn along the north and south shores of the two eastern basins, and none was seen on the long western arm. A larger copy is needed to count them. A private site gives 85 feet today, from a later survey.",
+      "source": "Tucker, W"
+    },
+    "lake_george_growth": {
+      "label": "Cottages on Lake George",
+      "value": "first cottage in 1885, built by Fremont businessmen; 1,134 cottages around the whole lake in 1952",
+      "status": "reported",
+      "date": "1885 to 1952",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "The 1955 history, 139 to 140. The first stood on the east side at what is now Spring Bank. The 1952 count takes in the Michigan shore. The mill dam at Jamestown raised the lake about four feet in 1836 or 1837. The mill stopped about 1926, and the cottage owners bought the dam to hold the lake level.",
+      "source": "Morley, Harvey W., ed"
+    },
+    "lake_gage_resorts": {
+      "label": "Resorts on Lake Gage",
+      "value": "Shady Nook hotel in the early 1900s; first plat, Oak Dale, 1905; Panama and Clipper Landing about 1908; South Side plat 1924",
+      "status": "reported",
+      "date": "1900 to 1924",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "The 1955 history, 140 to 141. Guests at Shady Nook came by horse carriage from the stations at Bronson and Angola. Later the Valley Line stopped on the north side and a covered launch took them across. Panama's first cottage was built by a Fort Wayne man, and Clipper Landing by a railroad engineer from Garrett.",
+      "source": "Morley, Harvey W., ed"
+    },
+    "hamilton_lake_plats": {
+      "label": "Cottage ground on Hamilton Lake",
+      "value": "Cold Springs platted 1895, 140 cottages; the Island 1913, about 40; Penn Park July 10, 1916, 58; Russell's Point, now Forest Park, 60 since the First World War; Fountain Park 1945, about 28",
+      "status": "reported",
+      "date": "1895 to 1955",
+      "refs": [
+        "morley1955"
+      ],
+      "note": "The 1955 history, 129 to 132. The cottage counts are from about 1955.",
+      "source": "Morley, Harvey W., ed"
+    },
+    "first_school_otsego": {
+      "label": "Otsego Township's first school",
+      "value": "on section 16, taught by Amos Stancliff",
+      "status": "reported",
+      "date": "not dated",
+      "refs": [
+        "interstate1885",
+        "nei1920",
+        "morley1955"
+      ],
+      "note": "Three county histories agree on the place and the teacher. The 1885 history, 807, spells the name Stantcliff. The 1955 history says Stancliff boarded with the families, and that the pupils sat on slabs of log and wrote with goose quills. None gives a year. Section 16 is out in the township, so this is not a school in Hamilton itself.",
+      "source": "History of Steuben County, Indiana; History of Northeast Indiana; Morley, Harvey W., ed"
     }
   },
   "series": {
@@ -9107,6 +9208,14 @@
           "post office closed, still named Crooked Creek"
         ],
         [
+          1923,
+          "mill and grocery on the state survey of Lake George"
+        ],
+        [
+          1926,
+          "mill stops, about this year, and cottage owners buy the dam"
+        ],
+        [
           1941,
           "school still open"
         ],
@@ -9952,6 +10061,10 @@
           "Pleasant Hill lots laid out March 12"
         ],
         [
+          1923,
+          "state survey finds 77 feet of water and draws the cottages"
+        ],
+        [
           1941,
           "cottages on three shores"
         ],
@@ -10553,6 +10666,10 @@
         [
           1908,
           "cottage streets laid out, about this year"
+        ],
+        [
+          1923,
+          "about ten buildings on the state survey"
         ],
         [
           1941,
@@ -11287,6 +11404,24 @@
       "chapter": "D",
       "text": "Angola, Fremont, Orland, Pleasant Lake, Metz, Flint, Salem Center, and Scott Center each send a team to play under their own name. For more than thirty years the number hardly changes.",
       "when": "1922 to 1955"
+    },
+    {
+      "year": 1923,
+      "scale": "community",
+      "place": "the lakes",
+      "title": "The state sounds the lakes",
+      "status": "documented",
+      "fact": "lake_cottages_1923",
+      "lead": false,
+      "chapter": "D",
+      "text": "A geology professor and his student measure the depth of Lake James, Crooked Lake, Lake George, and Lake Gage. They draw the buildings on the shore too. Lake James has about 340, in tight rows with bare shore between them. In 1885 the lakes near Angola had 23 cottages in all.",
+      "refs": [
+        "lj1923",
+        "lg1923",
+        "gage1923",
+        "cr1923",
+        "sims1912"
+      ]
     },
     {
       "year": 1925,
@@ -14762,7 +14897,7 @@
     "Every place on the county list the author sent on December 22, 2026, is now in the file: seven city and towns, thirty-four unincorporated places, twelve townships, and three protected areas, plus Fox Lake. Each has a map point, except where noted.",
     "Dates that no source gives are left open. For most lake parks the earliest evidence is the 1939 to 1942 maps.",
     "Added the St. Joseph Valley Railway, the Chicago & Canada Southern, ditches drawn in 1880, the resort at Pleasant Lake, and others.",
-    "Moments went from 19 to 122. No moment is marked as a lead.",
+    "Moments went from 19 to 123. No moment is marked as a lead.",
     "There are now seven eras. 1970 to today is split at 2000, when growth across the county stops and returns to Angola.",
     "Added yearly jobs and stores, 1986 to 2023, the Fremont outlets, big stores, the Ashley warehouses, and the access corridor frame.",
     "Added the schools: first schools by township, 94 schoolhouses in 1894, fifteen high school rows from the high school data bank, consolidation from 1955 to 1964, today's districts by township, and the college from Tri-State Normal to Trine. The earlier names of Orland, Fremont, Hamilton, Pleasant Lake, and Hudson, which a script error had dropped, are back.",
@@ -14790,7 +14925,8 @@
     "Added crops, apple trees, onions, and tenancy from the soil survey.",
     "The page no longer prints the words documented or reported. The case file keeps them.",
     "Counted where the tax bills for lakeshore homes go, lake by lake, from the 2025 assessment file. Totals only, with no names or addresses.",
-    "Compared the schools on the 1912 atlas and the 1933 soil map: 78 country schoolhouses, then 13 school signs. Both are drawn on the county map."
+    "Compared the schools on the 1912 atlas and the 1933 soil map: 78 country schoolhouses, then 13 school signs. Both are drawn on the county map.",
+    "Traced the lake surveys of 1923: about 525 buildings on Lake James, Lake George, and Lake Gage. Added the lake chapters of the 1955 history, and the first school in Otsego Township."
   ],
   "eras": [
     {
@@ -15602,6 +15738,15 @@
     },
     "parcels_in": {
       "text": "Indiana Geographic Information Office. 2024. Parcel Boundaries of Indiana Current. IndianaMap. https://gisdata.in.gov/server/rest/services/Hosted/Parcel_Boundaries_of_Indiana_Current/FeatureServer."
+    },
+    "lg1923": {
+      "text": "Tucker, W. M., and S. R. Ashby. 1923. Map of Lake George Showing Depth Contours and Adjacent Topography. Indiana Department of Conservation, Division of Fish and Game. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/6015."
+    },
+    "gage1923": {
+      "text": "Tucker, W. M., and S. R. Ashby. 1923. Map of Lake Gage Showing Depth Contours and Adjacent Topography. Indiana Department of Conservation, Division of Fish and Game. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/5991."
+    },
+    "cr1923": {
+      "text": "Tucker, W. M., and S. R. Ashby. 1923. Map of Crooked Lake Showing Depth Contours and Adjacent Topography. Indiana Department of Conservation, Division of Fish and Game. https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271."
     }
   },
   "reference_notes": {

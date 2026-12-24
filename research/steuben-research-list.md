@@ -10,10 +10,10 @@ You answered nearly all of the earlier questions on December 24. These are the e
 
 | Still needed | Where |
 |---|---|
-| The year Hudson's grade school closed. It was between 1956 and 1968. Scott Center's falls in the same years | Prairie Heights and Angola school offices, or a state school directory from between those years |
-| Whether Steubenville's post office closed in 1932. It was gone by July 1939 | *Postal Bulletin* for 1932, or the postmaster records on Ancestry |
-| The last day of the Wabash mixed train, between September 1951 and May 1961. Also whether regular trains ended on April 1, 1933 | Public Service Commission, 1933 and 1960 |
-| The Lakeside Park plat | LaGrange County Recorder first, for Lakeside Park or Lakeside Addition in Milford Township, then Steuben |
+| The year Hudson's grade school closed. It was between 1956 and 1968. Scott Center's falls in the same years | The Indiana School Directory for 1956–57 to 1968–69, at the State Library. Or the Angola library's newspaper film, May to August, 1962 to 1966 |
+| Whether Steubenville's post office closed in 1932. It was gone by July 1939 | *Postal Bulletin* for 1932, on HathiTrust, or the postmaster records on National Archives film M841, roll 37 |
+| The last day of the Wabash mixed train. It ran in September 1951, and leads now point to 1960, September 1961, or fall 1962. Also whether regular trains ended on April 1, 1933 | "The Gary Local: The Last Mixed Train in Indiana," by Baird and Fuller, which I have not seen. The Wabash Railroad Historical Society. Public Service Commission dockets for 1933 and 1960 to 1962 |
+| The Lakeside Park plat | LaGrange County Recorder first, 114 West Michigan Street, LaGrange, 260-499-6320. Ask for Lakeside Park or Lakeside Addition in Milford Township. Then Steuben |
 
 ## Gaps by community
 
@@ -23,12 +23,12 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 |---|---|---|
 | Hudson, Scott Center | Grade schools gone by fall 1968 | The year each closed, 1956 to 1968 |
 | Orland, Flint, Salem Center | Grade schools open in fall 1970 | The year each closed, 1971 to 1986 |
-| Otsego Center | School gone by fall 1934 | The year it opened |
-| Hamilton | Brick school of 1878 | The year of the first school |
+| Otsego Center | School gone by fall 1934. A search summary says it was built in 1890, but I could not confirm it | The year it opened |
+| Hamilton | Brick school of 1878. The first school in Otsego Township stood on section 16, outside Hamilton, with Amos Stancliff as teacher | The year of either first school |
 | Clear Lake Township | Formed between November 1848 and 1852 | The date |
-| Pleasant, Millgrove, Steuben, and Fremont Townships | Formed between June 1837 and November 1840 | The dates. The first Commissioners' record book, 1837 to 1850, should settle all five |
-| Fremont's hospital | Opened 1914. Dr. Wade had left by 1923 | The closing day, about 1920 to 1923 |
-| Lake parks | Moonlight Bay about 1893. Ravinia Oaks between 1984 and 1988. Meadow Shores Park by 2002. Russell's Point after the First World War. Westview was never recorded | Plat dates, and the first lots at Westview and Clark's Landing |
+| Pleasant, Millgrove, Steuben, and Fremont Townships | Formed between June 1837 and November 1840 | The dates. The first Commissioners' record, Book A, 1837 to 1850, should settle all five. It is at the Auditor's Office, 317 South Wayne Street, or on film at the State Archives |
+| Fremont's hospital | Opened 1914. Dr. Wade was still here in 1921 and in Coldwater by 1923. A search summary says 1922 | A page that proves 1922. Try the Coldwater library for Wade Memorial Hospital |
+| Lake parks | Moonlight Bay about 1893. Ravinia Oaks between 1984 and 1988. Meadow Shores Park by 2002. Russell's Point after the First World War. Westview was never recorded | Plat dates, from the recorder's plat index, 317 South Wayne Street, Angola, 260-668-1000, extension 1500. For Westview and Clark's Landing, the auditor's transfer books |
 
 ## The five that would help most after that
 
@@ -72,8 +72,7 @@ A line or two and a rough year is enough. I'll record each answer as reported, f
 | What became of EMF, Brammall, Cequent, Trans-Guard, and Air-Way | *Herald Republican*, 2005 to 2010 | Whether each plant closed. We have only the trade certificates |
 | The first land entries, September 17, 1831, and November 28, 1832 | Fort Wayne land office entries, Indiana Digital Archives | The first is the county's and the second Millgrove Township's, by the local histories. The index would prove both |
 
-**Three more 1923 lake surveys**, if they open for you. They draw each cottage.
-[Lake George](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/6015), [Lake Gage](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/5991) and [Crooked Lake](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271).
+**A larger copy of the 1923 [Crooked Lake survey](https://indianamemory.contentdm.oclc.org/digital/collection/p15078coll8/id/2271).** Yours is on file, but the cottage squares are too small to count. If the page offers a larger download size, that one would do it.
 
 ## Native history
 
@@ -122,7 +121,7 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 
 ## 5. Done, thank you
 
-- **Maps:** 1876, 1899, 1902, 1910, both from about 1936, and the 1923 Lake James survey
+- **Maps:** 1876, 1899, 1902, 1910, both from about 1936, and the 1923 surveys of Lake James, Lake George, Lake Gage, and Crooked Lake
 - **More maps:** the 1912 county atlas and the 1933 soil map, both traced and on the page
 - **Crops:** acres of corn, wheat, oats, rye, and hay, and the count of apple trees, 1879 to 1934
 - **Books:** *A Hoosier Village* and the 1955 county history

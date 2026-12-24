@@ -8,7 +8,7 @@ Updated December 24, 2026, after your findings on the weakest eras and on the ga
 | 2 | 1970 to 1999 | People, farms, jobs, and seasonal homes. The outlets, the lakes in 1976, plat books from 1972. Who owned six of the plants | When most plants opened. The Angola square after 1975 |
 | 3 | 2000 to today | People, homes, farms, and jobs. The big stores, the outlets by five counts, and a dozen firms with job losses | What became of five of those firms. The vote on Bledsoe's Beach |
 | 4 | 1821 to 1840 | Treaties, the survey of 1831, first settlers, and a Potawatomi leader's own words at Angola in 1894 | What the bands themselves know of this county. When people left each village |
-| 5 | 1900 to 1944 | People, farms, both small railways with their whole routes, the dredging, the last trains, the country schools counted in 1912 and 1934, and two full maps, 1912 and 1933, now traced | Lake James plat dates. Houses between 1883 and 1933 |
+| 5 | 1900 to 1944 | People, farms, both small railways with their whole routes, the dredging, the last trains, the country schools counted in 1912 and 1934, and two full maps, 1912 and 1933, now traced. The lake surveys of 1923, with about 525 buildings on three lakes | Lake James plat dates. Houses away from the lakes between 1883 and 1933 |
 
 **What moved.** The years 1900 to 1944 go from second weakest to strongest of the five, because of the 1912 atlas and the 1933 soil map. Both are now traced and on the page. The years 1821 to 1840 gain a Potawatomi voice. The years since 1970 move up the list only because the others improved. The two strongest eras are still 1870 to 1899 and 1945 to 1969.
 
@@ -47,10 +47,11 @@ Updated December 24, 2026, after your findings on the weakest eras and on the ga
 ## 5. The years 1900 to 1944
 
 1. **Lake James plats.** Twelve were on the map by 1912. The recorder has the dates.
-2. **One-room schools before 1934.** The 1912 atlas draws 78 country schoolhouses, and about 60 had closed by fall 1934. Which year each one closed is still missing. Harmon's school history should give it, above all for Salem, Steuben, Otsego, and Scott Townships.
-3. **Fremont's hospital.** It closed, or changed hands, about 1921 to 1923.
-4. **The tracks in the streets.** The 1912 atlas draws the tracks around the square. When each piece was laid is not found.
-5. **The orchards.** The county went from 112,488 apple trees in 1890 to 12,376 in 1930. Why? The *Steuben Republican* or an old farmer's memory may say.
+2. **Crooked Lake in 1923.** The survey draws its cottages, but the copy is too small to count. A larger copy would give the last of the four big lakes the state measured that year.
+3. **One-room schools before 1934.** The 1912 atlas draws 78 country schoolhouses, and about 60 had closed by fall 1934. Which year each one closed is still missing. Harmon's school history should give it, above all for Salem, Steuben, Otsego, and Scott Townships.
+4. **Fremont's hospital.** It closed, or changed hands, between 1921 and 1923. A search summary says 1922, and I could not confirm it.
+5. **The tracks in the streets.** The 1912 atlas draws the tracks around the square. When each piece was laid is not found.
+6. **The orchards.** The county went from 112,488 apple trees in 1890 to 12,376 in 1930. Why? The *Steuben Republican* or an old farmer's memory may say.
 
 ## A question to carry with you
 

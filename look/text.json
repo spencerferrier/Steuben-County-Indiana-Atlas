@@ -56,17 +56,22 @@
   {
    "from": 1900,
    "ground": "1910",
-   "key": "The pale houses and roads are from 1880. The railways are from the county atlas of 1912, and so are the red schoolhouses, which show from 1905 to 1924. The lakes follow today's shore."
+   "key": "The pale houses and roads are from 1880. The railways and the red schoolhouses, which show from 1905, are from the county atlas of 1912. The lakes follow today's shore."
+  },
+  {
+   "from": 1912,
+   "ground": "1910",
+   "key": "The pale houses and roads are from 1880. The railways and red schoolhouses are from the county atlas of 1912. The green roofs are lake buildings from state surveys of 1923, on three lakes only. The lakes follow today's shore."
   },
   {
    "from": 1925,
    "ground": "1933",
-   "key": "The pale buildings, roads, and red schoolhouses are from the soil survey map of 1933, which misses some schools. The gold ground is muck and peat, the beds of old marshes and shallow lakes. The lakes follow today's shore."
+   "key": "The pale buildings, roads, and red schoolhouses are from the soil survey map of 1933, which misses some schools. Green roofs are from lake surveys of 1923. The gold ground is muck and peat, from old marshes and shallow lakes."
   },
   {
    "from": 1930,
    "ground": "1933",
-   "key": "About 2,250 buildings, the roads, and 13 schoolhouses, in red, from the soil survey map of 1933. It misses some schools and most business blocks. The gold ground is muck and peat, the beds of old marshes and shallow lakes. The lakes follow today's shore."
+   "key": "About 2,250 buildings, the roads, and 13 red schoolhouses, from the soil survey map of 1933. It misses some schools and most business blocks. Green roofs are from lake surveys of 1923. Gold is muck and peat, from old marshes."
   },
   {
    "from": 1936,
