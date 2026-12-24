@@ -25,6 +25,8 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 
 - `sandbox-layers.json` holds every layer, its name, note, color, and years, and the sets under "Start from". Add a set or reword a layer there. No code is needed.
 - `sandbox.js` borrows the map from `look.js`, which hands its layers over in the `export` on its last line. A layer drawn there reaches both pages once it has an entry in `sandbox-layers.json`.
+- "Go to a place" lists townships, towns, crossroads, lakes, lakeshore places, and vanished towns, all from `geo/story.json`. `places` in the same file says which communities count as towns, how wide the map opens on a lake, and which places sit on a township line (`also`). Picking a township dims the rest of the county. `&at=steuben_township` opens on a place.
+- When the map keeps to one year, roads, houses, schools, and woods that are on switch to the map of that year.
 - The address remembers the choices: `sandbox.html?on=roads-1880,roads-2024:50&g=1910` is two road maps, the second at half strength, on the plain ground. `&y=1940` keeps to one year.
 - Each map year has one color for its roads and houses. The colors were checked for color-blind readers.
 - Streams are today's, with no date, so they show in every year.

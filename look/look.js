@@ -217,4 +217,8 @@ await document.fonts.ready; fit();
   ctl.update(); const f = Math.max(.75, Math.min(2.2, 46 / cam.position.distanceTo(ctl.target))) * (innerWidth < 700 ? .72 : 1); for (const m of mats) m.opacity = m.userData.op * (m.userData.dim ?? 1), m.linewidth = m.userData.w * f * (1 + (m.userData.hot || 0) * .5); size(); renderer.render(scene, cam); if (n % 15 === 0) measure(); labels(); if (++n === 4) window.__ready = true; })(performance.now());
 // for sandbox.js
 const setClock = (y) => { year = y; };
-export { $, Q, TX, D0, Y0, Y1, LAY, lab, sets, mats, skin, show, size, move, VIEWS, view, phone, curl, pin, setClock, creek, blocks, road80, road33, road40, road60, road24, h80, b33, b40, b60, b81, n1, n2, s12, s33, c23, wood, wood60 };
+// a sheet of paper laid over the whole ground, drawn by the caller on a canvas in the county's own metres
+function sheet(draw) { const c = document.createElement('canvas'), x = c.getContext('2d'); c.width = 1400; c.height = Math.round(1400 * F.d / F.w); const m = new THREE.Mesh(tg, new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthTest: false, depthWrite: false })); m.material.map.colorSpace = THREE.SRGBColorSpace; m.renderOrder = 7; m.visible = false; gC.add(m);
+  return (...a) => { x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, c.width, c.height); x.setTransform(c.width / F.w, 0, 0, c.width / F.w, -F.x0 * c.width / F.w, -F.z0 * c.width / F.w); m.visible = draw(x, F, ...a); m.material.map.needsUpdate = true; }; }
+const spotAt = (at) => { pin.on = !!at; if (at) pin.p.set(at[0] * K, hAt(...at) + .02, at[1] * K); }, frame = (at, w, h, el) => ({ t: [at[0] * K, hAt(...at), at[1] * K], az: 0, el, w, h });
+export { sheet, spotAt, frame, outline, $, Q, TX, D0, Y0, Y1, LAY, lab, sets, mats, skin, show, size, move, VIEWS, view, phone, curl, pin, setClock, creek, blocks, road80, road33, road40, road60, road24, h80, b33, b40, b60, b81, n1, n2, s12, s33, c23, wood, wood60 };

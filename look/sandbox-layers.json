@@ -5,9 +5,27 @@
  "clear": "All off",
  "ground": "Ground",
  "groundNote": "The ground carries the lakes, woods, and marsh of its own map.",
+ "places": {
+  "title": "Go to a place",
+  "all": "Whole county",
+  "kinds": [["township", "Townships"], ["town", "Towns"], ["cross", "Crossroads"], ["lake", "Lakes"], ["shore", "Lakeshore"], ["lost", "Vanished towns"]],
+  "towns": ["angola", "fremont", "hamilton", "orland", "clear_lake", "hudson", "ashley", "pleasant_lake", "metz"],
+  "inside": "Communities here",
+  "lakes": "Lakes here",
+  "vanished": "Vanished towns here",
+  "in": "Township",
+  "also": {"hudson": ["steuben_township"], "ashley": ["steuben_township"], "lakeside_park": ["salem_township"]},
+  "events": "What happened here",
+  "was": "Once called {n}.",
+  "lost": "Laid out in {y}. It is gone from this map by 1870.",
+  "edge": "The outline is today's boundary.",
+  "wide": {"Lake James": 7.5, "Crooked Lake": 6.5, "Clear Lake": 5, "Hamilton Lake": 5.5, "Big Turkey Lake": 4.5},
+  "skip": ["Fish Lake"],
+  "notes": {"Hamilton Lake": "Once called Fish Lake.", "Cedar Lake": "Most of the lake had been drained by the summer of 1889.", "Center Lake": "Drainage had lowered the lake by 1889."}
+ },
  "follow": "Keep to one year",
  "followOff": "Layers from every year show together.",
- "followOn": "Only what the maps and records place in {y} shows.",
+ "followOn": "Only what the maps and records place in {y} shows. Roads, houses, schools, and woods switch to the map for that year.",
  "strength": "Strength of {n}",
  "out": "not in {y}",
  "story": "Open the storyboard",
@@ -16,11 +34,11 @@
  "colors": {"1880": "#9a3f00", "1933": "#b58900", "1940": "#008a70", "1960": "#2f6fd0", "1981": "#d0304a", "2024": "#7b2fa0"},
  "grounds": [["1831", "1831 survey"], ["1883", "1880 atlas"], ["1910", "Plain"], ["1933", "1933 soils"], ["1940", "1940"], ["1960", "1960"], ["2026", "Today"]],
  "presets": [
-  {"name": "Roads, 1880 and today", "ground": "1910", "view": "county", "on": ["roads-1880", "roads-2024", "towns", "lakes"]},
-  {"name": "Trails and highways", "ground": "1831", "view": "county", "on": ["trails", "native", "highways", "toll", "interstate", "towns", "lakes"]},
-  {"name": "Every railroad", "ground": "1910", "view": "county", "on": ["rail-main", "wabash", "unfinished", "valley", "electric", "streets", "towns", "lakes"]},
-  {"name": "Lake James fills in", "ground": "1910", "view": "lakes", "on": ["houses-1880", "cottages", "houses-1960", "lakes"]},
-  {"name": "Country schools", "ground": "1910", "view": "county", "on": ["schools-1912", "schools-1933", "roads-1933", "towns"]}
+  {"name": "Roads, 1880 and today", "ground": "1910", "on": ["roads-1880", "roads-2024", "towns", "lakes"]},
+  {"name": "Trails and highways", "ground": "1831", "on": ["trails", "native", "highways", "toll", "interstate", "towns", "lakes"]},
+  {"name": "Every railroad", "ground": "1910", "on": ["rail-main", "wabash", "unfinished", "valley", "electric", "streets", "towns", "lakes"]},
+  {"name": "Lake James fills in", "ground": "1910", "at": "lake-lake-james", "on": ["houses-1880", "cottages", "houses-1960", "lakes"]},
+  {"name": "Country schools", "ground": "1910", "on": ["schools-1912", "schools-1933", "roads-1933", "towns"]}
  ],
  "groups": [
   {"name": "Names", "layers": [
