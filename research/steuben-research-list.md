@@ -191,6 +191,7 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 ## Using the county's property maps
 
 - The county's Beacon site does not allow its maps or databases to be copied without written permission. Nothing in this project came from it. You can look things up there, but please do not send copied tables, map images, or exports from it.
+- The county's own GIS page says a person who receives its digital data may make new works from it. That is less strict than Beacon, so the request asks which terms apply: https://www.co.steuben.in.us/departments/gis/index.php
 - A request for permission is ready to send in `county-data-request.md`. It asks for the year each house was built and the plat dates, without owner names. Send the answer with the data.
 - The totals on the card "Who owns the shore" come from the state's public files, not from Beacon.
 

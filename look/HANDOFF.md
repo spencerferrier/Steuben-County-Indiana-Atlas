@@ -85,7 +85,7 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 
 ## Data that needs permission
 
-- **County property maps (Beacon and the county GIS).** The county claims copyright and asks for written authorization before any part is reproduced. Do not download, trace, or publish anything from them until the county has said yes in writing. Then keep the answer with the research files, and follow its limits and its credit line. The request is in `research/county-data-request.md`.
+- **County property maps (Beacon and the county GIS).** The county claims copyright and asks for written authorization before any part is reproduced. Do not download, trace, or publish anything from them until the county has said yes in writing. Then keep the answer with the research files, and follow its limits and its credit line. The GIS page on the county's website is less strict: it says a recipient of the county's digital data may prepare derivative works, and that a user agrees to cover the county's legal costs. The two differ, so the letter asks which applies. Until then, keep to the stricter one. The request is in `research/county-data-request.md`.
 - **State files are separate.** The 2025 shore totals use the state's assessment file and its statewide parcel layer. Read a layer's terms before using it, and credit it. Keep totals only: no owner names, addresses, or parcel outlines on the page.
 - **Any new source.** Check its terms first, and write down the license with the source.
 
