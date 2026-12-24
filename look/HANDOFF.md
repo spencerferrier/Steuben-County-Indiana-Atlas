@@ -1,18 +1,18 @@
 # County map: how it is built
 
-Spencer approved this look on 23 December 2026 and asked for the county map to be built on from here. It is now one page with one year slider, 1821 to 2026.
+Spencer approved this look on December 23, 2026, and asked for the county map to be built on from here. It is now one page with one year slider, 1821 to 2026.
 
 ## Run it
 
 `cd look && npm install && npm run build`, then serve `look/dist`. `?m=opening-day-at-fox-lake` opens one moment, `?y=1960` a year, `&v=lakes` a view (`county`, `lakes`, `angola`, `south`), `&gone` the lines that are gone. The page uses its own small renderer (`look/look.js`), not the Metz engine, and the Metz repository was not touched.
 
-`PUBLIC=1 sh build.sh` leaves out the first chapter, on Potawatomi country, which waits until Spencer has spoken with the bands. The plain build is the working version.
+`PUBLIC=1 sh build.sh` leaves out the first chapter, on Potawatomi country, with its trails and Native places, which waits until Spencer has spoken with the bands. The plain build is the working version.
 
 ## Change the story without touching code
 
 - Moments live in `src/cases/steuben/case.json`. Edit them there, then run `scripts/story.py` to rebuild `geo/story.json`.
 - `story-views.json` says where the map goes for each place.
-- `community-functions.json` says when each place held a post office, school, railroad or government, taken from its events in the case file. `story.py` stops if a year there has no event behind it. Main highways are added from the map.
+- `community-functions.json` says when each place held a post office, school, railroad, or government, taken from its events in the case file. `story.py` stops if a year there has no event behind it. Main highways are added from the map.
 - `text.json` holds every other word on the page, and the note under the slider for each run of years.
 
 ## Compare and Communities
@@ -26,7 +26,7 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 
 - An old map is solid in the years it records and pale on either side: 1880 to 1899, 1936 to 1944, 1957 to 1965, 1978 to 1985. No county map means no houses.
 - Lines turn on and off by their dates. Solid is documented, see-through is reported, pale is inferred. They glow red for ten years after they are built.
-- From 2000 the roads, woods and lakes are today's. So are the buildings, traced from air photographs, most of October 2019; they are pale before 2011.
+- From 2000 the roads, woods, and lakes are today's. So are the buildings, traced from air photographs, most of October 2019; they are pale before 2011.
 
 ## What is here
 
@@ -35,24 +35,31 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 | `geo/county.json` | Outline, terrain grid, 1880 and 1940 roads, about 2,500 farmhouses (1880), about 6,200 buildings (about 1940), 1880 town blocks, railroads, highways, creeks, places |
 | `geo/ground-1883.jpg`, `ground-1940.jpg` | The painted ground for each moment |
 | `geo/trees-1940.json` | Points for the drawn trees |
-| `geo/story.json` | Moments, dated lines, towns, population and farms, made by `scripts/story.py` from the case file |
+| `geo/story.json` | Moments, dated lines, towns, population, and farms, made by `scripts/story.py` from the case file |
 | `geo/map1960.json` | About 8,100 houses and other buildings and the roads of 1959 to 1961, and about 2,000 buildings added by about 1981, made by `scripts/year1960.py` |
 | `geo/buildings-now.json` | 26,130 buildings, `[x, z, length, width, angle]`, made by `scripts/today.py` from Microsoft's US Building Footprints, version 2, Open Database License. Barns and sheds are in it, so never set the count beside 1940 or 1960 |
-| `geo/ground-1821.jpg`, `ground-1910.jpg`, `ground-1960.jpg`, `ground-2026.jpg`, `trees-1960.json`, `roads-2024.json` | More grounds, made by `scripts/grounds_more.py` and `scripts/year1960.py`; today's roads from the Census |
+| `geo/ground-1831.jpg`, `ground-1910.jpg`, `ground-1960.jpg`, `ground-2026.jpg`, `trees-1960.json`, `roads-2024.json` | More grounds, made by `scripts/grounds_more.py` and `scripts/year1960.py`; today's roads from the Census |
+| `evidence/1831/` | From the twelve survey plats: `trails-and-prairie.json` (trails, Jackson Prairie, and the four Native places the surveyors marked, in the map's own frame), `plat-fits.json` (how each sheet was placed), `lakes-8m.png` |
 | `evidence/1960/` | For each sheet, the marks kept as houses, the marks added by 1981, and road scores. `cover-8m.png` uses the 1940 key |
 | `evidence/1880/` | For each atlas township map: `houses` and `roads` in `NAME.json`, traced dark areas (lakes, plats, and many false ones) in `NAME-areas.json`. `lakes-and-plats-8m.png` has 1 for lake, 2 for plat, 3 for both |
 | `evidence/1940/` | For each sheet, every mark before filtering, `[east, north, length m, width m, angle]`, and road scores. `cover-8m.png` has 0 open, 1 woods, 2 marsh, 3 lake (today's shape), 4 not on these sheets |
 | `scripts/` | How the ground and `county.json` were made |
 | `scripts/readers/` | How the old maps were read. They need the source PDFs and hold paths from the session that wrote them, so treat them as a record of method |
 
-**Frame.** UTM zone 16N, EPSG:26916, centre 666524.92, 4612124.58. In `geo/`, x is metres east of the centre and z is metres south. In `evidence/`, positions are plain UTM. The two 8 m pictures start at x -16702.5, z -13430.9 and are 4175 by 3357 pixels.
+**Frame.** UTM zone 16N, EPSG:26916, centre 666524.92, 4612124.58. In `geo/`, x is metres east of the centre and z is metres south. In `evidence/`, positions are plain UTM. The two 8 m pictures start at x -16702.5, z -13430.9, and are 4175 by 3357 pixels.
 
-**Road scores** run from 0 to about 0.9 for each 200 m of today's road. Above about 0.3 the old map clearly draws a double line there. A row holds score, offset, points, name and class in 1880, and road number, piece, score, points and name in 1940.
+**Road scores** run from 0 to about 0.9 for each 200 m of today's road. Above about 0.3 the old map clearly draws a double line there. A row holds score, offset, points, name, and class in 1880, and road number, piece, score, points, and name in 1940.
+
+**Style.** The Chicago Manual of Style: month before day, the serial comma, and author-date references. `look.js` turns plain quotation marks into curly ones on the page.
 
 ## Limits to keep on the page or in the notes
 
 - Positions were read by computer and checked by eye in samples only. Expect some false and some missing marks. The 1880 maps fit the survey grid within 9 to 39 m, by township.
-- Seven lakes take their 1880 shape from the atlas: Cedar, Golden, Long, Hogback, Pigeon, Center and the pond at Flint. The rest use today's shoreline. Loon and Silver were also lowered by 1889 and still need their 1880 shapes.
+- Seven lakes take their 1880 shape from the atlas: Cedar, Golden, Long, Hogback, Pigeon, Center, and the pond at Flint. The rest use today's shoreline. Loon and Silver were also lowered by 1889 and still need their 1880 shapes.
+- The 1831 trails were traced by eye and are good to about 100 meters. When people stopped using them is not found, so they leave the map in 1841, when a road map takes over, and the village marks leave with the removal of 1840. Compare does not count that as a loss.
+- Burial places, mounds, and earthworks named in the old books are never placed or listed.
+- The 1831 marshes are not drawn. The plats scatter their marks too loosely to outline.
+- The roads of 1841 are straight lines between towns, drawn pale, because the source is a small state map.
 - The 1870 railroad and all creeks follow today's lines. A siding or two near Fremont may be later than 1883.
 - The strip along Michigan is blank on the 1940 sheets.
 - On the 1940 sheets, dashes within 16 m of a township line and isolated groups of heavy lettering were removed by rule (151 and 215 marks). A few real buildings may have gone with them.
@@ -62,7 +69,7 @@ Spencer approved this look on 23 December 2026 and asked for the county map to b
 
 - The 1960 houses come from the first printings of 1959 to 1961, eight Indiana sheets and three Michigan ones, which carry no purple. Barns are open squares on these maps and were left out. A strip of 11 square kilometres along Michigan is on no sheet read so far.
 - Strokes of place names and dashes of boundary lines were removed by rule. In the samples checked by eye, nearly every kept mark was a building. A few letters remain, and a few houses and large buildings are missing.
-- The 1981 marks come only from the revised Angola East, Angola West and Ashley sheets. The first count, 1,607 and 1,806, was too high: it took in the edges of new ponds, roads and shaded areas. The checked count is 2,052 in the county. It misses some, so read it as "about 2,000", and never as a county total.
+- The 1981 marks come only from the revised Angola East, Angola West, and Ashley sheets. The first count, 1,607 and 1,806, was too high: it took in the edges of new ponds, roads, and shaded areas. The checked count is 2,052 in the county. It misses some, so read it as "about 2,000", and never as a county total.
 - The woods read 109 square kilometres on the 1960 sheets and 91 on the 1940 ones. The 1940 sheets leave out more ground, so do not state this as growth.
 
 ## Suggested next steps

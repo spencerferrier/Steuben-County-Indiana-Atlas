@@ -26,7 +26,7 @@ for m in case['moments']:
     s=slug(m['title']); assert s not in seen,s; seen[s]=1; f=m['fact']; src=[]
     if f and f in F: src=[short(r) for r in F[f]['refs']]
     elif f: src=[short(r) for r in case['series'][f.split('.')[1]].get('refs',[])]
-    M.append(dict(id=s,y=m['year'],when=m.get('when'),era=m['chapter'],place=m['place'],scale=m['scale'],title=m['title'],text=m['text'],st=m['status'],at=cam(m['place']),src=src[:6]))
+    M.append(dict(id=s,y=m['year'],when=m.get('when'),era=m['chapter'],place=m['place'],scale=m['scale'],title=m['title'],text=m['text'],st=m['status'],at=cam(m['place']),src=sorted(src[:6],key=lambda q:re.sub(r'^\W*(The )?','',q).lower())))
 held=[e['key'] for e in case['eras'] if e['key']=='A']   # waits for the Potawatomi bands. The public build leaves it out
 L=[]
 def once(lines,d=45):                                   # one road, one line, though the source repeats it under each of its names
@@ -53,9 +53,14 @@ for r in sec:
     for a,b in zip(r,r[1:]): seg[tuple(sorted((tuple(a),tuple(b))))]=1
 import shapely
 u=shapely.unary_union([LineString(r).simplify(12) for r in sec]); u=linemerge(u) if u.geom_type!='LineString' else u
-add('survey','The federal survey grid',[list(q.coords) for q in getattr(u,'geoms',[u])],1831,1870,'reported','grid')
-wp=[next(v['lonlat'] for v in case['vanished_towns']['rows'] if v['name'].startswith(n)) for n in('Steuben,','Julius','Winchester','Jackson')]
-add('pigeon-road','White Pigeon Road, joined between four towns',[loc(wp)],1835,1870,'inferred','trail')
+add('survey','The federal survey grid',[list(q.coords) for q in getattr(u,'geoms',[u])],1831,1870,'documented','grid')
+P31=json.load(open(HERE+'evidence/1831/trails-and-prairie.json')); NQ='When people stopped using them is not found.'
+add('trail-defiance','The Defiance road, drawn by the surveyors of 1831',[P31['trails']['defiance']],1831,1870,'documented','path','The surveyors wrote the name on it.')
+add('trails-1831','Trails drawn by the surveyors of 1831',[v for k,v in P31['trails'].items() if k!='defiance'],1831,1841,'documented','path',NQ+' They leave this map in 1841, when a road map takes over.')
+wp=[next(v['lonlat'] for v in case['vanished_towns']['rows'] if v['name'].startswith(n)) for n in('Julius','Winchester','Jackson')]
+add('pigeon-road','White Pigeon Road, joined between three towns',[loc(wp)],1835,1870,'inferred','trail')
+vt=lambda n:next(v['lonlat'] for v in case['vanished_towns']['rows'] if v['name'].startswith(n)); at=lambda i:C[i]['lonlat']
+add('roads-1841','Roads on a map of 1841, joined between towns',[loc(q) for q in ([at('orland'),at('fremont'),vt('Bowensburg')],[at('orland'),vt('Concord'),at('angola')],[at('fremont'),at('angola')])],1841,1870,'inferred','trail')
 south=[loc(r['line']) for r in F['rail_1973']['runs']]; box=LineString(south[0]).buffer(40)
 keep=[l for l in G['rail1870'] if LineString(l).difference(box).length>60]
 main=[]
@@ -110,7 +115,7 @@ for t in case['townships']:                                                     
     TS.append(dict(id=t['id'],name=t['name'],at=[round(c.x),round(c.y)],w=round(max(a[2]-a[0],(a[3]-a[1])*1.2)/1000+2,1),edge=[[round(x),round(y)] for x,y in edge[n]],y0=t['first'][0],ev=[e[:2] for e in t['events']],people=PP[n],homes=HH[n]))
 assert len(TS)==12
 pop=S['population']['points']; fk=next(k for k in S if k=='farms'); farms=[p[:2] for p in S[fk]['points'] if p[1]]
-D=dict(range=[1821,2026],held=held,eras=[dict(k=e['key'],name=e['name'],a=e['span'][0],b=e['span'][1]) for e in case['eras']],moments=M,lines=L,towns=TW,townships=TS,vanished=VT,pop=pop,farms=farms)
+D=dict(range=[1821,2026],held=held,eras=[dict(k=e['key'],name=e['name'],a=e['span'][0],b=e['span'][1]) for e in case['eras']],moments=M,lines=L,towns=TW,townships=TS,vanished=VT,native=[dict(name=n,at=P31['places'][k]['at'],y0=1831,y1=1840) for k,n in(('village-salem','Native village'),('village-otsego','Native village'),('field-jackson','Native field'),('wigwam-york','Wigwam'))],pop=pop,farms=farms)
 json.dump(D,open(HERE+'geo/story.json','w'),ensure_ascii=False,separators=(',',':')); json.dump(rd,open(HERE+'geo/roads-2024.json','w'),separators=(',',':'))
 print(len(M),'moments',len(L),'lines',len(TW),'towns',len(TS),'townships',len(rd),'roads today',{k:os.path.getsize(HERE+'geo/'+k)//1024 for k in('story.json','roads-2024.json')})
 for l in L: print(l['id'],l['y0'],l['y1'],l['st'],len(l['lines']),round(sum(LineString(q).length for q in l['lines'])/1000,1),'km')

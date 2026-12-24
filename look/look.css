@@ -33,7 +33,7 @@ footer{position:fixed;left:0;right:0;bottom:0;padding:8px 20px 12px;background:c
 #labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 .l{position:absolute;left:0;top:0;white-space:nowrap;font-size:14px;font-weight:600;padding-bottom:8px;opacity:0;text-shadow:0 0 3px #fff8e8,0 0 3px #fff8e8,0 0 6px #fff8e8}
 .l.town::after{content:'';position:absolute;left:50%;bottom:0;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--ink)}
-.l.seat{font-size:19px}.l.small{font-size:12.5px;font-weight:400}.l.lost{font-size:12.5px;font-weight:400;font-style:italic}.l.lost::after{background:none;border:1.5px solid var(--ink)}
+.l.seat{font-size:19px}.l.small{font-size:12.5px;font-weight:400}.l.lost{font-size:12.5px;font-weight:400;font-style:italic}.l.native{font-size:14px;font-weight:600;color:#6a2f14}.l.native::after{background:#6a2f14;border-radius:0;transform:rotate(45deg)}.l.lost::after{background:none;border:1.5px solid var(--ink)}
 .l.water{font-family:'Serif4',serif;font-style:italic;font-weight:400;font-size:15px;color:#24485a;padding:0}
 .l.pin{width:34px;height:34px;margin:-17px 0 0 -17px;padding:0;border:3px solid #d8341c;border-radius:50%}
 .base{stroke:var(--line);stroke-width:1;vector-effect:non-scaling-stroke}
