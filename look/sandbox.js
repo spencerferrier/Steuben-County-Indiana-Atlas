@@ -2,7 +2,7 @@
 import * as M from './look.js';
 const { $, Q, TX, D0, Y0, Y1, LAY, lab } = M, S = await fetch('./sandbox-layers.json').then((r) => r.json()); M.curl(S);
 const el = (t, p = {}, ...kids) => { const e = Object.assign(document.createElement(t), p); e.append(...kids); return e; }, say = (t, o) => t.replace(/\{(\w+)\}/g, (_, k) => o[k]);
-const all = S.groups.flatMap((g) => g.layers), by = Object.fromEntries(all.map((l) => [l.id, l])), st = { ground: '1910', follow: false, year: 1880 };
+const all = S.groups.flatMap((g) => g.layers), by = Object.fromEntries(all.map((l) => [l.id, l])), st = { ground: '1910', follow: false, year: 1880, spot: '' };
 const words = (l) => l.e.className.split(' ');
 for (const l of lab) { const c = words(l); l.of = c.includes('water') ? 'water' : c.includes('lost') ? 'lost' : c.includes('native') ? 'native' : 'town'; l.hide = true; }
 for (const o of LAY) { for (const q of [...o.objs, o.ghost]) if (q) q.visible = false; }
@@ -11,17 +11,25 @@ for (const l of all) { l.on = false; l.s = 1; l.k = l.map ? S.colors[l.map] : l.
   if (o.material.isLineMaterial) { o.material.userData.c.set(l.k); o.material.color.set(l.k); if (l.width) { o.material.userData.w = l.width; o.renderOrder = 2 + (4 - l.width) / 10; } } // the oldest roads are widest and lie underneath
   else if (!l.keep && o !== M.blocks) { o.material.vertexColors = false; o.material.color.set(l.k); o.material.needsUpdate = true; } }
 const inYear = (l) => !st.follow || !l.years || (st.year >= l.years[0] && st.year < l.years[1]);
+// a map stands in for the years around it, so say which map it is whenever the year is not its own
+const own = (l) => l.drawn === 'today' ? Y1 : l.drawn, other = (l) => st.follow && l.drawn && !l.out && own(l) !== st.year;
+const listed = (a) => a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ', and ' + a.at(-1);
+const note = () => { const m = [...new Set(all.filter((l) => l.on && other(l)).sort((a, b) => own(a) - own(b)).map((l) => l.drawn))]; return say(m.length ? S.followMixed : S.followOn, { y: st.year, m: listed(m) }); };
 function draw() { const free = !st.follow, Y = free ? Y1 : st.year; M.setClock(Y); M.spotAt(place && place.kind !== 'township' && place.kind !== 'lake' ? place.at : null); document.body.classList.remove('late');
   for (const l of all) { let seen = l.on;
     if (l.labels) { let any = false; for (const q of lab) if (q.of === l.labels) { q.hide = !l.on; q.free = free && (q.of === 'lost' || q.of === 'native'); any ||= q.free || !q.years || (Y >= q.years[0] && Y <= q.years[1]); } l.out = !any; }
     else if (l.runs) { l.out = true; for (const r of l.runs) { const ok = free || (Y >= r.y0 && Y < r.y1); if (ok) l.out = false; for (const q of r.objs) { q.visible = l.on && ok; const u = q.material.userData; u.dim = l.s; u.hot = 0; q.material.color.copy(u.c); } } }
     else { l.out = !inYear(l); seen &&= !l.out; const o = M[l.part]; if (o.material.isLineMaterial) { o.visible = seen; o.material.userData.dim = l.s; } else M.show(o, seen ? l.s : 0); }
-    if (l.row) { l.row.classList.toggle('on', l.on); l.row.classList.toggle('out', l.out); l.box.checked = l.on; l.str.value = l.s * 100; l.when.textContent = l.out ? say(S.out, { y: Y }) : ''; } }
+    if (l.row) { l.row.classList.toggle('on', l.on); l.row.classList.toggle('out', l.out); l.box.checked = l.on; l.str.value = l.s * 100; l.when.textContent = l.out ? say(l.drawn ? S.unused : S.out, { y: Y }) : other(l) ? (l.drawn === 'today' ? S.todayMap : say(S.mapOf, { m: l.drawn })) : ''; } }
   if (place) for (const q of lab) if (q.at === place.at) { q.hide = false; if (q.of === 'lost') q.free = true; }
   for (const g of S.groups) if (g.tally) { const n = g.layers.filter((l) => l.on).length; g.tally.textContent = n ? `${n} on` : ''; }
   M.skin(st.ground); for (const b of $('grounds').children) b.setAttribute('aria-pressed', b.dataset.g === st.ground);
-  $('when').classList.toggle('free', free); $('pick').disabled = free; $('pick').value = st.year; $('yr').textContent = st.year; $('follow').firstChild.checked = !free; $('say').textContent = free ? S.followOff : say(S.followOn, { y: st.year });
-  M.size(true); const u = new URL(location); u.search = '?on=' + all.filter((l) => l.on).map((l) => l.id + (l.s < 1 ? ':' + Math.round(l.s * 100) : '')).join(',') + '&g=' + st.ground + (free ? '' : '&y=' + st.year) + (place ? '&at=' + place.id : ''); clearTimeout(draw.t); draw.t = setTimeout(() => history.replaceState(null, '', u), 250); }
+  $('when').classList.toggle('free', free); $('pick').disabled = free; $('pick').value = st.year; $('yr').textContent = st.year; $('follow').firstChild.checked = !free; $('say').textContent = free ? S.followOff : note();
+  M.size(true); link(); }
+// the address keeps the layers, the ground, the year, the place, and where the reader has dragged the map: &v= x, z, turn, tilt, width, and height, in km and degrees
+function link() { clearTimeout(link.t); link.t = setTimeout(() => { if (M.touched) { const w = M.where(); if (w) st.spot = [w.t[0], w.t[2], w.az, w.el, w.w, w.h].map((n) => +n.toFixed(2)).join(','); }
+  const u = new URL(location); u.search = '?on=' + all.filter((l) => l.on).map((l) => l.id + (l.s < 1 ? ':' + Math.round(l.s * 100) : '')).join(',') + '&g=' + st.ground + (st.follow ? '&y=' + st.year : '') + (place ? '&at=' + place.id : '') + (st.spot ? '&v=' + st.spot : ''); history.replaceState(null, '', u); }, 300); }
+M.ctl.addEventListener('change', link);
 // the ground follows the year too, until another one is picked
 const groundOf = (y) => TX.bands.findLast((b) => b.from <= y).ground;
 function start(p) { for (const l of all) { l.on = p.on.includes(l.id); l.s = 1; } st.ground = p.ground; st.follow = false; go(p.at || null); }
@@ -36,8 +44,8 @@ const places = Object.values(PL), rank = (q) => (q.kind === 'town' ? W.towns.ind
 const veil = M.sheet((x, F, E) => { if (!E) return false; x.fillStyle = 'rgba(232,226,208,.74)'; x.beginPath(); x.rect(F.x0, F.z0, F.w, F.d); E.forEach((p, i) => (i ? x.lineTo(...p) : x.moveTo(...p))); x.closePath(); x.fill('evenodd'); return true; });
 let kind = null, place = null;
 const chip = (q, cur) => { const b = el('button', { textContent: q.short || q.name, onclick: () => go(q.id) }); b.dataset.at = q.id; b.setAttribute('aria-pressed', q === cur); return b; };
-function go(id, now) { place = PL[id] || null; if (place) kind = place.kind; else kind = null; const q = place, tw = q?.kind === 'township'; M.outline(tw ? q.t : null); veil(tw ? q.t.edge : null); draw(); card();
-  if (!q) M.move(M.VIEWS.county, 'county', now); else M.move(M.frame(q.at, q.w, q.w * .72, tw ? 52 : 42), 'moment', now); }
+function go(id, now) { st.spot = ''; place = PL[id] || null; if (place) kind = place.kind; else kind = null; const q = place, tw = q?.kind === 'township'; M.outline(tw ? q.t : null); veil(tw ? q.t.edge : null); draw(); card();
+  if (!q) M.move(M.VIEWS.county, 'county', now); else M.move(W.frames[q.id] || M.frame(q.at, q.w, q.w * .72, tw ? 52 : 42), 'moment', now); }
 // one place: its name, a line or two, its dated events, and what lies inside it or around it
 function card() { for (const b of $('kinds').children) b.setAttribute('aria-pressed', b.dataset.k === (kind || 'all')); $('names').hidden = !kind; $('names').replaceChildren(...places.filter((q) => q.kind === kind).map((q) => chip(q, place)));
   const q = place, C = $('place'); C.hidden = !q; if (!q) return; const out = [el('h2', { textContent: q.name })], P = (t) => t && out.push(el('p', { textContent: t })), n = (v) => v.toLocaleString('en-US');
@@ -67,6 +75,8 @@ Object.assign($('pick'), { min: Y0, max: Y1 }); $('pick').oninput = (e) => { toY
 // upright on a phone the panel sits under the map. Otherwise it is beside it
 const seat = () => { const at = document.querySelector(M.phone() ? 'footer' : 'header'); if ($('sheet').parentNode !== at) at.append($('sheet')); };
 seat(); addEventListener('resize', seat);
-// a link remembers the layers, how strong each is, the ground, and the year
-{ const on = Q.get('on'); if (on !== null) { for (const t of on.split(',')) { const [id, s] = t.split(':'); if (by[id]) { by[id].on = true; if (s) by[id].s = Math.max(.1, Math.min(1, s / 100 || 1)); } } if (S.grounds.some(([g]) => g === Q.get('g'))) st.ground = Q.get('g'); if (+Q.get('y')) { st.follow = true; st.year = Math.max(Y0, Math.min(Y1, Math.round(+Q.get('y')))); } go(Q.get('at'), true); } else { for (const l of all) l.on = S.presets[0].on.includes(l.id); st.ground = S.presets[0].ground; go(Q.get('at'), true); } }
+// a link remembers the layers, how strong each is, the ground, the year, the place, and the view
+function arrive() { const v = Q.get('v') || '', n = v.split(',').map(Number), near = (x, a, b) => Math.max(a, Math.min(b, x)); go(Q.get('at') || { lakes: 'lake-lake-james', angola: 'angola' }[v], true); if (v === 'south') return M.move(M.VIEWS.south, 'free', true);
+  if (n.length === 6 && n.every(Number.isFinite)) { M.move({ t: [near(n[0], -17, 17), 0, near(n[1], -14, 14)], az: n[2], el: near(n[3], 12, 89), w: near(n[4], 1, 60), h: near(n[5], 1, 60) }, 'free', true); st.spot = v; } }
+{ const on = Q.get('on'); if (on !== null) { for (const t of on.split(',')) { const [id, s] = t.split(':'); if (by[id]) { by[id].on = true; if (s) by[id].s = Math.max(.1, Math.min(1, s / 100 || 1)); } } if (S.grounds.some(([g]) => g === Q.get('g'))) st.ground = Q.get('g'); if (+Q.get('y')) { st.follow = true; st.year = Math.max(Y0, Math.min(Y1, Math.round(+Q.get('y')))); } arrive(); } else { for (const l of all) l.on = S.presets[0].on.includes(l.id); st.ground = S.presets[0].ground; arrive(); } }
 window.__sandbox = true;

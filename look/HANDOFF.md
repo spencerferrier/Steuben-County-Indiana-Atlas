@@ -28,6 +28,8 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 - "Go to a place" lists townships, towns, crossroads, lakes, lakeshore places, and vanished towns, all from `geo/story.json`. `places` in the same file says which communities count as towns, how wide the map opens on a lake, and which places sit on a township line (`also`). Picking a township dims the rest of the county. `&at=steuben_township` opens on a place.
 - When the map keeps to one year, roads, houses, schools, and woods that are on switch to the map of that year.
 - The address remembers the choices: `sandbox.html?on=roads-1880,roads-2024:50&g=1910` is two road maps, the second at half strength, on the plain ground. `&y=1940` keeps to one year.
+- `drawn` on a layer is the year of its map, and `years` is how long it stands in for the years around it. In one-year mode a layer shown outside its own year is marked "1880 map", and the line under the slider lists those years. Give every new map layer a `drawn`.
+- A view the reader dragged to is `&v=x,z,turn,tilt,width,height`, in km from the middle of the map and degrees, so it opens on the same ground on a phone or a desktop. `frames` under `places` sets the view for one place, such as Lake James.
 - Each map year has one color for its roads and houses. The colors were checked for color-blind readers.
 - Streams are today's, with no date, so they show in every year.
 
