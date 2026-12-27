@@ -220,12 +220,12 @@ const setClock = (y) => { year = y; };
 // a sheet of paper laid over the whole ground, drawn by the caller on a canvas in the county's own metres
 function sheet(draw) { const c = document.createElement('canvas'), x = c.getContext('2d'); c.width = 1400; c.height = Math.round(1400 * F.d / F.w); const m = new THREE.Mesh(tg, new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthTest: false, depthWrite: false })); m.material.map.colorSpace = THREE.SRGBColorSpace; m.renderOrder = 7; m.visible = false; gC.add(m);
   return (...a) => { x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, c.width, c.height); x.setTransform(c.width / F.w, 0, 0, c.width / F.w, -F.x0 * c.width / F.w, -F.z0 * c.width / F.w); m.visible = draw(x, F, ...a); m.material.map.needsUpdate = true; }; }
-// land cover: one picture at a time on the ground itself, under the lines and houses. Clear where the maps say nothing
-let cov = null, covWant = null, covA = 1; const covLoad = {};
-function cover(y, a = 1) { covWant = y; covA = a; if (cov) { cov.material.opacity = a; cov.visible = !!y && cov.y === y; } if (!y || cov?.y === y) return;
+// pictures laid on the ground itself, under the lines and houses: one land cover at a time (slot 0), and the wet soils over it (slot 1). Clear where a map says nothing
+const covs = [{}, {}], covLoad = {};
+function cover(y, a = 1, slot = 0) { const c = covs[slot]; c.want = y; c.a = a; if (c.m) { c.m.material.opacity = a; c.m.visible = !!y && c.y === y; } if (!y || c.y === y) return;
   covLoad[y] ??= new THREE.TextureLoader().loadAsync(`./geo/cover-${y}.webp`).catch((e) => { delete covLoad[y]; throw e; });
-  covLoad[y].then((t) => { if (covWant !== y) return; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; if (!cov) { cov = new THREE.Mesh(tg, new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false })); cov.renderOrder = .5; gC.add(cov); }
-    cov.material.map?.dispose(); cov.material.map = t; cov.material.opacity = covA; cov.material.needsUpdate = true; cov.y = y; cov.visible = true; }); }
+  covLoad[y].then((t) => { if (c.want !== y) return; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; if (!c.m) { c.m = new THREE.Mesh(tg, new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false })); c.m.renderOrder = .5 + slot / 10; gC.add(c.m); }
+    const q = c.m.material; q.map?.dispose(); q.map = t; q.opacity = c.a; q.needsUpdate = true; c.y = y; c.m.visible = true; }); }
 const spotAt = (at) => { pin.on = !!at; if (at) pin.p.set(at[0] * K, hAt(...at) + .02, at[1] * K); }, frame = (at, w, h, el) => ({ t: [at[0] * K, hAt(...at), at[1] * K], az: 0, el, w, h });
 // where the reader has moved the map to, in the same terms as VIEWS, so a link opens there on any screen
 const where = () => { const o = open_(false), r = new THREE.Raycaster(), t = new THREE.Vector3(); r.setFromCamera(new THREE.Vector2(o.x / innerWidth * 2 - 1, 1 - o.y / innerHeight * 2), cam); if (!r.ray.intersectPlane(new THREE.Plane(new THREE.Vector3(0, 1, 0), 0), t)) return null;

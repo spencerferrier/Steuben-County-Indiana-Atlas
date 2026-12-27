@@ -31,7 +31,7 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 - `drawn` on a layer is the year of its map, and `years` is how long it stands in for the years around it. In one-year mode a layer shown outside its own year is marked "1880 map", and the line under the slider lists those years. Give every new map layer a `drawn`.
 - A view the reader dragged to is `&v=x,z,turn,tilt,width,height`, in km from the middle of the map and degrees, so it opens on the same ground on a phone or a desktop. `frames` under `places` sets the view for one place, such as Lake James.
 - Each map year has one color for its roads and houses. The colors were checked for color-blind readers.
-- Land cover has five layers, one picture at a time. `cover` on a layer names the picture, `key` lists what is in it, and `words` rewords the key for that year. The colors are in `cover` at the top level of `sandbox-layers.json`. After changing a color, or `evidence/cover/`, run `scripts/cover/paint.py` so the pictures match the key. 1854 and 1880 are reconstructed, and their notes must keep the words "The places are imagined."
+- Land cover has five years, one picture at a time, and the wet soils, which lie over any of them (`over` in the layer's entry). `cover` on a layer names the picture, `key` lists what is in it, and `words` rewords the key for that year. The colors are in `cover` at the top level of `sandbox-layers.json`. After changing a color, or `evidence/cover/`, run `scripts/cover/paint.py` so the pictures match the key. 1854 and 1880 are reconstructed, and their notes must keep the words "The places are imagined."
 - Streams are today's, with no date, so they show in every year.
 
 ## Compare and Communities

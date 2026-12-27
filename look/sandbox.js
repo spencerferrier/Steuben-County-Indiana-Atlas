@@ -7,7 +7,7 @@ const words = (l) => l.e.className.split(' ');
 for (const l of lab) { const c = words(l); l.of = c.includes('water') ? 'water' : c.includes('lost') ? 'lost' : c.includes('native') ? 'native' : 'town'; l.hide = true; }
 for (const o of LAY) { for (const q of [...o.objs, o.ghost]) if (q) q.visible = false; }
 for (const l of all) { l.on = false; l.s = 1; l.k = l.map ? S.colors[l.map] : l.color; if (l.lines) l.runs = LAY.filter((q) => l.lines.includes(q.id));
-  if (l.cover) continue; const o = l.part && M[l.part]; if (!o) { if (l.id === 'electric' || l.id === 'streets') for (const r of l.runs) for (const q of r.objs) q.material.userData.c.set(l.k); continue; }
+  if (l.cover || l.over) continue; const o = l.part && M[l.part]; if (!o) { if (l.id === 'electric' || l.id === 'streets') for (const r of l.runs) for (const q of r.objs) q.material.userData.c.set(l.k); continue; }
   if (o.material.isLineMaterial) { o.material.userData.c.set(l.k); o.material.color.set(l.k); if (l.width) { o.material.userData.w = l.width; o.renderOrder = 2 + (4 - l.width) / 10; } } // the oldest roads are widest and lie underneath
   else if (!l.keep && o !== M.blocks) { o.material.vertexColors = false; o.material.color.set(l.k); o.material.needsUpdate = true; } }
 const inYear = (l) => !st.follow || !l.years || (st.year >= l.years[0] && st.year < l.years[1]);
@@ -19,10 +19,10 @@ function draw() { const free = !st.follow, Y = free ? Y1 : st.year; M.setClock(Y
   for (const l of all) { let seen = l.on;
     if (l.labels) { let any = false; for (const q of lab) if (q.of === l.labels) { q.hide = !l.on; q.free = free && (q.of === 'lost' || q.of === 'native'); any ||= q.free || !q.years || (Y >= q.years[0] && Y <= q.years[1]); } l.out = !any; }
     else if (l.runs) { l.out = true; for (const r of l.runs) { const ok = free || (Y >= r.y0 && Y < r.y1); if (ok) l.out = false; for (const q of r.objs) { q.visible = l.on && ok; const u = q.material.userData; u.dim = l.s; u.hot = 0; q.material.color.copy(u.c); } } }
-    else if (l.cover) l.out = !inYear(l);
+    else if (l.cover || l.over) l.out = !inYear(l);
     else { l.out = !inYear(l); seen &&= !l.out; const o = M[l.part]; if (o.material.isLineMaterial) { o.visible = seen; o.material.userData.dim = l.s; } else M.show(o, seen ? l.s : 0); }
     if (l.row) { l.row.classList.toggle('on', l.on); l.row.classList.toggle('out', l.out); l.box.checked = l.on; l.str.value = l.s * 100; l.when.textContent = l.out ? say(l.drawn ? S.unused : S.out, { y: Y }) : other(l) ? (l.drawn === 'today' ? S.todayMap : l.cover < 1900 ? say(S.ofYear, { m: l.drawn }) : say(S.mapOf, { m: l.drawn })) : ''; } }
-  { const c = covers.find((l) => l.on && !l.out); M.cover(c ? c.cover : null, c?.s); }
+  { const c = covers.find((l) => l.on && !l.out); M.cover(c ? c.cover : null, c?.s); const w = all.find((l) => l.over); M.cover(w.on ? w.over : null, w.s, 1); }
   if (place) for (const q of lab) if (q.at === place.at) { q.hide = false; if (q.of === 'lost') q.free = true; }
   for (const g of S.groups) if (g.tally) { const n = g.layers.filter((l) => l.on).length; g.tally.textContent = n ? `${n} on` : ''; }
   M.skin(st.ground); for (const b of $('grounds').children) b.setAttribute('aria-pressed', b.dataset.g === st.ground);
@@ -69,7 +69,7 @@ $('name').textContent = S.title; $('intro').textContent = S.deck;
   P.append(el('h2', { textContent: S.ground }), chips('grounds', S.grounds.map(([g, t]) => { const b = el('button', { textContent: t, onclick: () => { st.ground = g; draw(); } }); b.dataset.g = g; return b; })));
   for (const g of S.groups) { g.tally = el('i'); const d = el('details', { open: !M.phone() }, el('summary', {}, el('b', { textContent: g.name }), g.tally));
     for (const l of g.layers) { l.box = el('input', { type: 'checkbox', onchange: () => { l.on = l.box.checked; if (l.on && l.cover) only(l); draw(); } }); l.when = el('em'); l.str = el('input', { type: 'range', min: 10, max: 100, step: 5, value: 100, className: 'str', oninput: () => { l.s = l.str.value / 100; draw(); } }); l.str.setAttribute('aria-label', say(S.strength, { n: l.name })); if (l.labels) l.str.hidden = true;
-      const sw = el('span', { className: 'sw' + (l.cover ? ' four' : l.labels || (l.part && !M[l.part].material.isLineMaterial) ? ' dot' : '') }); l.row = el('div', { className: 'lay' }, el('label', {}, l.box, sw, el('span', { textContent: l.name }), l.when), ...(l.key ? [el('ul', { className: 'key' }, ...l.key.map((k) => { const i = el('i'); i.style.background = S.cover[k].color; return el('li', {}, i, l.words?.[k] || S.cover[k].name); }))] : []), ...(l.note ? [el('p', { textContent: l.note })] : []), l.str); l.row.style.setProperty('--k', l.k); l.row.dataset.id = l.id; d.append(l.row); }
+      const sw = el('span', { className: 'sw' + (l.cover ? ' four' : l.labels || l.over || (l.part && !M[l.part].material.isLineMaterial) ? ' dot' : '') }); l.row = el('div', { className: 'lay' }, el('label', {}, l.box, sw, el('span', { textContent: l.name }), l.when), ...(l.key ? [el('ul', { className: 'key' }, ...l.key.map((k) => { const i = el('i'); i.style.background = S.cover[k].color; return el('li', {}, i, l.words?.[k] || S.cover[k].name); }))] : []), ...(l.note ? [el('p', { textContent: l.note })] : []), l.str); l.row.style.setProperty('--k', l.k); l.row.dataset.id = l.id; d.append(l.row); }
     P.append(d); }
   P.append(el('details', {}, el('summary', {}, el('b', { textContent: S.more })), el('div', { id: 'credits' }, ...[...S.about, TX.data, TX.credit].map((t) => el('p', { textContent: t })))), el('a', { href: './', textContent: S.story })); P.hidden = false; }
 $('follow').lastChild.textContent = S.follow; $('follow').firstChild.onchange = (e) => { st.follow = e.target.checked; if (st.follow) { st.ground = groundOf(st.year); swap(true); } draw(); };

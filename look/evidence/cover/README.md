@@ -42,6 +42,10 @@ Do not read this row by row as growth or loss. The five sources define woods and
 - **The rules for woods.** Before any mapped wood was kept, the rules were asked to find the woods of 1940 and 1960. They ranked a later wood above open ground 70 times in 100, where chance gives 50.
 - **Against the Metz walk.** In the 4.6 km around Metz this has 62 percent under trees in 1854 and 22 percent in 1880. The walk has 70 and 25. The walk used county averages, and this uses township counts.
 
+## Wet soils on the page
+
+The layer shows the soils that are at least half hydric, 44,209 acres. Every soil in the county is under 10 percent or over 85, so another cutoff would change nothing. Hydric means that the soil formed under wet conditions. It does not say marsh or wet woods, or when the ground was drained.
+
 ## Limits
 
 - No single wood, field, or clearing of 1854 or 1880 is evidence. Never measure from one.
