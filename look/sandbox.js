@@ -18,6 +18,8 @@ const inYear = (l) => !st.follow || !l.years || (st.year >= l.years[0] && st.yea
 const covers = all.filter((l) => l.cover), only = (l) => { for (const c of covers) if (c !== l) c.on = false; }, own = (l) => l.drawn === 'today' ? Y1 : l.drawn, other = (l) => st.follow && l.drawn && !l.out && own(l) !== st.year;
 const listed = (a) => a.length < 3 ? a.join(' and ') : a.slice(0, -1).join(', ') + ', and ' + a.at(-1);
 const note = () => { const m = [...new Set(all.filter((l) => l.on && other(l)).sort((a, b) => own(a) - own(b)).map((l) => l.drawn))]; return say(m.length ? S.followMixed : S.followOn, { y: st.year, m: listed(m) }); };
+// a picture that comes in steps shows the last step up to the year
+const pic = (l) => st.follow && l.steps ? l.steps[Object.keys(l.steps).findLast((y) => +y <= st.year)] : l.over;
 function draw() { const free = !st.follow, Y = free ? Y1 : st.year; M.setClock(Y); M.spotAt(place && place.kind !== 'township' && place.kind !== 'lake' ? place.at : null); document.body.classList.remove('late');
   for (const l of all) { let seen = l.on;
     if (l.labels) { let any = false; for (const q of lab) if (q.of === l.labels) { q.hide = !l.on; q.free = free && (q.of === 'lost' || q.of === 'native'); any ||= q.free || !q.years || (Y >= q.years[0] && Y <= q.years[1]); } l.out = !any; }
@@ -25,7 +27,7 @@ function draw() { const free = !st.follow, Y = free ? Y1 : st.year; M.setClock(Y
     else if (l.cover || l.over) l.out = !inYear(l);
     else { l.out = !inYear(l); seen &&= !l.out; const o = PART[l.part]; if (l.names) for (const q of lab) if (q.of === l.names) q.hide = !seen; if (o.material.isLineMaterial) { o.visible = seen; o.material.userData.dim = l.s; } else M.show(o, seen ? l.s : 0); }
     if (l.row) { l.row.classList.toggle('on', l.on); l.row.classList.toggle('out', l.out); l.box.checked = l.on; l.str.value = l.s * 100; l.when.textContent = l.out ? say(l.drawn ? S.unused : S.out, { y: Y }) : other(l) ? (l.drawn === 'today' ? S.todayMap : l.cover < 1900 ? say(S.ofYear, { m: l.drawn }) : say(S.mapOf, { m: l.drawn })) : ''; } }
-  { const c = covers.find((l) => l.on && !l.out); M.cover(c ? c.cover : null, c?.s); const w = all.find((l) => l.over); M.cover(w.on ? w.over : null, w.s, 1); }
+  { const c = covers.find((l) => l.on && !l.out); M.cover(c ? c.cover : null, c?.s); for (const w of all) if (w.over) M.cover(w.on && !w.out ? pic(w) : null, w.s, w.slot || 1); }
   if (place) for (const q of lab) if (q.at === place.at) { q.hide = false; if (q.of === 'lost') q.free = true; }
   M.redoor();
   for (const g of S.groups) if (g.tally) { const n = g.layers.filter((l) => l.on).length; g.tally.textContent = n ? `${n} on` : ''; }

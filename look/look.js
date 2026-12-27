@@ -223,8 +223,8 @@ const setClock = (y) => { year = y; };
 // a sheet of paper laid over the whole ground, drawn by the caller on a canvas in the county's own metres
 function sheet(draw) { const c = document.createElement('canvas'), x = c.getContext('2d'); c.width = 1400; c.height = Math.round(1400 * F.d / F.w); const m = new THREE.Mesh(tg, new THREE.MeshBasicMaterial({ map: new THREE.CanvasTexture(c), transparent: true, depthTest: false, depthWrite: false })); m.material.map.colorSpace = THREE.SRGBColorSpace; m.renderOrder = 7; m.visible = false; gC.add(m);
   return (...a) => { x.setTransform(1, 0, 0, 1, 0, 0); x.clearRect(0, 0, c.width, c.height); x.setTransform(c.width / F.w, 0, 0, c.width / F.w, -F.x0 * c.width / F.w, -F.z0 * c.width / F.w); m.visible = draw(x, F, ...a); m.material.map.needsUpdate = true; }; }
-// pictures laid on the ground itself, under the lines and houses: one land cover at a time (slot 0), and the wet soils over it (slot 1). Clear where a map says nothing
-const covs = [{}, {}], covLoad = {};
+// pictures laid on the ground itself, under the lines and houses: one land cover at a time (slot 0), the wet soils over it (slot 1), and the lakes that changed (slot 2). Clear where a map says nothing
+const covs = [{}, {}, {}], covLoad = {};
 function cover(y, a = 1, slot = 0) { const c = covs[slot]; c.want = y; c.a = a; if (c.m) { c.m.material.opacity = a; c.m.visible = !!y && c.y === y; } if (!y || c.y === y) return;
   covLoad[y] ??= new THREE.TextureLoader().loadAsync(`./geo/cover-${y}.webp`).catch((e) => { delete covLoad[y]; throw e; });
   covLoad[y].then((t) => { if (c.want !== y) return; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; if (!c.m) { c.m = new THREE.Mesh(tg, new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false })); c.m.renderOrder = .5 + slot / 10; gC.add(c.m); }

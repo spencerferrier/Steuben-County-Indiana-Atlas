@@ -47,13 +47,16 @@
   "crop": {"name": "Soybeans, wheat, and other crops", "color": "#b0905a", "classes": [5]},
   "grass": {"name": "Hay, grass, and pasture", "color": "#c3d592", "classes": [6, 7]},
   "built": {"name": "Towns, roads, and yards", "color": "#a8685c", "classes": [8]},
-  "open": {"name": "Open land", "color": "#ecddb2", "classes": [9]}
+  "open": {"name": "Open land", "color": "#ecddb2", "classes": [9]},
+  "shrank": {"name": "Lake before, land or marsh today", "color": "#d4722e", "classes": []},
+  "grew": {"name": "Land before, lake today", "color": "#1d4e86", "classes": []}
  },
  "colors": {"1880": "#9a3f00", "1933": "#b58900", "1940": "#008a70", "1960": "#2f6fd0", "1981": "#d0304a", "2024": "#7b2fa0"},
  "grounds": [["1831", "1831 survey"], ["1883", "1880 atlas"], ["1910", "Plain"], ["1933", "1933 soils"], ["1940", "1940"], ["1960", "1960"], ["2026", "Today"]],
  "presets": [
   {"name": "Roads, 1880 and today", "ground": "1910", "on": ["roads-1880", "roads-2024", "towns", "lakes"]},
   {"name": "The land in 1854", "ground": "1910", "on": ["cover-1854", "trails", "roads-early", "towns"]},
+  {"name": "Where the water moved", "ground": "1910", "on": ["lake-change", "streams", "lakes", "towns"]},
   {"name": "Trails and highways", "ground": "1831", "on": ["trails", "native", "highways", "toll", "interstate", "towns", "lakes"]},
   {"name": "Every railroad", "ground": "1910", "on": ["rail-main", "wabash", "unfinished", "valley", "electric", "streets", "towns", "lakes"]},
   {"name": "Lake James fills in", "ground": "1910", "at": "lake-lake-james", "on": ["houses-1880", "cottages", "houses-1940", "houses-1960", "houses-now", "lakes"]},
@@ -79,7 +82,8 @@
     {"id": "cover-1940", "name": "Land cover, 1940", "drawn": 1940, "cover": 1940, "color": "#4a7042", "years": [1936, 1955], "key": ["woods", "marsh", "lake", "open"], "note": "From the government maps of 1939 to 1942. They leave out a strip along Michigan. Open land is farms, yards, and roads."},
     {"id": "cover-1960", "name": "Land cover, 1960", "drawn": 1960, "cover": 1960, "color": "#4a7042", "years": [1955, 2000], "key": ["woods", "marsh", "lake", "open"], "note": "From the government maps of 1959 to 1961. A strip north of Fremont is not on them. Open land is farms, yards, and roads."},
     {"id": "cover-2025", "name": "Land cover, 2025", "drawn": 2025, "cover": 2025, "color": "#4a7042", "years": [2000, 9999], "key": ["woods", "marsh", "lake", "corn", "crop", "grass", "built", "open"], "words": {"open": "Bare ground"}, "note": "One season, read from satellites in squares of about 100 feet. It counts small groves and wet woods that the older maps leave out, so more woods here does not prove that the woods grew."},
-    {"id": "wet-soils", "name": "Wet soils", "drawn": "today", "over": "wet", "color": "#5b3f8f", "note": "Soils that formed in wet ground, more than a fifth of the county. Before ditches and drains, much of it was marsh or wet woods. From today's soil survey. Lay it over any land cover."}
+    {"id": "wet-soils", "name": "Wet soils", "drawn": "today", "over": "wet", "color": "#5b3f8f", "note": "Soils that formed in wet ground, more than a fifth of the county. Before ditches and drains, much of it was marsh or wet woods. From today's soil survey. Lay it over any land cover."},
+    {"id": "lake-change", "name": "Lakes that changed", "over": "lakes-1904", "steps": {"1837": "lakes-1837", "1889": "lakes-1889", "1904": "lakes-1904"}, "slot": 2, "color": "#d4722e", "years": [1837, 9999], "key": ["shrank", "grew"], "note": "A mill dam raised Hamilton Lake in 1837. Ditches had lowered Cedar, Center, Loon, and Silver Lakes by the summer of 1889. The dredging of Pigeon Creek in 1903 and 1904 lowered Golden, Hogback, Long, and Pigeon Lakes, and Pleasant Lake by local account. About 1,450 acres of lake became land or marsh. The old shores are from the survey of 1831 and the atlas of 1880, and the surveyors sketched much of what they drew, so read them as rough. Keep to one year to see each change arrive."}
    ]
   },
   {"name": "Roads", "layers": [

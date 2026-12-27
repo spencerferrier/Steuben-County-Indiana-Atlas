@@ -131,3 +131,7 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 
 1. The ledger and its charts.
 2. Print pictures and a recorded time lapse.
+
+## Lakes that changed
+
+The sandbox layer "Lakes that changed" comes in steps (1837, 1889, 1904) and lies over any land cover. `steps` in `sandbox-layers.json` names a picture for each year, and `slot` keeps it apart from the wet soils. How it is made is in `look/scripts/lakes/README.md`, and the evidence is in `research/steuben-lakes.md`.
