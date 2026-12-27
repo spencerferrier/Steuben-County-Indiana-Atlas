@@ -74,6 +74,7 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 | `evidence/1960/` | For each sheet, the marks kept as houses, the marks added by 1981, and road scores. `cover-8m.png` uses the 1940 key |
 | `evidence/1880/` | For each atlas township map: `houses` and `roads` in `NAME.json`, traced dark areas (lakes, plats, and many false ones) in `NAME-areas.json`. `lakes-and-plats-8m.png` has 1 for lake, 2 for plat, 3 for both |
 | `evidence/1940/` | For each sheet, every mark before filtering, `[east, north, length m, width m, angle]`, and road scores. `cover-8m.png` has 0 open, 1 woods, 2 marsh, 3 lake (today's shape), 4 not on these sheets |
+| `evidence/cover/` | Land cover of 1854, 1880, 1940, 1960, and 2025 in one key, and the wet soils. The first two are reconstructed. Read its `README.md` first. Not on the page yet. Made by `scripts/cover/` |
 | `scripts/` | How the ground and `county.json` were made |
 | `scripts/readers/` | How the old maps were read. They need the source PDFs and hold paths from the session that wrote them, so treat them as a record of method |
 
