@@ -1,6 +1,6 @@
 # Hamilton: town profile
 
-December 27, 2026. Research only. Nothing here is drawn on the atlas yet. The buildings are in `hamilton-buildings.csv` (38 rows, 20 with a position), and the two old plans are fitted to the ground in `hamilton-georef.md`.
+December 27, 2026. Research only. Nothing here is drawn on the atlas yet. The buildings are in `hamilton-buildings.csv` (38 rows, 20 with a position), and the two old plans are fitted to the ground in `hamilton-georef.md`. What to look for next is in `hamilton-research-list.md`.
 
 Part of the town is in DeKalb County, where the county layers stop. Students, teachers, and current owners are not named. Places the project does not map are not mentioned.
 
@@ -26,6 +26,7 @@ Hamilton began as a paper town at a mill site, lived on its lake, and got its ra
 | BR98 | *Butler Record*, December 30, 1898, quoting the *Hamilton News*, reprinted in a compilation on Franklin Township's schools, DeKalb County | Scanned text |
 | T40, T60 | USGS sheets, 1940 and 1960 | Map image |
 | LID | USGS 3DEP laser survey | Data |
+| HLA16 | Hamilton Lake Association. 2016. "History of Hamilton Lake," written for a boat ride around the lake | Web page. No sources given |
 
 Links are at the end.
 
@@ -105,12 +106,40 @@ On the west side, the 1912 atlas marks five buildings in a row, and the walk's f
 | By 1983 | The old school is gone and Suttons store stands on its site. The old gym still stands | reported | HR83 |
 | 1990, 2000, 2020 | 684, 1,233, and 1,529 people. The jump of the 1990s looks like annexed lake shore, which is inferred | documented; inferred | US Census |
 
+## Around the lake
+
+All reported, from HLA16 unless marked. That page gives no sources, so the recorder's index should confirm the plats.
+
+| Year | Event |
+|---|---|
+| 1885 | First cottage at Cold Springs |
+| About 1897 | Cold Springs hotel. The dance hall follows in 1904, and a new one in 1923 |
+| 1901 | The first water slide, between Willow Point and Cold Springs |
+| 1903, 1913, 1915, 1920 | Floods threaten the dam |
+| 1909 | Circle Park platted in five circles. A three-story pavilion is built in 1912 |
+| 1913 | Oakwood Place recorded. Island Park platted, with a bridge and a hotel. The 1955 history has the Oakwood land sold for platting in June 1912, which fits |
+| 1916 | Penn Park, 89 lots |
+| 1922 | Forest Park Beach platted |
+| 1926 | Penn Bank, 24 lots |
+| 1927 | Lily Dale recorded May 16, 18 lots |
+| Late 1920s | The mill stops making electricity for the town and lake |
+| 1929 | **The Highlands, 1,360 lots, each 20 feet wide.** The Fort Wayne *Journal Gazette* sells them at $69 each to people who take the paper for a year |
+| 1930 | The Willow Point tea room burns |
+| 1938 | Black Creek Flats laid out |
+| 1945 | Fountain Park platted |
+| 1947 | Oberlin's Addition begins |
+| 1954-55 | Oakwood Shores, 58 lots |
+| 1959 | Grandview Heights, 33 lots |
+| 1963 | The annex of the Island Park hotel burns in April |
+| About 1970 | Circle Park is sold and divided into lots |
+| 1996 | A flood. The state asks for a new dam and spillway, finished in 2012 |
+
 ## Conflicts
 
 1. **Where the 1878 school stood.** The 1880 atlas draws one building, on the east side of Wayne Street south of Beecher. The 1912 atlas puts the school about 1,240 feet to the northwest, on the block north of Bellefontaine Street. The 1955 history says the 1878 building was remodeled in 1902 and added to in 1928, which means one site. *Reading:* the school was on the north block from the start, and the 1880 mark is something else. Not proven.
 2. **What the 1902 work was.** $15,000 is more than five times the price of the 1878 building. It may have been a new building in all but name. A photograph from before 1902 would settle it.
 3. **The first Methodist church.** 1852 in one book and early 1858 in the other. Not settled.
-4. **The Hamilton House.** 1860 in one book. After the railroad survey of 1873 in the other, which also gives a reason, a railroad hospital. *Reading:* the later date is more likely.
+4. **The Hamilton House.** The lake association says the Hamilton House Restaurant on the Mill Pond was once a hospital, so the building may still stand. Its date is 1860 in one book. After the railroad survey of 1873 in the other, which also gives a reason, a railroad hospital. *Reading:* the later date is more likely.
 5. **The bank and the post office.** The 1955 history has them in one building. The 1983 walk puts the post office on the east side and the bank on the west, and says the bank moved. The dates of the move are not found.
 6. **The Methodist church on Wayne Street.** Built 1899, dedicated January 6, 1900. These fit together.
 7. **The Grange's hall.** Bought in 1938 (M55) or 1946 (HR83). Not settled.
@@ -127,12 +156,13 @@ On the west side, the 1912 atlas marks five buildings in a row, and the walk's f
 
 | Gap | Where it might be |
 |---|---|
+| The 1917 Sanborn fire insurance map of Hamilton. The Indiana State Library lists it, and it has not been seen. It should give outlines, heights, and uses downtown | Library of Congress, or the State Library. Indiana University's index leaves Hamilton out |
 | Which building is on the 1880 plat | Otsego Township trustee's records, or the abstract for that lot |
 | Who designed the 1902 school work, and a photograph from before it | *Hamilton News*, 1902, and the Hamilton library's picture file |
 | When the old school and the old gym came down | Hamilton Community Schools, or *Hamilton News* after 1960 |
 | When the present school was built | Same office. The yearbook does not say |
 | When the Fish Lake Hotel burned, and its corner | *Hamilton News*, 1901 to 1920 |
-| When the mill stopped and came down | State Road 1 right-of-way papers, Indiana Department of Transportation |
+| When the mill building came down. It made electricity until the late 1920s (HLA16) | State Road 1 right-of-way papers, Indiana Department of Transportation |
 | The buyer of the lake after the Fort Wayne company failed | County Recorder, 1900 to 1912 |
 | The first school in Otsego Township, on section 16 | Commissioners' or trustee's records |
 | Whether the 1925 garage was built | *Hamilton News*, 1925 and 1926 |
@@ -167,6 +197,8 @@ It meets the three tests for about 1912. It does not for 1880, when the atlas dr
 - A1912: https://archive.org/details/historicalatlassteu00morl
 - NEI20: https://archive.org/details/historyofnorthea0001vari
 - M55: https://archive.org/details/1955historyofste00morl
+- Sanborn list: https://www.in.gov/library/collections-and-services/indiana/map-collection/sanborn/indiana-sanborn-maps-g-l
+- HLA16: https://www.hamiltonlake.org/a
 - HR83: https://archive.org/details/hamiltonretrospe00unse
 - ICR28: https://archive.org/details/isl-ind-const-rec-1928
 - AN83: https://archive.org/details/anchor1983hami

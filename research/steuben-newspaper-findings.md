@@ -22,7 +22,7 @@ Updated 23 December 2026, with the timetable, postal guide and school directory 
 | Toll Road land | Route found on a 1955 surveyor's map: five townships |
 | Hudson and Ashley schools | Ashley 1892 to 1997, high school to about 1967. Hudson's town school 1870s to between 1955-56 and 1969, exact year not found |
 | Clear Lake post office closing | 1903. The 1906 in the 1955 history is an error |
-| Metz post office | Open until 1957, then a rural station to 1959. The 1943 date is wrong |
+| Metz post office | Open until 1957, then a rural station to 1959. *Corrected December 27, 2026:* it did close on July 31, 1943, and it reopened. See the Metz Interactive |
 | Clear Lake and second Steubenville post offices | Reopened April 1890; opened September 1893 |
 | Last passenger trains | Jackson line 17 July 1943, confirmed in print that week. Wabash: mixed train proven for 1944 and 1951, gone by May 1961 |
 | Lakeside Park | Land sold by the state about 1853. Nine summer homes by 1955. Plat date not found |

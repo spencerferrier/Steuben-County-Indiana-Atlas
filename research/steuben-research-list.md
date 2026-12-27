@@ -32,17 +32,25 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 
 ## Hamilton
 
-The town profile is `places/hamilton.md`. The *Hamilton News* and people who know the town can answer most of these.
+Hamilton has its own list, `places/hamilton-research-list.md`. Its first item is the 1917 Sanborn fire insurance map.
+
+## Fire insurance maps
+
+These draw each building's outline, material, and use. The Indiana State Library lists them for five towns. None has been read yet. Indiana University's DataCORE has all but Hamilton's and the updates pasted in after 1923 and 1924. For Hamilton, try the Library of Congress or the State Library.
+
+| Town | Years |
+|---|---|
+| Angola | 1886, 1892, 1897, 1907, 1914, 1923, and 1923 to 1931 |
+| Fremont | 1895, 1901, 1914, 1924, and 1924 to 1939 |
+| Ashley | 1909, 1917 |
+| Hamilton | 1917 |
+| Orland | 1909, 1917 |
+
+## Metz
 
 | Still needed | Where |
 |---|---|
-| Where Suttons store stood in 1983. It fixes the old school's site | Anyone who knew the town then |
-| When the old school and the old gym came down, and when the present school was built | Hamilton Community Schools |
-| A picture of the school from before 1902 or before 1928 | The Hamilton library or the school |
-| Which corner had the Malone Building, and which had the Fish Lake Hotel. The hotel burned, and the year is not found | *Hamilton News*, 1901 to 1920 |
-| The building on the east side of Wayne Street on the 1880 plat | The abstract for that lot |
-| When the mill stopped and came down | State Road 1 right-of-way papers, Indiana Department of Transportation |
-| Metz: who was postmaster from August 1943 through 1944. It settles whether the office closed for a time | National Archives film M841, or the *Postal Bulletin* for those months |
+| The day the post office reopened after July 31, 1943. A postmaster was named on February 3, 1944, and the office was open by 1955 | National Archives film M841, or the *Postal Bulletin*, August 1943 to 1944 |
 
 ## The five that would help most after that
 
@@ -147,7 +155,7 @@ The surveyors of 1831 drew the villages and trails but wrote no names. Everythin
 - **Railways:** the Valley Line's path, stops, and wreck, December 30, 1916. The electric line's whole route, traced from the 1912 atlas and solid on the map, the tracks in the Angola streets, and the end of its cars
 - **Water:** the Pigeon Creek dredging, and the Fort Wayne plan for Hamilton Lake
 - **Lakes:** the first plat on Crooked, Clear, Hamilton, Gage, and George, and dates for Cold Springs, Penn Park, Island Park, Panama, Fountain Park, and Circle Park
-- **Metz post office:** 1849 to 1959
+- **Metz post office:** 1849 to July 31, 1943, open again by 1955, closed for good in 1959. The dates follow the Metz Interactive
 - **Clear Lake post office:** closed 1903. The 1906 in the 1955 history is a mistake
 - **Ashley Elementary:** closed 1997
 - **Hamilton:** incorporated November 1914. The year 1844 is when its name was recorded
