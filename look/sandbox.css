@@ -8,6 +8,9 @@ header{bottom:calc(var(--foot,64px) + 10px);overflow:auto;overscroll-behavior:co
 .lay{padding:0 0 4px}.lay label{display:flex;align-items:center;gap:9px;min-height:42px;font-size:15px;cursor:pointer}.lay input[type=checkbox],#follow input{width:19px;height:19px;margin:0;flex:none;accent-color:var(--ink)}
 .lay .sw{flex:none;width:20px;height:7px;background:var(--k)}.lay .sw.dot{width:12px;height:12px;margin:0 4px}.lay em{font-style:normal;font-size:13px;color:var(--ink2);margin-left:auto}
 .lay p{font-size:13px;line-height:1.35;color:var(--ink2);padding:0 0 4px 28px}.lay .str{display:block;width:calc(100% - 28px);margin:0 0 4px 28px;height:32px;accent-color:var(--k)}.lay .str[hidden],.lay:not(.on) .str,.lay:not(.on) p{display:none}.lay.out label>span:not(.sw){color:var(--ink2)}
+/* the key of a land cover */
+.lay .sw.four{width:16px;height:14px;margin:0 2px;background:conic-gradient(#ecddb2 25%,#dcb54a 0 50%,#5c8eaa 0 75%,#4a7042 0)}
+.lay .key{list-style:none;margin:0 0 6px;padding:0 0 0 28px;display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13.5px;line-height:1.3}.lay .key li{display:flex;align-items:center;gap:6px}.lay .key i{flex:none;width:16px;height:12px;border:1px solid rgba(40,32,24,.35)}.lay:not(.on) .key{display:none}
 #credits{font-size:13px;line-height:1.4;padding:0 0 10px}#credits p{margin:0 0 7px}#sheet a{color:var(--accent);font-weight:600;display:inline-block;padding:10px 0}
 footer{padding:8px 20px}#when{display:grid;grid-template-columns:auto 84px minmax(120px,1fr);gap:0 18px;align-items:center}#follow{display:flex;align-items:center;gap:9px;font-weight:600;font-size:15px;min-height:44px;cursor:pointer}#yr{font-family:'Alfa Slab One',serif;font-size:28px;line-height:1;font-variant-numeric:tabular-nums}
 #say{grid-column:1/-1;margin:0;font-size:13px;color:var(--ink2)}#pick{width:100%;height:44px;margin:0;accent-color:var(--accent)}#when.free #yr,#when.free #pick{opacity:.35}

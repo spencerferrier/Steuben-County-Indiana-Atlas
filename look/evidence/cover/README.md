@@ -47,7 +47,7 @@ Do not read this row by row as growth or loss. The five sources define woods and
 - No single wood, field, or clearing of 1854 or 1880 is evidence. Never measure from one.
 - Clearing changes along some township lines, because the amounts were set by township.
 - The gazetteer gives a sixth of the county as prairie. Here marsh and dry prairie come to about a tenth. Wet mineral soils are drawn as woods, and some of them may have been wet prairie.
-- If any of this goes on the page, use a plain sentence and no status word, such as "The amount follows the farm census. The places are imagined."
+- The page says this in a plain sentence with no status word. Keep one if the notes are reworded, such as "The amount follows the farm census. The places are imagined."
 
 ## References
 

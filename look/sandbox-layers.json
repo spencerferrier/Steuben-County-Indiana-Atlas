@@ -27,19 +27,33 @@
  "follow": "Keep to one year",
  "followOff": "Layers from every year show together.",
  "followOn": "Only what the maps and records place in {y} shows.",
- "followMixed": "Some layers come from maps of other years ({m}), so not all of it stood in {y}.",
+ "followMixed": "Some layers show other years ({m}), so not all of it stood in {y}.",
  "mapOf": "{m} map",
+ "ofYear": "shows {m}",
  "todayMap": "today's map",
  "strength": "Strength of {n}",
  "out": "not in {y}",
  "unused": "not used for {y}",
  "story": "Open the storyboard",
  "more": "About these layers",
- "about": ["Each map year has its own color, so its roads and houses match.", "Each old map draws houses by its own rules. A house that is missing from one map may still have stood.", "Houses and roads were read from the old maps by computer and checked by eye in samples. Some are missing, and a few are mistakes.", "When you keep to one year, each old map stands in for the years around it. Its own year is marked beside it. Roads, houses, schools, and woods that are on switch to the map for that year.", "Hills are raised eight times and measured from today's ground."],
+ "about": ["Each map year has its own color, so its roads and houses match.", "Each old map draws houses by its own rules. A house that is missing from one map may still have stood.", "Houses and roads were read from the old maps by computer and checked by eye in samples. Some are missing, and a few are mistakes.", "When you keep to one year, each old map stands in for the years around it. Its own year is marked beside it. Roads, houses, schools, woods, and land cover that are on switch to the map for that year.", "Hills are raised eight times and measured from today's ground.", "One land cover shows at a time. Turning one on turns the last one off.", "The land cover of 1854 and 1880 is drawn from the farm census, the soils, and the 1880 atlas. Their places are imagined.", "The crops of 2025 are from the Cropland Data Layer of the US Department of Agriculture, and the soils are from its soil survey."],
+ "cover": {
+  "woods": {"name": "Woods", "color": "#4a7042", "classes": [1]},
+  "oak": {"name": "Oak openings", "color": "#9cb062", "classes": [10]},
+  "prairie": {"name": "Dry prairie", "color": "#e0b83c", "classes": [11]},
+  "marsh": {"name": "Marsh", "color": "#7ea096", "classes": [2]},
+  "lake": {"name": "Lakes", "color": "#5c8eaa", "classes": [3]},
+  "corn": {"name": "Corn", "color": "#dcb54a", "classes": [4]},
+  "crop": {"name": "Soybeans, wheat, and other crops", "color": "#b0905a", "classes": [5]},
+  "grass": {"name": "Hay, grass, and pasture", "color": "#c3d592", "classes": [6, 7]},
+  "built": {"name": "Towns, roads, and yards", "color": "#a8685c", "classes": [8]},
+  "open": {"name": "Open land", "color": "#ecddb2", "classes": [9]}
+ },
  "colors": {"1880": "#9a3f00", "1933": "#b58900", "1940": "#008a70", "1960": "#2f6fd0", "1981": "#d0304a", "2024": "#7b2fa0"},
  "grounds": [["1831", "1831 survey"], ["1883", "1880 atlas"], ["1910", "Plain"], ["1933", "1933 soils"], ["1940", "1940"], ["1960", "1960"], ["2026", "Today"]],
  "presets": [
   {"name": "Roads, 1880 and today", "ground": "1910", "on": ["roads-1880", "roads-2024", "towns", "lakes"]},
+  {"name": "The land in 1854", "ground": "1910", "on": ["cover-1854", "trails", "roads-early", "towns"]},
   {"name": "Trails and highways", "ground": "1831", "on": ["trails", "native", "highways", "toll", "interstate", "towns", "lakes"]},
   {"name": "Every railroad", "ground": "1910", "on": ["rail-main", "wabash", "unfinished", "valley", "electric", "streets", "towns", "lakes"]},
   {"name": "Lake James fills in", "ground": "1910", "at": "lake-lake-james", "on": ["houses-1880", "cottages", "houses-1940", "houses-1960", "houses-now", "lakes"]},
@@ -56,6 +70,16 @@
    {"id": "treaty", "name": "Treaty line, 1821", "lines": ["treaty"], "color": "#8a3b2c", "note": "Its place is worked out from the words of the treaty."},
    {"id": "grid", "name": "Survey grid, 1831", "lines": ["survey"], "color": "#5f4d38", "note": "The square miles that later roads and farms follow."},
    {"id": "streams", "name": "Streams and ditches", "drawn": "today", "part": "creek", "color": "#4f8aa0", "note": "Today's streams. Many are ditches, dug at dates that are not known."}]},
+  {
+   "name": "Land cover",
+   "layers": [
+    {"id": "cover-1854", "name": "Land cover, 1854", "drawn": 1854, "cover": 1854, "color": "#4a7042", "years": [1850, 1870], "key": ["woods", "oak", "prairie", "marsh", "lake", "open"], "words": {"open": "Cleared", "marsh": "Marsh and wet prairie"}, "note": "The amount of cleared land follows the farm census, and the wild land follows the soils. The places are imagined, so no single field or wood here is a record."},
+    {"id": "cover-1880", "name": "Land cover, 1880", "drawn": 1880, "cover": 1880, "color": "#4a7042", "years": [1870, 1925], "key": ["woods", "marsh", "lake", "open"], "words": {"open": "Cleared or farmed"}, "note": "The amounts follow the farm census. The places are imagined, though woods that later maps show are kept. Oak openings are counted with the woods."},
+    {"id": "cover-1940", "name": "Land cover, 1940", "drawn": 1940, "cover": 1940, "color": "#4a7042", "years": [1936, 1955], "key": ["woods", "marsh", "lake", "open"], "note": "From the government maps of 1939 to 1942. They leave out a strip along Michigan. Open land is farms, yards, and roads."},
+    {"id": "cover-1960", "name": "Land cover, 1960", "drawn": 1960, "cover": 1960, "color": "#4a7042", "years": [1955, 2000], "key": ["woods", "marsh", "lake", "open"], "note": "From the government maps of 1959 to 1961. A strip north of Fremont is not on them. Open land is farms, yards, and roads."},
+    {"id": "cover-2025", "name": "Land cover, 2025", "drawn": 2025, "cover": 2025, "color": "#4a7042", "years": [2000, 9999], "key": ["woods", "marsh", "lake", "corn", "crop", "grass", "built", "open"], "words": {"open": "Bare ground"}, "note": "One season, read from satellites in squares of about 100 feet. It counts small groves and wet woods that the older maps leave out, so more woods here does not prove that the woods grew."}
+   ]
+  },
   {"name": "Roads", "layers": [
    {"id": "roads-early", "name": "Early roads, 1835 to 1841", "lines": ["pigeon-road", "roads-1841"], "color": "#6b4a2c", "note": "Joined from town to town, so the bends are not known."},
    {"id": "roads-1880", "name": "Roads, 1880", "drawn": 1880, "part": "road80", "map": "1880", "years": [1870, 1925], "width": 4.4, "note": "From the 1880 county atlas."},

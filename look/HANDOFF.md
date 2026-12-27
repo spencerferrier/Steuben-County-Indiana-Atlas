@@ -31,6 +31,7 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 - `drawn` on a layer is the year of its map, and `years` is how long it stands in for the years around it. In one-year mode a layer shown outside its own year is marked "1880 map", and the line under the slider lists those years. Give every new map layer a `drawn`.
 - A view the reader dragged to is `&v=x,z,turn,tilt,width,height`, in km from the middle of the map and degrees, so it opens on the same ground on a phone or a desktop. `frames` under `places` sets the view for one place, such as Lake James.
 - Each map year has one color for its roads and houses. The colors were checked for color-blind readers.
+- Land cover has five layers, one picture at a time. `cover` on a layer names the picture, `key` lists what is in it, and `words` rewords the key for that year. The colors are in `cover` at the top level of `sandbox-layers.json`. After changing a color, or `evidence/cover/`, run `scripts/cover/paint.py` so the pictures match the key. 1854 and 1880 are reconstructed, and their notes must keep the words "The places are imagined."
 - Streams are today's, with no date, so they show in every year.
 
 ## Compare and Communities
@@ -74,7 +75,7 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 | `evidence/1960/` | For each sheet, the marks kept as houses, the marks added by 1981, and road scores. `cover-8m.png` uses the 1940 key |
 | `evidence/1880/` | For each atlas township map: `houses` and `roads` in `NAME.json`, traced dark areas (lakes, plats, and many false ones) in `NAME-areas.json`. `lakes-and-plats-8m.png` has 1 for lake, 2 for plat, 3 for both |
 | `evidence/1940/` | For each sheet, every mark before filtering, `[east, north, length m, width m, angle]`, and road scores. `cover-8m.png` has 0 open, 1 woods, 2 marsh, 3 lake (today's shape), 4 not on these sheets |
-| `evidence/cover/` | Land cover of 1854, 1880, 1940, 1960, and 2025 in one key, and the wet soils. The first two are reconstructed. Read its `README.md` first. Not on the page yet. Made by `scripts/cover/` |
+| `evidence/cover/` | Land cover of 1854, 1880, 1940, 1960, and 2025 in one key, and the wet soils. The first two are reconstructed. Read its `README.md` first. In the sandbox, not in the storyboard. Made by `scripts/cover/` |
 | `scripts/` | How the ground and `county.json` were made |
 | `scripts/readers/` | How the old maps were read. They need the source PDFs and hold paths from the session that wrote them, so treat them as a record of method |
 
