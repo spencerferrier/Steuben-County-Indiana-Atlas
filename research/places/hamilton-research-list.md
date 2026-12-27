@@ -14,6 +14,20 @@ December 27, 2026. Most useful first. What is already known is in `hamilton.md`,
 | 4 | **An original copy of *Hamilton Retrospections* (1983),** to photograph its pictures and captions | I have only scanned text, and it is broken where the captions are. It pictures the hotel, the Leader building, the mill, the cheese factory, and the Malone Building going up |
 | 5 | **The deed for the lake,** about 1900 to 1912 | It would show who bought the lake after the Fort Wayne company failed |
 
+## New finds to follow up
+
+These turned up while this list was being made. The first is the strongest candidate for a stop on the map.
+
+| Find | What it says | What would settle it |
+|---|---|---|
+| **The Highlands, 1929** | A Fort Wayne newspaper, the *Journal Gazette*, sold 1,360 lake lots at $69 each to its subscribers. It is the clearest case yet of city money dividing the shore | One of the newspaper's advertisements, with its date. The recorded plat. How many of the lots were ever built on |
+| **Power from the mill** | The mill on the dam made electricity until the late 1920s | The year it started and stopped, and who bought the power |
+| **The old hospital** | The Hamilton House Restaurant on the Mill Pond may be the old hospital building | A deed, or someone who knows the building |
+| **The lake plats** | Circle Park, 1909. Oakwood Place, 1913. Forest Park Beach, 1922. Penn Bank, 1926. Lily Dale, 1927 | The Recorder's own dates |
+| **A town plan in the 1955 county history, page 463** | It may be a new drawing, or the 1912 plate printed again | Look for buildings or streets newer than 1912 |
+
+The first four come from the Hamilton Lake Association's history of 2016.
+
 ## Questions for people who know the town
 
 A line or two and a rough year is enough.
@@ -86,7 +100,7 @@ A line or two and a rough year is enough.
 | **Eckhart Public Library,** 603 South Jackson Street, Auburn | The original *Hamilton Retrospections*. The scan online came from its copy. Also papers for the DeKalb County side |
 | **Indiana State Library** | The 1917 map, *Hamilton News* on film, *Indiana School Directory*, 1956 to 1970 |
 
-Call ahead. The phone numbers came from search results and not from a call. Leave the town's cemetery out, and send no names of students, teachers, or current owners.
+Call ahead. The phone numbers came from search results and not from a call. Leave out burial places, and send no names of students, teachers, or current owners.
 
 ## No need to look for these
 

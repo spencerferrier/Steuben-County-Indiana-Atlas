@@ -4,6 +4,8 @@ Updated December 27, 2026. Most useful first. The gaps ranked by era are in `ste
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
+**The build now goes town by town.** The lists for every town are in `places/town-research-lists.md`, and Hamilton has its own in `places/hamilton-research-list.md`. This page keeps the county-wide questions.
+
 ## Loose ends
 
 You answered nearly all of the earlier questions on December 24. These are the ends still loose, and none is urgent.
