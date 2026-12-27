@@ -183,7 +183,7 @@ School numbers were read at reduced size. Count them again when tracing.
 
 ## 4a. Schools and the college
 
-**One-room schools.** The first ones were taught at Steubenville in 1836, Orland and Salem in 1837, York and Angola in 1838, Jamestown in 1839, Clear Lake in 1843, and Scott in 1844. A tax after 1852 paid for schoolhouses in every township. The highest school numbers on the twelve 1880 sheets add up to 94, and a later count for 1894 gives the same number, 72 of brick, and 22 of wood. The 1912 county atlas still draws 78 schoolhouses outside the towns, though Jackson's eight had already joined at Flint in 1909. By fall 1934 about 60 of the 78 had closed. The 1933 soil map marks only 13 schools, five of them the larger township schools at Orland, Flint, Pleasant Lake, Metz, and Scott Center. That map misses schools that were open, so the count rests on the state directories. The last small ones closed between 1935 and 1946, with Jamestown Nos. 1, 3, and 4 in 1940, 1943, and 1946. The York and Richland schools joined at Metz in 1915 or 1919.
+**One-room schools.** The first ones were taught at Steubenville in 1836, Orland and Salem in 1837, York and Angola in 1838, Jamestown in 1839, Clear Lake in 1843, and Scott in 1844. A tax after 1852 paid for schoolhouses in every township. The highest school numbers on the twelve 1880 sheets add up to 94, and a later count for 1894 gives the same number, 72 of brick, and 22 of wood. The 1912 county atlas still draws 78 schoolhouses outside the towns, though Jackson's eight had already joined at Flint in 1909. By fall 1934 about 60 of the 78 had closed. The 1933 soil map marks only 13 schools, five of them the larger township schools at Orland, Flint, Pleasant Lake, Metz, and Scott Center. That map misses schools that were open, so the count rests on the state directories. The last small ones closed between 1935 and 1946, with Jamestown Nos. 1, 3, and 4 in 1940, 1943, and 1946. The York and Richland schools joined at Metz in a building put up from 1915 to 1916.
 
 **Town schools.** Orland's academy ran from 1850 to 1878, then joined the common schools. Fremont built in 1845, 1856, and 1877, the last after a fire. Pleasant Lake, Hamilton, and Alvarado had graded schools by 1885, and Angola had a high school.
 
@@ -314,7 +314,7 @@ Most lake parks have no founding date, so their rows start open and dashed. The 
 | Year of the removal | 1840 in the 1880 atlas, the 1885 history, and the Nottawaseppi Huron Band. 1838 and 1839 elsewhere in the 1885 history | 1840 |
 | Fremont renamed | 1851 in both old books, 1845 in the postmaster list, 1848 on Wikipedia and in a second postal list. A Fremont postmaster was named in January 1850, so 1851 is too late | About 1848 |
 | First land entry | Settled. September 17, 1832, in the state's land office index, the 1876 atlas, and one chapter of the 1955 history. The 1880 and 1885 books print 1831 | 1832 |
-| York and Richland schools join at Metz | 1919 (Metz file), 1915 (1955 history) | Both shown, and Metz is not touched |
+| York and Richland schools join at Metz | Settled. *Engineering Record* has the contract in July 1915, and the 1955 history has the school in use in 1916. The 1919 is from Wikipedia | 1915 to 1916 |
 | Angola platted | April 5, 1838 (1880 atlas), June 28, 1838 (1920 and 1955 histories) | Both shown |
 | Steubenville, the second, platted | March 10 (1880 atlas), April 5, 1873 (1920 history) | Both shown |
 | Ray platted | May 26 (1880 atlas), November 19, 1873 (1920 history) | Both shown |

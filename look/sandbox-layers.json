@@ -69,7 +69,8 @@
    {"id": "trails", "name": "Trails, 1831", "lines": ["trails-1831", "trail-defiance"], "color": "#8b3f12", "note": "Drawn by the federal surveyors, with the road from Defiance. They did not say who made the trails."},
    {"id": "treaty", "name": "Treaty line, 1821", "lines": ["treaty"], "color": "#8a3b2c", "note": "Its place is worked out from the words of the treaty."},
    {"id": "grid", "name": "Survey grid, 1831", "lines": ["survey"], "color": "#5f4d38", "note": "The square miles that later roads and farms follow."},
-   {"id": "streams", "name": "Streams and ditches", "drawn": "today", "part": "creek", "color": "#4f8aa0", "note": "Today's streams. Many are ditches, dug at dates that are not known."}]},
+   {"id": "streams", "name": "Streams and ditches", "drawn": "today", "part": "creek", "color": "#4f8aa0", "note": "Today's streams. Many are ditches, dug at dates that are not known."},
+   {"id": "watersheds", "name": "Watersheds", "drawn": "today", "part": "divides", "names": "shed", "color": "#1a2e6e", "width": 3, "note": "Rain on one side of a line runs to a different creek than rain on the other. Pigeon Creek drains 47 percent of the county, Fawn River 27, and Fish Creek 20. From the US Geological Survey."}]},
   {
    "name": "Land cover",
    "layers": [

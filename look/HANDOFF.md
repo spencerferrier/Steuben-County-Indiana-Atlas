@@ -33,6 +33,15 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 - Each map year has one color for its roads and houses. The colors were checked for color-blind readers.
 - Land cover has five years, one picture at a time, and the wet soils, which lie over any of them (`over` in the layer's entry). `cover` on a layer names the picture, `key` lists what is in it, and `words` rewords the key for that year. The colors are in `cover` at the top level of `sandbox-layers.json`. After changing a color, or `evidence/cover/`, run `scripts/cover/paint.py` so the pictures match the key. 1854 and 1880 are reconstructed, and their notes must keep the words "The places are imagined."
 - Streams are today's, with no date, so they show in every year.
+- "Watersheds" is the one layer the storyboard does not carry. `sandbox.js` draws it from `geo/watersheds.json`, which `scripts/watersheds/fetch.py` and `build.py` make from the US Geological Survey's Watershed Boundary Dataset.
+
+## Buttons to Metz and Fish Creek
+
+`doors` in `text.json` holds the addresses and the words. `doors(id, y)` in `look.js` picks the ones that suit a place and a year, for the story card, the community rows, and the sandbox's place cards. Metz opens at the same year from 1849, and its street walk from 1851. Fish Creek has four times, not every year, so its button names the time it opens. In years with no match there is no button. Nothing was changed in the Metz or Watersheds 3D projects, so they have no button back yet.
+
+## Town profiles
+
+`../research/places/` holds one profile, one building table, and one fit report for each town, in the format Metz uses. Hamilton is the first. It is research only, and nothing on either page reads it.
 
 ## Compare and Communities
 

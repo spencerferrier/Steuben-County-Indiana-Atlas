@@ -2992,9 +2992,10 @@
         "morley1955",
         "notes-news9",
         "schooldir1935",
-        "notes-comm"
+        "notes-comm",
+        "enr1915"
       ],
-      "note": "Known so far: Jamestown Township Nos. 1, 3, and 4, in 1940, 1943, and 1946, and the York and Richland schools joined at Metz in 1919. The other townships are not found. The state calls Collins, closed 1943, among the last rural schools open in the county. A local writer says the townships around Orland gave theirs up by the end of the 1930s. So the closings ran from about 1919 to 1946, township by township. The townships joined their schools between 1909 and 1926. See township_consolidation. About 60 of the 78 country schoolhouses on the 1912 atlas had closed by fall 1934. See schools_1912_1933."
+      "note": "Known so far: Jamestown Township Nos. 1, 3, and 4, in 1940, 1943, and 1946, and the York and Richland schools joined at Metz in 1915 to 1916. The other townships are not found. The state calls Collins, closed 1943, among the last rural schools open in the county. A local writer says the townships around Orland gave theirs up by the end of the 1930s. So the closings ran from about 1909 to 1946, township by township. The townships joined their schools between 1909 and 1926. See township_consolidation. About 60 of the 78 country schoolhouses on the 1912 atlas had closed by fall 1934. See schools_1912_1933."
     },
     "scott_center_school": {
       "label": "Scott Center School",
@@ -3922,14 +3923,15 @@
     },
     "township_consolidation": {
       "label": "When the townships joined their schools",
-      "value": "Jackson 1909, at Flint; Millgrove 1909, at Orland; Fremont 1912 to 1914; Steuben 1914, at Pleasant Lake; York and Richland 1915, at Metz; Scott 1917 to 1918; Salem 1911 to 1926",
+      "value": "Jackson 1909, at Flint; Millgrove 1909, at Orland; Fremont 1912 to 1914; Steuben 1914, at Pleasant Lake; York and Richland 1915 to 1916, at Metz; Scott 1917 to 1918; Salem 1911 to 1926",
       "status": "reported",
       "date": "1909 to 1926",
       "refs": [
         "morley1955",
-        "notes-news9"
+        "notes-news9",
+        "enr1915"
       ],
-      "note": "Jackson joined nine schools into one. Millgrove opened its building in 1909 and joined the rest within a few years. The 1955 history gives 1912 for Fremont on p. 416 and 1914 in the township chapter. Jamestown and Clear Lake sent pupils elsewhere. No date is found for Pleasant and Otsego. The Metz file has 1919 for York and Richland, so both years are shown.",
+      "note": "Jackson joined nine schools into one. Millgrove opened its building in 1909 and joined the rest within a few years. The 1955 history gives 1912 for Fremont on p. 416 and 1914 in the township chapter. Jamestown and Clear Lake sent pupils elsewhere. No date is found for Pleasant and Otsego. York and Richland asked for bids in July 1915, let the contract that month, and had the school in use in 1916. The year 1919, which Wikipedia gives, is not used.",
       "source": "Morley, Harvey W., ed; Research notes"
     },
     "wool_pounds": {
@@ -8838,8 +8840,16 @@
           "surveyed August 22"
         ],
         [
-          1919,
-          "schools consolidated"
+          1915,
+          "the two townships join their schools, and the contract for a building is let in July"
+        ],
+        [
+          1916,
+          "the joined school is open"
+        ],
+        [
+          1936,
+          "a gym is added to the school"
         ],
         [
           1948,
@@ -8871,7 +8881,8 @@
         "notes-news10",
         "forte",
         "interstate1885",
-        "postal1953"
+        "postal1953",
+        "enr1915"
       ],
       "kind": "unincorporated",
       "group": "Villages and crossroads",
@@ -8881,7 +8892,7 @@
       ],
       "gnis": 439053,
       "township": "York",
-      "note": "The 1955 history dates the joined school to 1915, not 1919. The post office ran from 1849 to 1959. The author confirmed the closing on December 24, 2026, from Jim Forte's postal history list, which gives it in three parts: 1849 to 1934, 1943 to 1944, and a rural station from 1957 to 1959. The 1955 history names postmasters in 1920, 1944, and 1948, so it was open for at least some of the years between those parts. The Metz Interactive still says 1943. The postal guides of 1939 and 1953 both list Metz, so the office did not close in 1934 or 1943."
+      "note": "The joined school was built from 1915 to 1916. Engineering Record has the contract in July 1915, and the 1955 history has the school in use in 1916. Wikipedia gives 1919. The post office ran from 1849 to 1959. The author confirmed the closing on December 24, 2026, from Jim Forte's postal history list, which gives it in three parts: 1849 to 1934, 1943 to 1944, and a rural station from 1957 to 1959. The 1955 history names postmasters in 1920, 1944, and 1948, so it was open for at least some of the years between those parts. The Metz Interactive still says 1943. The postal guides of 1939 and 1953 both list Metz, so the office did not close in 1934 or 1943."
     },
     {
       "id": "clear_lake",
@@ -9715,8 +9726,8 @@
           "the townships vote to join their schools at Metz"
         ],
         [
-          1919,
-          "the joined school at Metz is open, by this year"
+          1916,
+          "the joined school at Metz is open"
         ],
         [
           1936,
@@ -9733,7 +9744,8 @@
         "wiki-townships",
         "morley1955",
         "schooldir1935",
-        "notes-comm"
+        "notes-comm",
+        "enr1915"
       ],
       "note": "The 1885 history prints the post office year as 1885, which must be a misprint because the atlas already shows it in 1880. Wikipedia gives about 300 people in 1890, 321 in 1900, 30 in 1920, and 5 in 1930, from old atlases and directories. The Census counted 687 in all of Richland Township in 1900, so 321 is hard to believe for the village and is not used.",
       "kind": "unincorporated",
@@ -16002,6 +16014,9 @@
     },
     "tydenbrooks": {
       "text": "TydenBrooks. n.d. \"Our History.\" https://tydenbrooks.com/our-company/our-history/."
+    },
+    "enr1915": {
+      "text": "*Engineering Record*. 1915. Vol. 72. \"Bids Desired,\" July 3, 8; \"Contracts Awarded,\" July 31, 49. https://archive.org/details/engineering-record_1915-12-25_72_26."
     }
   },
   "reference_notes": {

@@ -3,7 +3,7 @@
 set -e; cd "$(dirname "$0")"; rm -rf dist; mkdir -p dist/fonts dist/geo
 node_modules/.bin/esbuild look.js --bundle --format=esm --minify --target=es2022 --outfile=dist/look.js --log-level=warning
 node_modules/.bin/esbuild sandbox.js --minify --format=esm --target=es2022 --outfile=dist/sandbox.js --log-level=warning # shares look.js, so the two pages load one map
-cp index.html look.css text.json sandbox.html sandbox.css sandbox-layers.json dist/; cp geo/county.json geo/trees-1940.json geo/trees-1960.json geo/map1933.json geo/map1960.json geo/buildings-now.json geo/story.json geo/roads-2024.json geo/plates.json geo/ground-*.jpg geo/cover-*.webp dist/geo/; F=node_modules/@fontsource
+cp index.html look.css text.json sandbox.html sandbox.css sandbox-layers.json dist/; cp geo/county.json geo/trees-1940.json geo/trees-1960.json geo/map1933.json geo/map1960.json geo/buildings-now.json geo/story.json geo/roads-2024.json geo/plates.json geo/watersheds.json geo/ground-*.jpg geo/cover-*.webp dist/geo/; F=node_modules/@fontsource
 cp $F/alfa-slab-one/files/alfa-slab-one-latin-400-normal.woff2 dist/fonts/alfa.woff2; for w in 400 600; do cp $F/ibm-plex-sans-condensed/files/ibm-plex-sans-condensed-latin-$w-normal.woff2 dist/fonts/plex-$w.woff2; done
 cp $F/source-serif-4/files/source-serif-4-latin-400-normal.woff2 dist/fonts/serif-400.woff2; cp $F/source-serif-4/files/source-serif-4-latin-400-italic.woff2 dist/fonts/serif-400i.woff2
 # PUBLIC=1 leaves out the first chapter. The live page includes it, by the author's choice of December 24, 2026

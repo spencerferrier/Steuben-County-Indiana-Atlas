@@ -2,7 +2,9 @@
  "county": "Steuben County, Indiana",
  "credit": "Created by Spencer Ferrier",
  "play": "Play",
- "more": "More", "less": "Less", "pause": "Pause",
+ "more": "More",
+ "less": "Less",
+ "pause": "Pause",
  "prev": "Earlier",
  "next": "Later",
  "speeds": [
@@ -389,5 +391,68 @@
  "plateKey": {
   "region": "Arcs join the county to places it traded with, worked for, or drew people from. Circles grow with each city's last census. Pale lines are joined from town to town, or are worked out from other evidence.",
   "state": "The county is the small red outline. Arcs show who bought, owned, settled, or decided things here. Circles grow with each city's last census. Pale lines are joined from town to town."
+ },
+ "doors": {
+  "eras": {
+   "fish": [
+    [
+     1821,
+     1835,
+     1,
+     "about 1820"
+    ],
+    [
+     1865,
+     1895,
+     2,
+     "1880"
+    ],
+    [
+     1978,
+     2009,
+     3,
+     "1993"
+    ],
+    [
+     2010,
+     2026,
+     4,
+     "today"
+    ]
+   ]
+  },
+  "at": {
+   "metz": [
+    {
+     "text": "See Metz in {y}",
+     "url": "https://spencerferrier.github.io/Metz-Relict-Crossroads-of-the-Midwest/public/?year={y}",
+     "from": 1849
+    },
+    {
+     "text": "Walk the Metz corner in {y}",
+     "url": "https://spencerferrier.github.io/Metz-Relict-Crossroads-of-the-Midwest/public/walk.html?year={y}&at=corner",
+     "from": 1851
+    },
+    {
+     "text": "Fish Creek from above, {n}",
+     "url": "https://spencerferrier.github.io/Watersheds-3D/fish-creek/?mode=bird&rm=28&era={y}",
+     "eras": "fish"
+    }
+   ],
+   "alvarado": [
+    {
+     "text": "Fish Creek from above, {n}",
+     "url": "https://spencerferrier.github.io/Watersheds-3D/fish-creek/?mode=bird&rm=21.7&era={y}",
+     "eras": "fish"
+    }
+   ],
+   "hamilton": [
+    {
+     "text": "Fish Creek from above, {n}",
+     "url": "https://spencerferrier.github.io/Watersheds-3D/fish-creek/?mode=bird&rm=14.3&era={y}",
+     "eras": "fish"
+    }
+   ]
+  }
  }
 }

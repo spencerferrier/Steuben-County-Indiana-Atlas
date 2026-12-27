@@ -1,6 +1,6 @@
 # Steuben County: research list
 
-Updated December 24, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your newest notes are in `steuben-findings-online-questions.md` and `steuben-findings-courthouse-list.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, two more sets are in `steuben-findings-weakest-eras.md` and `steuben-findings-gaps-by-community.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
+Updated December 27, 2026. Most useful first. The gaps ranked by era are in `steuben-weakest-eras.md`. Your newest notes are in `steuben-findings-online-questions.md` and `steuben-findings-courthouse-list.md`. Your notes on the years after 1945 are in `steuben-findings-after-1945.md`, your notes on the five map gaps are in `steuben-findings-five-gaps.md`, two more sets are in `steuben-findings-weakest-eras.md` and `steuben-findings-gaps-by-community.md`, and what I found while checking this list is in `steuben-findings-1970-to-today.md`.
 
 **For each find, send** a photo or screenshot, the title and year, the page, and where it came from. A partial answer is fine, and so is "I looked and it isn't there."
 
@@ -24,11 +24,25 @@ These are the blanks in the community rows on the map, beyond the loose ends abo
 | Hudson, Scott Center | Grade schools gone by fall 1968. Scott Center was still open in 1964 | The year each closed, 1956 to 1968 for Hudson and 1964 to 1968 for Scott Center |
 | Orland, Flint, Salem Center | Grade schools open in fall 1970 | The year each closed, 1971 to 1986 |
 | Otsego Center | School gone by fall 1934. A search summary says it was built in 1890, but I could not confirm it | The year it opened |
-| Hamilton | Brick school of 1878. The first school in Otsego Township stood on section 16, outside Hamilton, with Amos Stancliff as teacher | The year of either first school |
+| Hamilton | Brick school of 1878, remodeled in 1902, with a new unit in 1928. The first school in Otsego Township stood on section 16, outside Hamilton. See `places/hamilton.md` | The year of the section 16 school. The town's other gaps are under "Hamilton" below |
 | Clear Lake Township | Formed between November 1848 and 1852 | The date |
 | Pleasant, Millgrove, Steuben, and Fremont Townships | Formed between June 1837 and November 1840 | The dates. The first Commissioners' record, Book A, 1837 to 1850, should settle all five. It is at the Auditor's Office, 317 South Wayne Street, or on film at the State Archives |
 | Fremont's hospital | Opened 1914. Dr. Wade was still here in 1921 and in Coldwater by 1923. A search summary says 1922 | A page that proves 1922. Try the Coldwater library for Wade Memorial Hospital |
 | Lake parks | Moonlight Bay about 1893. Ravinia Oaks between 1984 and 1988. Meadow Shores Park by 2002. Russell's Point after the First World War. Westview was never recorded | Plat dates, from the recorder's plat index, 317 South Wayne Street, Angola, 260-668-1000, extension 1500. For Westview and Clark's Landing, the auditor's transfer books |
+
+## Hamilton
+
+The town profile is `places/hamilton.md`. The *Hamilton News* and people who know the town can answer most of these.
+
+| Still needed | Where |
+|---|---|
+| Where Suttons store stood in 1983. It fixes the old school's site | Anyone who knew the town then |
+| When the old school and the old gym came down, and when the present school was built | Hamilton Community Schools |
+| A picture of the school from before 1902 or before 1928 | The Hamilton library or the school |
+| Which corner had the Malone Building, and which had the Fish Lake Hotel. The hotel burned, and the year is not found | *Hamilton News*, 1901 to 1920 |
+| The building on the east side of Wayne Street on the 1880 plat | The abstract for that lot |
+| When the mill stopped and came down | State Road 1 right-of-way papers, Indiana Department of Transportation |
+| Metz: who was postmaster from August 1943 through 1944. It settles whether the office closed for a time | National Archives film M841, or the *Postal Bulletin* for those months |
 
 ## The five that would help most after that
 
