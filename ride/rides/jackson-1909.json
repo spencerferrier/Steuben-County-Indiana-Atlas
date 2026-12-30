@@ -149,5 +149,61 @@
         10125
       ]
     }
+  ],
+  "menu": "Ray to Steubenville",
+  "line": "Fort Wayne and Jackson line",
+  "season": "november",
+  "kind": "steam",
+  "ground": "ground-1910.jpg",
+  "timed": true,
+  "rates": {
+    "above": 10,
+    "beside": 6,
+    "seat": 3
+  },
+  "labels": [
+    {
+      "text": "Valley Line depot",
+      "at": "valley",
+      "up": 18
+    },
+    {
+      "text": "Lake James electric cars",
+      "at": [
+        -691,
+        601
+      ],
+      "up": 10
+    },
+    {
+      "text": "Wabash Railroad",
+      "at": [
+        2700,
+        12420
+      ],
+      "up": 10
+    }
+  ],
+  "props": [
+    {
+      "kind": "ice",
+      "stop": "Pleasant Lake",
+      "along": 150,
+      "gap": 46,
+      "n": 4,
+      "off": -34
+    }
+  ],
+  "about": [
+    "The times are the railroad’s own. They come from the timetable of November 7, 1909, printed in the <i>Official Guide</i> of January 1910. It gives leaving times, so the half-minute stops are a guess.",
+    "The track follows the line as surveyed for the Census. Hills come from today’s elevation maps and are drawn twice as tall as life. Lakes follow the atlas’s map for 1910. Country roads and farmhouses follow the county atlas of 1880.",
+    "The fields, trees, barns, and town buildings are drawn to suit the time, not from records. So are the depots, the bridge, the train, the street car, and the ice houses. Photographs would let us draw them as they were.",
+    "No Valley Line timetable has turned up yet, so only its track, its depot, and one street car are shown."
+  ],
+  "sources": [
+    "Berndt, Craig J. 2022. <i>The St. Joseph Valley Railroad System in Indiana and Ohio, 1903 to 1918</i>. Kendallville, IN: KPC Media.",
+    "Lake Shore and Michigan Southern Railway. 1909. “Fort Wayne Branch.” Timetable, November 7. In <i>Official Guide of the Railways</i>, January 1910. Reproduced at michiganrailroads.com.",
+    "Steuben County atlas. 2026. Map data and local histories gathered by Spencer Ferrier.",
+    "US Census Bureau. 2023. TIGER/Line Shapefiles, Rails."
   ]
 }

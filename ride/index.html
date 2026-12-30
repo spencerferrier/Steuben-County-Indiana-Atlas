@@ -1,27 +1,18 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>The Morning Train, 1909</title>
-<meta name="claude:search" content="An interactive 3D train ride across Steuben County, Indiana, on the morning of November 8, 1909, from Ray to Steubenville on the Fort Wayne to Jackson line. Watch from above, from beside the track, or from a window seat, and read a short story at each place. A local history map and train simulator in cream, ink and brick red.">
+<html lang="en"><head><meta charset="utf-8"><title>Steuben by Rail</title>
+<meta name="claude:search" content="Four interactive 3D train rides across Steuben County, Indiana. The Fort Wayne and Jackson line in 1909, the Valley Line in 1916, the Lake James electric cars in 1913, and the Wabash mixed train in 1944. Watch from above, from beside the track, or from a window seat, and read a short story at each place. A local history map and train simulator in cream, ink and brick red.">
 <meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="ride.css"></head>
 <body data-screen="load" data-view="above">
-<canvas id="c" aria-label="Three-dimensional view of the train crossing Steuben County"></canvas><div id="labels" aria-hidden="true"></div><div id="window" aria-hidden="true"></div>
-<main id="start"><h1 id="title">The Morning Train, 1909</h1><p id="lead">Ride across Steuben County from Ray to Steubenville.</p><ol id="table"></ol><button id="board" class="big" type="button" disabled>Laying track</button></main>
+<div id="scene"></div><div id="labels" aria-hidden="true"></div><div id="window" aria-hidden="true"></div>
+<main id="start"><div id="pick"><h1>Steuben by Rail</h1><p id="lead">Pick a line and ride it.</p>
+<svg id="map" role="img" aria-label="Map of Steuben County with the four railways"></svg><div id="rides" role="radiogroup" aria-label="Rides"></div>
+<div id="about-ride" aria-live="polite"><p id="line"></p><p id="day"></p><p id="table"></p></div></div><div id="go"><button id="board" class="big" type="button" disabled>Laying track</button></div></main>
 <section id="hud" aria-label="Your train"><p id="clock"></p><p id="next"></p><p id="mph"></p></section>
 <section id="panel" aria-label="The ride">
   <article id="card" aria-live="polite"><img id="photo" alt="" hidden><div><h2 id="ct"></h2><p id="cx"></p><p id="cr" hidden></p></div></article>
   <div id="strip"><div id="ticks" aria-hidden="true"></div><input id="scrub" type="range" min="0" max="1000" step="1" value="0" aria-label="Place along the line"></div>
-  <div id="ctl"><button id="play" type="button">Pause</button><button id="rate" type="button" aria-label="Speed of the trip"></button><div class="seg" role="group" aria-label="View"><button type="button" data-v="above">Above</button><button type="button" data-v="beside">Beside</button><button type="button" data-v="seat">Window</button></div><button id="side" type="button">Other side</button><button id="sound" type="button" aria-pressed="false">Sound</button><button id="about" type="button">About</button></div>
+  <div id="ctl"><button id="play" type="button">Pause</button><button id="rate" type="button" aria-label="Speed of the trip"></button><div class="seg" role="group" aria-label="View"><button type="button" data-v="above">Above</button><button type="button" data-v="beside">Beside</button><button type="button" data-v="seat">Window</button></div><button id="side" type="button">Other side</button><button id="sound" type="button" aria-pressed="false">Sound</button><span class="end"><button id="home" type="button">All rides</button><button id="about" type="button">About</button></span></div>
 </section>
-<dialog id="real"><h2 tabindex="-1" autofocus>About this ride</h2>
-<p>The times are the railroad’s own. They come from the timetable of November 7, 1909, printed in the <i>Official Guide</i> of January 1910. It gives leaving times, so the half-minute stops are a guess.</p>
-<p>The track follows the line as surveyed for the Census. Hills come from today’s elevation maps and are drawn twice as tall as life. Lakes follow the atlas’s map for 1910. Country roads and farmhouses follow the county atlas of 1880.</p>
-<p>The fields, trees, barns, town buildings, and depots are drawn to suit the time, not from records. So are the train, the street car, and the ice houses. Photographs would let us draw them as they were.</p>
-<p>No Valley Line timetable has turned up yet, so only its track, its depot, and one street car are shown.</p>
-<p>If you have a photograph or a story about one of these five stops, it belongs here.</p>
-<h3>Sources</h3>
-<p class="src">Berndt, Craig J. 2022. <i>The St. Joseph Valley Railroad System in Indiana and Ohio, 1903 to 1918</i>. Kendallville, IN: KPC Media.</p>
-<p class="src">Lake Shore and Michigan Southern Railway. 1909. “Fort Wayne Branch.” Timetable, November 7. In <i>Official Guide of the Railways</i>, January 1910. Reproduced at michiganrailroads.com.</p>
-<p class="src">Steuben County atlas. 2026. Map data and local histories gathered by Spencer Ferrier.</p>
-<p class="src">US Census Bureau. 2023. TIGER/Line Shapefiles, Rails.</p>
-<form method="dialog"><button class="big">Close</button></form></dialog>
+<dialog id="real"><h2 tabindex="-1" autofocus>About this ride</h2><div id="facts"></div><p>If you have a photograph or a story about one of these stops, it belongs here.</p><h3>Sources</h3><div id="sources"></div><form method="dialog"><button class="big">Close</button></form></dialog>
 <noscript>This ride needs JavaScript.</noscript>
 <script type="module" src="main.js"></script></body></html>

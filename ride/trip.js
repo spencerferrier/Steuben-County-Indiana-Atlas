@@ -1,10 +1,11 @@
 // Turns the timetable into a place, a speed, and a clock.
 export class Trip {
-  constructor(content, data) {
+  constructor(content, data) { // stops are placed in miles by tools/build_data.py. Without a timetable the minutes come from an assumed speed.
+    let clock = 0; const st = content.stops.map((s, i) => { const mile = data.stops[i]; if (!content.timed) clock += i ? (mile - data.stops[i - 1]) / content.speed * 60 + (i < content.stops.length - 1 ? .6 : 0) : 0; return { ...s, mile, minute: content.timed ? s.minute : clock }; }); this.timed = content.timed;
     const r = data.route, n = r.length / 2; this.r = r; this.n = n; this.step = data.step; this.len = data.step * (n - 1); this.grade = data.grade; this.MI = 1609.344;
     // The timetable gives leaving times. A stop of about half a minute before each one is assumed.
-    this.stops = content.stops.map((s, i, a) => ({ ...s, s: s.mile * this.MI, dep: s.minute, arr: i === 0 ? 0 : i === a.length - 1 ? s.minute : s.minute - .6 })); this.end = this.stops.at(-1).arr;
-    const [h, m] = content.start.split(':').map(Number); this.t0 = h * 60 + m;
+    this.stops = st.map((s, i, a) => ({ ...s, s: s.mile * this.MI, dep: s.minute, arr: i === 0 ? 0 : i === a.length - 1 ? s.minute : s.minute - .6 })); this.end = this.stops.at(-1).arr;
+    const [h, m] = (content.start ?? '0:0').split(':').map(Number); this.t0 = h * 60 + m;
   }
   /** Map point [x, z] at s meters along the line. */
   at(s) { const u = Math.min(Math.max(s / this.step, 0), this.n - 1.0001), i = u | 0, f = u - i, r = this.r; return [r[i * 2] + (r[i * 2 + 2] - r[i * 2]) * f, r[i * 2 + 1] + (r[i * 2 + 3] - r[i * 2 + 1]) * f]; }

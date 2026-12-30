@@ -1,12 +1,12 @@
-# Research list for The Morning Train, 1909
+# Research list for Steuben by Rail
 
 Fill this in as you find things. Leave the headings and the bold labels as they are, and type after them. Put an x in the box when an item is done, like this: [x].
 
 When you have a few answers, start a session, attach this file and your scans, and say:
 
-> Update the 1909 ride from my research list.
+> Update the Steuben rides from my research list.
 
-Nothing here has to be found for the ride to work. Each item makes it richer or more exact.
+Nothing here has to be found for the rides to work. Each item makes it richer or more exact.
 
 **When you copy something**
 
@@ -135,14 +135,14 @@ Nothing here has to be found for the ride to work. Each item makes it richer or 
 - **Credit line:** 
 - **File name of the scan or photo:** 
 
-## B. For later rides
+## B. Timetables
 
 ### 10. Valley Line timetables, 1908 and 1915
 
 - [ ] Done
 - **Where to look:** Indiana Historical Society, reference@indianahistory.org, collection P 0676, Box 1, Folder 1. Use the email in section 7 of your findings file
 - **What to look for:** Times at Angola and Angola Junction. Also ask whether the collection has photographs of Angola, Angola Junction, or the 1909 underpass
-- **Where it goes in the ride:** Valley Line trains in the 1909 ride, and a Valley Line ride
+- **Where it goes in the ride:** Valley Line trains in the 1909 ride, and the 1916 Valley Line ride, which has no clock yet
 - **Found:** 
 - **Date of the item:** 
 - **Source (title, page, collection, or who gave it):** 
@@ -155,7 +155,7 @@ Nothing here has to be found for the ride to work. Each item makes it richer or 
 - [ ] Done
 - **Where to look:** Craig Berndt, author of the 2022 book
 - **What to look for:** Who holds the tables of June 12, 1910, and August 1, 1917
-- **Where it goes in the ride:** A Valley Line ride
+- **Where it goes in the ride:** The 1916 Valley Line ride, which has no clock yet
 - **Found:** 
 - **Date of the item:** 
 - **Source (title, page, collection, or who gave it):** 
@@ -168,7 +168,7 @@ Nothing here has to be found for the ride to work. Each item makes it richer or 
 - [ ] Done
 - **Where to look:** *Steuben Republican* and *Angola Herald*, July and August 1917. Search for Valley Line time table
 - **What to look for:** Times at Angola
-- **Where it goes in the ride:** A Valley Line ride
+- **Where it goes in the ride:** The 1916 Valley Line ride, which has no clock yet
 - **Found:** 
 - **Date of the item:** 
 - **Source (title, page, collection, or who gave it):** 
@@ -181,7 +181,7 @@ Nothing here has to be found for the ride to work. Each item makes it richer or 
 - [ ] Done
 - **Where to look:** Berndt’s *The Lake James Electric Railway*, through the Angola library. The Angola papers, summers of 1904 to 1918
 - **What to look for:** A schedule, a fare, the trip time, and a photograph of a car
-- **Where it goes in the ride:** A Lake James ride
+- **Where it goes in the ride:** The 1913 Lake James ride, which has no clock yet
 - **Found:** 
 - **Date of the item:** 
 - **Source (title, page, collection, or who gave it):** 
@@ -194,7 +194,7 @@ Nothing here has to be found for the ride to work. Each item makes it richer or 
 - [ ] Done
 - **Where to look:** Galloway and Buckley, *The St. Joseph Valley Railway* (1955), through the library
 - **What to look for:** Timetables and photographs with a date
-- **Where it goes in the ride:** A Valley Line ride
+- **Where it goes in the ride:** The 1916 Valley Line ride, which has no clock yet
 - **Found:** 
 - **Date of the item:** 
 - **Source (title, page, collection, or who gave it):** 
@@ -207,7 +207,7 @@ Nothing here has to be found for the ride to work. Each item makes it richer or 
 - [ ] Done
 - **Where to look:** Indiana Historical Society, collection M 1271, Wabash Box 1
 - **What to look for:** July to August 1907, and October 1927. Only the pages with Hamilton, Ashley-Hudson, and Helmer
-- **Where it goes in the ride:** A Wabash ride
+- **Where it goes in the ride:** An earlier Wabash ride, with regular passenger trains
 - **Found:** 
 - **Date of the item:** 
 - **Source (title, page, collection, or who gave it):** 
@@ -236,6 +236,99 @@ Nothing here has to be found for the ride to work. Each item makes it richer or 
 - **Where to look:** https://digital.library.in.gov/Record/ISL_p16066coll63-3701. About 1911, listed as in copyright with the owner unknown
 - **What to look for:** Permission. Ask the Elkhart County Historical Society first
 - **Where it goes in the ride:** The card called This bridge is six months old
+- **Found:** 
+- **Date of the item:** 
+- **Source (title, page, collection, or who gave it):** 
+- **May I show it online? (yes, no, ask):** 
+- **Credit line:** 
+- **File name of the scan or photo:** 
+
+## C2. New, for the three added rides
+
+### 18. A photograph of a Lake James electric car
+
+- [ ] Done
+- **Where to look:** The Angola library, Berndt’s *The Lake James Electric Railway*, postcards, family albums
+- **What to look for:** The shape and color of the car, and its number
+- **Where it goes in the ride:** The car in the 1913 ride, which is now drawn from imagination
+- **Found:** 
+- **Date of the item:** 
+- **Source (title, page, collection, or who gave it):** 
+- **May I show it online? (yes, no, ask):** 
+- **Credit line:** 
+- **File name of the scan or photo:** 
+
+### 19. Paltytown in the years of the cars
+
+- [ ] Done
+- **Where to look:** The library, Lake James families, Lake James Christian Assembly
+- **What to look for:** The hotel, the dance pavilion, the boat landing, and where the cars stopped
+- **Where it goes in the ride:** The end of the 1913 ride
+- **Found:** 
+- **Date of the item:** 
+- **Source (title, page, collection, or who gave it):** 
+- **May I show it online? (yes, no, ask):** 
+- **Credit line:** 
+- **File name of the scan or photo:** 
+
+### 20. Valley Line depots and motor coaches
+
+- [ ] Done
+- **Where to look:** Indiana Historical Society P 0676, the Joyce Public Library in Orland, the Elkhart County Historical Society
+- **What to look for:** The depots at Orland, Inverness, Angola Junction, and Berlien, and a coach from about 1916
+- **Where it goes in the ride:** Every stop on the 1916 ride. Their sizes are already right, but their looks are not known
+- **Found:** 
+- **Date of the item:** 
+- **Source (title, page, collection, or who gave it):** 
+- **May I show it online? (yes, no, ask):** 
+- **Credit line:** 
+- **File name of the scan or photo:** 
+
+### 21. Did one coach run straight through Angola?
+
+- [ ] Done
+- **Where to look:** Craig Berndt, and any Valley Line timetable from 1914 to 1917
+- **What to look for:** Whether passengers from Orland changed cars at Angola to go on to Berlien
+- **Where it goes in the ride:** How the 1916 ride works at Angola Junction
+- **Found:** 
+- **Date of the item:** 
+- **Source (title, page, collection, or who gave it):** 
+- **May I show it online? (yes, no, ask):** 
+- **Credit line:** 
+- **File name of the scan or photo:** 
+
+### 22. The stations at Helmer, Ashley-Hudson, and Hamilton
+
+- [ ] Done
+- **Where to look:** Wabash Railroad Historical Society, *Hamilton News*, town halls, family albums
+- **What to look for:** A photograph, and which side of the track each stood on
+- **Where it goes in the ride:** The three stations on the 1944 ride
+- **Found:** 
+- **Date of the item:** 
+- **Source (title, page, collection, or who gave it):** 
+- **May I show it online? (yes, no, ask):** 
+- **Credit line:** 
+- **File name of the scan or photo:** 
+
+### 23. The Gary Local itself
+
+- [ ] Done
+- **Where to look:** *The Gary Local: The Last Mixed Train in Indiana*, by Baird and Fuller
+- **What to look for:** The engine, how many freight cars it hauled, and the coach. Also the day it last ran
+- **Where it goes in the ride:** The train on the 1944 ride, and its last card
+- **Found:** 
+- **Date of the item:** 
+- **Source (title, page, collection, or who gave it):** 
+- **May I show it online? (yes, no, ask):** 
+- **Credit line:** 
+- **File name of the scan or photo:** 
+
+### 24. Someone who rode it
+
+- [ ] Done
+- **Where to look:** Families in Helmer, Hudson, Ashley, and Hamilton
+- **What to look for:** One memory of riding the mixed train in the 1940s or 1950s
+- **Where it goes in the ride:** A new card on the 1944 ride
 - **Found:** 
 - **Date of the item:** 
 - **Source (title, page, collection, or who gave it):** 
