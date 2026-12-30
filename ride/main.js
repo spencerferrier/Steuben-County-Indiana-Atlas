@@ -20,16 +20,37 @@ async function open(id) {
     const cards = C.cards.map(c => ({ ...c, s: c.stop ? trip.stops.find(s => s.name === c.stop).s + c.plus * MI : c.mile * MI })).sort((a, b) => a.s - b.s);
     $('facts').replaceChildren(...C.about.map(h => { const p = el('p'); p.innerHTML = h; return p; })); $('sources').replaceChildren(...C.sources.map(h => { const p = el('p', 'src'); p.innerHTML = h; return p; }));
     R = { id, C, K, trip, world, train, labels, cards, canvas, MI, X0, X1 }; S = { t: 0, play: false, view: 'above', side: 1, rate: { ...C.rates }, yaw: 0, pitch: 0, zoom: 1, h: null, card: null, cut: true, clock: 0 }; hands(canvas); $('clock').dataset.t = '';
-    if (document.body.dataset.screen === 'load') document.body.dataset.screen = 'start'; ui(); $('board').disabled = false; $('board').textContent = 'Board';
+    if (document.body.dataset.screen === 'load') document.body.dataset.screen = 'start'; ui(); frame(0); $('board').disabled = false; $('board').textContent = 'Board';
   } catch (e) { console.error(e); if (mine === turn) { $('board').textContent = 'The ride could not load'; $('day').textContent = 'Something stopped the map from loading. Pick the ride again to retry.'; } }
 }
 /** The words about a ride on the first screen. */
 function tell(C) { const T = new Trip(C, { route: [0, 0, 1, 1], step: 1, grade: [0, 0], stops: C.stops.map(() => 0) }); $('line').textContent = C.lead; $('day').textContent = `${C.date}. ${C.train}, ${C.railroad}.`; $('table').replaceChildren(...C.stops.map((s, i) => { const e = el('span', '', s.name); if (C.timed) e.append(' ', el('b', '', T.clock(s.minute))); return e; })); }
-function mark() { document.querySelectorAll('[data-r]').forEach(e => { const on = e.dataset.r === picked; if (e.tagName === 'BUTTON') e.setAttribute('aria-checked', on); else { e.classList.toggle('on', on); if (on && e.classList.contains('way')) e.parentNode.append(e); } }); }
+function mark() { document.querySelectorAll('[data-r]').forEach(e => { const on = e.dataset.r === picked; if (e.tagName === 'BUTTON') e.setAttribute('aria-checked', on); else { e.classList.toggle('on', on); if (on && e.classList.contains('way')) e.parentNode.append(e); } }); names(); }
+const NS = 'http://www.w3.org/2000/svg', TILT = 1.7 * Math.PI / 180; let L = null; // the survey grid leans 1.7 degrees from the county's own lines, so the map is turned to stand straight
+const level = (x, z) => [x * Math.cos(TILT) - z * Math.sin(TILT), x * Math.sin(TILT) + z * Math.cos(TILT)];
+function drawMap() {
+  const f = L.frame, svg = $('map'), add = (to, tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); to.append(e); return e; }, path = p => { let s = ''; for (let i = 0; i < p.length; i += 2) s += (i ? 'L' : 'M') + p[i] + ' ' + p[i + 1]; return s; };
+  add(add(svg, 'clipPath', { id: 'edge' }), 'path', { d: path(L.outline) }); const g = add(svg, 'g', { transform: `rotate(${TILT * 180 / Math.PI})` }); add(g, 'image', { href: 'data/map.jpg', x: f.x0, y: f.z0, width: f.w, height: f.d, 'clip-path': 'url(#edge)' }); add(g, 'path', { d: path(L.outline), class: 'county' });
+  const ways = add(g, 'g', {}); for (const id of RIDES) add(ways, 'path', { d: path(L.lines[id]), class: 'way', 'data-r': id }); for (const id of RIDES) add(g, 'path', { d: path(L.lines[id]), class: 'touch' }).addEventListener('click', () => open(id)); add(svg, 'g', { id: 'names' });
+}
+/** Fits the county to the space, centered, then names the stops. The chosen ride goes first. Another ride's stop is named only where there is room. */
+function names() {
+  const svg = $('map'), W = svg.clientWidth, H = svg.clientHeight; if (!L || !W || !H) return; const P = []; for (let i = 0; i < L.outline.length; i += 2) P.push(level(L.outline[i], L.outline[i + 1])); const xs = P.map(p => p[0]), zs = P.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), z0 = Math.min(...zs), z1 = Math.max(...zs), small = W < 520, pad = small ? 14 : 34, k = Math.max((x1 - x0) / (W - pad * 2), (z1 - z0) / (H - pad * 2)), ox = (x0 + x1) / 2 - W * k / 2, oz = (z0 + z1) / 2 - H * k / 2;
+  svg.setAttribute('viewBox', `${ox} ${oz} ${W * k} ${H * k}`); const g = $('names'); g.replaceChildren(); g.setAttribute('transform', `translate(${ox} ${oz}) scale(${k})`); // from here on, sizes are in pixels
+  const make = (tag, a, cls) => { const e = document.createElementNS(NS, tag); for (const n in a) e.setAttribute(n, a[n]); e.setAttribute('class', cls); g.append(e); return e; }, taken = [], hit = b => b[0] < 3 || b[1] < 3 || b[2] > W - 3 || b[3] > H - 3 || taken.some(t => b[0] < t[2] && b[2] > t[0] && b[1] < t[3] && b[3] > t[1]), px = (x, z) => { const [a, b] = level(x, z); return [(a - ox) / k, (b - oz) / k]; };
+  const all = [...RIDES].sort((a, b) => (b === picked) - (a === picked)).flatMap(id => L.stops[id].map(([n, x, z]) => ({ n, on: id === picked, p: px(x, z) })));
+  for (const s of all) { const [x, y] = s.p, r = s.on ? 5 : 3; s.box = [x - r - 1, y - r - 1, x + r + 1, y + r + 1]; if (s.on) taken.push(s.box); }
+  const keep = id => { const w = L.lines[id]; for (let i = 0; i < w.length; i += 2) { const [x, y] = px(w[i], w[i + 1]); taken.push([x - 2, y - 2, x + 2, y + 2]); } }; keep(picked); let rest = false;
+  for (const s of all) {
+    if (!s.on && !rest) { rest = true; RIDES.filter(id => id !== picked).forEach(keep); all.filter(q => !q.on).forEach(q => taken.push(q.box)); } // small names also stay off the other lines
+    const [x, y] = s.p, t = make('text', {}, s.on ? 'on' : ''); t.textContent = s.n; const w = t.getComputedTextLength(), h = s.on ? 15 : 13; let best = null;
+    for (const d of s.on ? [0, 14, 26, 40, 56] : [0, 7]) { for (const [a, b] of [[x + 10 + d * .6, y - d], [x - 10 - w - d * .6, y - d], [x + 10 + d * .6, y + d], [x - 10 - w - d * .6, y + d], [x - w / 2, y - 15 - d], [x - w / 2, y + 15 + d]]) { const q = [a - 2, b - h / 2, a + w + 2, b + h / 2]; if (!hit(q)) { best = { a, b, q, d }; break; } } if (best) break; }
+    if (!best || small && !s.on) { t.remove(); if (!s.on) make('circle', { cx: x, cy: y, r: 2.5 }, 'dot'); else make('circle', { cx: x, cy: y, r: 5 }, 'dot on'); continue; }
+    taken.push(best.q); t.setAttribute('x', best.a); t.setAttribute('y', best.b + h * .34); if (best.d && s.on) { const e = best.a > x ? best.a - 2 : best.a + w < x ? best.a + w + 2 : best.a + w / 2; g.prepend(make('line', { x1: x, y1: y, x2: e, y2: best.b }, 'lead')); } make('circle', { cx: x, cy: y, r: s.on ? 5 : 3 }, s.on ? 'dot on' : 'dot');
+  }
+}
 async function first() {
-  const [L, ...all] = await Promise.all([json('data/lines.json'), ...RIDES.map(r => json(`rides/${r}.json`))]), f = L.frame, NS = 'http://www.w3.org/2000/svg', svg = $('map'), add = (tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); svg.append(e); return e; }, path = p => { let s = ''; for (let i = 0; i < p.length; i += 2) s += (i ? 'L' : 'M') + p[i] + ' ' + p[i + 1]; return s; };
-  svg.setAttribute('viewBox', `${f.x0} ${f.z0} ${f.w} ${f.d}`); add('image', { href: 'data/map.jpg', x: f.x0, y: f.z0, width: f.w, height: f.d }); add('path', { d: path(L.outline), class: 'county' });
-  for (const id of RIDES) { const d = path(L.lines[id]); add('path', { d, class: 'way', 'data-r': id }); } for (const id of RIDES) add('path', { d: path(L.lines[id]), class: 'touch' }).addEventListener('click', () => open(id));
+  const [lines, ...all] = await Promise.all([json('data/lines.json'), ...RIDES.map(r => json(`rides/${r}.json`))]); L = lines; drawMap(); document.fonts.ready.then(names);
   $('rides').replaceChildren(...RIDES.map((id, i) => { const b = el('button'); b.type = 'button'; b.dataset.r = id; b.setAttribute('role', 'radio'); b.append(el('b', '', id.slice(-4)), el('span', '', all[i].menu), el('small', '', all[i].line)); b.onclick = () => { if (picked !== id || !R) open(id); }; return b; })); await open(RIDES[0]);
 }
 function show(c) { if (S.card === c) return; S.card = c; $('ct').textContent = c.title; $('cx').textContent = c.text; const p = c.photo; $('photo').hidden = $('cr').hidden = !p; if (p) { $('photo').src = p.file; $('photo').alt = p.alt; $('cr').textContent = p.credit; } $('card').classList.remove('in'); void $('card').offsetWidth; $('card').classList.add('in'); }
@@ -45,9 +66,9 @@ document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => { S.view = 
 $('side').onclick = () => { S.side *= -1; S.yaw = 0; S.cut = true; }; $('sound').onclick = () => $('sound').setAttribute('aria-pressed', sound.toggle()); $('about').onclick = () => $('real').showModal();
 $('scrub').oninput = e => { const want = R.X0 + e.target.value / 1000 * (R.X1 - R.X0); let a = 0, b = R.trip.end; for (let i = 0; i < 30; i++) { const m = (a + b) / 2; if (R.trip.state(m).s < want) a = m; else b = m; } S.t = b; S.cut = true; ui(); };
 $('board').onclick = () => { document.body.dataset.screen = 'ride'; S.t = 0; S.play = true; S.cut = true; S.card = null; ui(); ticks(); $('play').focus({ preventScroll: true }); };
-$('home').onclick = () => { document.body.dataset.screen = 'start'; S.play = false; S.t = 0; S.yaw = S.pitch = 0; S.zoom = 1; S.view = 'above'; S.cut = true; sound.run(0, 'past', 1909, false); ui(); $('board').focus({ preventScroll: true }); };
+$('home').onclick = () => { document.body.dataset.screen = 'start'; names(); S.play = false; S.t = 0; S.yaw = S.pitch = 0; S.zoom = 1; S.view = 'above'; S.cut = true; sound.run(0, 'past', 1909, false); ui(); $('board').focus({ preventScroll: true }); };
 addEventListener('keydown', e => { if (document.body.dataset.screen !== 'ride' || e.target.closest('button,input,dialog')) return; if (e.key === ' ') { e.preventDefault(); $('play').click(); } const v = { 1: 'above', 2: 'beside', 3: 'seat' }[e.key]; if (v) document.querySelector(`[data-v=${v}]`).click(); });
-addEventListener('resize', () => { R?.world.resize(); ticks(); });
+addEventListener('resize', () => { R?.world.resize(); ticks(); names(); });
 function hands(cv) {
   cv.onpointerdown = e => { P.set(e.pointerId, [e.clientX, e.clientY]); cv.setPointerCapture(e.pointerId); pinch = 0; }; cv.onpointerup = cv.onpointercancel = e => { P.delete(e.pointerId); pinch = 0; };
   cv.onpointermove = e => { const o = P.get(e.pointerId); if (!o) return; const dx = e.clientX - o[0], dy = e.clientY - o[1]; P.set(e.pointerId, [e.clientX, e.clientY]); if (P.size === 2) { const [a, b] = [...P.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]); if (pinch) S.zoom = clamp(S.zoom * pinch / d, .35, 3); pinch = d; return; } const k = S.view === 'seat' ? .0025 : .005; S.yaw += (S.view === 'seat' ? 1 : -1) * dx * k; S.pitch += dy * k; if (S.view === 'seat') S.yaw = clamp(S.yaw, -1.1, 1.1); };
@@ -69,7 +90,7 @@ function frame(dt) {
   const p = (q.s - X0) / (X1 - X0); if (document.activeElement !== $('scrub') || S.play) $('scrub').value = p * 1000; $('scrub').style.setProperty('--p', p * 100 + '%'); R.names?.forEach((n, i) => n.e.classList.toggle('on', i === q.i && (q.stop || done)));
   show(done ? C.end : cards.findLast(c => c.s <= q.s) ?? cards[0]); sound.run(S.play ? q.mph : 0, 'past', 1909, v === 'seat');
 }
-let last = 0, slow = 0; const loop = n => { const dt = Math.min((n - last) / 1000 || 0, .1), w = R?.world; last = n; slow = slow * .97 + dt * .03; if (w && slow > .042 && (w.sharp ?? 2) > 1 && document.visibilityState === 'visible') { w.sharp = Math.max(1, Math.min(devicePixelRatio, w.sharp ?? 2) - .35); slow = 0; w.resize(); } frame(dt); requestAnimationFrame(loop); };
+let last = 0, slow = 0; const loop = n => { const dt = Math.min((n - last) / 1000 || 0, .1), w = R?.world; last = n; slow = slow * .97 + dt * .03; if (w && slow > .042 && (w.sharp ?? 2) > 1 && document.visibilityState === 'visible') { w.sharp = Math.max(1, Math.min(devicePixelRatio, w.sharp ?? 2) - .35); slow = 0; w.resize(); } if (document.body.dataset.screen === 'ride') frame(dt); requestAnimationFrame(loop); };
 if (!/[?&]still/.test(location.search)) requestAnimationFrame(loop);
 window.ride = { get S() { return S; }, get R() { return R; }, frame, ui, open, show(t, view, side = 1) { document.body.dataset.screen = 'ride'; Object.assign(S, { t, view, side, cut: true, play: true }); ui(); ticks(); for (let i = 0; i < 30; i++) frame(1 / 30); S.play = false; } };
 first().catch(e => { console.error(e); document.body.dataset.screen = 'start'; $('board').textContent = 'The rides could not load'; $('day').textContent = 'Something stopped the map from loading. Reload the page to try again.'; });

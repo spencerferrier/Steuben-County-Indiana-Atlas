@@ -12,11 +12,12 @@ g = json.load(open(GEO / 'county.json')); f = g['frame']; MI = 1609.344; rnd = r
 KEYS = ['jackson-1909', 'valley-1916', 'lake-james-1913', 'wabash-1944']
 
 def index():  # the small map on the first screen
-    lines = {}
+    lines = {}; stops = {}
     for k in KEYS:
         d = json.load(open(OUT / f'{k}.json')); r = d['route']; m = d['stops']; a, b = (int(v * MI / d['step']) for v in (m[0], m[-1])); lines[k] = [round(v) for i in sorted({*range(a, b, 10), b}) for v in r[i * 2:i * 2 + 2]]
-    json.dump({'frame': {k: f[k] for k in ('x0', 'z0', 'w', 'd')}, 'outline': [round(v) for q in g['outline'] for v in q], 'lines': lines}, open(OUT / 'lines.json', 'w'), separators=(',', ':'))
-    Image.open(OUT / 'ground-1910.jpg').resize((900, 724), Image.LANCZOS).save(OUT / 'map.jpg', quality=80, optimize=True)
+        names = [q['name'] for q in json.load(open(RIDE / f'rides/{k}.json'))['stops']]; stops[k] = [[n, *(round(v) for v in r[int(q * MI / d['step']) * 2:][:2])] for n, q in zip(names, m)]
+    json.dump({'frame': {k: f[k] for k in ('x0', 'z0', 'w', 'd')}, 'outline': [round(v) for q in g['outline'] for v in q], 'lines': lines, 'stops': stops}, open(OUT / 'lines.json', 'w'), separators=(',', ':'))
+    Image.open(OUT / 'ground-1910.jpg').resize((1800, 1447), Image.LANCZOS).save(OUT / 'map.jpg', quality=78, optimize=True)
 if len(sys.argv) < 2:
     runs = [subprocess.Popen([sys.executable, __file__, k]) for k in KEYS]; bad = [r.wait() for r in runs]
     if any(bad): sys.exit(1)
