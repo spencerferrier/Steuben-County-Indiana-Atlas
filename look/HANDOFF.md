@@ -35,10 +35,6 @@ To take "Where this comes from" off one card, add its title to `no_source_line` 
 - Streams are today's, with no date, so they show in every year.
 - "Watersheds" is the one layer the storyboard does not carry. `sandbox.js` draws it from `geo/watersheds.json`, which `scripts/watersheds/fetch.py` and `build.py` make from the US Geological Survey's Watershed Boundary Dataset.
 
-## The train rides
-
-`../ride/` is a third page, with its own three.js and no bundling. `build.sh` copies it to `ride/` in the built page, and the storyboard's "Ride the trains" button opens it. The ride links back to the map only for readers who came from it, because the ride is shared first, on its own. Edit it in `../ride/`, never in `docs/ride/`, and read its `README.md` first. Its research list and tools are not copied.
-
 ## Buttons to Metz and Fish Creek
 
 `doors` in `text.json` holds the addresses and the words. `doors(id, y)` in `look.js` picks the ones that suit a place and a year, for the story card, the community rows, and the sandbox's place cards. Metz opens at the same year from 1849, and its street walk from 1851. Fish Creek has four times, not every year, so its button names the time it opens. In years with no match there is no button. Nothing was changed in the Metz or Watersheds 3D projects, so they have no button back yet.
