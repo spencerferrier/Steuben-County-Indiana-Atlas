@@ -1,0 +1,19 @@
+// Renders the montage frame by frame. Chromium draws each frame from the ride itself, and ffmpeg joins them.
+//   node ride/video/render.js --format vertical --out out        full size. The other format is wide
+//   node ride/video/render.js --format wide --scale 0.5 --out out  a small preview
+//   node ride/video/render.js --format wide --stills 2,8,17 --out out
+// A sound file at ride/video/audio.wav or audio.mp3 is added if it is there.
+const fs = require('fs'), path = require('path'), http = require('http'), { spawnSync } = require('child_process'), { chromium } = require('playwright'), { pathToFileURL } = require('url');
+const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i < 0 ? d : process.argv[i + 1]; }, ROOT = path.join(__dirname, '..'), F = arg('format', 'vertical'), Z = +arg('scale', 1), out = path.resolve(arg('out', 'out')), TYPE = { html: 'text/html', js: 'text/javascript', css: 'text/css', json: 'application/json', jpg: 'image/jpeg', woff2: 'font/woff2' };
+(async () => {
+  const { SHOTS, SIZES, LENGTH, FPS } = await import(pathToFileURL(path.join(__dirname, 'config.js')).href.replace('config.js', 'config.js')), [W, H] = SIZES[F].map(v => v * Z), N = LENGTH * FPS, dir = path.join(out, `frames-${F}-${W}`); fs.mkdirSync(dir, { recursive: true });
+  const srv = http.createServer((q, r) => { let f = path.join(ROOT, decodeURIComponent(q.url.split('?')[0])); if (f.endsWith(path.sep)) f += 'index.html'; fs.readFile(f, (e, d) => { r.writeHead(e ? 404 : 200, { 'content-type': TYPE[f.split('.').pop()] ?? 'application/octet-stream' }); r.end(d); }); }).listen(0, '127.0.0.1'); await new Promise(r => srv.on('listening', r)); const u = `http://127.0.0.1:${srv.address().port}/`;
+  const ends = SHOTS.map((s, i) => Math.round((SHOTS[i + 1]?.at ?? LENGTH) * FPS)), stills = arg('stills'), jobs = stills ? stills.split(',').map(t => [Math.round(t * FPS), Math.round(t * FPS) + 1]) : SHOTS.map((s, i) => [Math.round(s.at * FPS), ends[i]]).filter(([a, b]) => { for (let i = a; i < b; i++) if (!fs.existsSync(path.join(dir, name(i)))) return true; }).sort((a, b) => (b[1] - b[0]) - (a[1] - a[0]));
+  function name(i) { return String(i).padStart(5, '0') + '.jpg'; }
+  const work = async () => { const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--force-color-profile=srgb', '--font-render-hinting=none'] }), p = await b.newPage({ viewport: { width: W, height: H } }); p.on('pageerror', e => { console.error(e.message); process.exit(1); });
+    await p.goto(u + '?still'); await p.waitForFunction(() => window.ride?.R && !document.getElementById('board').disabled, null, { timeout: 60000 }); await p.evaluate(async ([w, h]) => { window.V = await (await import('./video/montage.js')).make(w, h); }, [W, H]);
+    while (jobs.length) { const [a, z] = jobs.shift(); for (let i = a; i < z; i++) fs.writeFileSync(path.join(dir, name(i)), Buffer.from(await p.evaluate(n => V.draw(n), i), 'base64')); console.log(F, a / FPS, 'to', z / FPS); } await b.close(); };
+  await Promise.all(Array.from({ length: Math.min(+arg('workers', 3), jobs.length) }, work)); srv.close(); if (stills) return;
+  const snd = ['audio.wav', 'audio.mp3'].map(f => path.join(__dirname, f)).find(f => fs.existsSync(f)), file = path.join(out, `steuben-by-rail-${F}-${W}x${H}.mp4`);
+  const r = spawnSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(dir, '%05d.jpg'), ...(snd ? ['-i', snd, '-af', 'apad', '-c:a', 'aac', '-b:a', '160k'] : []), '-t', String(LENGTH), '-vf', 'scale=out_color_matrix=bt709:out_range=tv', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-movflags', '+faststart', file], { stdio: 'inherit' }); if (r.status) throw Error('ffmpeg failed'); console.log(file);
+})().catch(e => { console.error(e); process.exit(1); });
