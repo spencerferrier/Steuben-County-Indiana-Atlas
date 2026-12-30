@@ -1,0 +1,153 @@
+{
+  "title": "The Morning Train, 1909",
+  "date": "Monday, November 8, 1909",
+  "train": "Train 456",
+  "railroad": "Lake Shore and Michigan Southern Railway",
+  "lead": "Ride across Steuben County from Ray to Steubenville. Five stops, thirty-six minutes, on the railroad’s own timetable.",
+  "start": "8:50",
+  "stops": [
+    {
+      "name": "Ray",
+      "minute": 0,
+      "mile": 0.34,
+      "depotSide": "right"
+    },
+    {
+      "name": "Fremont",
+      "minute": 8,
+      "mile": 4.4,
+      "depotSide": "right"
+    },
+    {
+      "name": "Angola",
+      "minute": 20,
+      "mile": 11.7,
+      "depotSide": "left"
+    },
+    {
+      "name": "Pleasant Lake",
+      "minute": 30,
+      "mile": 15.88,
+      "depotSide": "left"
+    },
+    {
+      "name": "Steubenville",
+      "minute": 36,
+      "mile": 19.02,
+      "depotSide": "right"
+    }
+  ],
+  "cards": [
+    {
+      "id": "ray",
+      "mile": 0,
+      "title": "State Line Station",
+      "text": "Ray sits on the Michigan line. The railroad once called this stop State Line Station, and the post office called it Ray. Your train left Jackson, Michigan, at 7:00 this morning.",
+      "photo": null
+    },
+    {
+      "id": "cedar-lake",
+      "mile": 2.1,
+      "title": "The lake that is gone",
+      "text": "In 1880 a map drew Cedar Lake near Fremont as open water with islands. By 1889 ditches had drained it to a floating bog.",
+      "photo": null
+    },
+    {
+      "id": "fremont",
+      "mile": 4.1,
+      "title": "Wheat by the wagonload",
+      "text": "Before there was a railroad, farmers near Fremont hauled wheat all the way to Toledo for fifty cents a bushel. They brought home dried apples and salt.",
+      "photo": null
+    },
+    {
+      "id": "schools",
+      "mile": 6.2,
+      "title": "A schoolhouse every two miles",
+      "text": "The county atlas of 1912 draws seventy-eight country schoolhouses outside the towns. In 1909 Jackson Township joins its nine schools into one at Flint.",
+      "photo": null
+    },
+    {
+      "id": "cottages",
+      "mile": 8.3,
+      "title": "Three hundred cottages",
+      "text": "In 1885 there were twenty-three cottages on the lakes near Angola. Now there are about three hundred, and Angola people own three-quarters of the property.",
+      "photo": null
+    },
+    {
+      "id": "bridge",
+      "mile": 10.3,
+      "title": "This bridge is six months old",
+      "text": "The Valley Line’s street cars pass underneath, on their way between its depot and the public square. The railway opened the underpass on May 10.",
+      "photo": null
+    },
+    {
+      "id": "angola",
+      "mile": 11.3,
+      "title": "Angola bought its railroad",
+      "text": "The town raised $75,000 to bring this line in, and it came in 1870. The track ran straight through the fairground.",
+      "photo": null
+    },
+    {
+      "id": "freight",
+      "mile": 12.6,
+      "title": "Hay, hens, and live stock",
+      "text": "Angola shipped thirteen million pounds of freight last year. Once it was timber, wool, and apples. Now it is factory goods, poultry, live stock, hay, and straw.",
+      "photo": null
+    },
+    {
+      "id": "pleasant-lake",
+      "mile": 15.1,
+      "title": "Ice for Fort Wayne",
+      "text": "Moran and Company of Fort Wayne built four very large ice houses at Pleasant Lake and shipped the ice south to the city for many years.",
+      "photo": null
+    },
+    {
+      "id": "steubenville",
+      "mile": 17.4,
+      "title": "A town drawn on paper",
+      "text": "In 1873 a second railroad was graded across the south of the county, and lots were laid out at Steubenville to meet it. Then the work stopped. The Wabash came through in 1892.",
+      "photo": null
+    }
+  ],
+  "end": {
+    "title": "You are at Steubenville",
+    "text": "It is 9:26. The train goes on to Fort Wayne and arrives at 10:35. Passenger trains kept running on this line until July 17, 1943."
+  },
+  "lakes": [
+    {
+      "name": "Lake James",
+      "at": [
+        -2063,
+        -5683
+      ]
+    },
+    {
+      "name": "Crooked Lake",
+      "at": [
+        -4309,
+        -3203
+      ]
+    },
+    {
+      "name": "Clear Lake",
+      "at": [
+        13196,
+        -10874
+      ]
+    },
+    {
+      "name": "Fox Lake",
+      "at": [
+        -1985,
+        1911
+      ]
+    },
+    {
+      "name": "Hamilton Lake",
+      "at": [
+        7232,
+        10125
+      ]
+    }
+  ]
+}
