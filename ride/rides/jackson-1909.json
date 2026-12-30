@@ -9,32 +9,58 @@
     {
       "name": "Ray",
       "minute": 0,
-      "mile": 0.34,
-      "depotSide": "right"
+      "mile": 0.292,
+      "depot": {
+        "mile": 0.273,
+        "off": -10.4,
+        "size": [
+          18,
+          34
+        ]
+      }
     },
     {
       "name": "Fremont",
       "minute": 8,
-      "mile": 4.4,
-      "depotSide": "right"
+      "mile": 4.419,
+      "depot": {
+        "mile": 4.4,
+        "off": -12,
+        "size": [
+          16.4,
+          55.8
+        ]
+      }
     },
     {
       "name": "Angola",
       "minute": 20,
-      "mile": 11.7,
-      "depotSide": "left"
+      "mile": 11.755,
+      "depot": {
+        "style": "angola",
+        "mile": 11.736,
+        "off": -12.5
+      }
     },
     {
       "name": "Pleasant Lake",
       "minute": 30,
-      "mile": 15.88,
-      "depotSide": "left"
+      "mile": 16.003,
+      "depot": {
+        "style": "pleasant",
+        "mile": 15.984,
+        "off": 21
+      }
     },
     {
       "name": "Steubenville",
       "minute": 36,
-      "mile": 19.02,
-      "depotSide": "right"
+      "mile": 18.997,
+      "depot": {
+        "style": "steubenville",
+        "mile": 18.978,
+        "off": -17
+      }
     }
   ],
   "cards": [
@@ -43,6 +69,18 @@
       "mile": 0,
       "title": "State Line Station",
       "text": "Ray sits on the Michigan line. The railroad once called this stop State Line Station, and the post office called it Ray. Your train left Jackson, Michigan, at 7:00 this morning.",
+      "photo": {
+        "file": "photos/ray-1912.jpg",
+        "alt": "Ray in 1912, with the track running along Depot Street to the state line.",
+        "credit": "Atlas of Steuben County, 1912.",
+        "focus": "60% 62%"
+      }
+    },
+    {
+      "id": "clear-lake",
+      "mile": 1.05,
+      "title": "Two buses for Clear Lake",
+      "text": "Two buses meet the trains at Ray three times a day and carry people to Clear Lake. The mail comes in twice a day from Jackson and Fort Wayne.",
       "photo": null
     },
     {
@@ -57,6 +95,18 @@
       "mile": 4.1,
       "title": "Wheat by the wagonload",
       "text": "Before there was a railroad, farmers near Fremont hauled wheat all the way to Toledo for fifty cents a bushel. They brought home dried apples and salt.",
+      "photo": {
+        "file": "photos/fremont-1876.jpg",
+        "alt": "Fremont in 1876. The small dark mark beside the track, near the lower Depot Street, is very likely the depot.",
+        "credit": "Atlas of Indiana, 1876.",
+        "focus": "20% 100%"
+      }
+    },
+    {
+      "id": "horses",
+      "mile": 5.1,
+      "title": "Horses for Buffalo",
+      "text": "Driving horses bought from farms around Fremont go by rail to market in Buffalo, New York. So do cattle, sheep, and hogs. Saturday is shipping day.",
       "photo": null
     },
     {
@@ -68,9 +118,21 @@
     },
     {
       "id": "cottages",
-      "mile": 8.3,
+      "mile": 8.0,
       "title": "Three hundred cottages",
       "text": "In 1885 there were twenty-three cottages on the lakes near Angola. Now there are about three hundred, and Angola people own three-quarters of the property.",
+      "photo": {
+        "file": "photos/crooked-lake-station.jpg",
+        "alt": "The Valley Line station at Crooked Lake, across from the Beach Hotel, about 1910 to 1915.",
+        "credit": "Indiana Album, Harley Sheets Collection.",
+        "focus": "20% 40%"
+      }
+    },
+    {
+      "id": "fishing",
+      "mile": 9.2,
+      "title": "Nine hundred fishermen",
+      "text": "On one weekend in the summer, the Fort Wayne agent sold more than nine hundred Lake Shore tickets to people going fishing. The Sunday rates to the lakes ended a week ago.",
       "photo": null
     },
     {
@@ -85,20 +147,58 @@
       "mile": 11.3,
       "title": "Angola bought its railroad",
       "text": "The town raised $75,000 to bring this line in, and it came in 1870. The track ran straight through the fairground.",
+      "photo": {
+        "file": "photos/angola-1912.jpg",
+        "alt": "The Lake Shore tracks through Angola in 1912, with the depot and the freight house.",
+        "credit": "Atlas of Steuben County, 1912.",
+        "focus": "50% 38%"
+      }
+    },
+    {
+      "id": "miller",
+      "mile": 11.79,
+      "title": "He left for the other railroad",
+      "text": "Theron Miller handled the baggage here until October. Now he is the Valley Line’s agent at the depot north of town. In 1955 he will write that railway’s story.",
       "photo": null
     },
     {
       "id": "freight",
-      "mile": 12.6,
+      "mile": 12.5,
       "title": "Hay, hens, and live stock",
       "text": "Angola shipped thirteen million pounds of freight last year. Once it was timber, wool, and apples. Now it is factory goods, poultry, live stock, hay, and straw.",
       "photo": null
     },
     {
+      "id": "gravel",
+      "mile": 13.5,
+      "title": "Fresh gravel",
+      "text": "In the spring two work trains spread new gravel under this track. They dug it from the pit just ahead, a mile north of Pleasant Lake.",
+      "photo": null
+    },
+    {
+      "id": "wreck",
+      "mile": 14.5,
+      "title": "The Christmas Eve wreck",
+      "text": "Last December 24 somebody broke the lock on the gravel pit switch. The evening train ran off the rails and sixteen people were hurt. Doctors came from Angola on hand cars. Everyone was expected to live.",
+      "photo": null
+    },
+    {
       "id": "pleasant-lake",
-      "mile": 15.1,
+      "mile": 15.5,
       "title": "Ice for Fort Wayne",
       "text": "Moran and Company of Fort Wayne built four very large ice houses at Pleasant Lake and shipped the ice south to the city for many years.",
+      "photo": {
+        "file": "photos/pleasant-lake-1912.jpg",
+        "alt": "Pleasant Lake in 1912. The depot is east of the track and the water tank is west of it.",
+        "credit": "Atlas of Steuben County, 1912.",
+        "focus": "50% 55%"
+      }
+    },
+    {
+      "id": "resort",
+      "mile": 16.35,
+      "title": "Home late in the evening",
+      "text": "Pleasant Lake was a resort by about 1870. Excursion trains from Fort Wayne and Jackson waited on the side track until late in the evening. There was a dance hall, a baseball club, and boating.",
       "photo": null
     },
     {
@@ -106,6 +206,13 @@
       "mile": 17.4,
       "title": "A town drawn on paper",
       "text": "In 1873 a second railroad was graded across the south of the county, and lots were laid out at Steubenville to meet it. Then the work stopped. The Wabash came through in 1892.",
+      "photo": null
+    },
+    {
+      "id": "tower",
+      "mile": 18.45,
+      "title": "The tower at the crossing",
+      "text": "The Lake Shore and the Wabash cross here on the level. The two-story tower beside the depot guards the crossing.",
       "photo": null
     }
   ],
@@ -186,24 +293,85 @@
   ],
   "props": [
     {
+      "kind": "freight",
+      "mile": 11.749,
+      "off": 23.5
+    },
+    {
+      "kind": "tank",
+      "mile": 15.946,
+      "off": -10.7
+    },
+    {
       "kind": "ice",
-      "stop": "Pleasant Lake",
-      "along": 150,
-      "gap": 46,
+      "mile": 16.03,
+      "off": 53,
       "n": 4,
-      "off": -34
+      "gap": 12.1,
+      "size": [
+        12.1,
+        11,
+        40
+      ],
+      "turn": 90
+    },
+    {
+      "kind": "tower",
+      "mile": 18.966,
+      "off": -8
     }
   ],
   "about": [
-    "The times are the railroad’s own. They come from the timetable of November 7, 1909, printed in the <i>Official Guide</i> of January 1910. It gives leaving times, so the half-minute stops are a guess.",
-    "The track follows the line as surveyed for the Census. Hills come from today’s elevation maps and are drawn twice as tall as life. Lakes follow the atlas’s map for 1910. Country roads and farmhouses follow the county atlas of 1880.",
-    "The fields, trees, barns, and town buildings are drawn to suit the time, not from records. So are the depots, the bridge, the train, the street car, and the ice houses. Photographs would let us draw them as they were.",
+    "The times are the railroad’s own. They come from the timetable of November 7, 1909, printed in the <i>Official Guide</i> of January 1910. It gives leaving times, so the half-minute stops are a guess. A Fort Wayne paper said another time card would begin on November 15, a week after this ride.",
+    "The depots at Angola, Pleasant Lake, and Steubenville are drawn from old photographs, and so is the Steubenville tower. No photographs of Ray or Fremont have turned up, so those two depots are plain ones. All of the colors are guesses, because the photographs are black and white.",
+    "The depots at Ray and Angola, the freight house, and the ice houses stand where the railroad’s own drawings put them. Pleasant Lake follows the atlas of 1912 and Fremont follows a town plan of 1876. The Steubenville depot stood at the crossing, but which corner is a guess made from the shadows in the photograph.",
+    "The track follows the line as surveyed for the Census, and its old path at Steubenville. Hills come from today’s elevation maps and are drawn twice as tall as life. Lakes follow the atlas’s map for 1910. Country roads and farmhouses follow the county atlas of 1880.",
+    "The fields, trees, barns, and town buildings are drawn to suit the time, not from records. So are the two bridges, the engine, and the street car. The arched windows on the last coach come from a photograph of a train at Pleasant Lake, taken about 1915.",
     "No Valley Line timetable has turned up yet, so only its track, its depot, and one street car are shown."
   ],
   "sources": [
     "Berndt, Craig J. 2022. <i>The St. Joseph Valley Railroad System in Indiana and Ohio, 1903 to 1918</i>. Kendallville, IN: KPC Media.",
+    "<i>Fort Wayne Sentinel</i>. 1908. “The Shop and Railroad News.” December 25.",
+    "<i>Fort Wayne Sentinel</i>. 1909. Railroad news of January 9, April 28, August 2, October 12, and October 29.",
+    "<i>Illustrated Historical Atlas of the State of Indiana</i>. 1876. Plan of Fremont.",
+    "Lake Shore and Michigan Southern Railway and New York Central Railroad. 1911 to 1918. Engineering drawings of Angola, Ray, and Pleasant Lake. Willennar Genealogy Center, Eckhart Public Library.",
     "Lake Shore and Michigan Southern Railway. 1909. “Fort Wayne Branch.” Timetable, November 7. In <i>Official Guide of the Railways</i>, January 1910. Reproduced at michiganrailroads.com.",
+    "Morley, H. W. 1912. <i>Atlas of Steuben County, Indiana</i>.",
+    "Morley, Harvey W., ed. 1955. <i>The 1955 History of Steuben County, Indiana</i>.",
     "Steuben County atlas. 2026. Map data and local histories gathered by Spencer Ferrier.",
     "US Census Bureau. 2023. TIGER/Line Shapefiles, Rails."
+  ],
+  "yards": [
+    {
+      "mile": 11.736,
+      "along": [
+        -70,
+        190
+      ],
+      "off": [
+        2.2,
+        19
+      ],
+      "tracks": [
+        4.6,
+        9.2,
+        13.8
+      ]
+    },
+    {
+      "mile": 15.984,
+      "along": [
+        -95,
+        120
+      ],
+      "off": [
+        2.2,
+        14.5
+      ],
+      "tracks": [
+        5,
+        10
+      ]
+    }
   ]
 }

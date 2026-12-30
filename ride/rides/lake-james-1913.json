@@ -71,6 +71,14 @@
       "photo": null
     },
     {
+      "id": "car",
+      "stop": "Railroad crossing",
+      "plus": 0.38,
+      "title": "Open on both sides",
+      "text": "Car number 3 is made for summer, with benches across it and no walls. The railway also has a closed car, a trailer, and two work cars.",
+      "photo": null
+    },
+    {
       "id": "center",
       "stop": "Railroad crossing",
       "plus": 0.85,
@@ -87,6 +95,14 @@
       "photo": null
     },
     {
+      "id": "boat",
+      "stop": "Road 100 North",
+      "plus": 0.33,
+      "title": "From Fort Wayne to the cottage door",
+      "text": "People from Fort Wayne take the Lake Shore to Angola, this car to Paltytown, and a boat to their cottages.",
+      "photo": null
+    },
+    {
       "id": "valley",
       "stop": "Road 100 North",
       "plus": 0.62,
@@ -100,6 +116,14 @@
       "plus": 0.25,
       "title": "A lot for fifty dollars",
       "text": "A lot at Paltytown sold for $50 in 1901, before the cars came. By 1912 there were more than four hundred lots around Lake James.",
+      "photo": null
+    },
+    {
+      "id": "fare",
+      "stop": "Road 200 North",
+      "plus": 0.68,
+      "title": "Twelve trips on Sunday",
+      "text": "In 1904, the first summer, the cars made six round trips a day, seven on Saturday, and twelve on Sunday. A round trip cost twenty-five cents.",
       "photo": null
     }
   ],
@@ -183,15 +207,16 @@
     }
   ],
   "about": [
-    "No timetable for these cars has turned up yet, so the ride shows miles and gives no clock. The car’s speed is a guess.",
+    "A schedule of 1904 gives the number of trips but no times, so the ride shows miles and gives no clock. The car’s speed is a guess.",
     "The track follows the county atlas of 1912, moved onto the old bank where it still shows beside Center Lake. The two road stops carry today’s road names. Hills come from today’s elevation maps and are drawn twice as tall as life. Lakes follow the atlas’s map for 1910. Country roads and farmhouses follow the county atlas of 1880.",
-    "The fields, trees, barns, and town buildings are drawn to suit the time, not from records. So are the car, the light plant, the hotel, and the dance pavilion. A photograph of the cars would help the most."
+    "The car follows a photograph of car number 3, printed in the 1955 county history. Its color is a guess. The fields, trees, barns, and town buildings are drawn to suit the time, not from records. So are the light plant, the hotel, and the dance pavilion."
   ],
   "sources": [
+    "<i>21Alive News</i>. 2022. “21Country: The Lake James Electric Railway.”",
+    "Cline, Dean. 1955. “The Trolley to Paltytown.” In <i>The 1955 History of Steuben County, Indiana</i>, edited by Harvey W. Morley.",
     "Dryer, Charles R. 1889. “Report Upon the Geology of Steuben County.” In the annual report of the State Geologist of Indiana.",
     "<i>KPC News</i>. n.d. “Lake James Railway Inspires New Book.”",
     "Sims, Newell LeRoy. 1912. <i>A Hoosier Village</i>. New York: Columbia University.",
-    "Steuben County atlas. 2026. Map data and local histories gathered by Spencer Ferrier.",
-    "<i>21Alive News</i>. 2022. “21Country: The Lake James Electric Railway.”"
+    "Steuben County atlas. 2026. Map data and local histories gathered by Spencer Ferrier."
   ]
 }

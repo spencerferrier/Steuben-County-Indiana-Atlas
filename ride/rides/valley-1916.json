@@ -153,7 +153,12 @@
       "plus": -0.8,
       "title": "Get off for the beach",
       "text": "In summer the cars stop at a shelter beside the Beach Hotel. People have been buying lots on Crooked Lake since 1888.",
-      "photo": null
+      "photo": {
+        "file": "photos/crooked-lake-station.jpg",
+        "alt": "The Valley Line station at Crooked Lake, across from the Beach Hotel, about 1910 to 1915.",
+        "credit": "Indiana Album, Harley Sheets Collection.",
+        "focus": "20% 40%"
+      }
     },
     {
       "id": "cross",
@@ -279,6 +284,7 @@
   ],
   "sources": [
     "Berndt, Craig J. 2022. <i>The St. Joseph Valley Railroad System in Indiana and Ohio, 1903 to 1918</i>. Kendallville, IN: KPC Media.",
+    "Indiana Album. n.d. “The Valley Line Station, Crooked Lake, Ind.” Postcard. Harley Sheets Collection.",
     "Sims, Newell LeRoy. 1912. <i>A Hoosier Village</i>. New York: Columbia University.",
     "Steuben County atlas. 2026. Map data and local histories gathered by Spencer Ferrier."
   ]

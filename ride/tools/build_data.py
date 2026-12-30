@@ -43,7 +43,7 @@ while math.dist(route[-1], end) > 40 and left:
     left.remove(p); route += q
 north = next(p for p in S if math.dist(p[-1], start) < 5 and p[0][0] > start[0] + 1000)  # a little of the Michigan side, so the train has track behind it
 route = [p for p in north if p[1] > f['z0'] + 6] + route[1:]
-(ax, az), (bx, bz) = route[-3], route[-1]; h = math.dist((ax, az), (bx, bz)); route.append((bx + (bx - ax) / h * 420, bz + (bz - az) / h * 420))  # and past the Wabash crossing
+route = [p for p in route if p[1] < 12320] + [(-1440, 12400), (-1437.8, 12489.3), (-1425.1, 12931.1)]  # today's track curves onto the Wabash. The old line went straight across it
 jackson = route
 line = lambda o: o['line'] if isinstance(o, dict) else o
 def chain(pieces):  # the traced pieces of one line, end to end
@@ -114,7 +114,7 @@ def inside(x, z, P):
     for (x1, z1), (x2, z2) in zip(P, P[1:] + P[:1]):
         if (z1 > z) != (z2 > z) and x < (x2 - x1) * (z - z1) / (z2 - z1) + x1: c = not c
     return c
-GAP = 11 if STREET else 26 if MAIN == 'jackson' else 18; blocks = [line(b) for b in g['blocks']]; town = [h for h in g['b40'] if any(abs(b[0][0] - h[0]) < 400 and abs(b[0][1] - h[1]) < 400 and inside(h[0], h[1], b) for b in blocks) and near(h[0], h[1])[1] > GAP]
+GAP = 15 if STREET else 26 if MAIN == 'jackson' else 18; blocks = [line(b) for b in g['blocks']]; town = [h for h in g['b40'] if any(abs(b[0][0] - h[0]) < 400 and abs(b[0][1] - h[1]) < 400 and inside(h[0], h[1], b) for b in blocks) and near(h[0], h[1])[1] > GAP]
 farm = [h for h in g['b40' if YEAR > 1935 else 'h80'] if near(h[0], h[1])[1] > 26 and not any(abs(h[0] - t[0]) < 60 and abs(h[1] - t[1]) < 60 and math.dist(h[:2], t[:2]) < 60 for t in town)]
 T = json.load(open(GEO / 'trees-1940.json')); T = T if isinstance(T, list) else next(v for v in T.values() if isinstance(v, list)); print('trees', len(T), T[:3])
 ground = Image.open(GEO / ('ground-1940.jpg' if YEAR > 1935 else 'ground-1910.jpg')).convert('RGB'); W, H = ground.size; px = np.asarray(ground.resize((W // 4, H // 4)))

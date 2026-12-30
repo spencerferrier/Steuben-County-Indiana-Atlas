@@ -24,6 +24,10 @@ When a timetable turns up, open that ride's file in `rides/`. Set `"timed": true
 
 The clock always says a.m. An afternoon train needs a small change in `main.js`.
 
+## Move a depot or a building
+
+In `rides/jackson-1909.json`, each stop has a `depot` with its `mile` on the line and `off`, the meters from the track. East is plus and west is minus. `props` holds the freight house, water tank, ice houses, and tower the same way.
+
 ## Add a photograph
 
 Put the picture in `photos/`, then change a card from `"photo": null` to
@@ -32,6 +36,10 @@ Put the picture in `photos/`, then change a card from `"photo": null` to
 
 ## What is from records and what is drawn to suit
 
-From records: the times on the 1909 and 1944 rides, the routes, the lakes, the roads and farmhouses, the size of five Valley Line depots, and the words on the cards. Hills are today's, drawn twice as tall as life.
+From records: the times on the 1909 and 1944 rides, the routes, the lakes, the roads and farmhouses, the size of five Valley Line depots, and the words on the cards. On the 1909 ride, the depots at Angola, Pleasant Lake, and Steubenville and the Steubenville tower follow photographs. The depots at Ray and Angola, the Angola freight house, and the ice houses stand where the railroad's drawings put them. The Lake James car follows a photograph of car 3. Hills are today's, drawn twice as tall as life.
 
-Drawn to suit: speeds on the 1913 and 1916 rides, stop lengths, fields, barns, trees by the track, town buildings, every train and car, the bridge, and the looks and most of the exact places of the depots, hotels, and other railway buildings. About eight of the Valley Line's twenty-two miles in the county are joined by eye.
+Drawn to suit: speeds on the 1913 and 1916 rides, stop lengths, fields, barns, trees by the track, town buildings, all colors, the other trains and cars, the bridges, and the looks and most of the exact places of the depots, hotels, and other railway buildings. About eight of the Valley Line's twenty-two miles in the county are joined by eye.
+
+## Pictures in `photos/`
+
+Only pictures cleared for use are here. The town plans are from the 1876 state atlas and the 1912 county atlas. The Crooked Lake postcard is from the Indiana Album, Harley Sheets Collection, listed as having no known United States copyright. Photographs that still need permission are named in `research-list.md` and are not in this folder.
