@@ -76,7 +76,12 @@
       "plus": 0.38,
       "title": "Open on both sides",
       "text": "Car number 3 is made for summer, with benches across it and no walls. The railway also has a closed car, a trailer, and two work cars.",
-      "photo": null
+      "photo": {
+        "file": "photos/lake-james-car-3.jpg",
+        "alt": "Car number 3 in front of Stiefel’s store in Angola, with conductor Robert Carson.",
+        "credit": "The 1955 History of Steuben County, Indiana.",
+        "focus": "40% 60%"
+      }
     },
     {
       "id": "center",

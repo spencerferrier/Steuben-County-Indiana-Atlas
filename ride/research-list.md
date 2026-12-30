@@ -37,7 +37,7 @@ Nothing here has to be found for the rides to work. Each item makes it richer or
 - **May I show it online? (yes, no, ask):** Ask for all three. The 1922 Angola view is the one most likely to be free to use
 - **Credit line:** Pleasant Lake: Image courtesy of the William H. Willennar Genealogy Center, a service of Eckhart Public Library. Angola, 1922: Indiana Album, Joan Hostetler Collection. Steubenville: ask michiganrailroads.com
 - **File name of the scan or photo:** pleasant-lake-depot-about-1915.jpg, angola-depot-1955-history-p182.jpg, steubenville-depot-and-tower.jpg
-- **Used in the ride:** The Angola, Pleasant Lake, and Steubenville depots and the Steubenville tower are now drawn from these photographs. The photographs themselves are not shown until permission comes.
+- **Used in the ride:** The Angola, Pleasant Lake, and Steubenville depots and the Steubenville tower are now drawn from these photographs. The photographs are on the cards for the Angola baggage master, the Pleasant Lake resort, and the tower, each with its credit. The author chose on December 30, 2026, to show them without asking first.
 
 ### 2. Where each depot stood
 
@@ -246,7 +246,7 @@ Nothing here has to be found for the rides to work. Each item makes it richer or
 - **May I show it online? (yes, no, ask):** Ask for the photograph
 - **Credit line:** 1955 History of Steuben County, p. 187
 - **File name of the scan or photo:** lake-james-car-3-1955-history-p187.jpg
-- **Used in the ride:** The car is now open, with benches across it. New cards give the cars, the trip to the cottages, and the schedule of 1904. The article with the 1904 schedule and fare could not be opened for a second check.
+- **Used in the ride:** The car is now open, with benches across it, and the photograph of car 3 is on its card, by the author's choice of December 30, 2026. New cards give the cars, the trip to the cottages, and the schedule of 1904. The article with the 1904 schedule and fare could not be opened for a second check.
 
 ### 14. Early Valley Line history
 

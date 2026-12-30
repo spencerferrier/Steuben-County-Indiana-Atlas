@@ -42,4 +42,6 @@ Drawn to suit: speeds on the 1913 and 1916 rides, stop lengths, fields, barns, t
 
 ## Pictures in `photos/`
 
-Only pictures cleared for use are here. The town plans are from the 1876 state atlas and the 1912 county atlas. The Crooked Lake postcard is from the Indiana Album, Harley Sheets Collection, listed as having no known United States copyright. Photographs that still need permission are named in `research-list.md` and are not in this folder.
+The town plans are from the 1876 state atlas and the 1912 county atlas. The Crooked Lake postcard is from the Indiana Album, Harley Sheets Collection, listed as having no known United States copyright.
+
+Four photographs are shown by the author's choice of December 30, 2026, without permission having been asked. They are `angola-depot.jpg` and `lake-james-car-3.jpg` from the 1955 county history, `pleasant-lake-train.jpg` from the Willennar Genealogy Center, and `steubenville-tower.jpg` from michiganrailroads.com. To take one down, delete the file and set that card's `photo` to `null`.
