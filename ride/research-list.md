@@ -400,6 +400,11 @@ Nothing here has to be found for the rides to work. Each item makes it richer or
 
 ## D. Anything else you find
 
+**The Inverness depot**
+- **Found:** A photograph of October 1912, looking southeast, with motor coach 173 stopped at the depot. The Hoosier Valley Railroad Museum shows it, from the Bob Albert Collection (https://www.hoosiervalley.org/history/photo-galleries/historic-railroad-photos/page-3). It is marked "Copr., Inbody."
+- **Used in the ride:** The depot on the 1916 ride is redrawn from it and moved to the northeast side of the track. The photograph itself is not shown.
+- **Still to find:** A photograph of the wreck of December 30, 1916. None turned up online. Ask Craig Berndt first, then try the newspapers of January 1917.
+
 Copy this block as many times as you need.
 
 ### New item

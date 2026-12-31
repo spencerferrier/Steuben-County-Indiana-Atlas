@@ -36,7 +36,7 @@ Put the picture in `photos/`, then change a card from `"photo": null` to
 
 ## What is from records and what is drawn to suit
 
-From records: the times on the 1909 and 1944 rides, the routes, the lakes, the roads and farmhouses, the size of five Valley Line depots, and the words on the cards. On the 1909 ride, the depots at Angola, Pleasant Lake, and Steubenville and the Steubenville tower follow photographs. The depots at Ray and Angola, the Angola freight house, and the ice houses stand where the railroad's drawings put them. The Lake James car follows a photograph of car 3. Hills are today's, drawn twice as tall as life.
+From records: the times on the 1909 and 1944 rides, the routes, the lakes, the roads and farmhouses, the size of five Valley Line depots, and the words on the cards. On the 1909 ride, the depots at Angola, Pleasant Lake, and Steubenville and the Steubenville tower follow photographs. The depots at Ray and Angola, the Angola freight house, and the ice houses stand where the railroad's drawings put them. The Lake James car follows a photograph of car 3. On the 1916 ride, the Inverness depot follows a photograph of October 1912, which also shows it northeast of the track. Its distance from the road is judged from the picture. Hills are today's, drawn twice as tall as life.
 
 Drawn to suit: speeds on the 1913 and 1916 rides, stop lengths, fields, barns, trees by the track, town buildings, all colors, the other trains and cars, the bridges, and the looks and most of the exact places of the depots, hotels, and other railway buildings. About eight of the Valley Line's twenty-two miles in the county are joined by eye.
 
